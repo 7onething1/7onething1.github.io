@@ -1,0 +1,1196 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nostalgia V2 hand-build guide</title><style>body{font:16px/1.55 Georgia,serif;color:#1a1a1a;background:#fbfaf6;max-width:880px;margin:0 auto;padding:16px}
+h1{font-size:1.7rem}h2{border-top:2px solid #ccc;padding-top:14px;margin-top:34px}h3{margin-top:28px;color:#222}h4{margin:18px 0 4px;color:#333}h5{margin:10px 0 2px;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:#555}
+table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}th{background:#eee}
+nav{background:#f0eee6;padding:10px 14px;border-radius:6px}nav a{color:#12468a}.tag{font:.75rem monospace;padding:1px 5px;border-radius:3px;background:#e2e2e2}.SPEC{background:#cfe8cf}.START{background:#f1e2b8}
+li{margin:2px 0}.note{font-style:italic}a{color:#12468a}</style></head><body>
+<h1>V2 hand-build guide: Goldfrapp and Portishead songs that cannot be fully scripted</h1>
+<nav><strong>Contents</strong><ul><li><a href="#inv">Plugin inventory</a></li><li><a href="#save">Saving racks</a></li><li><a href="#rec">Recording guitar and ukulele</a></li>
+<li><a href="#album-7T">Seventh Tree (Goldfrapp)</a><ul>
+<li><a href="#song-7T-1">01 Clowns</a> (92 BPM)</li>
+<li><a href="#song-7T-2">02 Little Bird</a> (100 BPM)</li>
+<li><a href="#song-7T-3">03 Happiness</a> (118 BPM)</li>
+<li><a href="#song-7T-4">04 Road to Somewhere</a> (80 BPM)</li>
+<li><a href="#song-7T-5">05 Eat Yourself</a> (104 BPM)</li>
+<li><a href="#song-7T-6">06 Some People</a> (112 BPM)</li>
+<li><a href="#song-7T-7">07 A&amp;E</a> (90 BPM)</li>
+<li><a href="#song-7T-8">08 Cologne Cerrone Houdini</a> (120 BPM)</li>
+<li><a href="#song-7T-9">09 Caravan Girl</a> (124 BPM)</li>
+</ul></li>
+<li><a href="#album-DU">Dummy (Portishead)</a><ul>
+<li><a href="#song-DU-3">03 Strangers</a> (92 BPM)</li>
+<li><a href="#song-DU-4">04 It Could Be Sweet</a> (72 BPM)</li>
+<li><a href="#song-DU-6">06 It&#x27;s a Fire</a> (78 BPM)</li>
+<li><a href="#song-DU-7">07 Numb</a> (86 BPM)</li>
+<li><a href="#song-DU-8">08 Roads</a> (68 BPM)</li>
+<li><a href="#song-DU-9">09 Pedestal</a> (96 BPM)</li>
+<li><a href="#song-DU-10">10 Biscuit</a> (88 BPM)</li>
+<li><a href="#song-DU-11">11 Glory Box</a> (82 BPM)</li>
+</ul></li>
+<li><a href="#album-TH">Third (Portishead)</a><ul>
+<li><a href="#song-TH-2">02 Hunter</a> (70 BPM)</li>
+<li><a href="#song-TH-6">06 We Carry On</a> (100 BPM)</li>
+<li><a href="#song-TH-7">07 Deep Water</a> (100 BPM)</li>
+<li><a href="#song-TH-9">09 Small</a> (76 BPM)</li>
+<li><a href="#song-TH-10">10 Magic Doors</a> (108 BPM)</li>
+<li><a href="#song-TH-11">11 Threads</a> (66 BPM)</li>
+</ul></li>
+</ul></nav>
+<p>Set: /Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia V2 Hand-Build 001 Project/Nostalgia V2 Hand-Build 001.als. It holds 43 tracks (36 MIDI, 7 audio) in 3 group tracks, in album order: Seventh Tree, Dummy, Third. One track per song-instrument, each with a customized native Live effect chain and one 8-bar original MIDI clip (no clip on the guitar and ukulele audio tracks).</p>
+<p>How to read the labels. [SPEC] means the value comes from ChatGPT&#x27;s V2 critique chat of 2026-11-24 (it specified only 8 racks, so SPEC tags are rare: Little Bird, Roads and Threads). [START] means my own starting value, never auditioned. Nobody has listened to any of this, and no value was compared against a record.</p>
+<p>Original parts only. Every MIDI clip is generated from a generic chord progression or a seeded scale walk, no melody, lyric or sample comes from the records. Tempo and key are suggested starting values (Live has one global tempo, so each clip name carries its song&#x27;s tempo: set Live&#x27;s tempo by hand to match).</p>
+<p>Plugin control names below follow each synth&#x27;s usual panel layout. They were not read from the plugin, so if a control sits elsewhere on your version, use the nearest one and keep the value.</p>
+<h2 id="inv">Plugin inventory and default-state round trip (2026-11-29)</h2>
+<table><tr><th>Plugin</th><th>Installed</th><th>Params checked</th><th>Params changed after reload</th><th>Live-saved example</th><th>In the set</th></tr><tr><td>Prophet V3</td><td>installed</td><td>258</td><td>0</td><td>Eliza.als (Live 11.3.30)</td><td>inserted, default state</td></tr><tr><td>Mini V3</td><td>installed</td><td>226</td><td>0</td><td>Mysterons V2 rack (Live 11)</td><td>inserted, default state</td></tr><tr><td>Modular V3</td><td>installed</td><td>599</td><td>0</td><td>Threads rack (Live 11)</td><td>inserted, default state</td></tr><tr><td>Mellotron V</td><td>installed</td><td>469</td><td>0</td><td>only a Live 9 VST2 set</td><td>empty track, load by hand</td></tr><tr><td>Jup-8 V4</td><td>installed</td><td>423</td><td>0</td><td>none</td><td>empty track, load by hand</td></tr><tr><td>Wurli V2</td><td>installed</td><td>204</td><td>0</td><td>none</td><td>not used (native Electric stands in as the Rhodes-style piano)</td></tr><tr><td>UADx Waterfall B3</td><td>installed</td><td>62</td><td>0</td><td>only a Live 9 VST2 set</td><td>empty track, load by hand</td></tr><tr><td>Solina V2</td><td>not installed</td><td>n/a</td><td>n/a</td><td>n/a</td><td>empty track, load by hand (any string machine)</td></tr><tr><td>Rhodes (Stage-73 V, Waves Electric 88/Grand 80)</td><td>not found as separate plug-ins; Waves ships inside WaveShell files, not checked</td><td>n/a</td><td>n/a</td><td>n/a</td><td>native Live Electric used, labeled a Rhodes-style stand-in</td></tr></table>
+<p>Round-trip method: load the plugin in pedalboard, read its default raw_state, decode it with juce_state.py, load that state into a fresh instance and compare every parameter. All 8 tested plugins (Prophet V3, Mellotron V, Wurli V2, Jup-8 V4, Modular V3, Mini V3, Waterfall B3 and ARP 2600 V3) came back with 0 changed parameters. The state bytes are not identical after a reload for Prophet V3, Mini V3 and Modular V3, so the check is parameter-level, not byte-level. Waterfall B3 has no controller state, only a processor state. This does not say the plugin sounds right: it says the default state survives a reload. It is a different test from the earlier V2_STATUS finding, which was about scripted, edited patches. Plugins with no Live 11 saved example are not inserted as PluginDevice, so they appear as empty tracks.</p>
+<h2 id="save">How to save each finished track as a rack preset</h2>
+<ul>
+<li>Finish the hand-programming on the track (instrument first, then check the effects).</li>
+<li>Click the title of the first device, hold Shift and click the last device in the track so all are selected, then press Cmd+G. Live wraps them in an Instrument Rack (an Audio Effect Rack for the guitar and ukulele tracks).</li>
+<li>Click the Show/Hide Macro Controls button on the rack title. Right-click a parameter and choose Map to Macro 1, then 2, 3, 4, following the suggestions listed for each track below. Rename each macro by double-clicking its name.</li>
+<li>Rename the rack: click the rack name, press Cmd+R, type &#x27;Goldfrapp - &lt;Song&gt; &lt;Instrument&gt; V2 HB&#x27; (Seventh Tree) or &#x27;Portishead - &lt;Song&gt; &lt;Instrument&gt; V2 HB&#x27; (Dummy and Third).</li>
+<li>In Finder, create the folders &#x27;Goldfrapp V2&#x27; and &#x27;Portishead V2&#x27; inside ~/Music/Ableton/User Library/Presets/Instruments/Instrument Rack/ if they do not exist (never delete or overwrite an older preset, rename with a version number instead). Audio-effect racks go under .../Presets/Audio Effects/Audio Effect Rack/ in the same folder names.</li>
+<li>Click the Save Preset icon (the floppy disk) on the rack title. Live saves into the User Library; drag the new .adg into &#x27;Goldfrapp V2&#x27; for Seventh Tree songs or &#x27;Portishead V2&#x27; for Dummy and Third songs, either in Live&#x27;s browser (User Library, Instrument Rack) or in Finder.</li>
+<li>Plugin racks save the plugin&#x27;s own state inside the .adg, so finish the patch before saving. Resave after any later change under a new version number.</li>
+</ul>
+<h2 id="rec">Recording the guitar and ukulele tracks (seven audio tracks)</h2>
+<ul>
+<li>Tracks: Clowns, Eat Yourself, A&amp;E, Strangers, Glory Box, Hunter (guitar) and Deep Water (ukulele).</li>
+<li>Set the audio interface to 48 kHz and 24-bit, buffer 128 samples or lower. Set Live&#x27;s tempo to the song&#x27;s suggested BPM (in its section below) and turn the metronome on.</li>
+<li>Arm the track (Arm button), choose Audio From = Ext. In, input 1 mono. Play the chord form listed for the song. Peaks near -12 dBFS.</li>
+<li>Record at least 3 takes. Keep every take, comp the best one, do not delete the others.</li>
+<li>Play your own part. Do not copy a riff or strum pattern note for note from the records, use only the chord roots listed in the song section.</li>
+<li>Direct-input guitar tracks (Strangers, Glory Box) are meant to be reamped or amp-modelled later. The chain on the track is a light tone shaper, not an amp.</li>
+</ul>
+<h2 id="album-7T">Seventh Tree (Goldfrapp)</h2>
+<h3 id="song-7T-1">01 Clowns</h3>
+<p>Suggested tempo [START]: 92 BPM. Key feel [START]: D major. Chord form [START]: D | A | Bm | G | D | A | Bm | G (bars 1 to 8, one chord per bar). Feel: slow pastoral folk, chamber strings under a strummed guitar. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Clowns - guitar (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), microphone about 15 cm from the 12th fret. <span class="tag START">START</span></li>
+<li>Record: acoustic guitar, open chord strum (D, A, Bm, G pattern) at 92 BPM, gentle fingerstyle first half then light strum. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 90 Hz, Q 0.71; band 2 bell 280 Hz, -2 dB, Q 1; band 3 high shelf 9500 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -22 dB, ratio 2.2:1, attack 15 ms, release 160 ms, make-up 2 dB. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Classic, rate 0.6 Hz, amount 30%, feedback 0%, width 100%, dry/wet 20%. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 12 ms, room size 40, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Clowns - chamber strings (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>No instrument is loaded. Needed sound: a soft chamber string section, slow attack (about 250 ms), long release (about 1.2 s). <span class="tag START">START</span></li>
+<li>Options: a string library you own; or Mellotron V tape bank 3 Violins; or Jup-8 V4 with saw waves, attack 250 ms, release 1200 ms, Chorus I+II. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 130 Hz, Q 0.71; band 2 bell 320 Hz, -2 dB, Q 1; band 3 high shelf 8500 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.35 Hz, amount 35%, feedback 0%, width 100%, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 3200 ms, pre-delay 25 ms, room size 80, diffuse level 0.85 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Clowns sus_pad 8 bars @92bpm D major&#x27;: two-stage pad, open sus chord then full triad in each bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = instrument volume or filter you load</li>
+<li>Macro 2 = EQ Eight band 3 gain</li>
+<li>Macro 3 = Chorus-Ensemble or Saturator amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-2">02 Little Bird</h3>
+<p>Suggested tempo [START]: 100 BPM. Key feel [START]: A dorian. Chord form [START]: Am | D | Am | Em | Am | D | Am | Em (bars 1 to 8, one chord per bar). Feel: psychedelic ensemble: tape strings, a bright synth line, a round bass. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Little Bird - Mellotron V (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. <span class="tag START">START</span></li>
+<li>Tape bank (left and right): 3 Violins (or Strings). Volume about 75%. <span class="tag START">START</span></li>
+<li>Wow and flutter: wow 25%, flutter 20%. <span class="tag SPEC">SPEC</span></li>
+<li>Tone: tape-head high cut at about 6 kHz, bass at neutral. <span class="tag START">START</span></li>
+<li>Release: 600 ms (tape stop feel), attack 0 (tape start is automatic). <span class="tag START">START</span></li>
+<li>Wow and flutter on both knobs as above is the spec for this sound. <span class="tag SPEC">SPEC</span></li>
+<li>Plate-style reverb about 2.5 s is on the track (spec). <span class="tag SPEC">SPEC</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 140 Hz, Q 0.71; band 2 bell 350 Hz, -2 dB, Q 1; band 3 low-pass 12 dB 7000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.15 Hz, amount 55%, feedback 35%, notches 6, center 900 Hz, dry/wet 50%. <span class="tag START">START</span></li>
+<li>Reverb: decay 2500 ms, pre-delay 18 ms, room size 55, diffuse level 0.8 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<p class="note">Phaser rate 0.15 Hz and the 2.5 s reverb are SPEC values for Little Bird (ChatGPT).</p>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Little Bird sus_pad 8 bars @100bpm A dorian&#x27;: two-stage pad, open sus chord then full triad in each bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Mellotron V volume</li>
+<li>Macro 2 = Mellotron V wow/flutter</li>
+<li>Macro 3 = Chorus-Ensemble or Phaser Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Little Bird - Prophet V3</h4>
+<p>Status: Prophet V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Prophet V3. Select the Init (default) preset so the panel is neutral. <span class="tag START">START</span></li>
+<li>Oscillator A: Saw. Oscillator B: Pulse 40%, PWM by LFO, B fine-tune +8 cents against A. <span class="tag START">START</span></li>
+<li>Mixer: Osc A 100%, Osc B 80%, noise 0%. <span class="tag START">START</span></li>
+<li>Filter: low-pass 24 dB, cutoff about 2200 Hz, resonance 15%, envelope amount 50%, key tracking 50%. <span class="tag START">START</span></li>
+<li>Filter envelope: A 5 / D 380 / S 35% / R 350 ms. <span class="tag START">START</span></li>
+<li>Amp envelope: A 8 / D 300 / S 65% / R 450 ms. <span class="tag START">START</span></li>
+<li>LFO: Triangle 5.5 Hz to pulse width 20%. <span class="tag START">START</span></li>
+<li>Poly-Mod off. Voice mode: Poly (no unison). <span class="tag START">START</span></li>
+<li>Plugin FX section (if your version shows one): Chorus about 30%. Leave Live&#x27;s own chain in the track for the rest. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 160 Hz, Q 0.71; band 2 bell 2500 Hz, +1.5 dB, Q 0.9; band 3 high shelf 9000 Hz, +1 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Classic, rate 0.8 Hz, amount 45%, feedback 0%, width 100%, dry/wet 40%. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 450 ms, right 477 ms, feedback 30%, high-pass 220 Hz, low-pass 6000 Hz, dry/wet 22%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2500 ms, pre-delay 15 ms, room size 55, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Little Bird arp 8 bars @100bpm A dorian&#x27;: eighth-note up-down arpeggio of each chord. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Prophet V3 filter cutoff</li>
+<li>Macro 2 = Prophet V3 filter resonance</li>
+<li>Macro 3 = Chorus-Ensemble Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Little Bird - Mini V3</h4>
+<p>Status: Mini V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Mini V3 and pick the Init preset. <span class="tag START">START</span></li>
+<li>Oscillator 1: Saw, range 8&#x27;. <span class="tag START">START</span></li>
+<li>Oscillator 2: Saw, range 8&#x27;, +6 cents. <span class="tag START">START</span></li>
+<li>Oscillator 3: Square, range 16&#x27;. <span class="tag START">START</span></li>
+<li>Mixer: Osc1 8, Osc2 6, Osc3 7, noise off. <span class="tag START">START</span></li>
+<li>Filter: cutoff about 520 Hz, emphasis 3 of 10, contour amount 4 of 10, keyboard tracking 1/3. <span class="tag START">START</span></li>
+<li>Filter contour: A 10 / D 400 / S 3 (of 10). <span class="tag START">START</span></li>
+<li>Loudness contour: A 8 / D 500 / S 6 (of 10). <span class="tag START">START</span></li>
+<li>Glide off. <span class="tag START">START</span></li>
+<li>Modulation: Mod wheel to pitch, LFO triangle 5 Hz, depth low. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 38 Hz, Q 0.71; band 2 bell 120 Hz, +1.5 dB, Q 1; band 3 low-pass 12 dB 3500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Little Bird bass 8 bars @100bpm A dorian&#x27;: syncopated root-and-fifth bass. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Mini V3 filter cutoff</li>
+<li>Macro 2 = Mini V3 filter emphasis</li>
+<li>Macro 3 = Mini V3 contour amount</li>
+<li>Macro 4 = Saturator Drive</li>
+</ul>
+<h3 id="song-7T-3">03 Happiness</h3>
+<p>Suggested tempo [START]: 118 BPM. Key feel [START]: G major. Chord form [START]: G | C | G | D | G | C | G | D (bars 1 to 8, one chord per bar). Feel: bright, bouncing: round bass riff and a glittering poly synth. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Happiness - Mini V3</h4>
+<p>Status: Mini V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Mini V3 and pick the Init preset. <span class="tag START">START</span></li>
+<li>Oscillator 1: Saw, range 8&#x27;. <span class="tag START">START</span></li>
+<li>Oscillator 2: Saw, range 8&#x27;, +6 cents. <span class="tag START">START</span></li>
+<li>Oscillator 3: Square, range 16&#x27;. <span class="tag START">START</span></li>
+<li>Mixer: Osc1 8, Osc2 6, Osc3 7, noise off. <span class="tag START">START</span></li>
+<li>Filter: cutoff about 700 Hz, emphasis 3 of 10, contour amount 5 of 10, keyboard tracking 1/3. <span class="tag START">START</span></li>
+<li>Filter contour: A 10 / D 400 / S 3 (of 10). <span class="tag START">START</span></li>
+<li>Loudness contour: A 8 / D 500 / S 6 (of 10). <span class="tag START">START</span></li>
+<li>Glide off. <span class="tag START">START</span></li>
+<li>Modulation: Mod wheel to pitch, LFO triangle 5 Hz, depth low. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 2.5 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 40 Hz, Q 0.71; band 2 bell 130 Hz, +1.5 dB, Q 1; band 3 low-pass 12 dB 4200 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Happiness bass 8 bars @118bpm G major&#x27;: syncopated root-and-fifth bass. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Mini V3 filter cutoff</li>
+<li>Macro 2 = Mini V3 filter emphasis</li>
+<li>Macro 3 = Mini V3 contour amount</li>
+<li>Macro 4 = Saturator Drive</li>
+</ul>
+<h4>Track: 7th Tree Happiness - Jup-8 V4 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Jup-8 V4 (not saved in this set, no Live-saved example to copy) and pick the Init preset. <span class="tag START">START</span></li>
+<li>DCO-1: Saw, range 8&#x27;. DCO-2: Pulse 30%, +5 cents. Cross-mod off. <span class="tag START">START</span></li>
+<li>HPF 3 of 10. VCF: low-pass 24 dB, cutoff about 3500 Hz, resonance 12%, ENV-1 amount 45%. <span class="tag START">START</span></li>
+<li>ENV-2 (amp): A 5 / D 400 / S 70% / R 350 ms. ENV-1 (filter): A 20 / D 500 / S 40% / R 500 ms. <span class="tag START">START</span></li>
+<li>LFO: Triangle 5 Hz, pitch depth 3%. <span class="tag START">START</span></li>
+<li>Key mode: Whole, poly. <span class="tag START">START</span></li>
+<li>Plugin effect: Chorus I+II. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 180 Hz, Q 0.71; band 2 bell 2000 Hz, +1.5 dB, Q 0.9; band 3 high shelf 10000 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 1 Hz, amount 45%, feedback 0%, width 100%, dry/wet 40%. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 381.4 ms, right 404 ms, feedback 25%, high-pass 250 Hz, low-pass 7000 Hz, dry/wet 20%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 10 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Happiness keys 8 bars @118bpm G major&#x27;: off-beat chord comp with 7ths. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Jup-8 V4 VCF cutoff</li>
+<li>Macro 2 = Jup-8 V4 VCF resonance</li>
+<li>Macro 3 = Chorus-Ensemble Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-4">04 Road to Somewhere</h3>
+<p>Suggested tempo [START]: 80 BPM. Key feel [START]: E minor. Chord form [START]: Em | C | G | D | Em | C | G | D (bars 1 to 8, one chord per bar). Feel: hushed and woody: tape strings and a plucked figure. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Road to Somewhere - Mellotron V (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. <span class="tag START">START</span></li>
+<li>Tape bank (left and right): Flute (or 3 Violins). Volume about 75%. <span class="tag START">START</span></li>
+<li>Wow and flutter: wow 25%, flutter 20%. <span class="tag START">START</span></li>
+<li>Tone: tape-head high cut at about 6 kHz, bass at neutral. <span class="tag START">START</span></li>
+<li>Release: 600 ms (tape stop feel), attack 0 (tape start is automatic). <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 120 Hz, Q 0.71; band 2 bell 400 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 6500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Vibrato, rate 0.3 Hz, amount 30%, feedback 0%, width 100%, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 3000 ms, pre-delay 20 ms, room size 70, diffuse level 0.8 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Road to Somewhere sus_pad 8 bars @80bpm E minor&#x27;: two-stage pad, open sus chord then full triad in each bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Mellotron V volume</li>
+<li>Macro 2 = Mellotron V wow/flutter</li>
+<li>Macro 3 = Chorus-Ensemble or Phaser Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Road to Somewhere - plucked sample (Simpler, load by hand)</h4>
+<p>Status: Native empty Simpler is inserted, drop your own sample in.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. <span class="tag START">START</span></li>
+<li>Sample idea: a single plucked note you record yourself (nylon string or kalimba), root note E3. <span class="tag START">START</span></li>
+<li>Simpler: Classic mode, attack 0 / decay 350 ms / sustain 0% / release 120 ms, filter low-pass 4 kHz, voices 4, retrigger on. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 150 Hz, Q 0.71; band 2 high shelf 7500 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 562.5 ms, right 596 ms, feedback 30%, high-pass 250 Hz, low-pass 6000 Hz, dry/wet 25%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1600 ms, pre-delay 8 ms, room size 40, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Road to Somewhere pluck 8 bars @80bpm E minor&#x27;: six-note plucked pattern per bar over the chord. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Simpler filter frequency</li>
+<li>Macro 2 = Simpler Release</li>
+<li>Macro 3 = Echo Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-5">05 Eat Yourself</h3>
+<p>Suggested tempo [START]: 104 BPM. Key feel [START]: A minor. Chord form [START]: Am | Dm | G | F | Am | Dm | G | F (bars 1 to 8, one chord per bar). Feel: driving folk-pop, guitar strums and a bowed cello line. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Eat Yourself - guitar (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), microphone about 15 cm from the 12th fret. <span class="tag START">START</span></li>
+<li>Record: acoustic guitar, eighth-note strum on Am, Dm, G, F. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 90 Hz, Q 0.71; band 2 bell 260 Hz, -2 dB, Q 1; band 3 high shelf 9000 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -22 dB, ratio 2.5:1, attack 12 ms, release 140 ms, make-up 2 dB. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Classic, rate 0.7 Hz, amount 30%, feedback 0%, width 100%, dry/wet 20%. <span class="tag START">START</span></li>
+<li>Reverb: decay 1400 ms, pre-delay 10 ms, room size 35, diffuse level 0.4 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Eat Yourself - Crumar cello (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>No instrument is loaded. Needed sound: a warm solo cello or string-machine cello, attack 80 ms, release 400 ms. <span class="tag START">START</span></li>
+<li>Crumar Cello is not installed. Options: Mellotron V tape bank Cello; or Mini V3 saw+saw, cutoff 1.2 kHz, loudness attack 80 ms. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 70 Hz, Q 0.71; band 2 bell 200 Hz, +1 dB, Q 1; band 3 low-pass 12 dB 5500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.45 Hz, amount 40%, feedback 0%, width 100%, dry/wet 35%. <span class="tag START">START</span></li>
+<li>Reverb: decay 2000 ms, pre-delay 15 ms, room size 55, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Eat Yourself cello 8 bars @104bpm A minor&#x27;: root, fifth, third quarter-note line per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = instrument volume or filter you load</li>
+<li>Macro 2 = EQ Eight band 3 gain</li>
+<li>Macro 3 = Chorus-Ensemble or Saturator amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-6">06 Some People</h3>
+<p>Suggested tempo [START]: 112 BPM. Key feel [START]: D major. Chord form [START]: D | Bm | G | A | D | Bm | G | A (bars 1 to 8, one chord per bar). Feel: buoyant pop: plucked poly synth over string-machine pad. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Some People - Prophet V3</h4>
+<p>Status: Prophet V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Prophet V3. Select the Init (default) preset so the panel is neutral. <span class="tag START">START</span></li>
+<li>Oscillator A: Pulse 35%. Oscillator B: Saw, B fine-tune +6 cents against A. <span class="tag START">START</span></li>
+<li>Mixer: Osc A 100%, Osc B 80%, noise 0%. <span class="tag START">START</span></li>
+<li>Filter: low-pass 24 dB, cutoff about 3000 Hz, resonance 18%, envelope amount 55%, key tracking 50%. <span class="tag START">START</span></li>
+<li>Filter envelope: A 2 / D 220 / S 10% / R 250 ms. <span class="tag START">START</span></li>
+<li>Amp envelope: A 3 / D 260 / S 25% / R 300 ms. <span class="tag START">START</span></li>
+<li>LFO: Triangle 5 Hz, pulse width 15%. <span class="tag START">START</span></li>
+<li>Poly-Mod off. Voice mode: Poly. <span class="tag START">START</span></li>
+<li>Plugin FX section (if your version shows one): Chorus about 25%. Leave Live&#x27;s own chain in the track for the rest. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 170 Hz, Q 0.71; band 2 bell 2800 Hz, +1.5 dB, Q 0.9; band 3 high shelf 9000 Hz, +1 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Classic, rate 0.9 Hz, amount 40%, feedback 0%, width 100%, dry/wet 35%. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 401.8 ms, right 426 ms, feedback 28%, high-pass 220 Hz, low-pass 6500 Hz, dry/wet 20%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 12 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Some People pluck 8 bars @112bpm D major&#x27;: six-note plucked pattern per bar over the chord. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Prophet V3 filter cutoff</li>
+<li>Macro 2 = Prophet V3 filter resonance</li>
+<li>Macro 3 = Chorus-Ensemble Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Some People - Solina (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>No instrument is loaded. Needed sound: a string-ensemble pad (Solina-style): saw ensemble, attack 120 ms, release 600 ms. <span class="tag START">START</span></li>
+<li>Solina V2 is not installed. Option: Jup-8 V4 patch (see the Cologne track recipe) or any string-machine plugin you own. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 160 Hz, Q 0.71; band 2 bell 500 Hz, -1.5 dB, Q 1; band 3 high shelf 8000 Hz, +1 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.5 Hz, amount 50%, feedback 0%, width 100%, dry/wet 50%. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.25 Hz, amount 40%, feedback 30%, notches 4, center 1000 Hz, dry/wet 35%. <span class="tag START">START</span></li>
+<li>Reverb: decay 2200 ms, pre-delay 20 ms, room size 60, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Some People pad 8 bars @112bpm D major&#x27;: held triads with a 7th, one chord per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = instrument volume or filter you load</li>
+<li>Macro 2 = EQ Eight band 3 gain</li>
+<li>Macro 3 = Chorus-Ensemble or Saturator amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-7">07 A&amp;E</h3>
+<p>Suggested tempo [START]: 90 BPM. Key feel [START]: E minor. Chord form [START]: Em | G | C | D | Em | G | C | D (bars 1 to 8, one chord per bar). Feel: dark acoustic folk with a rubbery synth chord bed. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree A&amp;E - guitar (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), microphone about 15 cm from the 12th fret. <span class="tag START">START</span></li>
+<li>Record: acoustic guitar fingerstyle arpeggio on Em, G, C, D. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 90 Hz, Q 0.71; band 2 bell 300 Hz, -2 dB, Q 1; band 3 high shelf 8500 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -24 dB, ratio 2.5:1, attack 15 ms, release 160 ms, make-up 2 dB. <span class="tag START">START</span></li>
+<li>Saturator: drive 2 dB, output -1 dB, dry/wet 30%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Reverb: decay 1500 ms, pre-delay 10 ms, room size 35, diffuse level 0.4 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree A&amp;E - Jup-8 V4 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Jup-8 V4 (not saved in this set, no Live-saved example to copy) and pick the Init preset. <span class="tag START">START</span></li>
+<li>DCO-1: Pulse 40%. DCO-2: Saw, +4 cents. Cross-mod off. <span class="tag START">START</span></li>
+<li>HPF 2 of 10. VCF: low-pass 24 dB, cutoff about 1800 Hz, resonance 25%, ENV-1 amount 35%. <span class="tag START">START</span></li>
+<li>ENV-2 (amp): A 25 / D 500 / S 75% / R 500 ms. ENV-1 (filter): A 20 / D 500 / S 40% / R 500 ms. <span class="tag START">START</span></li>
+<li>LFO: Triangle 4 Hz, delay 500 ms, pitch depth 3%. <span class="tag START">START</span></li>
+<li>Key mode: Whole, poly. <span class="tag START">START</span></li>
+<li>Plugin effect: Chorus I. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 200 Hz, Q 0.71; band 2 bell 1500 Hz, +1 dB, Q 0.9; band 3 low-pass 12 dB 7000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.7 Hz, amount 40%, feedback 0%, width 100%, dry/wet 40%. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 500 ms, right 530 ms, feedback 30%, high-pass 250 Hz, low-pass 5500 Hz, dry/wet 22%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2000 ms, pre-delay 12 ms, room size 50, diffuse level 0.55 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;A&amp;E keys 8 bars @90bpm E minor&#x27;: off-beat chord comp with 7ths. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Jup-8 V4 VCF cutoff</li>
+<li>Macro 2 = Jup-8 V4 VCF resonance</li>
+<li>Macro 3 = Chorus-Ensemble Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-8">08 Cologne Cerrone Houdini</h3>
+<p>Suggested tempo [START]: 120 BPM. Key feel [START]: F# minor. Chord form [START]: F#m | D | Bm | E | F#m | D | Bm | E (bars 1 to 8, one chord per bar). Feel: disco pulse: octave bass and staccato string-machine chords. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Cologne Cerrone Houdini - Mini V3</h4>
+<p>Status: Mini V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Mini V3 and pick the Init preset. <span class="tag START">START</span></li>
+<li>Oscillator 1: Saw, range 8&#x27;. <span class="tag START">START</span></li>
+<li>Oscillator 2: Saw, range 8&#x27;, +6 cents. <span class="tag START">START</span></li>
+<li>Oscillator 3: Square, range 16&#x27;. <span class="tag START">START</span></li>
+<li>Mixer: Osc1 8, Osc2 6, Osc3 7, noise off. <span class="tag START">START</span></li>
+<li>Filter: cutoff about 800 Hz, emphasis 4 of 10, contour amount 6 of 10, keyboard tracking 1/3. <span class="tag START">START</span></li>
+<li>Filter contour: A 0 / D 180 / S 2 (of 10). <span class="tag START">START</span></li>
+<li>Loudness contour: A 0 / D 180 / S 4 (of 10). <span class="tag START">START</span></li>
+<li>Glide off. <span class="tag START">START</span></li>
+<li>Modulation: Mod wheel to pitch, LFO triangle 5 Hz, depth low. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 3.5 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 40 Hz, Q 0.71; band 2 bell 100 Hz, +1.5 dB, Q 1; band 3 low-pass 12 dB 3800 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -18 dB, ratio 3:1, attack 8 ms, release 80 ms, make-up 2 dB. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Cologne Cerrone Houdini bass_eighth 8 bars @120bpm F# minor&#x27;: octave eighth-note bass. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Mini V3 filter cutoff</li>
+<li>Macro 2 = Mini V3 filter emphasis</li>
+<li>Macro 3 = Mini V3 contour amount</li>
+<li>Macro 4 = Saturator Drive</li>
+</ul>
+<h4>Track: 7th Tree Cologne Cerrone Houdini - string ensemble (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>No instrument is loaded. Needed sound: a string ensemble with a fast attack (about 10 ms) and 200 ms release, for staccato chords. <span class="tag START">START</span></li>
+<li>Option: Jup-8 V4, saw waves, ENV-2 A 10 / D 250 / S 60% / R 200 ms, Chorus I+II. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 180 Hz, Q 0.71; band 2 bell 700 Hz, -1 dB, Q 1; band 3 high shelf 9000 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.6 Hz, amount 50%, feedback 0%, width 100%, dry/wet 50%. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.3 Hz, amount 35%, feedback 30%, notches 4, center 1100 Hz, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 1600 ms, pre-delay 10 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Cologne Cerrone Houdini stab 8 bars @120bpm F# minor&#x27;: short chord stabs on beats 1, 2.5 and 4. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = instrument volume or filter you load</li>
+<li>Macro 2 = EQ Eight band 3 gain</li>
+<li>Macro 3 = Chorus-Ensemble or Saturator amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-7T-9">09 Caravan Girl</h3>
+<p>Suggested tempo [START]: 124 BPM. Key feel [START]: A major. Chord form [START]: A | D | F#m | E | A | D | F#m | E (bars 1 to 8, one chord per bar). Feel: dance-pop: arpeggiated synth over a four-on-the-floor kit. Rack folder when saving: Goldfrapp V2.</p>
+<h4>Track: 7th Tree Caravan Girl - Jup-8 V4 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Jup-8 V4 (not saved in this set, no Live-saved example to copy) and pick the Init preset. <span class="tag START">START</span></li>
+<li>DCO-1: Saw, range 8&#x27;. DCO-2: Pulse 25%, +6 cents. Cross-mod off. <span class="tag START">START</span></li>
+<li>HPF 3 of 10. VCF: low-pass 24 dB, cutoff about 4000 Hz, resonance 15%, ENV-1 amount 50%. <span class="tag START">START</span></li>
+<li>ENV-2 (amp): A 2 / D 220 / S 50% / R 220 ms. ENV-1 (filter): A 20 / D 500 / S 40% / R 500 ms. <span class="tag START">START</span></li>
+<li>LFO: Triangle 5 Hz, pitch depth 2%. <span class="tag START">START</span></li>
+<li>Key mode: Whole, poly. <span class="tag START">START</span></li>
+<li>Plugin effect: Chorus I. <span class="tag START">START</span></li>
+<li>Arpeggiator inside Jup-8 V4 is not needed, the MIDI clip already plays 16th notes. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 200 Hz, Q 0.71; band 2 bell 2500 Hz, +1.5 dB, Q 0.9; band 3 high shelf 10000 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 1 Hz, amount 40%, feedback 0%, width 100%, dry/wet 40%. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 362.9 ms, right 385 ms, feedback 32%, high-pass 260 Hz, low-pass 7000 Hz, dry/wet 25%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1600 ms, pre-delay 10 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Caravan Girl arp 8 bars @124bpm A major&#x27;: eighth-note up-down arpeggio of each chord. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Jup-8 V4 VCF cutoff</li>
+<li>Macro 2 = Jup-8 V4 VCF resonance</li>
+<li>Macro 3 = Chorus-Ensemble Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: 7th Tree Caravan Girl - Drum Rack (V2 Dusty Break rack)</h4>
+<p>Status: Dummy Dusty Break V2 drum rack is inserted.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>The Dummy Dusty Break V2 drum rack is loaded as a stand-in kit (6 synthesized one-shots). Replace pads with your own kick/snare/hat samples if you want a bigger dance kit. <span class="tag START">START</span></li>
+<li>Pads: C1 kick, D1 snare, E1 rim, F1 closed hat, G1 open hat, A1 perc. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 35 Hz, Q 0.71; band 2 bell 300 Hz, -1.5 dB, Q 1; band 3 high shelf 9000 Hz, +1.5 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -16 dB, ratio 3:1, attack 10 ms, release 90 ms, make-up 2 dB. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Caravan Girl drums_disco 8 bars @124bpm A major&#x27;: four-on-the-floor kit, offbeat open hat. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Saturator Drive</li>
+<li>Macro 2 = Compressor Threshold</li>
+<li>Macro 3 = EQ Eight band 3 gain (high shelf)</li>
+<li>Macro 4 = Drum Rack volume</li>
+</ul>
+<h2 id="album-DU">Dummy (Portishead)</h2>
+<h3 id="song-DU-3">03 Strangers</h3>
+<p>Suggested tempo [START]: 92 BPM. Key feel [START]: F# minor. Chord form [START]: F#m | D | E | C#m | F#m | D | E | C#m (bars 1 to 8, one chord per bar). Feel: moody broken beat, a clean guitar line over a dusty kit. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy Strangers - guitar (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), direct from the interface. <span class="tag START">START</span></li>
+<li>Record: clean electric guitar DI, single-note and dyad line over F#m, D, E, C#m (play slowly, long notes), neck pickup. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 100 Hz, Q 0.71; band 2 bell 400 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 6500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -22 dB, ratio 3:1, attack 20 ms, release 200 ms, make-up 3 dB. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 35%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 489.1 ms, right 518 ms, feedback 25%, high-pass 300 Hz, low-pass 4500 Hz, dry/wet 22%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2200 ms, pre-delay 15 ms, room size 50, diffuse level 0.55 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Dummy Strangers - Drum Rack (V2 Dusty Break rack)</h4>
+<p>Status: Dummy Dusty Break V2 drum rack is inserted.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>The Dummy Dusty Break V2 drum rack is loaded (soft kick, dusty snare, rim, closed and open hats, vinyl kick). <span class="tag START">START</span></li>
+<li>Pads: C1 kick, D1 snare, E1 rim, F1 closed hat, G1 open hat, A1 perc. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 4 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 35 Hz, Q 0.71; band 2 bell 250 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 8500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -18 dB, ratio 3.5:1, attack 10 ms, release 100 ms, make-up 3 dB. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Strangers drums_trip 8 bars @92bpm F# minor&#x27;: slow broken beat with ghost rim and sparse hats. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Saturator Drive</li>
+<li>Macro 2 = Compressor Threshold</li>
+<li>Macro 3 = EQ Eight band 3 gain (high shelf)</li>
+<li>Macro 4 = Drum Rack volume</li>
+</ul>
+<h3 id="song-DU-4">04 It Could Be Sweet</h3>
+<p>Suggested tempo [START]: 72 BPM. Key feel [START]: Eb major. Chord form [START]: Eb | Cm | Fm | Bb | Eb | Cm | Fm | Bb (bars 1 to 8, one chord per bar). Feel: slow late-night electric piano ballad. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy It Could Be Sweet - Rhodes-style (native Electric)</h4>
+<p>Status: Native Live Electric (preset E-Piano MKI Dirty) is inserted as the Rhodes-style piano.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>The native Live 11 Electric device is already loaded (preset E-Piano MKI Dirty). Adjust the Electric panel as follows, then leave it alone. <span class="tag START">START</span></li>
+<li>Rhodes-style: Electric device, Mallet stiffness 35%, Mallet force 55%, Fork tine color 60%, Fork tone 40%, Pickup symmetry 50%, Damper tone 60%, Pickup distance 35%. <span class="tag START">START</span></li>
+<li>The slow movement comes from the Phaser device in the Live chain (0.18 Hz), nothing else to set on the Electric panel. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 100 Hz, Q 0.71; band 2 bell 500 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 5500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.18 Hz, amount 35%, feedback 30%, notches 4, center 900 Hz, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Saturator: drive 2 dB, output -1 dB, dry/wet 30%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 625 ms, right 662 ms, feedback 28%, high-pass 250 Hz, low-pass 4500 Hz, dry/wet 22%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2600 ms, pre-delay 18 ms, room size 60, diffuse level 0.65 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;It Could Be Sweet keys_slow 8 bars @72bpm Eb major&#x27;: slow chord comp, two hits per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Electric Mallet Stiffness</li>
+<li>Macro 2 = Electric Fork Tone</li>
+<li>Macro 3 = Phaser Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-DU-6">06 It&#x27;s a Fire</h3>
+<p>Suggested tempo [START]: 78 BPM. Key feel [START]: C minor. Chord form [START]: Cm | Fm | Ab | Gm | Cm | Fm | Ab | Gm (bars 1 to 8, one chord per bar). Feel: smoky organ chords with a rotary swirl. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy It&#x27;s a Fire - Waterfall B3 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). <span class="tag START">START</span></li>
+<li>Drawbars (16&#x27;, 5 1/3&#x27;, 8&#x27;, 4&#x27;, 2 2/3&#x27;, 2&#x27;, 1 3/5&#x27;, 1 1/3&#x27;, 1&#x27;): 88 8000 000. <span class="tag START">START</span></li>
+<li>Percussion: Off. Vibrato off. <span class="tag START">START</span></li>
+<li>Rotary speaker: Slow. Drive about 35%. <span class="tag START">START</span></li>
+<li>Key click on, low. <span class="tag START">START</span></li>
+<li>Reverb inside the plugin: off (use the Live reverb in the track). <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 90 Hz, Q 0.71; band 2 bell 450 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 6500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Vibrato, rate 0.4 Hz, amount 30%, feedback 0%, width 100%, dry/wet 25%. <span class="tag START">START</span></li>
+<li>Reverb: decay 2400 ms, pre-delay 15 ms, room size 55, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;It&#x27;s a Fire keys 8 bars @78bpm C minor&#x27;: off-beat chord comp with 7ths. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Waterfall B3 drive</li>
+<li>Macro 2 = Waterfall B3 rotary speed</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-DU-7">07 Numb</h3>
+<p>Suggested tempo [START]: 86 BPM. Key feel [START]: D minor. Chord form [START]: Dm | Bb | F | C | Dm | Bb | F | C (bars 1 to 8, one chord per bar). Feel: low organ pad plus a looped sample bed. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy Numb - Waterfall B3 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). <span class="tag START">START</span></li>
+<li>Drawbars (16&#x27;, 5 1/3&#x27;, 8&#x27;, 4&#x27;, 2 2/3&#x27;, 2&#x27;, 1 3/5&#x27;, 1 1/3&#x27;, 1&#x27;): 80 8000 000. <span class="tag START">START</span></li>
+<li>Percussion: Off. Vibrato off. <span class="tag START">START</span></li>
+<li>Rotary speaker: Slow. Drive about 25%. <span class="tag START">START</span></li>
+<li>Key click on, low. <span class="tag START">START</span></li>
+<li>Reverb inside the plugin: off (use the Live reverb in the track). <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 70 Hz, Q 0.71; band 2 bell 350 Hz, -2 dB, Q 1; band 3 low-pass 12 dB 5000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 2.5 dB, output -1 dB, dry/wet 35%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Reverb: decay 2800 ms, pre-delay 20 ms, room size 60, diffuse level 0.7 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Numb pad 8 bars @86bpm D minor&#x27;: held triads with a 7th, one chord per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Waterfall B3 drive</li>
+<li>Macro 2 = Waterfall B3 rotary speed</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Dummy Numb - sample bed (Simpler, load by hand)</h4>
+<p>Status: Native empty Simpler is inserted, drop your own sample in.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. <span class="tag START">START</span></li>
+<li>Sample idea: a recorded noise or string-scrape note of your own, root D3. <span class="tag START">START</span></li>
+<li>Simpler: Classic mode, loop on with a short crossfade, attack 5 ms / decay 600 / sustain 40% / release 400 ms, filter low-pass 3 kHz. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 200 Hz, Q 0.71; band 2 low-pass 12 dB 4500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 523.3 ms, right 555 ms, feedback 30%, high-pass 300 Hz, low-pass 4000 Hz, dry/wet 25%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 12 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Numb pluck 8 bars @86bpm D minor&#x27;: six-note plucked pattern per bar over the chord. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Simpler filter frequency</li>
+<li>Macro 2 = Simpler Release</li>
+<li>Macro 3 = Echo Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-DU-8">08 Roads</h3>
+<p>Suggested tempo [START]: 68 BPM. Key feel [START]: G minor. Chord form [START]: Gm | Eb | Cm | F | Gm | Eb | Cm | F (bars 1 to 8, one chord per bar). Feel: bare, slow Rhodes with held strings. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy Roads - Rhodes-style (native Electric)</h4>
+<p>Status: Native Live Electric (preset E-Piano MKI Dirty) is inserted as the Rhodes-style piano.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>The native Live 11 Electric device is already loaded (preset E-Piano MKI Dirty). Adjust the Electric panel as follows, then leave it alone. <span class="tag START">START</span></li>
+<li>Rhodes-style: Electric device, Mallet stiffness 35%, Mallet force 55%, Fork tine color 60%, Fork tone 40%, Pickup symmetry 50%, Damper tone 60%, Pickup distance 35%. <span class="tag START">START</span></li>
+<li>Tremolo 4 Hz (spec range 3 to 5 Hz), depth 50% (spec range 40 to 60%): done by the Auto Pan device on the track (phase 0, sine). Low-pass at 5 kHz (spec) is band 3 of EQ Eight. Plate-style reverb 2 s (spec) is the Reverb device. If you load Wurli V2 instead of the native Electric, use its own tremolo at the same rate and depth and bypass Auto Pan. <span class="tag SPEC">SPEC</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 90 Hz, Q 0.71; band 2 bell 500 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 5000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Auto Pan used as tremolo: sine LFO, rate 4 Hz (Hz mode, not synced), amount 50%, phase 0 so both channels pulse together. <span class="tag START">START</span></li>
+<li>Saturator: drive 2 dB, output -1 dB, dry/wet 30%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Reverb: decay 2000 ms, pre-delay 15 ms, room size 50, diffuse level 0.65 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Roads keys_slow 8 bars @68bpm G minor&#x27;: slow chord comp, two hits per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Electric Mallet Stiffness</li>
+<li>Macro 2 = Electric Fork Tone</li>
+<li>Macro 3 = Phaser Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Dummy Roads - chamber strings (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>No instrument is loaded. Needed sound: soft chamber strings, slow attack (about 300 ms), release 1 s. <span class="tag START">START</span></li>
+<li>Options: a string library you own, Mellotron V tape bank 3 Violins, Jup-8 V4 saws with Chorus I+II. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 130 Hz, Q 0.71; band 2 bell 350 Hz, -2 dB, Q 1; band 3 high shelf 8000 Hz, +1 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.3 Hz, amount 30%, feedback 0%, width 100%, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 3000 ms, pre-delay 25 ms, room size 70, diffuse level 0.8 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Roads sus_pad 8 bars @68bpm G minor&#x27;: two-stage pad, open sus chord then full triad in each bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = instrument volume or filter you load</li>
+<li>Macro 2 = EQ Eight band 3 gain</li>
+<li>Macro 3 = Chorus-Ensemble or Saturator amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-DU-9">09 Pedestal</h3>
+<p>Suggested tempo [START]: 96 BPM. Key feel [START]: B minor. Chord form [START]: Bm | A | G | A | Bm | A | G | A (bars 1 to 8, one chord per bar). Feel: marching kit and short sampled brass stabs. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy Pedestal - Drum Rack (V2 Dusty Break rack)</h4>
+<p>Status: Dummy Dusty Break V2 drum rack is inserted.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>The Dummy Dusty Break V2 drum rack is loaded. The clip uses kick, snare, perc (A1) only, no hats. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 4 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 35 Hz, Q 0.71; band 2 bell 250 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 8000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -18 dB, ratio 3.5:1, attack 10 ms, release 100 ms, make-up 3 dB. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Pedestal drums_march 8 bars @96bpm B minor&#x27;: kick, snare and perc march, no hats. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Saturator Drive</li>
+<li>Macro 2 = Compressor Threshold</li>
+<li>Macro 3 = EQ Eight band 3 gain (high shelf)</li>
+<li>Macro 4 = Drum Rack volume</li>
+</ul>
+<h4>Track: Dummy Pedestal - sampled brass (Simpler, load by hand)</h4>
+<p>Status: Native empty Simpler is inserted, drop your own sample in.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. <span class="tag START">START</span></li>
+<li>Sample idea: a short brass note or trumpet-like stab you record or license (original, not from the records), root B3. <span class="tag START">START</span></li>
+<li>Simpler: Classic mode, attack 5 ms / decay 250 ms / sustain 25% / release 150 ms, filter low-pass 5 kHz. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 150 Hz, Q 0.71; band 2 bell 1200 Hz, +1.5 dB, Q 1; band 3 low-pass 12 dB 6500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 312.5 ms, right 331 ms, feedback 20%, high-pass 300 Hz, low-pass 5000 Hz, dry/wet 18%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1700 ms, pre-delay 10 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Pedestal stab 8 bars @96bpm B minor&#x27;: short chord stabs on beats 1, 2.5 and 4. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Simpler filter frequency</li>
+<li>Macro 2 = Simpler Release</li>
+<li>Macro 3 = Echo Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-DU-10">10 Biscuit</h3>
+<p>Suggested tempo [START]: 88 BPM. Key feel [START]: E minor. Chord form [START]: Em | Am | D | G | Em | Am | D | G (bars 1 to 8, one chord per bar). Feel: hazy electric piano with a chopped sample layer. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy Biscuit - Rhodes-style (native Electric)</h4>
+<p>Status: Native Live Electric (preset E-Piano MKI Dirty) is inserted as the Rhodes-style piano.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>The native Live 11 Electric device is already loaded (preset E-Piano MKI Dirty). Adjust the Electric panel as follows, then leave it alone. <span class="tag START">START</span></li>
+<li>Rhodes-style: Electric device, Mallet stiffness 35%, Mallet force 55%, Fork tine color 60%, Fork tone 40%, Pickup symmetry 50%, Damper tone 60%, Pickup distance 35%. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 100 Hz, Q 0.71; band 2 bell 550 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 5500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.2 Hz, amount 35%, feedback 30%, notches 4, center 900 Hz, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 511.4 ms, right 542 ms, feedback 30%, high-pass 250 Hz, low-pass 4500 Hz, dry/wet 22%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2200 ms, pre-delay 15 ms, room size 55, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Biscuit keys_slow 8 bars @88bpm E minor&#x27;: slow chord comp, two hits per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Electric Mallet Stiffness</li>
+<li>Macro 2 = Electric Fork Tone</li>
+<li>Macro 3 = Phaser Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Dummy Biscuit - chopped sample (Simpler, load by hand)</h4>
+<p>Status: Native empty Simpler is inserted, drop your own sample in.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. <span class="tag START">START</span></li>
+<li>Sample idea: a short vocal-free instrumental phrase you record yourself, sliced into one-bar pieces. <span class="tag START">START</span></li>
+<li>Simpler: Slicing mode, 8 slices by transient, attack 0 / release 80 ms, filter high-pass 250 Hz. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 250 Hz, Q 0.71; band 2 low-pass 12 dB 4000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 4 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Reverb: decay 1500 ms, pre-delay 10 ms, room size 40, diffuse level 0.45 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Biscuit pluck 8 bars @88bpm E minor&#x27;: six-note plucked pattern per bar over the chord. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Simpler filter frequency</li>
+<li>Macro 2 = Simpler Release</li>
+<li>Macro 3 = Echo Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-DU-11">11 Glory Box</h3>
+<p>Suggested tempo [START]: 82 BPM. Key feel [START]: F minor. Chord form [START]: Fm | Db | Ab | Eb | Fm | Db | Ab | Eb (bars 1 to 8, one chord per bar). Feel: slow, sultry: organ, strings and a plain guitar line. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Dummy Glory Box - Waterfall B3 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). <span class="tag START">START</span></li>
+<li>Drawbars (16&#x27;, 5 1/3&#x27;, 8&#x27;, 4&#x27;, 2 2/3&#x27;, 2&#x27;, 1 3/5&#x27;, 1 1/3&#x27;, 1&#x27;): 80 8000 000. <span class="tag START">START</span></li>
+<li>Percussion: Off. Vibrato off. <span class="tag START">START</span></li>
+<li>Rotary speaker: Slow. Drive about 30%. <span class="tag START">START</span></li>
+<li>Key click on, low. <span class="tag START">START</span></li>
+<li>Reverb inside the plugin: off (use the Live reverb in the track). <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 80 Hz, Q 0.71; band 2 bell 400 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 5500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Reverb: decay 2400 ms, pre-delay 15 ms, room size 55, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Glory Box keys_slow 8 bars @82bpm F minor&#x27;: slow chord comp, two hits per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Waterfall B3 drive</li>
+<li>Macro 2 = Waterfall B3 rotary speed</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Dummy Glory Box - strings (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>No instrument is loaded. Needed sound: a legato string section, slow attack (about 300 ms), release 1.2 s. <span class="tag START">START</span></li>
+<li>Options: a string library you own, Mellotron V tape bank 3 Violins, Jup-8 V4 saws with Chorus I+II. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 140 Hz, Q 0.71; band 2 bell 350 Hz, -2 dB, Q 1; band 3 high shelf 7500 Hz, +1 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Ensemble, rate 0.3 Hz, amount 30%, feedback 0%, width 100%, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 3000 ms, pre-delay 25 ms, room size 70, diffuse level 0.8 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Glory Box sus_pad 8 bars @82bpm F minor&#x27;: two-stage pad, open sus chord then full triad in each bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = instrument volume or filter you load</li>
+<li>Macro 2 = EQ Eight band 3 gain</li>
+<li>Macro 3 = Chorus-Ensemble or Saturator amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Dummy Glory Box - guitar (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), direct from the interface. <span class="tag START">START</span></li>
+<li>Record: clean electric guitar DI, single-note and octave line over Fm, Db, Ab, Eb, long notes, neck pickup. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 100 Hz, Q 0.71; band 2 bell 350 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 6000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -22 dB, ratio 3:1, attack 20 ms, release 200 ms, make-up 3 dB. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 548.8 ms, right 582 ms, feedback 25%, high-pass 300 Hz, low-pass 4500 Hz, dry/wet 20%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2200 ms, pre-delay 15 ms, room size 50, diffuse level 0.55 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h2 id="album-TH">Third (Portishead)</h2>
+<h3 id="song-TH-2">02 Hunter</h3>
+<p>Suggested tempo [START]: 70 BPM. Key feel [START]: D minor. Chord form [START]: Dm | Bb | Dm | C | Dm | Bb | Dm | C (bars 1 to 8, one chord per bar). Feel: tape strings and a slow acoustic figure. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Third Hunter - Mellotron V (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. <span class="tag START">START</span></li>
+<li>Tape bank (left and right): Strings. Volume about 75%. <span class="tag START">START</span></li>
+<li>Wow and flutter: wow 25%, flutter 20%. <span class="tag START">START</span></li>
+<li>Tone: tape-head high cut at about 6 kHz, bass at neutral. <span class="tag START">START</span></li>
+<li>Release: 600 ms (tape stop feel), attack 0 (tape start is automatic). <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 120 Hz, Q 0.71; band 2 bell 400 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 6000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Vibrato, rate 0.3 Hz, amount 30%, feedback 0%, width 100%, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 3000 ms, pre-delay 20 ms, room size 70, diffuse level 0.8 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Hunter sus_pad 8 bars @70bpm D minor&#x27;: two-stage pad, open sus chord then full triad in each bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Mellotron V volume</li>
+<li>Macro 2 = Mellotron V wow/flutter</li>
+<li>Macro 3 = Chorus-Ensemble or Phaser Amount</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Third Hunter - guitar (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), microphone about 15 cm from the 12th fret. <span class="tag START">START</span></li>
+<li>Record: acoustic guitar, slow fingerstyle arpeggio on Dm, Bb, Dm, C. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 90 Hz, Q 0.71; band 2 bell 300 Hz, -2 dB, Q 1; band 3 high shelf 8500 Hz, +1.2 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -22 dB, ratio 2.5:1, attack 15 ms, release 160 ms, make-up 2 dB. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 12 ms, room size 45, diffuse level 0.5 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-TH-6">06 We Carry On</h3>
+<p>Suggested tempo [START]: 100 BPM. Key feel [START]: C# minor. Chord form [START]: C#m | B | C#m | A | C#m | B | C#m | A (bars 1 to 8, one chord per bar). Feel: pulsing modular bass-and-drone bed. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Third We Carry On - Modular V3</h4>
+<p>Status: Modular V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Modular V3 with its default (empty) patch. Cables are not exposed as parameters, so every connection below is made by hand with the mouse. <span class="tag START">START</span></li>
+<li>VCO 1: saw. VCO 2: same waveform, VCO2 one octave down, square. <span class="tag START">START</span></li>
+<li>Cable: VCO 1 out to Mixer in 1, VCO 2 out to Mixer in 2, Mixer out to VCF in. Set both mixer levels near 70%. <span class="tag START">START</span></li>
+<li>VCF: low-pass, cutoff about 500 Hz, resonance 40%. <span class="tag START">START</span></li>
+<li>ADSR 1 to VCA: attack 4 ms, decay 400 ms, sustain 75%, release 220 ms. <span class="tag START">START</span></li>
+<li>Cable: keyboard gate to ADSR 1 gate, ADSR 1 out to VCA control, VCF out to VCA audio in, VCA out to Output. <span class="tag START">START</span></li>
+<li>Modulation: LFO square 4.17 Hz (1/8 at 125 BPM, adjust to taste) to VCA depth 25% for a pulse. Cable: LFO out to VCF cutoff in via an attenuator. <span class="tag START">START</span></li>
+<li>Keep the keyboard gate cabled to the ADSR so each MIDI note re-triggers. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 4 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 35 Hz, Q 0.71; band 2 bell 90 Hz, +1.5 dB, Q 1; band 3 low-pass 12 dB 3500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Auto Filter: low-pass, cutoff 1800 Hz, resonance 35%, LFO sine 0.12 Hz, LFO amount 4 (Live&#x27;s 0 to 30 scale), drive 0 dB. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 10 ms, room size 45, diffuse level 0.45 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;We Carry On bass_pulse 8 bars @100bpm C# minor&#x27;: syncopated bass pulse. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Auto Filter Frequency (cable-patched Modular V3 controls may not be mappable)</li>
+<li>Macro 2 = Auto Filter Resonance</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-TH-7">07 Deep Water</h3>
+<p>Suggested tempo [START]: 100 BPM. Key feel [START]: C major. Chord form [START]: C | F | G | C | C | F | G | C (bars 1 to 8, one chord per bar). Feel: solo ukulele, tight and dry. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Third Deep Water - ukulele (record here)</h4>
+<p>Status: Audio track, no clip. Record here.</p>
+<h5>Recording steps</h5>
+<ol>
+<li>Arm this audio track, input 1 (mono), microphone about 15 cm from the 12th fret. <span class="tag START">START</span></li>
+<li>Record: ukulele (strummed, C, F, G, C), close mic about 12 cm from the soundhole edge, or DI if it has a pickup. Play the 8-bar chord form shown for this song at the suggested tempo, with the metronome on. <span class="tag START">START</span></li>
+<li>Record level: peaks near -12 dBFS, 48 kHz, 24-bit. <span class="tag START">START</span></li>
+<li>Record 3 takes, keep the best, comp by hand. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 120 Hz, Q 0.71; band 2 bell 350 Hz, -2 dB, Q 1; band 3 high shelf 9000 Hz, +2 dB, Q 0.7; other bands off. <span class="tag START">START</span></li>
+<li>Compressor: threshold -22 dB, ratio 2.5:1, attack 12 ms, release 150 ms, make-up 2 dB. <span class="tag START">START</span></li>
+<li>Chorus-Ensemble: mode Classic, rate 0.5 Hz, amount 25%, feedback 0%, width 100%, dry/wet 15%. <span class="tag START">START</span></li>
+<li>Reverb: decay 1200 ms, pre-delay 8 ms, room size 30, diffuse level 0.35 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Compressor Threshold</li>
+<li>Macro 2 = EQ Eight high-shelf gain</li>
+<li>Macro 3 = Echo/Chorus Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-TH-9">09 Small</h3>
+<p>Suggested tempo [START]: 76 BPM. Key feel [START]: A minor. Chord form [START]: Am | F | Dm | Em | Am | F | Dm | Em (bars 1 to 8, one chord per bar). Feel: slow organ under a growling modular line. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Third Small - Waterfall B3 (load by hand)</h4>
+<p>Status: No instrument inserted. Load it by hand (steps below).</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). <span class="tag START">START</span></li>
+<li>Drawbars (16&#x27;, 5 1/3&#x27;, 8&#x27;, 4&#x27;, 2 2/3&#x27;, 2&#x27;, 1 3/5&#x27;, 1 1/3&#x27;, 1&#x27;): 80 8000 000. <span class="tag START">START</span></li>
+<li>Percussion: Off. Vibrato off. <span class="tag START">START</span></li>
+<li>Rotary speaker: Slow. Drive about 30%. <span class="tag START">START</span></li>
+<li>Key click on, low. <span class="tag START">START</span></li>
+<li>Reverb inside the plugin: off (use the Live reverb in the track). <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 70 Hz, Q 0.71; band 2 bell 350 Hz, -1.5 dB, Q 1; band 3 low-pass 12 dB 5000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Reverb: decay 2400 ms, pre-delay 15 ms, room size 55, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Small keys_slow 8 bars @76bpm A minor&#x27;: slow chord comp, two hits per bar. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Waterfall B3 drive</li>
+<li>Macro 2 = Waterfall B3 rotary speed</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Third Small - Modular V3</h4>
+<p>Status: Modular V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Modular V3 with its default (empty) patch. Cables are not exposed as parameters, so every connection below is made by hand with the mouse. <span class="tag START">START</span></li>
+<li>VCO 1: saw. VCO 2: same waveform, VCO2 detuned +18 cents. <span class="tag START">START</span></li>
+<li>Cable: VCO 1 out to Mixer in 1, VCO 2 out to Mixer in 2, Mixer out to VCF in. Set both mixer levels near 70%. <span class="tag START">START</span></li>
+<li>VCF: low-pass, cutoff about 700 Hz, resonance 35%. <span class="tag START">START</span></li>
+<li>ADSR 1 to VCA: attack 20 ms, decay 400 ms, sustain 75%, release 400 ms. <span class="tag START">START</span></li>
+<li>Cable: keyboard gate to ADSR 1 gate, ADSR 1 out to VCA control, VCF out to VCA audio in, VCA out to Output. <span class="tag START">START</span></li>
+<li>Modulation: LFO triangle 0.3 Hz to VCF cutoff, depth 20%. Cable: LFO out to VCF cutoff in via an attenuator. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 4 dB, output -1 dB, dry/wet 50%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 120 Hz, Q 0.71; band 2 bell 900 Hz, +1 dB, Q 1; band 3 low-pass 12 dB 4500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Auto Filter: low-pass, cutoff 1500 Hz, resonance 40%, LFO sine 0.2 Hz, LFO amount 5 (Live&#x27;s 0 to 30 scale), drive 0 dB. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 592.1 ms, right 628 ms, feedback 30%, high-pass 300 Hz, low-pass 4000 Hz, dry/wet 20%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 1800 ms, pre-delay 12 ms, room size 45, diffuse level 0.45 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Small lead 8 bars @76bpm A minor&#x27;: sparse 2-bar original motif, repeated 4 times with one note varied. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Auto Filter Frequency (cable-patched Modular V3 controls may not be mappable)</li>
+<li>Macro 2 = Auto Filter Resonance</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-TH-10">10 Magic Doors</h3>
+<p>Suggested tempo [START]: 108 BPM. Key feel [START]: G dorian. Chord form [START]: Gm | C | Gm | F | Gm | C | Gm | F (bars 1 to 8, one chord per bar). Feel: drone-like wheeled strings and a reedy line, both sampled by hand. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Third Magic Doors - hurdy-gurdy / sax samples (Simpler, load by hand)</h4>
+<p>Status: Native empty Simpler is inserted, drop your own sample in.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. <span class="tag START">START</span></li>
+<li>Sample idea: your own recording or a licensed hurdy-gurdy and sax sample, root G3 (ChatGPT&#x27;s chat cites hurdy-gurdy and sax for this song). <span class="tag START">START</span></li>
+<li>Simpler: Classic mode, loop on, attack 40 ms / decay 400 / sustain 80% / release 400 ms, filter low-pass 5 kHz. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>EQ Eight: band 1 high-pass 12 dB 130 Hz, Q 0.71; band 2 bell 1500 Hz, +1.5 dB, Q 1; band 3 low-pass 12 dB 6500 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>Echo: sync off, left 416.7 ms, right 442 ms, feedback 28%, high-pass 300 Hz, low-pass 5000 Hz, dry/wet 20%, ducking off. <span class="tag START">START</span></li>
+<li>Reverb: decay 2000 ms, pre-delay 12 ms, room size 50, diffuse level 0.55 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Magic Doors lead 8 bars @108bpm G dorian&#x27;: sparse 2-bar original motif, repeated 4 times with one note varied. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Simpler filter frequency</li>
+<li>Macro 2 = Simpler Release</li>
+<li>Macro 3 = Echo Dry/Wet</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h4>Track: Third Magic Doors - Modular V3</h4>
+<p>Status: Modular V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Modular V3 with its default (empty) patch. Cables are not exposed as parameters, so every connection below is made by hand with the mouse. <span class="tag START">START</span></li>
+<li>VCO 1: saw. VCO 2: same waveform, VCO2 detuned +10 cents, one fifth up on one cable (VCO2 1V/oct offset 7 semitones). <span class="tag START">START</span></li>
+<li>Cable: VCO 1 out to Mixer in 1, VCO 2 out to Mixer in 2, Mixer out to VCF in. Set both mixer levels near 70%. <span class="tag START">START</span></li>
+<li>VCF: low-pass, cutoff about 650 Hz, resonance 30%. <span class="tag START">START</span></li>
+<li>ADSR 1 to VCA: attack 400 ms, decay 400 ms, sustain 75%, release 1200 ms. <span class="tag START">START</span></li>
+<li>Cable: keyboard gate to ADSR 1 gate, ADSR 1 out to VCA control, VCF out to VCA audio in, VCA out to Output. <span class="tag START">START</span></li>
+<li>Modulation: LFO triangle 0.15 Hz to VCF cutoff, depth 15%. Cable: LFO out to VCF cutoff in via an attenuator. <span class="tag START">START</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 3 dB, output -1 dB, dry/wet 40%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 50 Hz, Q 0.71; band 2 bell 200 Hz, +1 dB, Q 1; band 3 low-pass 12 dB 4000 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.12 Hz, amount 40%, feedback 30%, notches 4, center 800 Hz, dry/wet 35%. <span class="tag START">START</span></li>
+<li>Reverb: decay 2600 ms, pre-delay 18 ms, room size 60, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Magic Doors drone 8 bars @108bpm G dorian&#x27;: held root and fifth, changing at bar 5. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Auto Filter Frequency (cable-patched Modular V3 controls may not be mappable)</li>
+<li>Macro 2 = Auto Filter Resonance</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+<h3 id="song-TH-11">11 Threads</h3>
+<p>Suggested tempo [START]: 66 BPM. Key feel [START]: E minor. Chord form [START]: Em | F#m | Em | D | Em | F#m | Em | D (bars 1 to 8, one chord per bar). Feel: a long detuned horn drone, slow and uneasy. Rack folder when saving: Portishead V2.</p>
+<h4>Track: Third Threads - Modular V3</h4>
+<p>Status: Modular V3 is inserted at its default state.</p>
+<h5>Patch steps</h5>
+<ol>
+<li>Load Modular V3 with its default (empty) patch. Cables are not exposed as parameters, so every connection below is made by hand with the mouse. <span class="tag START">START</span></li>
+<li>VCO 1: saw. VCO 2: same waveform, VCO2 saw detuned +25 cents. <span class="tag SPEC">SPEC</span></li>
+<li>Cable: VCO 1 out to Mixer in 1, VCO 2 out to Mixer in 2, Mixer out to VCF in. Set both mixer levels near 70%. <span class="tag START">START</span></li>
+<li>VCF: low-pass, cutoff about 900 Hz, resonance 60%. <span class="tag SPEC">SPEC</span></li>
+<li>ADSR 1 to VCA: attack 350 ms, decay 400 ms, sustain 75%, release 1500 ms. <span class="tag SPEC">SPEC</span></li>
+<li>Cable: keyboard gate to ADSR 1 gate, ADSR 1 out to VCA control, VCF out to VCA audio in, VCA out to Output. <span class="tag START">START</span></li>
+<li>Modulation: LFO triangle 0.1 Hz to VCF cutoff, depth 18%. Cable: LFO out to VCF cutoff in via an attenuator. <span class="tag START">START</span></li>
+<li>Spec check: two saws detuned 15 to 30 cents (set +25 here), resonant filter, attack 350 ms, release 1.5 s. <span class="tag SPEC">SPEC</span></li>
+</ol>
+<h5>Effect chain already on the track (after the instrument)</h5>
+<ul>
+<li>Saturator: drive 4.5 dB, output -1 dB, dry/wet 55%, curve as in the Core Library &#x27;A Bit Warmer&#x27; preset. <span class="tag START">START</span></li>
+<li>EQ Eight: band 1 high-pass 12 dB 55 Hz, Q 0.71; band 2 bell 250 Hz, +1 dB, Q 1; band 3 bell 2200 Hz, +1.5 dB, Q 1.2; band 4 low-pass 12 dB 4800 Hz, Q 0.71; other bands off. <span class="tag START">START</span></li>
+<li>Auto Filter: low-pass, cutoff 1400 Hz, resonance 55%, LFO sine 0.1 Hz, LFO amount 4 (Live&#x27;s 0 to 30 scale), drive 0 dB. <span class="tag START">START</span></li>
+<li>Phaser-Flanger: Phaser mode, Hz rate (sync off) 0.1 Hz, amount 35%, feedback 30%, notches 4, center 700 Hz, dry/wet 30%. <span class="tag START">START</span></li>
+<li>Reverb: decay 2600 ms, pre-delay 18 ms, room size 60, diffuse level 0.6 (the Diffuse slider), reflect 1.0, direct 1.0, high shelf 5500 Hz. Live&#x27;s Reverb has no plate model, so &#x27;plate-style&#x27; means short pre-delay, dense, shelf-damped. <span class="tag START">START</span></li>
+</ul>
+<h5>MIDI clip</h5>
+<p>One 8-bar clip in the first slot, named &#x27;Threads horn 8 bars @66bpm E minor&#x27;: two-note dissonant dyads held 8 beats. Original generic pattern, [START].</p>
+<h5>Macro mapping suggestions [START]</h5>
+<ul>
+<li>Macro 1 = Auto Filter Frequency (cable-patched Modular V3 controls may not be mappable)</li>
+<li>Macro 2 = Auto Filter Resonance</li>
+<li>Macro 3 = Saturator Drive</li>
+<li>Macro 4 = Reverb Diffuse level</li>
+</ul>
+</body></html>
