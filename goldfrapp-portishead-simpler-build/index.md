@@ -16,6 +16,7 @@ Both sets were written 2026-11-12 and opened in Live 11.3.43. Every rig below li
 
 - **Nostalgia Goldfrapp 001**, 8 instrument tracks: [/Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia Goldfrapp 001 Project/Nostalgia Goldfrapp 001.als](file:///Users/drwu/Music/Ableton/Nostalgia%20Live%20Sets/Nostalgia%20Goldfrapp%20001%20Project/Nostalgia%20Goldfrapp%20001.als). Run `open "/Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia Goldfrapp 001 Project/Nostalgia Goldfrapp 001.als"`
 - **Nostalgia Portishead 001**, 9 instrument tracks: [/Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia Portishead 001 Project/Nostalgia Portishead 001.als](file:///Users/drwu/Music/Ableton/Nostalgia%20Live%20Sets/Nostalgia%20Portishead%20001%20Project/Nostalgia%20Portishead%20001.als). Run `open "/Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia Portishead 001 Project/Nostalgia Portishead 001.als"`
+- **Nostalgia V2 001** (built 2026-11-29), 6 tracks, one per V2 rack. Opened in Live 11.3.43 with all three Arturia synths restored and no log errors; 26 of 26 samples resolve. Not played yet. `open "/Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia V2 001 Project/Nostalgia V2 001.als"`
 - Set index: https://7onething1.github.io/nostalgia-live-sets/
 
 ## V2 song racks, first batch (2026-11-25)
