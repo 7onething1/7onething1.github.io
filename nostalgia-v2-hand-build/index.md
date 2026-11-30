@@ -1,6 +1,6 @@
 # V2 hand-build guide: Goldfrapp and Portishead songs that cannot be fully scripted
 
-Set: /Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia V2 Hand-Build 001 Project/Nostalgia V2 Hand-Build 001.als. It holds 43 tracks (36 MIDI, 7 audio) in 3 group tracks, in album order: Seventh Tree, Dummy, Third. One track per song-instrument, each with a customized native Live effect chain and one 8-bar original MIDI clip (no clip on the guitar and ukulele audio tracks).
+Set: /Users/drwu/Music/Ableton/Nostalgia Live Sets/Nostalgia V2 Hand-Build 001 Project/Nostalgia V2 Hand-Build 001.als. Every synth and string track now carries its instrument. It holds 43 tracks (36 MIDI, 7 audio) in 3 group tracks, in album order: Seventh Tree, Dummy, Third. One track per song-instrument, each with a customized native Live effect chain and one 8-bar original MIDI clip (no clip on the guitar and ukulele audio tracks).
 
 How to read the labels. [SPEC] means the value comes from ChatGPT's V2 critique chat of 2026-11-24 (it specified only 8 racks, so SPEC tags are rare: Little Bird, Roads and Threads). [START] means my own starting value, never auditioned. Nobody has listened to any of this, and no value was compared against a record.
 
@@ -17,14 +17,16 @@ Plugin control names below follow each synth's usual panel layout. They were not
 | Prophet V3 | installed | 258 | 0 | Eliza.als (Live 11.3.30) | inserted, default state |
 | Mini V3 | installed | 226 | 0 | Mysterons V2 rack (Live 11) | inserted, default state |
 | Modular V3 | installed | 599 | 0 | Threads rack (Live 11) | inserted, default state |
-| Mellotron V | installed | 469 | 0 | only a Live 9 VST2 set | empty track, load by hand |
-| Jup-8 V4 | installed | 423 | 0 | none | empty track, load by hand |
+| Mellotron V | installed | 469 | 0 | only a Live 9 VST2 set | inserted on all 3 Mellotron tracks (Little Bird, Road to Somewhere, Hunter), default (init) state |
+| Jup-8 V4 | installed | 423 | 0 | none | inserted on Happiness, A&E and Caravan Girl, default (init) state |
 | Wurli V2 | installed | 204 | 0 | none | not used (native Electric stands in as the Rhodes-style piano) |
-| UADx Waterfall B3 | installed | 62 | 0 | only a Live 9 VST2 set | empty track, load by hand |
-| Solina V2 | not installed | n/a | n/a | n/a | empty track, load by hand (any string machine) |
+| UADx Waterfall B3 | installed | 62 | 0 | only a Live 9 VST2 set | inserted on It's a Fire, Numb, Small and Glory Box, default (init) state |
+| Solina V2 | not installed | n/a | n/a | n/a | not used; the string tracks use Live 11 Simplers instead (next row) |
+| String-machine Simplers (Live 11, from Nostalgia Goldfrapp 001) | native Live devices | n/a | n/a | n/a | Clowns = ST Solina Violin, Eat Yourself = ST Crumar Cello, Some People = ST Solina Viola, Cologne Cerrone Houdini = ST RS09 Str Hi Ens, Roads = ST VP330 Voice Layered Ens, Glory Box = ST RS09 Str Lo Ens |
+| Sample Simplers (5 tracks) | native Live devices | n/a | n/a | n/a | Road to Somewhere pluck, Numb bed, Pedestal brass, Biscuit chop, Magic Doors: Simpler is on the track with a multisample loaded |
 | Rhodes (Stage-73 V, Waves Electric 88/Grand 80) | not found as separate plug-ins; Waves ships inside WaveShell files, not checked | n/a | n/a | n/a | native Live Electric used, labeled a Rhodes-style stand-in |
 
-Round-trip method: load the plugin in pedalboard, read its default raw_state, decode it with juce_state.py, load that state into a fresh instance and compare every parameter. All 8 tested plugins (Prophet V3, Mellotron V, Wurli V2, Jup-8 V4, Modular V3, Mini V3, Waterfall B3 and ARP 2600 V3) came back with 0 changed parameters. The state bytes are not identical after a reload for Prophet V3, Mini V3 and Modular V3, so the check is parameter-level, not byte-level. Waterfall B3 has no controller state, only a processor state. This does not say the plugin sounds right: it says the default state survives a reload. It is a different test from the earlier V2_STATUS finding, which was about scripted, edited patches. Plugins with no Live 11 saved example are not inserted as PluginDevice, so they appear as empty tracks.
+Round-trip method: load the plugin in pedalboard, read its default raw_state, decode it with juce_state.py, load that state into a fresh instance and compare every parameter. All 8 tested plugins (Prophet V3, Mellotron V, Wurli V2, Jup-8 V4, Modular V3, Mini V3, Waterfall B3 and ARP 2600 V3) came back with 0 changed parameters. The state bytes are not identical after a reload for Prophet V3, Mini V3 and Modular V3, so the check is parameter-level, not byte-level. Waterfall B3 has no controller state, only a processor state. This does not say the plugin sounds right: it says the default state survives a reload. It is a different test from the earlier V2_STATUS finding, which was about scripted, edited patches. Mellotron V, Jup-8 V4 and Waterfall B3 are inserted in that default (init) state, so each of those tracks opens on the plugin's init patch and the numbered steps below take it from there.
 
 
 ## How to save each finished track as a rack preset
@@ -80,15 +82,15 @@ Status: Audio track, no clip. Record here.
 - Macro 3 = Echo/Chorus Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
-#### Track: 7th Tree Clowns - chamber strings (load by hand)
+#### Track: 7th Tree Clowns - chamber strings
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: ST Solina Violin (a Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track.
 
 
 **Patch steps**
 
-1. No instrument is loaded. Needed sound: a soft chamber string section, slow attack (about 250 ms), long release (about 1.2 s). [START]
-2. Options: a string library you own; or Mellotron V tape bank 3 Violins; or Jup-8 V4 with saw waves, attack 250 ms, release 1200 ms, Chorus I+II. [START]
+1. ST Solina Violin (Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track, do not load a string plugin. Needed sound: a soft chamber string section, slow attack (about 250 ms), long release (about 1.2 s). [START]
+2. Adjust the Simpler: attack about 250 ms, release about 1.2 s. Keep its saved filter setting and raise the filter cutoff only if the top end sounds dull; the remaining tone shaping is the EQ Eight below. [START]
 
 **Effect chain already on the track (after the instrument)**
 
@@ -103,9 +105,9 @@ One 8-bar clip in the first slot, named 'Clowns sus_pad 8 bars @92bpm D major': 
 
 **Macro mapping suggestions [START]**
 
-- Macro 1 = instrument volume or filter you load
-- Macro 2 = EQ Eight band 3 gain
-- Macro 3 = Chorus-Ensemble or Saturator amount
+- Macro 1 = Simpler filter frequency
+- Macro 2 = Simpler Release
+- Macro 3 = Echo Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
 ### 02 Little Bird
@@ -113,14 +115,14 @@ One 8-bar clip in the first slot, named 'Clowns sus_pad 8 bars @92bpm D major': 
 Suggested tempo [START]: 100 BPM. Key feel [START]: A dorian. Chord form [START]: Am | D | Am | Em | Am | D | Am | Em (bars 1 to 8, one chord per bar). Feel: psychedelic ensemble: tape strings, a bright synth line, a round bass. Rack folder when saving: Goldfrapp V2.
 
 
-#### Track: 7th Tree Little Bird - Mellotron V (load by hand)
+#### Track: 7th Tree Little Bird - Mellotron V
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: Mellotron V is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
+1. Mellotron V is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Tape bank (left and right): 3 Violins (or Strings). Volume about 75%. [START]
 3. Wow and flutter: wow 25%, flutter 20%. [SPEC]
 4. Tone: tape-head high cut at about 6 kHz, bass at neutral. [START]
@@ -260,14 +262,14 @@ One 8-bar clip in the first slot, named 'Happiness bass 8 bars @118bpm G major':
 - Macro 3 = Mini V3 contour amount
 - Macro 4 = Saturator Drive
 
-#### Track: 7th Tree Happiness - Jup-8 V4 (load by hand)
+#### Track: 7th Tree Happiness - Jup-8 V4
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: Jup-8 V4 is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load Jup-8 V4 (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
+1. Jup-8 V4 is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. DCO-1: Saw, range 8'. DCO-2: Pulse 30%, +5 cents. Cross-mod off. [START]
 3. HPF 3 of 10. VCF: low-pass 24 dB, cutoff about 3500 Hz, resonance 12%, ENV-1 amount 45%. [START]
 4. ENV-2 (amp): A 5 / D 400 / S 70% / R 350 ms. ENV-1 (filter): A 20 / D 500 / S 40% / R 500 ms. [START]
@@ -299,14 +301,14 @@ One 8-bar clip in the first slot, named 'Happiness keys 8 bars @118bpm G major':
 Suggested tempo [START]: 80 BPM. Key feel [START]: E minor. Chord form [START]: Em | C | G | D | Em | C | G | D (bars 1 to 8, one chord per bar). Feel: hushed and woody: tape strings and a plucked figure. Rack folder when saving: Goldfrapp V2.
 
 
-#### Track: 7th Tree Road to Somewhere - Mellotron V (load by hand)
+#### Track: 7th Tree Road to Somewhere - Mellotron V
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: Mellotron V is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
+1. Mellotron V is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Tape bank (left and right): Flute (or 3 Violins). Volume about 75%. [START]
 3. Wow and flutter: wow 25%, flutter 20%. [START]
 4. Tone: tape-head high cut at about 6 kHz, bass at neutral. [START]
@@ -332,12 +334,12 @@ One 8-bar clip in the first slot, named 'Road to Somewhere sus_pad 8 bars @80bpm
 
 #### Track: 7th Tree Road to Somewhere - plucked sample (Simpler, load by hand)
 
-Status: Native empty Simpler is inserted, drop your own sample in.
+Status: A native Simpler is on the track with a multisample loaded.
 
 
 **Patch steps**
 
-1. An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
+1. A Simpler is already on the track with a multisample (Puremagnetik Crumar Clavichord, 17 zones, short envelope). To swap it, drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
 2. Sample idea: a single plucked note you record yourself (nylon string or kalimba), root note E3. [START]
 3. Simpler: Classic mode, attack 0 / decay 350 ms / sustain 0% / release 120 ms, filter low-pass 4 kHz, voices 4, retrigger on. [START]
 
@@ -390,15 +392,15 @@ Status: Audio track, no clip. Record here.
 - Macro 3 = Echo/Chorus Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
-#### Track: 7th Tree Eat Yourself - Crumar cello (load by hand)
+#### Track: 7th Tree Eat Yourself - Crumar cello
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: ST Crumar Cello (a Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track.
 
 
 **Patch steps**
 
-1. No instrument is loaded. Needed sound: a warm solo cello or string-machine cello, attack 80 ms, release 400 ms. [START]
-2. Crumar Cello is not installed. Options: Mellotron V tape bank Cello; or Mini V3 saw+saw, cutoff 1.2 kHz, loudness attack 80 ms. [START]
+1. ST Crumar Cello (Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track, do not load a string plugin. Needed sound: a warm solo cello or string-machine cello, attack 80 ms, release 400 ms. [START]
+2. Adjust the Simpler: attack about 80 ms, release about 400 ms. Keep its saved filter setting and raise the filter cutoff only if the top end sounds dull; the remaining tone shaping is the EQ Eight below. [START]
 
 **Effect chain already on the track (after the instrument)**
 
@@ -413,9 +415,9 @@ One 8-bar clip in the first slot, named 'Eat Yourself cello 8 bars @104bpm A min
 
 **Macro mapping suggestions [START]**
 
-- Macro 1 = instrument volume or filter you load
-- Macro 2 = EQ Eight band 3 gain
-- Macro 3 = Chorus-Ensemble or Saturator amount
+- Macro 1 = Simpler filter frequency
+- Macro 2 = Simpler Release
+- Macro 3 = Echo Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
 ### 06 Some People
@@ -459,15 +461,15 @@ One 8-bar clip in the first slot, named 'Some People pluck 8 bars @112bpm D majo
 - Macro 3 = Chorus-Ensemble Amount
 - Macro 4 = Reverb Diffuse level
 
-#### Track: 7th Tree Some People - Solina (load by hand)
+#### Track: 7th Tree Some People - Solina
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: ST Solina Viola (a Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track.
 
 
 **Patch steps**
 
-1. No instrument is loaded. Needed sound: a string-ensemble pad (Solina-style): saw ensemble, attack 120 ms, release 600 ms. [START]
-2. Solina V2 is not installed. Option: Jup-8 V4 patch (see the Cologne track recipe) or any string-machine plugin you own. [START]
+1. ST Solina Viola (Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track, do not load a string plugin. Needed sound: a string-ensemble pad (Solina-style): saw ensemble, attack 120 ms, release 600 ms. [START]
+2. Adjust the Simpler: attack about 120 ms, release about 600 ms. Keep its saved filter setting and raise the filter cutoff only if the top end sounds dull; the remaining tone shaping is the EQ Eight below. [START]
 
 **Effect chain already on the track (after the instrument)**
 
@@ -483,9 +485,9 @@ One 8-bar clip in the first slot, named 'Some People pad 8 bars @112bpm D major'
 
 **Macro mapping suggestions [START]**
 
-- Macro 1 = instrument volume or filter you load
-- Macro 2 = EQ Eight band 3 gain
-- Macro 3 = Chorus-Ensemble or Saturator amount
+- Macro 1 = Simpler filter frequency
+- Macro 2 = Simpler Release
+- Macro 3 = Echo Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
 ### 07 A&E
@@ -519,14 +521,14 @@ Status: Audio track, no clip. Record here.
 - Macro 3 = Echo/Chorus Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
-#### Track: 7th Tree A&E - Jup-8 V4 (load by hand)
+#### Track: 7th Tree A&E - Jup-8 V4
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: Jup-8 V4 is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load Jup-8 V4 (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
+1. Jup-8 V4 is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. DCO-1: Pulse 40%. DCO-2: Saw, +4 cents. Cross-mod off. [START]
 3. HPF 2 of 10. VCF: low-pass 24 dB, cutoff about 1800 Hz, resonance 25%, ENV-1 amount 35%. [START]
 4. ENV-2 (amp): A 25 / D 500 / S 75% / R 500 ms. ENV-1 (filter): A 20 / D 500 / S 40% / R 500 ms. [START]
@@ -594,15 +596,15 @@ One 8-bar clip in the first slot, named 'Cologne Cerrone Houdini bass_eighth 8 b
 - Macro 3 = Mini V3 contour amount
 - Macro 4 = Saturator Drive
 
-#### Track: 7th Tree Cologne Cerrone Houdini - string ensemble (load by hand)
+#### Track: 7th Tree Cologne Cerrone Houdini - string ensemble
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: ST RS09 Str Hi Ens (a Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track.
 
 
 **Patch steps**
 
-1. No instrument is loaded. Needed sound: a string ensemble with a fast attack (about 10 ms) and 200 ms release, for staccato chords. [START]
-2. Option: Jup-8 V4, saw waves, ENV-2 A 10 / D 250 / S 60% / R 200 ms, Chorus I+II. [START]
+1. ST RS09 Str Hi Ens (Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track, do not load a string plugin. Needed sound: a string ensemble with a fast attack (about 10 ms) and 200 ms release, for staccato chords. [START]
+2. Adjust the Simpler: attack about 10 ms, release about 200 ms. Keep its saved filter setting and raise the filter cutoff only if the top end sounds dull; the remaining tone shaping is the EQ Eight below. [START]
 
 **Effect chain already on the track (after the instrument)**
 
@@ -618,9 +620,9 @@ One 8-bar clip in the first slot, named 'Cologne Cerrone Houdini stab 8 bars @12
 
 **Macro mapping suggestions [START]**
 
-- Macro 1 = instrument volume or filter you load
-- Macro 2 = EQ Eight band 3 gain
-- Macro 3 = Chorus-Ensemble or Saturator amount
+- Macro 1 = Simpler filter frequency
+- Macro 2 = Simpler Release
+- Macro 3 = Echo Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
 ### 09 Caravan Girl
@@ -628,14 +630,14 @@ One 8-bar clip in the first slot, named 'Cologne Cerrone Houdini stab 8 bars @12
 Suggested tempo [START]: 124 BPM. Key feel [START]: A major. Chord form [START]: A | D | F#m | E | A | D | F#m | E (bars 1 to 8, one chord per bar). Feel: dance-pop: arpeggiated synth over a four-on-the-floor kit. Rack folder when saving: Goldfrapp V2.
 
 
-#### Track: 7th Tree Caravan Girl - Jup-8 V4 (load by hand)
+#### Track: 7th Tree Caravan Girl - Jup-8 V4
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: Jup-8 V4 is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load Jup-8 V4 (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
+1. Jup-8 V4 is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. DCO-1: Saw, range 8'. DCO-2: Pulse 25%, +6 cents. Cross-mod off. [START]
 3. HPF 3 of 10. VCF: low-pass 24 dB, cutoff about 4000 Hz, resonance 15%, ENV-1 amount 50%. [START]
 4. ENV-2 (amp): A 2 / D 220 / S 50% / R 220 ms. ENV-1 (filter): A 20 / D 500 / S 40% / R 500 ms. [START]
@@ -795,14 +797,14 @@ One 8-bar clip in the first slot, named 'It Could Be Sweet keys_slow 8 bars @72b
 Suggested tempo [START]: 78 BPM. Key feel [START]: C minor. Chord form [START]: Cm | Fm | Ab | Gm | Cm | Fm | Ab | Gm (bars 1 to 8, one chord per bar). Feel: smoky organ chords with a rotary swirl. Rack folder when saving: Portishead V2.
 
 
-#### Track: Dummy It's a Fire - Waterfall B3 (load by hand)
+#### Track: Dummy It's a Fire - Waterfall B3
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: UADx Waterfall B3 Organ is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). [START]
+1. UADx Waterfall B3 Organ is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Drawbars (16', 5 1/3', 8', 4', 2 2/3', 2', 1 3/5', 1 1/3', 1'): 88 8000 000. [START]
 3. Percussion: Off. Vibrato off. [START]
 4. Rotary speaker: Slow. Drive about 35%. [START]
@@ -833,14 +835,14 @@ One 8-bar clip in the first slot, named 'It's a Fire keys 8 bars @78bpm C minor'
 Suggested tempo [START]: 86 BPM. Key feel [START]: D minor. Chord form [START]: Dm | Bb | F | C | Dm | Bb | F | C (bars 1 to 8, one chord per bar). Feel: low organ pad plus a looped sample bed. Rack folder when saving: Portishead V2.
 
 
-#### Track: Dummy Numb - Waterfall B3 (load by hand)
+#### Track: Dummy Numb - Waterfall B3
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: UADx Waterfall B3 Organ is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). [START]
+1. UADx Waterfall B3 Organ is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Drawbars (16', 5 1/3', 8', 4', 2 2/3', 2', 1 3/5', 1 1/3', 1'): 80 8000 000. [START]
 3. Percussion: Off. Vibrato off. [START]
 4. Rotary speaker: Slow. Drive about 25%. [START]
@@ -867,12 +869,12 @@ One 8-bar clip in the first slot, named 'Numb pad 8 bars @86bpm D minor': held t
 
 #### Track: Dummy Numb - sample bed (Simpler, load by hand)
 
-Status: Native empty Simpler is inserted, drop your own sample in.
+Status: A native Simpler is on the track with a multisample loaded.
 
 
 **Patch steps**
 
-1. An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
+1. A Simpler is already on the track with a multisample (Puremagnetik RS-09 Organ 1 Dry, 9 zones). To swap it, drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
 2. Sample idea: a recorded noise or string-scrape note of your own, root D3. [START]
 3. Simpler: Classic mode, loop on with a short crossfade, attack 5 ms / decay 600 / sustain 40% / release 400 ms, filter low-pass 3 kHz. [START]
 
@@ -929,15 +931,15 @@ One 8-bar clip in the first slot, named 'Roads keys_slow 8 bars @68bpm G minor':
 - Macro 3 = Phaser Amount
 - Macro 4 = Reverb Diffuse level
 
-#### Track: Dummy Roads - chamber strings (load by hand)
+#### Track: Dummy Roads - chamber strings
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: ST VP330 Voice Layered Ens (a Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track.
 
 
 **Patch steps**
 
-1. No instrument is loaded. Needed sound: soft chamber strings, slow attack (about 300 ms), release 1 s. [START]
-2. Options: a string library you own, Mellotron V tape bank 3 Violins, Jup-8 V4 saws with Chorus I+II. [START]
+1. ST VP330 Voice Layered Ens (Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track, do not load a string plugin. Needed sound: soft chamber strings, slow attack (about 300 ms), release 1 s. [START]
+2. Adjust the Simpler: attack about 300 ms, release about 1 s. Keep its saved filter setting and raise the filter cutoff only if the top end sounds dull; the remaining tone shaping is the EQ Eight below. [START]
 
 **Effect chain already on the track (after the instrument)**
 
@@ -952,9 +954,9 @@ One 8-bar clip in the first slot, named 'Roads sus_pad 8 bars @68bpm G minor': t
 
 **Macro mapping suggestions [START]**
 
-- Macro 1 = instrument volume or filter you load
-- Macro 2 = EQ Eight band 3 gain
-- Macro 3 = Chorus-Ensemble or Saturator amount
+- Macro 1 = Simpler filter frequency
+- Macro 2 = Simpler Release
+- Macro 3 = Echo Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
 ### 09 Pedestal
@@ -991,12 +993,12 @@ One 8-bar clip in the first slot, named 'Pedestal drums_march 8 bars @96bpm B mi
 
 #### Track: Dummy Pedestal - sampled brass (Simpler, load by hand)
 
-Status: Native empty Simpler is inserted, drop your own sample in.
+Status: A native Simpler is on the track with a multisample loaded.
 
 
 **Patch steps**
 
-1. An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
+1. A Simpler is already on the track with a multisample (Puremagnetik Solina Horn and Trumpet, 32 zones). To swap it, drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
 2. Sample idea: a short brass note or trumpet-like stab you record or license (original, not from the records), root B3. [START]
 3. Simpler: Classic mode, attack 5 ms / decay 250 ms / sustain 25% / release 150 ms, filter low-pass 5 kHz. [START]
 
@@ -1056,12 +1058,12 @@ One 8-bar clip in the first slot, named 'Biscuit keys_slow 8 bars @88bpm E minor
 
 #### Track: Dummy Biscuit - chopped sample (Simpler, load by hand)
 
-Status: Native empty Simpler is inserted, drop your own sample in.
+Status: A native Simpler is on the track with a multisample loaded.
 
 
 **Patch steps**
 
-1. An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
+1. A Simpler is already on the track with a multisample (Puremagnetik Crumar Piano, 17 zones, 180 ms release). To swap it, drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
 2. Sample idea: a short vocal-free instrumental phrase you record yourself, sliced into one-bar pieces. [START]
 3. Simpler: Slicing mode, 8 slices by transient, attack 0 / release 80 ms, filter high-pass 250 Hz. [START]
 
@@ -1088,14 +1090,14 @@ One 8-bar clip in the first slot, named 'Biscuit pluck 8 bars @88bpm E minor': s
 Suggested tempo [START]: 82 BPM. Key feel [START]: F minor. Chord form [START]: Fm | Db | Ab | Eb | Fm | Db | Ab | Eb (bars 1 to 8, one chord per bar). Feel: slow, sultry: organ, strings and a plain guitar line. Rack folder when saving: Portishead V2.
 
 
-#### Track: Dummy Glory Box - Waterfall B3 (load by hand)
+#### Track: Dummy Glory Box - Waterfall B3
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: UADx Waterfall B3 Organ is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). [START]
+1. UADx Waterfall B3 Organ is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Drawbars (16', 5 1/3', 8', 4', 2 2/3', 2', 1 3/5', 1 1/3', 1'): 80 8000 000. [START]
 3. Percussion: Off. Vibrato off. [START]
 4. Rotary speaker: Slow. Drive about 30%. [START]
@@ -1120,15 +1122,15 @@ One 8-bar clip in the first slot, named 'Glory Box keys_slow 8 bars @82bpm F min
 - Macro 3 = Saturator Drive
 - Macro 4 = Reverb Diffuse level
 
-#### Track: Dummy Glory Box - strings (load by hand)
+#### Track: Dummy Glory Box - strings
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: ST RS09 Str Lo Ens (a Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track.
 
 
 **Patch steps**
 
-1. No instrument is loaded. Needed sound: a legato string section, slow attack (about 300 ms), release 1.2 s. [START]
-2. Options: a string library you own, Mellotron V tape bank 3 Violins, Jup-8 V4 saws with Chorus I+II. [START]
+1. ST RS09 Str Lo Ens (Live 11 Simpler from Nostalgia Goldfrapp 001) is already loaded on the track, do not load a string plugin. Needed sound: a legato string section, slow attack (about 300 ms), release 1.2 s. [START]
+2. Adjust the Simpler: attack about 300 ms, release about 1.2 s. Keep its saved filter setting and raise the filter cutoff only if the top end sounds dull; the remaining tone shaping is the EQ Eight below. [START]
 
 **Effect chain already on the track (after the instrument)**
 
@@ -1143,9 +1145,9 @@ One 8-bar clip in the first slot, named 'Glory Box sus_pad 8 bars @82bpm F minor
 
 **Macro mapping suggestions [START]**
 
-- Macro 1 = instrument volume or filter you load
-- Macro 2 = EQ Eight band 3 gain
-- Macro 3 = Chorus-Ensemble or Saturator amount
+- Macro 1 = Simpler filter frequency
+- Macro 2 = Simpler Release
+- Macro 3 = Echo Dry/Wet
 - Macro 4 = Reverb Diffuse level
 
 #### Track: Dummy Glory Box - guitar (record here)
@@ -1183,14 +1185,14 @@ Status: Audio track, no clip. Record here.
 Suggested tempo [START]: 70 BPM. Key feel [START]: D minor. Chord form [START]: Dm | Bb | Dm | C | Dm | Bb | Dm | C (bars 1 to 8, one chord per bar). Feel: tape strings and a slow acoustic figure. Rack folder when saving: Portishead V2.
 
 
-#### Track: Third Hunter - Mellotron V (load by hand)
+#### Track: Third Hunter - Mellotron V
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: Mellotron V is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
+1. Mellotron V is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Tape bank (left and right): Strings. Volume about 75%. [START]
 3. Wow and flutter: wow 25%, flutter 20%. [START]
 4. Tone: tape-head high cut at about 6 kHz, bass at neutral. [START]
@@ -1315,14 +1317,14 @@ Status: Audio track, no clip. Record here.
 Suggested tempo [START]: 76 BPM. Key feel [START]: A minor. Chord form [START]: Am | F | Dm | Em | Am | F | Dm | Em (bars 1 to 8, one chord per bar). Feel: slow organ under a growling modular line. Rack folder when saving: Portishead V2.
 
 
-#### Track: Third Small - Waterfall B3 (load by hand)
+#### Track: Third Small - Waterfall B3
 
-Status: No instrument inserted. Load it by hand (steps below).
+Status: UADx Waterfall B3 Organ is already inserted on the track at its default (init) state. Do not load it again.
 
 
 **Patch steps**
 
-1. Load UADx Waterfall B3 Organ (not saved in this set, no Live-saved example to copy). [START]
+1. UADx Waterfall B3 Organ is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
 2. Drawbars (16', 5 1/3', 8', 4', 2 2/3', 2', 1 3/5', 1 1/3', 1'): 80 8000 000. [START]
 3. Percussion: Off. Vibrato off. [START]
 4. Rotary speaker: Slow. Drive about 30%. [START]
@@ -1389,12 +1391,12 @@ Suggested tempo [START]: 108 BPM. Key feel [START]: G dorian. Chord form [START]
 
 #### Track: Third Magic Doors - hurdy-gurdy / sax samples (Simpler, load by hand)
 
-Status: Native empty Simpler is inserted, drop your own sample in.
+Status: A native Simpler is on the track with a multisample loaded.
 
 
 **Patch steps**
 
-1. An empty Live Simpler is already loaded. Drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
+1. A Simpler is already on the track with a multisample (Mini V3 reed-style renders, 8 zones, no sustain loop (notes last about 4.5 s)). To swap it, drag your own recorded or licensed sample onto it, do NOT use a sample from the records. [START]
 2. Sample idea: your own recording or a licensed hurdy-gurdy and sax sample, root G3 (ChatGPT's chat cites hurdy-gurdy and sax for this song). [START]
 3. Simpler: Classic mode, loop on, attack 40 ms / decay 400 / sustain 80% / release 400 ms, filter low-pass 5 kHz. [START]
 
