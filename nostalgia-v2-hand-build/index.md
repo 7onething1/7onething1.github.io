@@ -17,7 +17,7 @@ Plugin control names below follow each synth's usual panel layout. They were not
 | Prophet V3 | installed | 258 | 0 | Eliza.als (Live 11.3.30) | inserted, default state |
 | Mini V3 | installed | 226 | 0 | Mysterons V2 rack (Live 11) | inserted, default state |
 | Modular V3 | installed | 599 | 0 | Threads rack (Live 11) | inserted, default state |
-| Mellotron V | installed | 469 | 0 | only a Live 9 VST2 set | inserted on all 3 Mellotron tracks (Little Bird, Road to Somewhere, Hunter), default (init) state |
+| Mellotron V | installed | 469 | 0 | only a Live 9 VST2 set | NOT inserted: crashed Live 11.3.43 twice (SIGSEGV in libmellotronProcessor) when loaded from the set, so its tracks say load by hand |
 | Jup-8 V4 | installed | 423 | 0 | none | inserted on Happiness, A&E and Caravan Girl, default (init) state |
 | Wurli V2 | installed | 204 | 0 | none | not used (native Electric stands in as the Rhodes-style piano) |
 | UADx Waterfall B3 | installed | 62 | 0 | only a Live 9 VST2 set | inserted on It's a Fire, Numb, Small and Glory Box, default (init) state |
@@ -117,12 +117,12 @@ Suggested tempo [START]: 100 BPM. Key feel [START]: A dorian. Chord form [START]
 
 #### Track: 7th Tree Little Bird - Mellotron V
 
-Status: Mellotron V is already inserted on the track at its default (init) state. Do not load it again.
+Status: No instrument inserted: Mellotron V crashed Live 11.3.43 twice when loaded from this set (2026-11-29), so drag it on by hand from the browser (steps below).
 
 
 **Patch steps**
 
-1. Mellotron V is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
+1. Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
 2. Tape bank (left and right): 3 Violins (or Strings). Volume about 75%. [START]
 3. Wow and flutter: wow 25%, flutter 20%. [SPEC]
 4. Tone: tape-head high cut at about 6 kHz, bass at neutral. [START]
@@ -303,12 +303,12 @@ Suggested tempo [START]: 80 BPM. Key feel [START]: E minor. Chord form [START]: 
 
 #### Track: 7th Tree Road to Somewhere - Mellotron V
 
-Status: Mellotron V is already inserted on the track at its default (init) state. Do not load it again.
+Status: No instrument inserted: Mellotron V crashed Live 11.3.43 twice when loaded from this set (2026-11-29), so drag it on by hand from the browser (steps below).
 
 
 **Patch steps**
 
-1. Mellotron V is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
+1. Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
 2. Tape bank (left and right): Flute (or 3 Violins). Volume about 75%. [START]
 3. Wow and flutter: wow 25%, flutter 20%. [START]
 4. Tone: tape-head high cut at about 6 kHz, bass at neutral. [START]
@@ -1187,12 +1187,12 @@ Suggested tempo [START]: 70 BPM. Key feel [START]: D minor. Chord form [START]: 
 
 #### Track: Third Hunter - Mellotron V
 
-Status: Mellotron V is already inserted on the track at its default (init) state. Do not load it again.
+Status: No instrument inserted: Mellotron V crashed Live 11.3.43 twice when loaded from this set (2026-11-29), so drag it on by hand from the browser (steps below).
 
 
 **Patch steps**
 
-1. Mellotron V is already on the track at its init (default) patch, so do not load it. Open its panel and set the following, starting from that init state. [START]
+1. Load Mellotron V (not saved in this set, no Live-saved example to copy) and pick the Init preset. [START]
 2. Tape bank (left and right): Strings. Volume about 75%. [START]
 3. Wow and flutter: wow 25%, flutter 20%. [START]
 4. Tone: tape-head high cut at about 6 kHz, bass at neutral. [START]
