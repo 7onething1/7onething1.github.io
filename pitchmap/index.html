@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PITCHMAP Field Guide</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--ink:#e8e6e1;--mute:#9aa0aa;--line:#2a2f3a;--g:#3fb67a;--a:#e0a63a;--r:#e0584f;--b:#5a9be0}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f6f2;--card:#fff;--ink:#1b1d22;--mute:#5b616b;--line:#e2e0da}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:2rem;margin:0 0 4px}h2{margin:36px 0 12px;font-size:1.3rem;border-bottom:1px solid var(--line);padding-bottom:6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--b);border-radius:8px;padding:14px}
+.card.g{border-left-color:var(--g)}.card.a{border-left-color:var(--a)}.card.r{border-left-color:var(--r)}
+.card h3{margin:0 0 6px;font-size:1.02rem}.card p{margin:0;color:var(--mute)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:8px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.tbl{overflow-x:auto}
+ol li{margin-bottom:6px}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+select,button{font:inherit;padding:6px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#out{margin-top:12px;font-size:1.1rem}
+.kbd{font-family:ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+</style>
+</head>
+<body><main>
+<h1>PITCHMAP Field Guide</h1>
+<p class="sub">Zynaptiq PITCHMAP, condensed from the v1.7.0p user manual. Real-time polyphonic pitch correction and pitch mapping on full mixes.</p>
+
+<h2>The mental model</h2>
+<div class="grid">
+<div class="card g"><h3>Lower Keyboard = source</h3><p>Every pitch in the recording gets its own "mixer channel." Click a key to Bypass (green) or Xclude (orange). <span class="kbd">Shift</span>-click previews a sine. <span class="kbd">Ctrl</span>-click resets.</p></div>
+<div class="card g"><h3>Right Keyboard = destination</h3><p>Sliders route each source pitch to an output pitch, like a patchbay. Dragging solos that pitch. <span class="kbd">Alt</span>-drag moves every octave of that pitch class.</p></div>
+<div class="card a"><h3>Slider heads</h3><p>Shift-click cycles: Square (same octave, exact), Round (nearest octave, least shift, best sound), Down / Up triangle (force an octave).</p></div>
+<div class="card a"><h3>Cut sliders are not filters</h3><p>Pitches outside Low-Cut/High-Cut are Bypassed, or fully Muted with harmonics when MUTE is on. Cross them to invert the range.</p></div>
+</div>
+
+<h2>Every control</h2>
+<div class="tbl"><table>
+<tr><th>Control</th><th>What it does</th><th>When to move it</th></tr>
+<tr><td>Threshold</td><td>Leaves notes already within this detune alone. Click label for Global (also skips transposed notes).</td><td>Raise to protect drums and gentle fixes. Lower for creative work.</td></tr>
+<tr><td>Feel</td><td>Adds vibrato and micro-pitch back after correction.</td><td>0 = hard tune. Mid = natural tight. High = keep intonation, still remapped.</td></tr>
+<tr><td>Purify</td><td>Noise amount. Default 50%.</td><td>Up for dense or distorted sources and a resonant synthetic tone. Down for transient crispness. High costs CPU.</td></tr>
+<tr><td>Glide</td><td>Polyphonic portamento from source to destination on each new note.</td><td>Small amounts soften high Purify.</td></tr>
+<tr><td>Electrify</td><td>How many sounds are tracked (max = one). Default 50%.</td><td>60-75% kills ghost copies on sparse or vocal stems. High + low Feel = electric color.</td></tr>
+<tr><td>Algorithm</td><td>Linear / Medium / Natural. Medium and Natural model voices separately.</td><td>Vocals present, voice coloring, or isolating parts.</td></tr>
+<tr><td>Strict</td><td>Removes more pitch variation.</td><td>Detuned finger-picked guitars. Costs transient crispness.</td></tr>
+<tr><td>Xclude Round Mode</td><td>Up / Down / Nearest / Intelligent for notes between allowed pitches.</td><td>Nearest = classic tune effect. Intelligent = least jumping.</td></tr>
+<tr><td>Input Ref Tuning</td><td>What the engine treats as A4 (Hz).</td><td>Source not at 440 and you hear pitch jumps.</td></tr>
+<tr><td>Output Tuning</td><td>Retunes the result. Bypassed parts unaffected.</td><td>Matching another non-440 recording.</td></tr>
+<tr><td>Snapshots</td><td>Store slider map and key states only. Alt-click to save, click to recall.</td><td>One per song section, switch with host automation. Overwrites without warning.</td></tr>
+<tr><td>Edit Mode</td><td>Repeat (all octaves), Visible (3 shown octaves), Custom (one key).</td><td>Visible lets bass, harmony and melody voice differently.</td></tr>
+</table></div>
+
+<h2>Key Transform voicing calculator</h2>
+<div class="calc">
+<p>Key Transform maps from <b>C chromatic</b>, never from your song's key. After choosing the target key and scale, press the Voicing arrows to rotate the map onto your source root.</p>
+<label>Source root
+<select id="src"></select></label>
+<div id="out"></div>
+<p class="sub" style="margin-top:10px">Then audition both neighbors, check the shift readout by hovering the Display, and fix 1-2 sliders or Xclude the strays.</p>
+</div>
+
+<h2>MIDI MAP</h2>
+<div class="grid">
+<div class="card g"><h3>Key Edit = Xclude</h3><p>The notes you hold become the only allowed targets. You play the recording like an instrument. Reset sliders and use Repeat first for minimum shift.</p></div>
+<div class="card g"><h3>Key Edit = Bypass</h3><p>Only the pitches you hold pass through. Fast de-mixing and isolation.</p></div>
+<div class="card a"><h3>Ableton Live 11</h3><p>PITCHMAP on the audio track. New MIDI track: input = your keyboard, monitor In, output = PITCHMAP. Load preset <i>02 MIDI Templates / 01 MIDI Map Template - Medium</i>.</p></div>
+<div class="card a"><h3>Logic Pro</h3><p>Insert as AU MIDI-controlled Effect on an instrument track. Audio track output = No Output, picked as sidechain in the GUI. Record-arm the instrument track.</p></div>
+</div>
+
+<h2>Recipes</h2>
+<div class="grid">
+<div class="card g"><h3>Fix tuning in a mix</h3><ol><li>Preset <i>001 Tighter Pitch</i>.</li><li>Lower Threshold and Feel for more correction.</li><li>Still loose at zero: Strict.</li><li>Drums hurt: raise Threshold, lower Purify, bypass lows and highs with the Cut sliders.</li><li>Bypass the pitches of an expressive vocal (Custom).</li></ol></div>
+<div class="card r"><h3>Kill a wrong note</h3><ol><li>Preset <i>04 Mixing / 03 Suppress Pitched</i>.</li><li>Repeat + Bypass, click 12 keys so all go green.</li><li>Switch to Custom, un-bypass the offending notes to mute them.</li><li>Fluttering: Input Ref Tuning, other Algorithm, Purify and Electrify.</li></ol></div>
+<div class="card a"><h3>Change key with the macro</h3><ol><li>Preset <i>002 Much Tighter Pitch</i>.</li><li>Pick target key and scale.</li><li>Voicing arrows (use the calculator above).</li><li>Try slider head modes.</li><li>Fine-tune sliders or Xclude.</li></ol></div>
+<div class="card a"><h3>Change key by hand</h3><ol><li>Default preset, Threshold and Feel at minimum.</li><li>Drag sliders, Custom for one, Repeat for a pitch class.</li><li>Or Xclude everything except the target notes.</li><li>Raise Threshold until notes drop out, then back off.</li></ol></div>
+</div>
+
+<h2>Troubleshooting</h2>
+<div class="tbl"><table>
+<tr><th>Symptom</th><th>Fix</th></tr>
+<tr><td>Dropouts, ring-mod, distortion, Logic "sample rate mismatch"</td><td>CPU overload. Buffer 512-1024 samples. Close the GUI. Keep Electrify near 50%, back off Purify.</td></tr>
+<tr><td>Pitch jumping</td><td>Input Ref Tuning, Xclude Round Mode.</td></tr>
+<tr><td>Higher ghost copies on a thin source</td><td>Electrify to 60-70%.</td></tr>
+<tr><td>Traces of the old pitch on distorted guitars or synths</td><td>Raise Purify. Counter the resonance with Feel or a little Glide.</td></tr>
+<tr><td>High harmonics not shifting</td><td>Raise Purify, try other Algorithm modes.</td></tr>
+<tr><td>Vocals colored or harmonics missed</td><td>Algorithm Natural.</td></tr>
+<tr><td>Sounds thin or phasey</td><td>Too much shift. Round heads, Voicing arrows, Reset before MIDI MAP.</td></tr>
+</table></div>
+<p class="sub" style="margin-top:20px">Limits: 44.1 and 48 kHz only. Quality falls as the shift amount grows, so move notes as few semitones as possible.</p>
+</main>
+<script>
+var N=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"],s=document.getElementById("src");
+N.forEach(function(n,i){var o=document.createElement("option");o.value=i;o.textContent=n;s.appendChild(o)});
+function go(){var i=+s.value,r=i,l=(12-i)%12,best=i<=6?("Right arrow × "+r):("Left arrow × "+l);
+document.getElementById("out").innerHTML=i===0?"Source is C: no arrow presses needed.":"<b>"+best+"</b> (equivalent: right × "+r+" or left × "+l+")";}
+s.onchange=go;s.value=2;go();
+</script>
+</body></html>
