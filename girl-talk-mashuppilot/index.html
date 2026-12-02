@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MashupPilot APC40: Girl Talk set, pass 1</title>
+<style>
+body{font:16px/1.5 -apple-system,system-ui,sans-serif;max-width:880px;margin:2rem auto;padding:0 1rem;color:#111111;background:#fafaf7}
+h1{font-size:1.7rem;margin-bottom:.2rem}.sub{color:#666;margin-top:0}
+table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{padding:.45rem .5rem;border-bottom:1px solid #ddd;text-align:left;vertical-align:middle}
+th{background:#eee}.B{color:#0a7d32;font-weight:700}.C{color:#b36b00;font-weight:700}.D{color:#b3261e;font-weight:700}
+audio{width:230px;height:32px}.box{background:#fff;border:1px solid #ddd;border-radius:10px;padding:1rem;margin:1rem 0}
+.red{border-left:5px solid #b3261e}.amb{border-left:5px solid #d08a00}.grn{border-left:5px solid #0a7d32}
+button{font-size:1rem;padding:.6rem 1rem;border-radius:8px;border:0;background:#1d1d1f;color:#fff;cursor:pointer}
+</style></head><body>
+<h1>MashupPilot APC40: Girl Talk set, pass 1</h1>
+<p class="sub">2026-12-02 · Jacks-iMac · set file <code>MashupPilot_APC40_performance.als</code> on the Black drive</p>
+
+<div class="box grn"><b>Done with evidence.</b> The original set and all 13 clips pass checksum (14 of 14). The relinked set opens in Live with no missing media. A new PERFORMANCE track (the old empty BASS track) holds one rendered clip per scene, and Live's log shows the set loading.</div>
+<div class="box amb"><b>Measured, not heard.</b> The grades below come from the Girl Talk comparator, which reads loudness, transients, brightness, punch, fullness and tempo against 10 Feed the Animals tracks. It does not score harmony, and it reads only the first 60 seconds of a file. Nobody has listened to these renders yet.</div>
+<div class="box red"><b>Still open.</b> PITCHMAP note remaps (they need its own window), creative-tool layers (CR8, Vocal Bender, MetaFilter and the rest), rescue rack macro mapping, an APC40 hardware check, and the 7-part Girl Talk rubric.</div>
+
+<button onclick="document.getElementById('full').play()">▶ Play the full 134-second performance</button>
+<p><audio id="full" controls src="audio/full.mp3"></audio> Full performance: <span class="B">B 77.2</span></p>
+
+<table><tr><th>Scene</th><th>Clips</th><th>Before</th><th>After</th><th>Listen (after)</th></tr>
+<tr><td>1</td><td>010 Tragic Boogie under 007 Once Twice Melody, 010 shifted +3</td><td class="D">D 57.7</td><td class="B">B 77.4</td><td><audio controls src="audio/scene1.mp3"></audio></td></tr>
+<tr><td>2</td><td>010 under 009, 010 shifted −2</td><td class="C">C 61.1</td><td class="B">B 72.6</td><td><audio controls src="audio/scene2.mp3"></audio></td></tr>
+<tr><td>3</td><td>011 over 006, 011 shifted −2</td><td class="D">D 53.1</td><td class="B">B 75.2</td><td><audio controls src="audio/scene3.mp3"></audio></td></tr>
+<tr><td>4</td><td>Alligator 001 + 004 + 002</td><td>n/a</td><td class="B">B 77.9</td><td><audio controls src="audio/scene4.mp3"></audio></td></tr>
+<tr><td>5</td><td>Alligator 005 + 002</td><td>n/a</td><td class="B">B 79.6</td><td><audio controls src="audio/scene5.mp3"></audio></td></tr>
+<tr><td>6</td><td>Alligator 003</td><td>n/a</td><td class="B">B 84.2</td><td><audio controls src="audio/scene6.mp3"></audio></td></tr>
+<tr><td>7</td><td>Once Twice Melody 008 + 007</td><td>n/a</td><td class="B">B 74.0</td><td><audio controls src="audio/scene7.mp3"></audio></td></tr>
+<tr><td>8</td><td>Tragic Boogie 012 + 011</td><td>n/a</td><td class="B">B 73.4</td><td><audio controls src="audio/scene8.mp3"></audio></td></tr>
+<tr><td>9</td><td>Tragic Boogie 013 + 011</td><td>n/a</td><td class="B">B 78.0</td><td><audio controls src="audio/scene9.mp3"></audio></td></tr></table>
+<p>Before versions for the cross-song scenes: <audio controls src="audio/scene1_before.mp3"></audio> 1 · <audio controls src="audio/scene2_before.mp3"></audio> 2 · <audio controls src="audio/scene3_before.mp3"></audio> 3</p>
+
+<h2>What changed the grade</h2>
+<p>Each scene mix went through one offline chain: a parallel copy high-passed at 2.5 kHz for snap, a high shelf, gentle compression (1.6:1), gain to Girl Talk's average level (−13.7 dB RMS), and a limiter. The first version used heavier compression, which crushed punch to 11 dB against Girl Talk's 14, and graded C.</p>
+<h2>Rescue numbers on the verified original clips</h2>
+<p>Scene 1: 0 semitones, PITCHMAP Eb→D. Scene 2: −2, C#→C. Scene 3: −4, C#→C. Key confidence for the target clips is low (0.37 to 0.52), so these need an ear check. The scene 1 render here uses +3, which graded higher than 0.</p>
+</body></html>
