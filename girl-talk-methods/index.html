@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Girl Talk Mashup Methods</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1b1b1b;--mut:#5a5a5a;--card:#fff;--line:#d9d9d2;--acc:#1f4fd1;--good:#17753a;--bad:#b3261e;--warn:#8a5a00}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15161a;--fg:#ececec;--mut:#a5a5a5;--card:#1d1f25;--line:#34363e;--acc:#8fb0ff;--good:#6fd394;--bad:#ff8a80;--warn:#f0c060}}
+body{background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;margin:0}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:2rem;margin:.2em 0}h2{font-size:1.35rem;margin:1.8em 0 .4em;border-bottom:2px solid var(--line);padding-bottom:.2em}h3{margin:.2em 0}
+.lead{color:var(--mut);font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;border:1px solid var(--line);margin-bottom:6px}
+.t1{color:var(--good)}.t2{color:var(--bad)}.t3{color:var(--acc)}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:720px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:rgba(127,127,127,.12)}td:first-child{font-weight:700;white-space:nowrap}
+.u{color:var(--warn);font-weight:600}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+.sw{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.chip{flex:0 0 28px;height:28px;border-radius:6px;border:1px solid rgba(0,0,0,.25);margin-top:2px}
+.sig{color:var(--mut)}.rel{font-size:.88rem;color:var(--mut)}
+.note{border-left:4px solid var(--warn);padding:4px 12px;background:rgba(240,192,96,.12);border-radius:4px}
+code{font-size:.85em;background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;word-break:break-all}
+ul{padding-left:1.2em}li{margin:.25em 0}
+.ex{display:inline-block;padding:2px 10px;border-radius:6px;color:#fff;font-weight:700;font-size:.9rem}
+</style></head><body><main>
+<h1>Three ways to build a Girl Talk mashup</h1>
+<p class="lead">A plain-language look at the Nov 14 benchmark, the recent version that got worse, and the new tools that can beat both. Facts come only from Brandon's project files. Anything the files do not prove is marked <span class="u">unverified</span>.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>The Nov 14 method cut whole sung phrases by hand, locked tempo and key, and used odd modal pairings on purpose. Brandon liked it.</li>
+<li>The recent method replaced that with fixed 32-beat windows picked by a pitch tracker. It grabbed flutes and instrumental stretches instead of verses.</li>
+<li>The new method keeps the old phrase idea but finds sung words with Whisper timestamps, so no word gets cut in half.</li>
+<li>Better repitch and recolor tools are on the table. Only some are tested so far.</li>
+</ul>
+
+<h2>The three methods at a glance</h2>
+<div class="cards">
+<div class="card"><span class="tag t1">1. ORIGINAL, Nov 14</span><h3>The benchmark</h3><p>Hand-picked phrases from a bar-by-bar loudness map. Tempo, key, fine tuning and modal relationship all worked out per clip and per pair.</p></div>
+<div class="card"><span class="tag t2">2. RECENT, regressed</span><h3>Window search</h3><p>Every window is 32 beats from any downbeat. The computer ranks them by chord-tone clash. Sounds like a flute because it often is one.</p></div>
+<div class="card"><span class="tag t3">3. NEW TOOLS</span><h3>Words first, better pitch tools</h3><p>Whisper finds the real sung words. Phrases are bar-aligned. Serato Sample, PITCHMAP, SoundShifter and Live's warp modes handle pitch and color.</p></div>
+</div>
+
+<h2>Method 1: Original (the benchmark)</h2>
+<ul>
+<li><b>Phrase cuts.</b> 13 clips of 2 to 8 bars, chosen by hand from a bar-by-bar table of loudness per stem and a chord track. Not auto-sliced. (<code>milestone2/method.md</code>)</li>
+<li><b>Key and BPM per song.</b> Tempo from a beat grid on the drums stem. Key and mode from the bass first, then vocal and guitar. Every clip lists its own BPM, tonic and mode.</li>
+<li><b>Tune to the song, not to A440.</b> Each recording gets one fine detune in cents, for example +30 cents for Once Twice Melody and +3 cents for Tragic Boogie. (<code>BUILD_REPORT.md</code>)</li>
+<li><b>Semitone transpose.</b> The shift comes from a pitch-class best match, with tonic match and chord-clash best shown beside it. Scenes 1 to 3 all use -2 semitones on the Tragic Boogie clip.</li>
+<li><b>Complex warp.</b> Every clip is set to Complex warp with beat markers from the measured grid. (<code>build_als.py</code>)</li>
+<li><b>Chord-clash index.</b> 0 is clean, above 0.26 is flagged. 33 of 56 pairs are flagged at shift 0, and the transposes bring the picked ones down (scene 1: 0.34 at shift 0, best 0.22 at +3).</li>
+<li><b>Intentional modal pairings.</b> Scene 1 is C Dorian against D Ionian on purpose, labelled a "transposed modal relative." The method never forces major or minor to match.</li>
+<li><b>Honest limits.</b> The mode margin is under 0.02 for all 13 clips, so mode labels are weak. The Nov 14 files say nobody had listened yet. Later, Brandon called the result good but said it had little vocal variety (CHECKPOINT.md, 2026-12-02 20:10).</li>
+</ul>
+
+<h2>Method 2: Recent (regressed)</h2>
+<ul>
+<li><b>Fixed windows.</b> <code>search.py</code> tries 32-beat windows starting on any downbeat, in steps of 4 beats.</li>
+<li><b>Voiced beats from pYIN.</b> <code>harmony.py</code> marks a beat as sung when the pitch tracker hears a note. It also fires on bleed in the vocal stem, such as flutes. The window only needs 20 voiced beats to qualify.</li>
+<li><b>Triad-only scoring.</b> Chords are matched to major or minor triad templates. Intentional modal color gets penalized as a clash.</li>
+<li><b>Mastering-only renders.</b> The scene renders with a bus chain only changed loudness and punch. No musical change.</li>
+<li><b>Relooper lowered scores.</b> The comparator score dropped from 77.7 (silent) to 74.3 at -9 dB, so Relooper work is deferred.</li>
+<li><b>Dropped settings.</b> The first audition set lost the +30 and +3 cent song tuning and shifted the vocal +2 semitones in Complex Pro, which changes the voice. The original moved the instrumental -2 and left the vocal alone. (CHECKPOINT.md, 17:05 and 17:20)</li>
+<li><b>Flute check.</b> The Whisper check found only 6 words in the 23.5 s clip, with a 3.25 s flute intro and a flute tail. The benchmark vocal had 24 words singing continuously for 21.3 s.</li>
+</ul>
+
+<h2>Method 3: New tools</h2>
+<h3>Find the real vocal</h3>
+<ul>
+<li><b>Whisper word timestamps.</b> <code>v2/words.py</code> runs faster-whisper (small model) on the vocal stem and keeps words above 0.3 probability. Singing counts only where there are words.</li>
+<li><b>Phrase selection.</b> <code>v2/phrase_select.py</code> uses 4 to 12 bar spans aligned to bars, with no word crossing either edge, then checks the fit against the instrumental's note collection.</li>
+<li><b>A/B result</b> over the same instrumental (CLIP_010, -2 semitones, +3 cents), vocal +30 cents, 84.5 BPM. Not auditioned by ear yet.</li>
+</ul>
+<div class="wrap"><table>
+<tr><th>Version</th><th>Span</th><th>Bars</th><th>Word coverage</th><th>Cut words</th><th>Notes in collection</th><th>Mode reading</th></tr>
+<tr><td>A, benchmark (CLIP_007)</td><td>42.45 to 65.23 s</td><td>8</td><td>49%</td><td>0</td><td>79%</td><td>C Dorian vs C Ionian</td></tr>
+<tr><td>B2, phrase pick</td><td>46.02 to 68.85 s</td><td>8</td><td>61%</td><td>0</td><td>78%</td><td>top C</td></tr>
+</table></div>
+<p>B2 has more words in the window and the same cut-word count and about the same fit. It is a tie on the zero-cut rule and a win on word coverage. Which one sounds better is <span class="u">unverified</span>.</p>
+
+<h3>Repitch and recolor tools</h3>
+<ul>
+<li><b>Live Re-Pitch and Complex Pro.</b> Both are used in the audition set (Complex Pro is warp mode 6, Re-Pitch is mode 3 in the builder). Complex warp on live clips changed renders by about 7 comparator points, so warp is turned off on render stems.</li>
+<li><b>PITCHMAP.</b> Two routes were tried. The MIDI MAP route did not work: B and C renders matched to 0.1%. The Key Transform route works but the change was subtle (for example F to F# and Bb to A on the Mixolydian pass). On the C Dorian pass, the instrumental's major third became a minor third, a clear modal recolor. The vocal is never processed.</li>
+<li><b>Waves SoundShifter.</b> The skill notes describe it as a high-quality time scaler and pitch shifter. Brandon rates it the highest quality repitch. No render with it appears in the checkpoint, so its result here is <span class="u">unverified</span>.</li>
+<li><b>Serato Sample.</b> Listed as a pending pass in the checkpoint (GUI pass with PITCHMAP and COSMOS). No result recorded, <span class="u">unverified</span>.</li>
+</ul>
+
+<h2>Comparison table</h2>
+<div class="wrap"><table>
+<tr><th>Question</th><th>1. Original</th><th>2. Recent</th><th>3. New</th></tr>
+<tr><td>How is a clip chosen?</td><td>Hand-picked phrase from a bar map, edges at breath gaps</td><td>Any 32-beat window, ranked by clash</td><td>Bar-aligned span of 4 to 12 bars, no word cut</td></tr>
+<tr><td>How is "vocal" detected?</td><td>Stem loudness plus a human read of the bar map</td><td>pYIN pitch, fooled by flutes</td><td>Whisper word timestamps</td></tr>
+<tr><td>Tempo and downbeat</td><td>Beat grid from drums, per-clip BPM, bar-line start</td><td>Per-beat warp markers from grids.json</td><td>Same grid, kept from the benchmark</td></tr>
+<tr><td>Key and mode</td><td>Bass-led tonic plus per-stem mode, weak margins flagged</td><td>Triad templates only</td><td>Note collection fit, modal colors allowed</td></tr>
+<tr><td>Transpose</td><td>-2 semitones on the instrumental, vocal untouched</td><td>Vocal +2 in Complex Pro (scene 3)</td><td>Instrumental moves, vocal stays. Tools below</td></tr>
+<tr><td>Fine tuning</td><td>+30 ct and +3 ct per song</td><td>Dropped, later restored</td><td>Restored</td></tr>
+<tr><td>Warp mode</td><td>Complex</td><td>Complex Pro and Re-Pitch scenes</td><td>Live modes plus SoundShifter (untested)</td></tr>
+<tr><td>Clash scoring</td><td>Chord-clash index with 0.26 flag</td><td>Triad clash only</td><td>Collection fit plus clash check</td></tr>
+<tr><td>Modal pairings</td><td>Intentional (C Dorian vs D Ionian)</td><td>Penalized</td><td>Intentional, with color-coded sets (planned)</td></tr>
+<tr><td>Renders</td><td>Set built for APC40 launch</td><td>Mastering only, no musical change</td><td>PITCHMAP Key Transform A/B/C scenes</td></tr>
+<tr><td>Result</td><td>Brandon: good, limited vocal variety</td><td>Worse than the benchmark</td><td>Numbers better on coverage. <span class="u">Ear test pending</span></td></tr>
+</table></div>
+
+<h2>Planned: key and mode color-coded sets</h2>
+<p>The plan is to group loops and vocals by relative keys and modes, so any two items of the same color can sit together with no recoloring. Different colors mean a deliberate modal move, like the benchmark's C Dorian over D Ionian after a -2 shift.</p>
+<p class="note">Inventory status: the folder <code>~/Projects/_outputs/girl-talk-sets/expansion/</code> exists and is empty right now, so no counts or file lists exist yet. The colors below are a proposed scheme, <span class="u">unverified</span> until the inventory lands.</p>
+<h3>Color legend</h3>
+<p>One color per parent key collection. Relatives share a color because they use the same seven notes. For example C Ionian, D Dorian and A Aeolian are all red.</p>
+<div class="legend">
+<div class="sw"><span class="chip" style="background:#d62728"></span><div><b>C collection</b> <span class="sig">(no sharps or flats)</span><br><span class="rel">C Ionian, D Dorian, E Phrygian, F Lydian, G Mixolydian, A Aeolian, B Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#ff7f0e"></span><div><b>G collection</b> <span class="sig">(1 sharp)</span><br><span class="rel">G Ionian, A Dorian, B Phrygian, C Lydian, D Mixolydian, E Aeolian, F# Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#e8b900"></span><div><b>D collection</b> <span class="sig">(2 sharps)</span><br><span class="rel">D Ionian, E Dorian, F# Phrygian, G Lydian, A Mixolydian, B Aeolian, C# Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#9acd32"></span><div><b>A collection</b> <span class="sig">(3 sharps)</span><br><span class="rel">A Ionian, B Dorian, C# Phrygian, D Lydian, E Mixolydian, F# Aeolian, G# Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#2ca02c"></span><div><b>E collection</b> <span class="sig">(4 sharps)</span><br><span class="rel">E Ionian, F# Dorian, G# Phrygian, A Lydian, B Mixolydian, C# Aeolian, D# Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#17a589"></span><div><b>B collection</b> <span class="sig">(5 sharps)</span><br><span class="rel">B Ionian, C# Dorian, D# Phrygian, E Lydian, F# Mixolydian, G# Aeolian, A# Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#1f9bd1"></span><div><b>F# collection</b> <span class="sig">(6 sharps)</span><br><span class="rel">F# Ionian, G# Dorian, A# Phrygian, B Lydian, C# Mixolydian, D# Aeolian, F Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#1f4fd1"></span><div><b>Db collection</b> <span class="sig">(5 flats)</span><br><span class="rel">Db Ionian, Eb Dorian, F Phrygian, F# Lydian, Ab Mixolydian, Bb Aeolian, C Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#6a3dd1"></span><div><b>Ab collection</b> <span class="sig">(4 flats)</span><br><span class="rel">Ab Ionian, Bb Dorian, C Phrygian, Db Lydian, Eb Mixolydian, F Aeolian, G Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#a23dd1"></span><div><b>Eb collection</b> <span class="sig">(3 flats)</span><br><span class="rel">Eb Ionian, F Dorian, G Phrygian, Ab Lydian, Bb Mixolydian, C Aeolian, D Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#d13d9e"></span><div><b>Bb collection</b> <span class="sig">(2 flats)</span><br><span class="rel">Bb Ionian, C Dorian, D Phrygian, Eb Lydian, F Mixolydian, G Aeolian, A Locrian</span></div></div>
+<div class="sw"><span class="chip" style="background:#8c6d4f"></span><div><b>F collection</b> <span class="sig">(1 flat)</span><br><span class="rel">F Ionian, G Dorian, A Phrygian, Bb Lydian, C Mixolydian, D Aeolian, E Locrian</span></div></div>
+</div>
+<p>Example: <span class="ex" style="background:#d62728">A Aeolian</span> and <span class="ex" style="background:#d62728">D Dorian</span> share a color and fit together as-is. <span class="ex" style="background:#e8b900">D Ionian</span> and <span class="ex" style="background:#e8b900">E Dorian</span> share yellow, while <span class="ex" style="background:#d13d9e">C Dorian</span> (Bb collection, pink) sits in a different color. A different color means a deliberate modal move.</p>
+<h2>Sources</h2>
+<ul>
+<li><code>/Volumes/Black/girl-talk-sets-2026-12-02/mashup-pilot/milestone2/</code>: method.md, clips.json, pairings.csv, MATRIX.md, picks.md, scripts/make_clips.py</li>
+<li><code>/Volumes/Black/girl-talk-sets-2026-12-02/mashup-pilot/milestone3/</code>: build_als.py, BUILD_REPORT.md</li>
+<li><code>/Volumes/Black/girl-talk-sets-2026-12-02/README.md</code></li>
+<li><code>~/Projects/_outputs/girl-talk-sets/acapella_pairs/v2/</code>: search.py, harmony.py, build_audition.py, words.py, phrase_select.py</li>
+<li><code>~/Projects/_outputs/girl-talk-sets/CHECKPOINT.md</code> and the handoff "[MASHUP] Girl Talk vocal-first restore"</li>
+</ul>
+</main></body></html>
