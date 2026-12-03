@@ -52,3 +52,6 @@ Inventory folder expansion/ is empty at this writing, so the scheme is proposed 
 | #a23dd1 | Eb collection (3 flats) | Eb Ionian, F Dorian, G Phrygian, Ab Lydian, Bb Mixolydian, C Aeolian, D Locrian |
 | #d13d9e | Bb collection (2 flats) | Bb Ionian, C Dorian, D Phrygian, Eb Lydian, F Mixolydian, G Aeolian, A Locrian |
 | #8c6d4f | F collection (1 flat) | F Ionian, G Dorian, A Phrygian, Bb Lydian, C Mixolydian, D Aeolian, E Locrian |
+
+## The six new key sets (2026-12-03)
+Six sets of songs sharing one seven-note collection and tempo, no pitch shift. See keysets.md.
