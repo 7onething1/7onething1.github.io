@@ -2,16 +2,16 @@
 
 Live: https://drwu-htmls.vercel.app/mtga-buildable-decks
 
-Read against the live Arena collection, snapshot 2026-11-19.
+Read against the live Arena collection, snapshot 2026-12-03.
 
 | Measure | Value |
 |---|---|
-| Decks you can build | **353** |
-| Need zero rare or mythic wildcards | **16** |
-| Running at least one card new in The Hobbit | **130** |
-| Decks checked | 670 |
-| Rejected for needing more than 10 wildcards | 159 |
-| Rejected for more than 4 rotating cards | 158 |
+| Decks you can build | **412** |
+| Need zero rare or mythic wildcards | **17** |
+| Running at least one card new in The Hobbit | **149** |
+| Decks checked | 772 |
+| Rejected for needing more than 10 wildcards | 185 |
+| Rejected for more than 4 rotating cards | 175 |
 
 ## The rules
 
@@ -25,11 +25,11 @@ Read against the live Arena collection, snapshot 2026-11-19.
 
 ## Excluded before scoring
 
-- **184** no list
-- **70** banned card
-- **11** roundup parent
-- **159** folded re-posting
-- **19** card not in index
+- **208** no list
+- **71** banned card
+- **12** roundup parent
+- **182** folded re-posting
+- **20** card not in index
 
 ## Grounding
 

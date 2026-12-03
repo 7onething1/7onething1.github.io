@@ -1,23 +1,23 @@
 {
- "updated": "2026-11-19T23:20:01Z",
+ "updated": "2026-12-03T17:07:04Z",
  "meta_period_id": 722,
  "source": "Untapped.gg archetypes_by_event_scope_and_rank_v2",
  "color_bitmask": "WUBRG: W=1,U=2,B=4,R=8,G=16",
  "resources": {
-  "rare_wc": 7,
-  "mythic_wc": 10,
+  "rare_wc": 8,
+  "mythic_wc": 11,
   "deck_count": 17,
   "best_mardu_wr": 61.89,
   "best_mardu_deck": "Mardu Discard",
   "best_mardu_matches": 900,
   "best_all_wr": 61.89,
   "best_all_deck": "Mardu Discard",
-  "collection_owned": 12058,
-  "collection_copies": 35031,
-  "gems": 615,
-  "gold": 1035,
-  "vault_progress": 3.6,
-  "collection_last_updated": "2026-11-19T23:14:49Z"
+  "collection_owned": 12067,
+  "collection_copies": 35068,
+  "gems": 815,
+  "gold": 385,
+  "vault_progress": 5.5,
+  "collection_last_updated": "2026-11-27T01:00:22Z"
  },
  "archetypes": [
   {

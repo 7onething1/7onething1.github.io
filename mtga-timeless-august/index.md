@@ -3,7 +3,7 @@
 Live: https://drwu-htmls.vercel.app/mtga-timeless-august
 
 37 decklists from 4 creators who are not in the Standard corpus,
-scored against the live Arena collection. Built 2026-11-19.
+scored against the live Arena collection. Built 2026-12-03.
 
 | Measure | Without lands | With lands |
 |---|---|---|
