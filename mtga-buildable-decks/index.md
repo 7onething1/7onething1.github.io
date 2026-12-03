@@ -6,12 +6,12 @@ Read against the live Arena collection, snapshot 2026-12-03.
 
 | Measure | Value |
 |---|---|
-| Decks you can build | **412** |
-| Need zero rare or mythic wildcards | **17** |
-| Running at least one card new in The Hobbit | **149** |
-| Decks checked | 772 |
-| Rejected for needing more than 10 wildcards | 185 |
-| Rejected for more than 4 rotating cards | 175 |
+| Decks you can build | **429** |
+| Need zero rare or mythic wildcards | **19** |
+| Running at least one card new in The Hobbit | **156** |
+| Decks checked | 802 |
+| Rejected for needing more than 10 wildcards | 190 |
+| Rejected for more than 4 rotating cards | 183 |
 
 ## The rules
 
@@ -25,11 +25,11 @@ Read against the live Arena collection, snapshot 2026-12-03.
 
 ## Excluded before scoring
 
-- **208** no list
+- **233** no list
 - **71** banned card
 - **12** roundup parent
-- **182** folded re-posting
-- **20** card not in index
+- **188** folded re-posting
+- **19** card not in index
 
 ## Grounding
 
