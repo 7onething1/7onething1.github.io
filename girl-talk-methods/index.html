@@ -24,6 +24,13 @@ th{background:rgba(127,127,127,.12)}td:first-child{font-weight:700;white-space:n
 code{font-size:.85em;background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;word-break:break-all}
 ul{padding-left:1.2em}li{margin:.25em 0}
 .ex{display:inline-block;padding:2px 10px;border-radius:6px;color:#fff;font-weight:700;font-size:.9rem}
+
+.sec{border-left:6px solid var(--c);padding:2px 0 2px 14px;margin-top:2.2em}.sec>h2{border-bottom:2px solid var(--c)}
+.s-ses{--c:#1f4fd1}.s-rev{--c:#17753a}.s-pit{--c:#c2570a}.s-phr{--c:#a23dd1}.s-cre{--c:#d13d9e}.s-leg{--c:#8c6d4f}
+.unh{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:99px;background:rgba(240,192,96,.25);color:var(--warn);border:1px solid var(--warn);white-space:nowrap}
+.pend{color:var(--warn);font-weight:700}.ok{color:var(--good);font-weight:700}.no{color:var(--bad);font-weight:700}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card.n{border-top:5px solid var(--good)}.card.e{border-top:5px solid var(--bad)}
 </style></head><body><main>
 <h1>Three ways to build a Girl Talk mashup</h1>
 <p class="lead">A plain-language look at the Nov 14 benchmark, the recent version that got worse, and the new tools that can beat both. Facts come only from Brandon's project files. Anything the files do not prove is marked <span class="u">unverified</span>.</p>
@@ -104,6 +111,13 @@ ul{padding-left:1.2em}li{margin:.25em 0}
 <tr><td>Result</td><td>Brandon: good, limited vocal variety</td><td>Worse than the benchmark</td><td>Numbers better on coverage. <span class="u">Ear test pending</span></td></tr>
 </table></div>
 
+<h2>Color legend (updated 2026-12-04)</h2>
+<p><b>12 pitch collections.</b> Relative modes share a color, so C Ionian, D Dorian and A Aeolian are all red. <b>Gray</b> marks unpitched clips such as percussion. <b>Neutral</b> marks an ambiguous key, where the votes tie. The <b>mode is written in the clip name</b>, for example "Song | Role | D Dorian", and the color shows only the collection.</p>
+<div class="legend">
+<div class="sw"><span class="chip" style="background:#9a9a9a"></span><div><b>Gray</b><br><span class="rel">Unpitched (drums and percussion)</span></div></div>
+<div class="sw"><span class="chip" style="background:repeating-linear-gradient(45deg,#e8e4d8,#e8e4d8 4px,#c9c4b4 4px,#c9c4b4 8px)"></span><div><b>Neutral</b><br><span class="rel">Ambiguous key (tied votes)</span></div></div>
+</div>
+<p class="note">Rev1 caveat: the rev1 file as built labels clips "X major" or "X minor" only, because no clip met the margin rule for a mode name. Gray is defined but used by no clip. Colour index order was written from memory and not checked on screen in Live. {U}</p>
 <h2>Planned: key and mode color-coded sets</h2>
 <p>The plan is to group loops and vocals by relative keys and modes, so any two items of the same color can sit together with no recoloring. Different colors mean a deliberate modal move, like the benchmark's C Dorian over D Ionian after a -2 shift.</p>
 <p class="note">Inventory status: the folder <code>~/Projects/_outputs/girl-talk-sets/expansion/</code> exists and is empty right now, so no counts or file lists exist yet. The colors below are a proposed scheme, <span class="u">unverified</span> until the inventory lands.</p>
@@ -124,6 +138,123 @@ ul{padding-left:1.2em}li{margin:.25em 0}
 <div class="sw"><span class="chip" style="background:#8c6d4f"></span><div><b>F collection</b> <span class="sig">(1 flat)</span><br><span class="rel">F Ionian, G Dorian, A Phrygian, Bb Lydian, C Mixolydian, D Aeolian, E Locrian</span></div></div>
 </div>
 <p>Example: <span class="ex" style="background:#d62728">A Aeolian</span> and <span class="ex" style="background:#d62728">D Dorian</span> share a color and fit together as-is. <span class="ex" style="background:#e8b900">D Ionian</span> and <span class="ex" style="background:#e8b900">E Dorian</span> share yellow, while <span class="ex" style="background:#d13d9e">C Dorian</span> (Bb collection, pink) sits in a different color. A different color means a deliberate modal move.</p>
+<section class="sec s-ses"><h2>Ableton sessions inventory (2026-12-03)</h2>
+<p>Every <code>.als</code> file was opened as XML and read. Live was not opened and nothing was changed. <b>63 sets</b> were found. The recommended base is <b>MashupPilot_APC40_iMac_relinked</b>. Source: <code>sessions_inventory/SESSIONS.md</code>.</p>
+<div class="two">
+<div class="card e"><span class="tag t2">0 APC40 MAPPINGS</span><p>None of the 63 sets has a single <code>KeyMidi</code> mapping. The APC40 works through a Control Surface setting in Live Preferences, and the Live log shows that setting is currently None.</p></div>
+<div class="card e"><span class="tag t2">14 OF 18 CLIPS LOOP OFF</span><p>In the base set, vocals, guitars and FX stop on their own. Only the drum clips in scenes 1, 2, 4 and 5 loop.</p></div>
+<div class="card n"><span class="tag t1">ALSO TRUE EVERYWHERE</span><p>No macros, no follow actions, launch quantization follows a 1-bar global, levels all at unity. Every scene is unauditioned.</p></div>
+</div>
+<p>Columns: Tracks / scenes / clips counts audio and MIDI tracks, with returns as R. Media means sample files that cannot be found.</p>
+<div class="wrap"><table><tr><th>Session</th><th>Role</th><th>Tracks / scenes / clips</th><th>Media</th><th>Problems</th></tr>
+<tr><td>MashupPilot_APC40_iMac_relinked.als (loose file)</td><td><b class="ok">Recommended base</b></td><td>8+2R / 9 / 18</td><td>0 of 13 missing</td><td>14 of 18 clips loop off (only the drum clips in scenes 1, 2, 4, 5 loop). Needs Black mounted. All scenes unauditioned.</td></tr>
+<tr><td>MashupPilot_APC40.als (Nov 14 benchmark)</td><td>Original, untouched</td><td>8+2R / 9 / 18</td><td>13 of 13 missing (points at unmounted Elements)</td><td>Cannot open with media here. Same music as the base; only 36 path values differ.</td></tr>
+<tr><td>iMac_relinked Project copy (1 set)</td><td>Derived, saved in Live 11.3.43</td><td>8+2R / 9 / 18</td><td>0 of 13 missing</td><td>Adds Waves SoundShifter x2 and L4, so it is not portable.</td></tr>
+<tr><td>MashupPilot_APC40_performance.als</td><td>Performance candidate</td><td>8+2R / 9 / 27</td><td>0 of 22 missing</td><td>All 9 renders warp off and one-shot. Each scene fires the render and the source stems together (double playback). Replaced the BASS track with no backup.</td></tr>
+<tr><td>MashupPilot_ABC_PITCHMAP v1 to v4 (5 sets)</td><td>Pitch-variant branches</td><td>10 to 11+2R / 12 to 20 / 24 to 54</td><td>0 of 13 to 0 of 21 missing</td><td>Need the PITCHMAP plugin. Render clips mixed in. 20 to 34 clips loop off.</td></tr>
+<tr><td>GT_Audition and GT_ABC family (14 sets)</td><td>Acapella and instrumental audition rigs</td><td>2 to 5+2R / 9 to 12 / 12 to 22</td><td>0 missing</td><td>PITCHMAP dependency, arrangement render clips, repeated clips. Audition rigs, not a show layout.</td></tr>
+<tr><td>GT_KeySet_1 to 6 (6 sets, built 12-03)</td><td>Key-set expansion</td><td>2+2R / 2 to 20 / 4 to 40</td><td>0 missing</td><td>Clean and looping, but one key and tempo each, with no drum, bass or FX columns. Good material to merge later.</td></tr>
+<tr><td>Pitch tournament sets (4: pending_live plus PT_live a, b, c)</td><td>Live warp test</td><td>2+2R / 9 / 0 to 10</td><td>0 of 2 missing</td><td>Arrangement clips only in the PT_live sets. Absolute paths.</td></tr>
+<tr><td>Relooper render sets (2) and tune variants (10)</td><td>Render experiments</td><td>8+2R / 9 / 27</td><td>0 of 22 missing</td><td>Warp off in v2, 24 clips loop off, render and stems fire together.</td></tr>
+<tr><td>QC mutants (12)</td><td>Validator test fixtures</td><td>8+2R / 5 / 14</td><td>12 of 12 missing</td><td>Deliberate defects. Never use for performance.</td></tr>
+<tr><td>Autosave backups (4) and retired sets in delete/ (2)</td><td>Backups</td><td>4+2R / 12 / 18 to 20</td><td>0 missing</td><td>Not performance candidates.</td></tr>
+</table></div>
+
+<p>Still needed before a gig: pick APC40 in Live Preferences, decide which clips should loop, balance levels, and listen. <span class="unh">UNHEARD</span></p></section>
+<section class="sec s-rev"><h2>MashupPilot rev1 (offline build)</h2>
+<p>File: <code>perfection/MashupPilot_APC40_rev1.als</code>, built from the iMac-relinked copy. Live was not opened and nothing was auditioned. The benchmark file and all 13 Nov 14 WAVs have the same md5 before and after. Source: <code>perfection/REV1_REPORT.md</code>.</p>
+<ul>
+<li>The relinked copy differs from the original in 36 values, all of them clip file paths. All 18 cells match the build plan, so no musical setting had drifted.</li>
+<li>Scene names, clip names and harmonic colours were added. Tracks were renamed Drums, Bass, Music A, Music B, Hooks, Vox A, Vox B, FX.</li>
+<li>Rescue rule, fixed before looking: a scene is rescued only if a shift within 3 semitones lifts the mean score by 0.10 or more and passes both floors. Only the CLIP_001 and CLIP_004 stack qualified, and it became scene 10.</li>
+<li>Offline mixdown scores moved by 2 to 5 points. That says nothing about how it sounds.</li>
+<li>Validation: 66 of 66 offline checks passed.</li>
+</ul>
+<div class="wrap"><table><tr><th>Scene</th><th>Changes</th><th>Rescues</th><th>Colour</th><th>Remaining issues</th></tr>
+<tr><td>01 Intro</td><td>Names, colour</td><td>None needed</td><td>D collection</td><td>No drums. Grid confidence is 0.00 with a 136 ms residual. Plays once, then silence.</td></tr>
+<tr><td>02 Build</td><td>Names, colour</td><td>None (clash 0.215, gate 0.26)</td><td>C</td><td>Doubled drums and bass kept. CLIP_009 collection (F or Bb) is a 3 to 3 vote.</td></tr>
+<tr><td>03 Hook</td><td>Names, colour</td><td>None (rank 1 of 7 shifts)</td><td>C</td><td>Musically unchanged. One Bb avoid-tone final. Vocal label "D minor?" is low confidence.</td></tr>
+<tr><td>04 Drop</td><td>CLIP_006 now loops bars 1 to 4</td><td>None</td><td>Neutral (F vs Bb tie)</td><td>Vocal runs 6 bars over a 4-bar loop. 4 dB level step at the seam.</td></tr>
+<tr><td>05 Breakdown</td><td>Names, colour</td><td>None</td><td>D</td><td>CLIP_012 transients lead its grid by about 76 ms.</td></tr>
+<tr><td>06 Transition</td><td>Names, colour</td><td>None</td><td>F?</td><td>Weak key (F 3 votes, Bb 2).</td></tr>
+<tr><td>07 Transition</td><td>Names, colour</td><td>None</td><td>G</td><td>2 bars then silence. One detectable beat is 68 ms early.</td></tr>
+<tr><td>08 Hook</td><td>CLIP_002 pickup "I'm a little" restored, end moved to beat 25.33</td><td>None (passes, marginal)</td><td>Eb?</td><td>CLIP_005 collection is contested (Eb, Bb or G). Vocal end is still mid-sustain.</td></tr>
+<tr><td>09 Finale</td><td>CLIP_002 fix</td><td>See scene 10</td><td>G</td><td>CLIP_001 against the vocal is below the random median (d3 0.057, d4 0.447). CLIP_004 d3 is 0.343.</td></tr>
+<tr><td>10 Finale R+3 (new)</td><td>CLIP_001 and CLIP_004 added at +3 semitones, vocal untouched</td><td>Yes: d3 0.743 and 0.70, d4 0.55 each</td><td>Bb</td><td>Measured from a stem with high bleed risk. Drums at +3 semitones may have artifacts.</td></tr>
+</table></div>
+
+<div class="two">
+<div class="card e"><span class="tag t2">NEEDS LIVE</span><ul><li>Opens with no prompt or missing-media dialog</li><li>Colours and names display</li><li>Padded CLIP_002 starts on the bar line</li><li>CLIP_006 loop brace</li><li>5/4 and tempo changes on scene launch</li><li>Track renames</li><li>APC40 banks (10 scenes, not 9)</li></ul></div>
+<div class="card e"><span class="tag t2">NEEDS EARS <span class="unh">UNHEARD</span></span><ul><li>Scene 10 R+3 against the original Finale</li><li>Drums at +3 semitones</li><li>Restored "I'm a little" pickup</li><li>CLIP_006 loop seam</li><li>CLIP_012 and CLIP_013 timing</li><li>CLIP_011 start (about -25 dB at the edge)</li><li>Every "?" key, and whether scene 5 is really fine</li></ul></div>
+</div></section>
+<section class="sec s-pit"><h2>Pitch tournament</h2>
+<p>Same pair every time: instrument CLIP_010 at -2 semitones and +3 cents, vocal CLIP_007 at +30 cents, 84.5 BPM. Nothing was listened to. Sources: <code>pitch_tournament/REPORT.md</code> and <code>REPORT_live.md</code>. Pitch error is each stem against its target. Tempo shows instrument / vocal. Formant shift is the vocal.</p>
+<div class="wrap"><table><tr><th>Method</th><th>Pitch error (instrument)</th><th>Tempo (inst / vocal)</th><th>Formant shift</th><th>Status</th></tr>
+<tr><td>c1 Re-Pitch, tempo locked (offline emulation)</td><td>+201 ct (missed -197)</td><td>84.50 / 84.50</td><td>-3 ct</td><td><span class="no">Rendered, cannot reach the pitch</span></td></tr>
+<tr><td>c2 Re-Pitch, pitch locked (offline)</td><td>+0.1 ct</td><td>75.22 / 86.20 (11 BPM apart)</td><td>+22 ct</td><td><span class="no">Rendered, not a usable pair</span></td></tr>
+<tr><td>f SampleEpoch (real plugin)</td><td>-0.6 ct</td><td>84.47 / 84.47</td><td>+22 ct</td><td><span class="ok">Rendered</span>, weakest transients (onset corr 0.715)</td></tr>
+<tr><td>x1 Rubber Band R3 (control)</td><td>-0.1 ct</td><td>84.03 / 84.86</td><td>+5 ct</td><td><span class="ok">Rendered</span>, reference point</td></tr>
+<tr><td>a Live Complex</td><td>-2.8 ct</td><td>84.48 / 85.10</td><td>+20 ct</td><td><span class="ok">Rendered in Live</span>, moves formants</td></tr>
+<tr><td>b Live Complex Pro</td><td>-2.8 ct</td><td>84.50 / 85.10</td><td>+7 ct</td><td><span class="ok">Rendered in Live</span>, mostly keeps formants</td></tr>
+<tr><td>c Live Re-Pitch</td><td>+201 ct (ignores the transpose)</td><td>84.48 / 85.10</td><td>+7 ct</td><td><span class="no">Rendered in Live, cannot do this pair</span></td></tr>
+<tr><td>d Waves SoundShifter</td><td>none</td><td>none</td><td>none</td><td><span class="pend">PENDING</span>, blocked headless (plugin will not load or hangs)</td></tr>
+<tr><td>e Serato Sample</td><td>none</td><td>none</td><td>none</td><td><span class="pend">PENDING</span>, blocked headless (load timed out at 40 s)</td></tr>
+<tr><td>g PITCHMAP Key Transform, instrument only</td><td>none</td><td>none</td><td>none</td><td><span class="pend">PENDING</span>, needs Live and the GUI</td></tr>
+<tr><td>h Plain transpose plus selective PITCHMAP</td><td>none</td><td>none</td><td>none</td><td><span class="pend">PENDING</span>, needs Live and the GUI</td></tr>
+</table></div>
+
+<ul>
+<li>Live Re-Pitch ignores the transpose, so it fails this pair exactly like the offline emulation did (+201 ct).</li>
+<li>Complex and Complex Pro both land within 3 ct on pitch. Complex moves vocal formants and Complex Pro mostly keeps them, though the formant gauge has about 5 ct of noise.</li>
+<li>The vocal lands at 85.10 BPM in all three Live renders, 0.6 BPM high, because of the vocal clip's warp markers and not the mode.</li>
+<li>No winner is declared. SoundShifter, Serato and the two PITCHMAP routes (PITCHMAP) have no numbers yet.</li>
+</ul>
+<p class="note"><b>Transient caveat.</b> SampleEpoch has the weakest drum attacks offline (0.715, about 1.6 dB softer peaks). The Live renders read 0.29 to 0.31 for all three modes, including Re-Pitch, which scored 0.99 offline. That points at the soft beat grid of CLIP_010 and its warp markers, not at the stretch method. So the Live transient numbers cannot rank Complex against Complex Pro. <span class="unh">UNHEARD</span></p></section>
+<section class="sec s-phr"><h2>Phrase selection v3, MatchEpoch and the stem arsenal</h2>
+<p>Sources: <code>acapella_pairs/v3_phrase/REPORT.md</code>, <code>matchepoch/PAIRS.md</code>, <code>PAIRS_v2.md</code> and <code>expansion/INVENTORY_v2.md</code>. Nobody listened to any of it. <span class="unh">UNHEARD</span></p>
+<h3>Phrase selection v3: six checks on every phrase</h3>
+<ul>
+<li>The v3 scorer rates a candidate phrase on <b>breath</b> (does the cut land in a real gap), <b>sustain</b> (does the last note hold), <b>pickup</b>, <b>lyric</b> (does the line close and rhyme), <b>resolution</b> (does the last note land on a tonic or chord tone) and <b>sync</b> (do onsets sit on the grid).</li>
+<li>The v2 pick B2 cut inside sound at both ends and scored 0.00 on breath, 0.665 combined. The benchmark window A scored 0.903 combined with the same scorer. So the benchmark was already a good phrase, and v3 mostly confirms it.</li>
+<li>Top v3 picks sit inside the same span at 0.90 to 0.92 combined. Differences that small are not evidence of an audible difference.</li>
+<li>Limits: Whisper is sparse (68 words in a 4.7 minute song), so many candidates were dropped (TB kept only 4). Weights are not tuned. Seven renders exist at -16 LUFS. <span class="unh">UNHEARD</span></li>
+</ul>
+<h3>MatchEpoch: five dimensions, never one gate</h3>
+<p>Each pair gets five scores: <b>d1</b> shared notes of the two 7-note collections, <b>d2</b> tonal-centre relation, <b>d3</b> chord-by-chord fit, <b>d4</b> phrase-final landing, <b>d5</b> groove and phrase alignment. The list sorts by the weakest score first. It is a display sort and not a pass or fail, and a weak d1 can still be deliberate colour.</p>
+<ul>
+<li><b class="ok">Benchmark reproduced.</b> All three Nov 14 pairs pass all five checks. CLIP_010 with CLIP_007 and CLIP_010 with CLIP_009 rank 1 of 7 shifts within 3 semitones, and CLIP_006 with CLIP_011 also ranks 1 of 7.</li>
+<li>Run 1 covered 3,968 ordered pairs over 65 songs. v2 covers 12,744 pairs over 119 songs, 108 with usable vocals.</li>
+</ul>
+<p><b>Top new cross-artist pairs involving Hooray For Earth or Tame Impala</b> (shift is semitones on the instrument; first line is the instrument, second the acapella):</p>
+<div class="wrap"><table><tr><th>Instrumental</th><th>Acapella</th><th>Shift</th><th>Instrument after shift</th><th>Note</th></tr>
+<tr><td>1 Tame Impala, Lost In Yesterday</td><td>The Life and Times, The Politics of Driving</td><td>+1</td><td>D Ionian</td><td>Best Tame Impala pair, 7 of 7 notes</td></tr>
+<tr><td>2 Smashing Pumpkins, Today</td><td>Tame Impala, Instant Destiny</td><td>+2</td><td>Bb Lydian</td><td>Lydian over Ionian</td></tr>
+<tr><td>3 Tame Impala, Instant Destiny</td><td>The Life and Times, Tragic Boogie</td><td>-1</td><td>D Lydian</td><td>Same collection</td></tr>
+<tr><td>4 Goldfrapp, Road to Somewhere</td><td>Tame Impala, Borderline</td><td>0</td><td>F Dorian</td><td>F Mixolydian vocal</td></tr>
+<tr><td>5 Tame Impala, Borderline</td><td>Hooray For Earth, Pass</td><td>+2</td><td>D Aeolian</td><td>Best Hooray For Earth pair as an acapella</td></tr>
+<tr><td>6 Hooray For Earth, Pass</td><td>Smashing Pumpkins, Quiet</td><td>-3</td><td>B Mixolydian</td><td>7 of 7 notes</td></tr>
+<tr><td>7 A Perfect Circle, The Nurse Who Loved Me</td><td>Hooray For Earth, Hotel</td><td>-1</td><td>G Mixolydian</td><td>d3 1.00, d4 1.00</td></tr>
+<tr><td>8 Hooray For Earth, Last Minute</td><td>Radiohead, House of Cards</td><td>+1</td><td>Eb Lydian</td><td>Deliberate colour, vocal C Dorian</td></tr>
+</table></div>
+
+<h3>Stem arsenal (119 songs)</h3>
+<p>65 songs from the first inventory plus 54 new. Counts per artist:</p>
+<div class="wrap"><table><tr><th>Artist</th><th>Before</th><th>New</th><th>Total</th></tr>
+<tr><td>Radiohead</td><td>19</td><td>0</td><td>19</td></tr>
+<tr><td>Beach House</td><td>10</td><td>0</td><td>10</td></tr>
+<tr><td>Smashing Pumpkins</td><td>6</td><td>0</td><td>6</td></tr>
+<tr><td>A Perfect Circle</td><td>8</td><td>0</td><td>8</td></tr>
+<tr><td>The Life and Times</td><td>5</td><td>16</td><td>21</td></tr>
+<tr><td>Shiner</td><td>10</td><td>0</td><td>10</td></tr>
+<tr><td>Goldfrapp</td><td>7</td><td>3</td><td>10</td></tr>
+<tr><td>Hooray For Earth</td><td>0</td><td>22</td><td>22</td></tr>
+<tr><td>Tame Impala</td><td>0</td><td>13</td><td>13</td></tr>
+<tr><td><b class="no">Portishead</b></td><td>0</td><td>0</td><td><b class="no">0, no stems exist</b></td></tr>
+</table></div>
+
+<p class="note"><b>Portishead has no stems.</b> Only Ableton sets, racks, drum one-shots and a manuscript were found. They need stem separation first.</p></section>
+<section class="sec s-cre"><h2>Creative experiments (2026-12-03)</h2>
+<p>Three experiments ran on the benchmark pair, all unheard <span class="unh">UNHEARD</span>. Relooper was rendered offline as short fills at the end of bars 4 and 8 (stutter, tape stop, reverse with lo-fi, remix with de-rez) on one stem bus at a time, all matched to -16 LUFS. The comparator score barely moved (59.0 before, drums fills down by up to 3 points, vocal fills no change), which says nothing about whether any fill is musical. The CR8 sampler got two prepared samples (the "she was the only one" vocal hook and a weak guitar chord hit) and two hand-built presets that were never loaded in CR8. COSMOS only indexes the Waves factory pack, so none of our own stems are in it, and only 9 factory vocals fit the top four key and tempo groups. Source: <code>creative/REPORT.md</code>.</p></section>
 <h2>Sources</h2>
 <ul>
 <li><code>/Volumes/Black/girl-talk-sets-2026-12-02/mashup-pilot/milestone2/</code>: method.md, clips.json, pairings.csv, MATRIX.md, picks.md, scripts/make_clips.py</li>
@@ -131,6 +262,9 @@ ul{padding-left:1.2em}li{margin:.25em 0}
 <li><code>/Volumes/Black/girl-talk-sets-2026-12-02/README.md</code></li>
 <li><code>~/Projects/_outputs/girl-talk-sets/acapella_pairs/v2/</code>: search.py, harmony.py, build_audition.py, words.py, phrase_select.py</li>
 <li><code>~/Projects/_outputs/girl-talk-sets/CHECKPOINT.md</code> and the handoff "[MASHUP] Girl Talk vocal-first restore"</li>
+</ul>
+<ul>
+<li><code>~/Projects/_outputs/girl-talk-sets/</code>: sessions_inventory/SESSIONS.md, perfection/REV1_REPORT.md, pitch_tournament/REPORT.md and REPORT_live.md, acapella_pairs/v3_phrase/REPORT.md, matchepoch/PAIRS.md and PAIRS_v2.md, expansion/INVENTORY_v2.md, creative/REPORT.md</li>
 </ul>
 </main><h2>The six new key sets (built 2026-12-03)</h2>
 <p>Each set groups songs that share the same seven notes and a similar tempo, so no pitch shift is needed. Every scene plays one song's instrumental under another song's vocal. Clip color shows the group. Nobody has listened yet; three clips have weak beat fits and bar alignment is unchecked.</p>
