@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girl Talk: Clean Build Skill</title>
+<style>
+  :root {
+    --bg: #faf9f6;
+    --surface: #fff;
+    --border: #e5e2db;
+    --text: #1a1814;
+    --muted: #6b6457;
+    --accent: #c0392b;
+    --accent2: #2980b9;
+    --accent3: #27ae60;
+    --accent4: #8e44ad;
+    --warn: #e67e22;
+    --tag-bg: #f0ede8;
+    --shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); font-family: 'Inter', system-ui, sans-serif; color: var(--text); font-size: 15px; line-height: 1.6; }
+  a { color: var(--accent2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .hero {
+    background: var(--text);
+    color: #fff;
+    padding: 48px 32px 40px;
+    text-align: center;
+  }
+  .hero .kicker {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #aaa;
+    margin-bottom: 12px;
+  }
+  .hero h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 10px; }
+  .hero h1 span { color: #e74c3c; }
+  .hero .sub { font-size: 16px; color: #ccc; max-width: 560px; margin: 0 auto 24px; }
+  .hero .pill {
+    display: inline-block;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 13px;
+    color: #ddd;
+    margin: 4px;
+  }
+  .hero .install {
+    margin-top: 28px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    padding: 14px 20px;
+    display: inline-block;
+    text-align: left;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: #7ec8e3;
+  }
+  .hero .install .comment { color: #666; }
+
+  .wrapper { max-width: 900px; margin: 0 auto; padding: 0 20px 60px; }
+
+  .section-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* Principles */
+  .principles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .principle {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+  }
+  .principle .num { font-size: 11px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+  .principle h3 { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .principle p { font-size: 13px; color: var(--muted); }
+
+  /* Spreadsheet tabs */
+  .tabs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .tab-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  .tab-card .tab-name { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+  .tab-card .tab-desc { font-size: 12px; color: var(--muted); }
+  .tab-card .tab-count {
+    display: inline-block;
+    background: var(--tag-bg);
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+
+  /* Regression checks */
+  .checks { display: grid; gap: 10px; }
+  .check {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--border);
+    border-radius: 0 6px 6px 0;
+    padding: 14px 16px;
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 0 14px;
+    align-items: start;
+    box-shadow: var(--shadow);
+  }
+  .check.cat-matching { border-left-color: var(--accent2); }
+  .check.cat-harmonic { border-left-color: var(--accent); }
+  .check.cat-vocal { border-left-color: var(--accent3); }
+  .check.cat-testing { border-left-color: var(--warn); }
+  .check.cat-architecture { border-left-color: var(--accent4); }
+  .check.cat-organization { border-left-color: #16a085; }
+  .check.cat-instrument { border-left-color: #d35400; }
+  .check.cat-operational { border-left-color: #7f8c8d; }
+  .check .rid {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    padding-top: 2px;
+  }
+  .check .body h4 { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+  .check .body .historical { font-size: 12px; color: var(--muted); font-style: italic; }
+  .check .status {
+    display: inline-block;
+    background: #fff3e0;
+    border: 1px solid #ffe0b2;
+    border-radius: 4px;
+    padding: 1px 7px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--warn);
+    margin-top: 5px;
+  }
+
+  /* Decisions */
+  .decisions { display: grid; gap: 10px; }
+  .decision {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    gap: 0 12px;
+  }
+  .decision .did { font-size: 11px; font-weight: 700; color: var(--muted); padding-top: 2px; }
+  .decision h4 { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+  .decision .rule { font-size: 13px; color: var(--muted); }
+  .decision .scope-badge {
+    display: inline-block;
+    background: var(--tag-bg);
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+
+  /* Songs sample */
+  .songs-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .songs-table th {
+    text-align: left;
+    padding: 7px 10px;
+    background: var(--tag-bg);
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .songs-table td {
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .songs-table tr:last-child td { border-bottom: none; }
+  .songs-table .unverified {
+    display: inline-block;
+    background: #fff3e0;
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--warn);
+  }
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+  }
+
+  .cat-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .cat-dot {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .cat-dot .dot {
+    width: 10px; height: 10px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 32px 20px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .footer code {
+    background: var(--tag-bg);
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-family: 'Courier New', monospace;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="kicker">Claude Code Skill</div>
+  <h1>Girl Talk: <span>Clean Build</span></h1>
+  <p class="sub">Fresh from original stems and acapellas. Every transformation logged. Every regression check mapped to history.</p>
+  <div>
+    <span class="pill">149 source songs</span>
+    <span class="pill">30 regression checks</span>
+    <span class="pill">13-tab ledger</span>
+    <span class="pill">Live 11.3.30</span>
+  </div>
+  <div class="install">
+    <div class="comment"># Place the skill, then start a new chat:</div>
+    <div>~/.claude/skills/girl-talk-clean-build/</div>
+    <br>
+    <div>/girl-talk-clean-build</div>
+  </div>
+</div>
+
+<div class="wrapper">
+
+  <div class="section-title">Core principles</div>
+  <div class="principles">
+    <div class="principle">
+      <div class="num">01</div>
+      <h3>Start from originals</h3>
+      <p>Prior sessions become protected benchmarks. Every loop measured from actual stems, never from prior transformed WAVs.</p>
+    </div>
+    <div class="principle">
+      <div class="num">02</div>
+      <h3>Multi-song sessions only</h3>
+      <p>Every LIVE session has &ge;2 distinct instrumental source songs. Single-bed sets are LAB, never delivered as the product.</p>
+    </div>
+    <div class="principle">
+      <div class="num">03</div>
+      <h3>Groove over timing</h3>
+      <p>Groove synchronization takes priority over exact natural vocal timing. Beat-locked by default; natural timing auditioned as comparison.</p>
+    </div>
+    <div class="principle">
+      <div class="num">04</div>
+      <h3>Real sections</h3>
+      <p>Verses and choruses are complete one-shot musical sections, not activity windows, bar boxes, or looped fragments.</p>
+    </div>
+    <div class="principle">
+      <div class="num">05</div>
+      <h3>Every change logged</h3>
+      <p>Original values are immutable. Loop Changes and Vocal Changes append one row per operation with before/after values and evidence.</p>
+    </div>
+    <div class="principle">
+      <div class="num">06</div>
+      <h3>No stretch cutoffs</h3>
+      <p>Rejection requires audible artifacts, not a fixed percentage. 6% and 8% limits are retired. Half/double tempo tried first.</p>
+    </div>
+    <div class="principle">
+      <div class="num">07</div>
+      <h3>Compatible modes together</h3>
+      <p>Relative families grouped in shared sessions. Mixolydian with Dorian, Ionian with Lydian, each pairing with a documented tolerance. Splits happen only for real clashes.</p>
+    </div>
+    <div class="principle">
+      <div class="num">08</div>
+      <h3>Music first</h3>
+      <p>Each batch produces loops inventoried, vocals cut, placements made, or sessions built. No documentation projects inside a musical session.</p>
+    </div>
+  </div>
+
+  <div class="section-title">Spreadsheet: 13 tabs</div>
+  <div class="tabs-grid">
+    <div class="tab-card">
+      <div class="tab-name">Start Here</div>
+      <div class="tab-desc">Session log, batch milestones, running totals</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Songs</div>
+      <div class="tab-desc">Prior data + measured columns per source</div>
+      <div class="tab-count">149 rows seeded</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Original Loops</div>
+      <div class="tab-desc">BPM, meter, key, boundaries, hashes, immutable once set</div>
+      <div class="tab-count">to fill</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Loop Changes</div>
+      <div class="tab-desc">Every transformation: before/after, tool, reason, hash</div>
+      <div class="tab-count">append-only</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Vocal Sections</div>
+      <div class="tab-desc">Extracted sections: type, sung duration, bleed, key</div>
+      <div class="tab-count">to fill</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Vocal Changes</div>
+      <div class="tab-desc">Timing, pitch, warp, silence edits per clip</div>
+      <div class="tab-count">append-only</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Note Edits</div>
+      <div class="tab-desc">Individual note corrections: original, target, measured result</div>
+      <div class="tab-count">append-only</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Placements</div>
+      <div class="tab-desc">Vocal × instrumental compatibility, SAFE status, scores</div>
+      <div class="tab-count">append-only</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Sessions</div>
+      <div class="tab-desc">ALS files: bed count, status ladder, hashes</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Tests</div>
+      <div class="tab-desc">Verification runs, required before any "done" claim</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Issues</div>
+      <div class="tab-desc">R01–R30 regression checks + open problems</div>
+      <div class="tab-count">30 pre-seeded</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Decisions</div>
+      <div class="tab-desc">Clarifications, superseded assumptions, architectural choices</div>
+      <div class="tab-count">6 active</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-name">Palette</div>
+      <div class="tab-desc">12 relative-major color assignments, Ableton index + hex</div>
+    </div>
+  </div>
+
+  <div class="section-title">Active decisions</div>
+  <div class="decisions">
+    <div class="decision">
+      <div class="did">D001</div>
+      <div>
+        <h4>Start from scratch</h4>
+        <div class="rule">Fresh source-based build. Old sessions are benchmarks only, never the foundation for the next iteration.</div>
+        <span class="scope-badge">All builds</span>
+      </div>
+    </div>
+    <div class="decision">
+      <div class="did">D002</div>
+      <div>
+        <h4>Prefer syncing vocals to beat</h4>
+        <div class="rule">Groove-adapt by default. Audition natural timing as a comparison variant, not the primary.</div>
+        <span class="scope-badge">Vocals</span>
+      </div>
+    </div>
+    <div class="decision">
+      <div class="did">D003</div>
+      <div>
+        <h4>Compatible modes together; stable key/mode labels and palette</h4>
+        <div class="rule">One family session where modes are compatible. Effective mode in every clip label. Palette recovered and locked before first session ships.</div>
+        <span class="scope-badge">Sessions</span>
+      </div>
+    </div>
+    <div class="decision">
+      <div class="did">D004</div>
+      <div>
+        <h4>Real verses and choruses; instrumentals loop, vocals play once</h4>
+        <div class="rule">Complete one-shot sections from real musical boundaries. PHRASE/CHOPS optional on top. No vocal loops in the primary lanes.</div>
+        <span class="scope-badge">Vocals</span>
+      </div>
+    </div>
+    <div class="decision">
+      <div class="did">D005</div>
+      <div>
+        <h4>Spread acapella artists across compatible sets</h4>
+        <div class="rule">MJ, Beastie Boys, Brandy, Bilal, Laufey, Melanie Martinez, Stray Kids distributed across ~3 sessions where they fit. No forced matches, no per-artist quotas.</div>
+        <span class="scope-badge">Acapella</span>
+      </div>
+    </div>
+    <div class="decision">
+      <div class="did">D006</div>
+      <div>
+        <h4>Obsidian stays stopped; no competing UI workers</h4>
+        <div class="rule">No Obsidian. Exclusive authorized UI only. Originals never deleted. Retired files move to delete/ subfolders.</div>
+        <span class="scope-badge">Operations</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">30 regression checks</div>
+
+  <div class="cat-legend">
+    <div class="cat-dot"><div class="dot" style="background:#2980b9"></div>Matching R01–R05</div>
+    <div class="cat-dot"><div class="dot" style="background:#c0392b"></div>Harmonic R06–R08</div>
+    <div class="cat-dot"><div class="dot" style="background:#27ae60"></div>Vocal R09–R12</div>
+    <div class="cat-dot"><div class="dot" style="background:#e67e22"></div>Testing R13–R15</div>
+    <div class="cat-dot"><div class="dot" style="background:#8e44ad"></div>Architecture R16–R18</div>
+    <div class="cat-dot"><div class="dot" style="background:#16a085"></div>Organization R19–R20</div>
+    <div class="cat-dot"><div class="dot" style="background:#d35400"></div>Instruments R21–R25</div>
+    <div class="cat-dot"><div class="dot" style="background:#7f8c8d"></div>Operational R26–R30</div>
+  </div>
+
+  <div class="checks">
+    <div class="check cat-matching"><div class="rid">R01</div><div class="body"><h4>Log every candidate; try alternatives before rejecting</h4><div class="historical">Hard 6–8% stretch filters rejected candidates with overlapping reasons</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-matching"><div class="rid">R02</div><div class="body"><h4>Section-specific key with explicit uncertainty</h4><div class="historical">Whole-song key/mode and family labels disagreed; confidence stayed low</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-matching"><div class="rid">R03</div><div class="body"><h4>Reproduce comparisons before accepting regression claims</h4><div class="historical">0.93 vs 0.78 harmonic regression reported without reproducing conditions</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-matching"><div class="rid">R04</div><div class="body"><h4>Inspect pitch at every stage; prevent double application</h4><div class="historical">Source vs effective key ambiguous; possible double pitch application</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-matching"><div class="rid">R05</div><div class="body"><h4>Apply fine tuning; never shift a whole bed for one vocal</h4><div class="historical">Cents tuning omitted; bed shifted -33 cents to match a vocal</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-harmonic"><div class="rid">R06</div><div class="body"><h4>Note-time ledger for every intentional pitch edit</h4><div class="historical">Phrase-level harmonic fit hid individual clashing notes</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-harmonic"><div class="rid">R07</div><div class="body"><h4>Recompute harmony after all timing edits</h4><div class="historical">Timing changes shifted which chord fell under a vocal note</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-harmonic"><div class="rid">R08</div><div class="body"><h4>Test multi-vocal layers against chord timeline together</h4><div class="historical">Two vocals each fit a bed but clashed when launched together</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-vocal"><div class="rid">R09</div><div class="body"><h4>Confirm section structure from audio; reject activity windows</h4><div class="historical">Activity windows labeled as complete verses; flute/bleed sections passed</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-vocal"><div class="rid">R10</div><div class="body"><h4>Measure sung duration from audio; verify one-shot behavior</h4><div class="historical">8-bar clip selected had ~5 bars of singing; measured from screenshot only</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-vocal"><div class="rid">R11</div><div class="body"><h4>Verify loop off for primary vocals; allow full section lengths</h4><div class="historical">Vocal looping accidentally enabled; 32-bar sections rejected by fixed gate</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-vocal"><div class="rid">R12</div><div class="body"><h4>Compare actual sung density to source structure</h4><div class="historical">17–28% singing in example renders reported without section context</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-testing"><div class="rid">R13</div><div class="body"><h4>Compare identical target, pitch, tempo, gain, render window</h4><div class="historical">Re-Pitch compared at zero transpose; winner claimed without actual test</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-testing"><div class="rid">R14</div><div class="body"><h4>Confirm no duplicated audio before comparison render</h4><div class="historical">Comparison layered the rendered vocal on top of its own source stem</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-testing"><div class="rid">R15</div><div class="body"><h4>Use actual groove-adapted and quantized renders for groove comparison</h4><div class="historical">Beat markers treated as groove proof without render comparison</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-architecture"><div class="rid">R16</div><div class="body"><h4>Count distinct source songs and beds separately; build multi-song sessions</h4><div class="historical">Single-song sessions marketed as main product; stems counted as songs</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-architecture"><div class="rid">R17</div><div class="body"><h4>Include Tame Impala; inventory native BPM and half/double</h4><div class="historical">11 of 12 sessions at 144 BPM; Tame Impala missing; beds repeated</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-architecture"><div class="rid">R18</div><div class="body"><h4>Include A Perfect Circle and odd-meter sources explicitly</h4><div class="historical">Odd meters and later analyzed songs silently excluded</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-organization"><div class="rid">R19</div><div class="body"><h4>Stable palette; effective key/mode in every clip label</h4><div class="historical">Colors changed across versions; key/mode labels removed</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-organization"><div class="rid">R20</div><div class="body"><h4>SAFE = harmonic, not processing-route; re-verify after pitch edits</h4><div class="historical">SAFE label ambiguous; transposed clips labeled SAFE without re-checking</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-instrument"><div class="rid">R21</div><div class="body"><h4>Verify MIDI note mapping and actual audio for every PHRASE/CHOPS clip</h4><div class="historical">Phrase/Chop pads existed with no launchable MIDI; several clips silent</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-instrument"><div class="rid">R22</div><div class="body"><h4>Reproduce and diagnose bed launch failures; do not guess</h4><div class="historical">Db bed failed to launch; cause guessed rather than diagnosed</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-instrument"><div class="rid">R23</div><div class="body"><h4>Verify all track activators and master output; not screenshots</h4><div class="historical">ALT track off in screenshot; other sessions untested</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-instrument"><div class="rid">R24</div><div class="body"><h4>Verify plugin activation per instance; use stock fallback for blocked plugins</h4><div class="historical">Plugin activation blocked eight creative racks</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-instrument"><div class="rid">R25</div><div class="body"><h4>Verify APC40 native and macro controls separately</h4><div class="historical">APC40 mapping not completed at delivery</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-operational"><div class="rid">R26</div><div class="body"><h4>Hash originals; exclusive authorized UI; no broad process kills</h4><div class="historical">Manual edits lost; unauthorized Save; broad process kill; competing UI</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-operational"><div class="rid">R27</div><div class="body"><h4>Distinguish built / checked / auditioned / approved; exact counts only</h4><div class="historical">Raw clip counts and muted tests passed off as delivery evidence</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-operational"><div class="rid">R28</div><div class="body"><h4>Compare old and new measured values field by field; label every source</h4><div class="historical">BPM fields unchanged despite claims of remeasurement</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-operational"><div class="rid">R29</div><div class="body"><h4>Try three instrumentals before logging an acapella as a non-match</h4><div class="historical">Acapella backlog high despite usable bleed results; legitimate skips later confirmed</div><span class="status">OPEN / RECHECK</span></div></div>
+    <div class="check cat-operational"><div class="rid">R30</div><div class="body"><h4>Work in musical batches; workbook is the sole operational ledger</h4><div class="historical">Scope drifted into dashboards, Obsidian, and documentation projects</div><span class="status">OPEN / RECHECK</span></div></div>
+  </div>
+
+  <div class="section-title">Source corpus sample (first 10 of 149)</div>
+  <div class="table-wrap">
+    <table class="songs-table">
+      <thead>
+        <tr>
+          <th>ID</th><th>Artist</th><th>Title</th><th>Album</th>
+          <th>BPM (prior)</th><th>Key / mode (prior)</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>S001</td><td>A Perfect Circle</td><td>Blue</td><td>Thirteenth Step</td><td>118.2</td><td>E Aeolian</td><td><span class="unverified">UNVERIFIED</span></td></tr>
+        <tr><td>S002</td><td>Beach House</td><td>ESP</td><td>Once Twice Melody</td><td>135.7</td><td>E Phrygian</td><td><span class="unverified">UNVERIFIED</span></td></tr>
+        <tr><td>S003</td><td>Beach House</td><td>Finale</td><td>Once Twice Melody</td><td>120.0</td><td>D Dorian</td><td><span class="unverified">UNVERIFIED</span></td></tr>
+        <tr><td>S004+</td><td colspan="5" style="color:var(--muted); font-style:italic">146 more rows, originals plus the acapella pack (Tame Impala, Radiohead, Beach House, The Life and Times, Michael Jackson, Beastie Boys, Brandy, Bilal, Laufey, Melanie Martinez, Stray Kids and others)</td><td><span class="unverified">UNVERIFIED</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<div class="footer">
+  Installed at <code>~/.claude/skills/girl-talk-clean-build/</code> &nbsp;·&nbsp;
+  SKILL.md + BUILD_CONTRACT.md (R01–R30) + LEDGER.md + GirlTalk_Clean_Build_Ledger.xlsx &nbsp;·&nbsp;
+  Live 11.3.30 target &nbsp;·&nbsp; 2026-12-05
+</div>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girl Talk: ALS sets plan vs clean-build skill</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#faf9f6;--card:#fff;--line:#e6e1d8;--ink:#111111;--mute:#6d665a;--plan:#b5651d;--reg:#2c6e9b;--skill:#2e7d4f;--warn:#b8860b;--bad:#a8382c;--soft:#333333}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--ink);font-size:15px;line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 22px 70px}
+  .kick{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--mute);font-weight:600}
+  h1{font-size:30px;letter-spacing:-.4px;margin:6px 0 10px}
+  h2{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute);margin:42px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  p.lead{font-size:16px;max-width:820px}
+  .src{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+  .src div{background:var(--card);border:1px solid var(--line);border-top:4px solid;border-radius:8px;padding:14px 16px;font-size:13px}
+  .src .p{border-top-color:var(--plan)} .src .r{border-top-color:var(--reg)} .src .s{border-top-color:var(--skill)}
+  .src b{display:block;font-size:14px;margin-bottom:4px}
+  .src code{font-size:11.5px;color:var(--mute);word-break:break-all}
+  .bottom{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:0 8px 8px 0;padding:18px 20px;margin-top:24px}
+  .bottom li{margin:6px 0 6px 18px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:13px}
+  th{background:var(--soft);text-align:left;padding:9px 11px;font-weight:600;font-size:12px;color:var(--mute);border-bottom:1px solid var(--line)}
+  th.p{color:var(--plan)} th.r{color:var(--reg)} th.s{color:var(--skill)}
+  td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  td:first-child{font-weight:600;white-space:nowrap}
+  .tag{display:inline-block;font-size:10.5px;font-weight:700;border-radius:4px;padding:1px 7px;margin-top:4px}
+  .agree{background:#e6f2ea;color:var(--skill)} .conflict{background:#f6e3e0;color:var(--bad)} .gap{background:#fbf1d9;color:var(--warn)}
+  .tbl{overflow-x:auto}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+  .card h3{font-size:14px;margin-bottom:6px}
+  .card p{font-size:13px;color:var(--mute)}
+  .card .num{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+  .rid{font-weight:700;color:var(--reg);margin-right:6px}
+  .closed{border-left:4px solid var(--skill)} .still{border-left:4px solid var(--warn)}
+  ol.steps li{margin:8px 0 8px 20px}
+  .foot{margin-top:44px;font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+  .foot code{background:var(--soft);padding:1px 5px;border-radius:3px}
+  @media(max-width:760px){.src{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kick">Girl Talk ALS sets &middot; comparison &middot; 2026-12-05</div>
+<h1>The sets plan, today's regression findings, and the clean-build skill</h1>
+<p class="lead">Three documents, read side by side. The Dec 4 plan set the targets. Today's regression pass measured what the builds since then did to the vocals. The new skill restarts from the original stems and writes every change into one workbook. Nobody has listened to any set, render or clip in any of the three.</p>
+
+<div class="src">
+  <div class="p"><b>Plan (Dec 4, 19:44)</b>Targets for LIVE, LAB, 12 key sets, racks, APC40.<br><code>~/Projects/_outputs/girl-talk-sets/plan/GirlTalk_WhenDone.xlsx</code></div>
+  <div class="r"><b>Latest state (Dec 5, 15:39)</b>109 sets measured offline, root causes, 3 restored sets, 18 render pairs.<br><code>~/Projects/_outputs/girl-talk-sets/expansion/REGRESSION.md</code></div>
+  <div class="s"><b>Clean-build skill (Dec 5)</b>Fresh build from originals, 13-tab ledger, R01 to R30.<br><code>~/.claude/skills/girl-talk-clean-build/SKILL.md</code></div>
+</div>
+
+<div class="bottom">
+  <b>Bottom line</b>
+  <ul>
+    <li>The skill matches what the regression pass found on <b>most points</b>: whole sections went untested past the first line, launch offsets were baked in as 8 s of silence, matcher gates were switched off, and SAFE changed meaning three times. Each of these has a skill rule against it.</li>
+    <li>The regression pass already holds <b>verified causes for 7 of the skill's 30 checks</b> (R03, R04, R05, R10, R11, R12, R20, plus part of R26/R30), and every one of them still reads OPEN / RECHECK in the ledger template.</li>
+    <li><b>One real tension:</b> the best harmonic numbers came from v2's short looped phrases (16-beat clips were never flagged, 33 to 64 beat clips were flagged 21% of the time). The skill requires complete one-shot sections. It relies on note-level correction and per-launch-phase chord checks to close that gap, and no build has tried that yet.</li>
+    <li><b>Second tension:</b> the vocal fit depends on starting on the same bar as the bed. Interchangeable beds with independently launched vocals lose that alignment unless launch quantisation equals the bed length or bed and vocal fire from the same scene.</li>
+  </ul>
+</div>
+
+<h2>Side by side</h2>
+<div class="tbl">
+<table>
+<tr><th>Topic</th><th class="p">Dec 4 plan / builds since</th><th class="r">REGRESSION.md measured</th><th class="s">Clean-build skill</th></tr>
+
+<tr><td>Starting material</td><td>Each build layered on the last: v2, v3, v3b, v4, v4b, v4c, v4main.</td><td>Restores edit copies of v3b C and v2 F XML and reuse their wavs (LoopStart trims, no audio rewritten).</td><td>Fresh from original stems. Old sets are benchmarks. New audio from old transformed wavs only if that choice is logged.<br><span class="tag conflict">CONFLICT with restore route</span></td></tr>
+
+<tr><td>Benchmark</td><td>Nov 14 MashupPilot (md5 a6f01238).</td><td>Best usable share: v3 C 67%, v4c C 64%, v2 F 59%. MashupPilot 57% on 7 clips. "Sets from 18 hours ago" = v2.</td><td>"Earlier successful ALS benchmark", left unnamed.<br><span class="tag gap">NAME IT: v3b C + v2 F + MashupPilot</span></td></tr>
+
+<tr><td>Session shape</td><td>LIVE.als built on 3 Tame Impala loops, plus one session per 12 pitch collections (6+ loops, 20+ vocals each).</td><td>Live v4 sets rank 87 to 109 of 109. Family_C_multibed: 6 beds from 6 songs, 10 shared vocals.</td><td>Multi-instrumental family sessions first. The 12 collections are a starting grid with no obligation to fill all 12. Single-song sets are supplemental.<br><span class="tag agree">AGREES with Family_C direction</span></td></tr>
+
+<tr><td>Vocal lanes</td><td>VOX SAFE / COLOR / ALT, then PHRASES, CHOPS.</td><td>Restore already swapped to VERSE / CHORUS / HOOK / PHRASE, old bank kept as name suffix.</td><td>VERSE, CHORUS, HOOK (+ extra lanes), PHRASE, CHOPS, FX.<br><span class="tag agree">AGREES</span></td></tr>
+
+<tr><td>Clip scope</td><td>v2: 1 to 8 bar phrases, looped, chord-checked per beat vs all 9 loops. v3 on: whole sections, loop off.</td><td>On 293 identical lines: clash 0.006 to 0.015, in-scale 0.92 to 0.83. Wrong key 4.5% to 14.8%.</td><td>Complete one-shot sections. Loops only in PHRASE/CHOPS. Check every note against the real chord at every launch phase.<br><span class="tag conflict">TENSION: shorter clips measured better</span></td></tr>
+
+<tr><td>Lead silence</td><td>Matcher offset written into the wav.</td><td>Median 7.9 s before first note, 74% of live v4 clips over 4 s. All I Need: 21.9 s clip, first sound at 14.4 s.</td><td>Trim unneeded silence, keep real pickups and breaths, reposition lines when musical.<br><span class="tag agree">AGREES</span></td></tr>
+
+<tr><td>Matcher gates</td><td>Complete phrase, pitch crosscheck, fit under 78.</td><td>All three set to <code>if False</code> in <code>v4_prep.py</code> line 24 after 0 of 50 candidates per bed passed.</td><td>Read the real matcher, compare old and new parameters exactly. Neither matcher is copied blindly.<br><span class="tag agree">AGREES</span></td></tr>
+
+<tr><td>SAFE</td><td>SAFE bank = best fit.</td><td>v2: small shifts. v3b: exactly 0 st. Live v4: any shift (48% at 3 st or more).</td><td>Harmonic safety kept apart from processing route. A common color is no proof of chord fit.<br><span class="tag agree">AGREES</span></td></tr>
+
+<tr><td>Stretch limit</td><td>6%, then 10/14% passes, v4c caps at 12%.</td><td>Per-segment stretch in v4main ran -29% to +32% and fit fell to 0.73 to 0.79.</td><td>No hard 6% or 8% cutoff. Judge real artifacts and groove.<br><span class="tag gap">v4c 12% cap still a fixed gate</span></td></tr>
+
+<tr><td>Groove</td><td>2-marker linear warp from v3 on.</td><td>Warp drift small (median 13 ms). Rhythm lock could not be measured (3 of 312 clips had enough onsets).</td><td>Groove-adapted by default. Compare natural, tempo-matched, groove-adapted, hard-quantised renders.<br><span class="tag gap">NO BUILD HAS DONE THIS</span></td></tr>
+
+<tr><td>Note correction</td><td>Baked note remaps on ALT (4 of 73 wavs). v4c: 390 notes corrected, limits 30% held notes / 8% rubbing.</td><td>Not scored per note.</td><td>Note Edits tab: original, target, measured result, chord, launch phase, per note.<br><span class="tag gap">LEDGER EMPTY</span></td></tr>
+
+<tr><td>Section labels</td><td>Heuristic from vocal-stem activity.</td><td>Restore: "nearly every clip is labelled Verse" (C: 23 VERSE, 1 CHORUS).</td><td>Real section boundaries. Vocal activity alone is no label.<br><span class="tag conflict">RESTORE STILL BREAKS R09</span></td></tr>
+
+<tr><td>Keys</td><td>Bed keys at 0.27 to 0.59 confidence. inventory_v4: 4 estimators.</td><td>True Love Waits mislabelled in 8 of 12 v2 sets. 2 possible double shifts, both Weird Fishes.</td><td>149 rows seeded, all UNVERIFIED. Prior values kept as leads, measured columns filled fresh.<br><span class="tag agree">AGREES</span></td></tr>
+
+<tr><td>Tuning</td><td>Prototype left Instant Destiny bed at -33 cents.</td><td>Now 5 to 8 cents median clip-to-bed. No longer a cause.</td><td>Per-recording cents correction, never a whole bed moved for one vocal.<br><span class="tag agree">AGREES</span></td></tr>
+
+<tr><td>Set count</td><td>12 key sets.</td><td>v4c: 28 sets, 9 of them under 8 clips (3 to 5 each).</td><td>No empty or redundant sessions. Split only for real incompatibility or tempo.<br><span class="tag conflict">v4c tempo sets too thin</span></td></tr>
+
+<tr><td>Acapellas</td><td>Spread target.</td><td>v4c: 7 priority artists across at most 3 sets each. Chk Chk Boom left out by the 3-set rule.</td><td>Roughly three sets, no per-artist quota, no forced matches.<br><span class="tag agree">AGREES</span> <span class="tag gap">Chk Chk Boom can be retried</span></td></tr>
+
+<tr><td>Racks</td><td>8 creative racks, 7 blocked on CR8 / Waves / Baby Audio.</td><td>Not covered.</td><td>Stock fallback. One plugin must not block every rack.<br><span class="tag gap">OPEN</span></td></tr>
+
+<tr><td>APC40</td><td>Last, per Brandon.</td><td>Not covered.</td><td>Native clip control and custom macros built and checked separately.<br><span class="tag gap">OPEN</span></td></tr>
+
+<tr><td>Record</td><td>WhenDone.xlsx, Songs_Keys_BPM_v4.xlsx, 20+ markdown reports, JSON.</td><td><code>regression_tools/</code> scripts and JSON behind every number.</td><td>One workbook, append-only change rows, no new doc pipeline.<br><span class="tag gap">MIGRATE INTO THE LEDGER</span></td></tr>
+
+<tr><td>Proof level</td><td>Offline checks 496/496. No Ableton checks.</td><td>Restored sets pass structural checks only. Not loaded in Live.</td><td>Ladder: built, statically checked, measured, Live-tested, auditioned, approved.<br><span class="tag agree">AGREES</span></td></tr>
+</table>
+</div>
+
+<h2>Skill checks the regression pass already answers</h2>
+<div class="cards">
+  <div class="card closed"><h3><span class="rid">R03</span>0.93 vs 0.78 regression</h3><p>Cause found: whole-section scope (v3), baked silence and gates off (live v4). Live v4 clips score <span class="num">highest</span> on chord fit (+0.30 lift), so the loss a player hears is the late start and short singing.</p></div>
+  <div class="card closed"><h3><span class="rid">R04</span>Double transposition</h3><p>Ruled out in live v4: <span class="num">69 of 73</span> wavs within 0.5 st of source, the other 4 are baked note fixes. Key sets: 2 candidates, both Weird Fishes.</p></div>
+  <div class="card closed"><h3><span class="rid">R05</span>-33 cent bed</h3><p>Confirmed in the Dec 4 prototypes (12.9 cents median, 39% over 25). Current builds: <span class="num">5 to 8 cents</span>.</p></div>
+  <div class="card closed"><h3><span class="rid">R10</span>All I Need "8 bars"</h3><p>21.92 s clip, first sound at <span class="num">14.4 s</span>, 5.6 s sung. Cause: matcher offset baked as silence (<code>v4_prep.py</code> line 148).</p></div>
+  <div class="card closed"><h3><span class="rid">R11</span>Vocal looping</h3><p>v2: <span class="num">100%</span> loop on. v3 onward: 0%. The 32-bar rejection came from v2's phrase boxes.</p></div>
+  <div class="card closed"><h3><span class="rid">R12</span>17 to 28% singing</h3><p>Live v4 median sung share <span class="num">0.11</span>, 63% of clips under 0.15. v3b: 0.33.</p></div>
+  <div class="card closed"><h3><span class="rid">R20</span>SAFE meaning</h3><p>Three definitions across builds. Live v4 SAFE: <span class="num">48%</span> at 3 st or more.</p></div>
+  <div class="card closed"><h3><span class="rid">R26 / R30</span>No overwrite</h3><p>Pass wrote new files only, originals untouched, Ableton not driven. Hashes not logged, so R26 still needs the hash step.</p></div>
+  <div class="card still"><h3><span class="rid">R09</span>Section labels</h3><p>Still failing. The restore labels nearly everything Verse from vocal-stem activity.</p></div>
+  <div class="card still"><h3><span class="rid">R15</span>Groove proof</h3><p>Still open. Rhythm lock unmeasurable with the current onset test.</p></div>
+  <div class="card still"><h3><span class="rid">R16 / R17</span>Multi-song, tempo spread</h3><p>Partly. Family_C has 6 beds from 6 songs at 158 BPM. v2 sets sit at 144. Only family C exists.</p></div>
+  <div class="card still"><h3><span class="rid">R21 to R25</span>Instruments</h3><p>Untouched by the regression pass. Racks blocked, APC40 unmapped, Db launch failure undiagnosed.</p></div>
+</div>
+
+<h2>What carries over into the clean build</h2>
+<div class="cards">
+  <div class="card"><h3>Scoring harness</h3><p><code>regression_tools/measure.py</code> (with feat, fitlib, rank). Scoring the new pilot with the same code keeps its numbers comparable to all 109 ranked sets.</p></div>
+  <div class="card"><h3>Validation and render</h3><p><code>validate.py</code> for structural checks, <code>rend.py</code> for -14 LUFS A/B renders, <code>srccheck.py</code> for the pitch-applied-once check.</p></div>
+  <div class="card"><h3>Benchmarks</h3><p>v3b C (67%), v2 F (59%), MashupPilot. The 3 restored sets and 18 render pairs stay as evidence. None are build inputs.</p></div>
+  <div class="card"><h3>Discovery leads</h3><p>inventory_v4 keys, BPM cache, words cached for about 40 to 48 songs, v4c acapella placements. Each gets re-measured into the ledger before use.</p></div>
+</div>
+
+<h2>First pilot under the skill</h2>
+<ol class="steps">
+  <li>Copy the ledger template into a new versioned build folder, hash the benchmark .als files, and record them as Sessions rows with type BENCHMARK.</li>
+  <li>Inventory the C family's 6 bed songs from original stems into Original Loops (measured BPM, meter, key, cents, boundaries, hashes).</li>
+  <li>Cut complete sections from real boundaries for the vocals that pass Family_C's rule today, plus Tame Impala candidates. Render natural, tempo-matched, groove-adapted and quantised variants.</li>
+  <li>Check notes against the real chords at every launch phase the set allows. Fix single notes and log them in Note Edits. Set launch quantisation so the vocal meets the bed on the bar it was checked on.</li>
+  <li>Score with <code>measure.py</code>. The pilot must beat v3b C's 67% usable share and v2 F's in-scale 0.97 before the method scales to other families.</li>
+</ol>
+
+<div class="foot">
+Sources: <code>plan/GirlTalk_WhenDone.xlsx</code>, <code>expansion/REGRESSION.md</code>, <code>expansion/v4main_work/STATE.md</code>, <code>expansion/sets_v4c/REPORT_v4c.md</code>, <code>expansion/acapella_backlog.md</code>, <code>~/.claude/skills/girl-talk-clean-build/</code> (SKILL.md, references/BUILD_CONTRACT.md, templates/GirlTalk_Clean_Build_Ledger.xlsx). All numbers are copied from those files. Nothing was re-measured for this page and nobody has listened.
+</div>
+</div>
+</body>
+</html>
