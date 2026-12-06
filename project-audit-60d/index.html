@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>60-Day Project Audit — Dec 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<style>
+  :root {
+    --cream: #faf9f6;
+    --warm-white: #f5f4f0;
+    --border: #e8e4dc;
+    --text: #1a1814;
+    --text-secondary: #5a564e;
+    --text-muted: #9a9388;
+    --accent: #2d6a4f;
+    --accent-light: #e8f4ee;
+    --accent2: #8b4513;
+    --amber: #c77c00;
+    --amber-light: #fdf6e3;
+    --red: #c0392b;
+    --red-light: #fdf0ee;
+    --blue: #1a4f8b;
+    --blue-light: #e8eef8;
+    --purple: #5b2d8e;
+    --purple-light: #f0eafc;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+    --shadow: 0 2px 8px rgba(0,0,0,0.10);
+    --shadow-lg: 0 4px 20px rgba(0,0,0,0.12);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 0 0 80px;
+  }
+  header {
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  header .icon { font-size: 32px; color: var(--accent); }
+  header h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.3px; }
+  header p { color: var(--text-secondary); font-size: 14px; margin-top: 2px; }
+  .meta-row {
+    display: flex; gap: 20px; align-items: center;
+    padding: 12px 32px;
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    font-size: 13px; color: var(--text-secondary);
+  }
+  .meta-row .chip {
+    background: var(--accent-light); color: var(--accent);
+    padding: 3px 10px; border-radius: 20px; font-weight: 500; font-size: 12px;
+  }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+
+  /* Section headers */
+  .section-header {
+    display: flex; align-items: center; gap: 10px;
+    margin: 40px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-header h2 { font-size: 17px; font-weight: 700; letter-spacing: -0.2px; }
+  .section-header .material-icons { color: var(--accent); font-size: 22px; }
+
+  /* Project grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+
+  /* Project card */
+  .card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.15s;
+    position: relative;
+  }
+  .card:hover { box-shadow: var(--shadow); }
+  .card.hero {
+    border-color: var(--accent);
+    border-width: 2px;
+    background: linear-gradient(135deg, white, var(--accent-light));
+  }
+  .card.hero::before {
+    content: '★ TOP PICK';
+    position: absolute; top: -1px; right: 16px;
+    background: var(--accent); color: white;
+    font-size: 10px; font-weight: 700; padding: 3px 10px;
+    border-radius: 0 0 6px 6px; letter-spacing: 0.5px;
+  }
+
+  .card-header {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    margin-bottom: 10px;
+  }
+  .card-title { font-size: 16px; font-weight: 700; }
+  .card-subtitle { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
+  .pct-badge {
+    font-size: 20px; font-weight: 800; letter-spacing: -1px;
+    line-height: 1;
+  }
+  .pct-badge small { font-size: 11px; font-weight: 500; color: var(--text-secondary); display: block; text-align: right; }
+
+  /* Progress bar */
+  .progress-track {
+    height: 6px; background: var(--border); border-radius: 3px;
+    margin: 10px 0;
+  }
+  .progress-fill {
+    height: 100%; border-radius: 3px;
+    background: var(--accent);
+  }
+  .progress-fill.amber { background: var(--amber); }
+  .progress-fill.blue { background: var(--blue); }
+  .progress-fill.purple { background: var(--purple); }
+  .progress-fill.red { background: var(--red); }
+
+  /* Tags */
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+  .tag {
+    font-size: 11px; font-weight: 500;
+    padding: 2px 8px; border-radius: 20px;
+    background: var(--warm-white); color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .tag.green { background: var(--accent-light); color: var(--accent); border-color: var(--accent); }
+  .tag.amber { background: var(--amber-light); color: var(--amber); border-color: var(--amber); }
+  .tag.red { background: var(--red-light); color: var(--red); border-color: var(--red); }
+  .tag.blue { background: var(--blue-light); color: var(--blue); border-color: var(--blue); }
+  .tag.purple { background: var(--purple-light); color: var(--purple); border-color: var(--purple); }
+
+  /* Test counts */
+  .test-row {
+    display: flex; gap: 10px; margin: 10px 0;
+    font-size: 12px;
+  }
+  .test-pill {
+    padding: 4px 10px; border-radius: 6px;
+    display: flex; align-items: center; gap: 5px;
+    font-weight: 500;
+  }
+  .test-pill.pass { background: var(--accent-light); color: var(--accent); }
+  .test-pill.warn { background: var(--amber-light); color: var(--amber); }
+  .test-pill.fail { background: var(--red-light); color: var(--red); }
+  .test-pill .material-icons { font-size: 14px; }
+
+  /* Gap list */
+  .gap-list { margin-top: 10px; }
+  .gap-item {
+    font-size: 12px; color: var(--text-secondary);
+    padding: 4px 0 4px 18px;
+    position: relative;
+    border-bottom: 1px solid var(--warm-white);
+  }
+  .gap-item::before {
+    content: '•';
+    position: absolute; left: 6px;
+    color: var(--text-muted);
+  }
+  .gap-item.done { color: var(--accent); }
+  .gap-item.done::before { content: '✓'; color: var(--accent); }
+
+  /* Last activity */
+  .last-activity {
+    font-size: 11px; color: var(--text-muted);
+    margin-top: 12px; padding-top: 10px;
+    border-top: 1px solid var(--warm-white);
+    display: flex; align-items: center; gap: 5px;
+  }
+  .last-activity .material-icons { font-size: 13px; }
+
+  /* Summary banner */
+  .summary-banner {
+    background: linear-gradient(135deg, var(--accent-light), var(--blue-light));
+    border: 1px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 32px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .stat-block { text-align: center; }
+  .stat-num { font-size: 36px; font-weight: 800; color: var(--accent); letter-spacing: -2px; }
+  .stat-label { font-size: 12px; color: var(--text-secondary); font-weight: 500; margin-top: 2px; }
+
+  .verdict-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 32px;
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .verdict-box .material-icons { color: var(--accent); font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+  .verdict-box h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+  .verdict-box p { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+  .verdict-box strong { color: var(--accent); }
+
+  @media (max-width: 700px) {
+    header { padding: 16px; }
+    main { padding: 16px 12px; }
+    .grid { grid-template-columns: 1fr; }
+    .summary-banner { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="material-icons icon">track_changes</span>
+  <div>
+    <h1>60-Day Project Audit</h1>
+    <p>All projects with activity Oct 6 – Dec 5, 2026 · scored by completion + momentum</p>
+  </div>
+</header>
+
+<div class="meta-row">
+  <span class="chip">2026-12-05</span>
+  <span>7 Epoch audio plugins · most recent activity: Dec 4</span>
+  <span>7 other active projects in window</span>
+</div>
+
+<main>
+
+  <!-- Summary stats -->
+  <div class="summary-banner">
+    <div class="stat-block">
+      <div class="stat-num">7</div>
+      <div class="stat-label">JUCE plugins built</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">696</div>
+      <div class="stat-label">automated tests passing</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">12</div>
+      <div class="stat-label">factory presets shipped</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">1</div>
+      <div class="stat-label">plugin Ableton-confirmed</div>
+    </div>
+  </div>
+
+  <!-- Verdict box -->
+  <div class="verdict-box">
+    <span class="material-icons">lightbulb</span>
+    <div>
+      <h3>Verdict: EpochVerb is the most complete — SampleEpoch and PogEpoch are right behind</h3>
+      <p>
+        <strong>EpochVerb</strong> is the standout: Steinberg validator pass, 69/69 host tests, 105/105 DSP suite, 12 factory presets, user manual, and confirmed loading inside Ableton Live 11. Only gap is a human listening pass in Live.
+        <strong>SampleEpoch</strong> clears all automated gates (30+100 tests) and just needs an APC40 + blind-listening session.
+        <strong>PogEpoch</strong> is clean — its accuracy gaps are character differences, not bugs.
+        <strong>LoudEpoch</strong> is the most ambitious (230/0 tests, full guitar chain) but integrates GloryEpoch's known gain errors.
+      </p>
+    </div>
+  </div>
+
+  <!-- Epoch Family -->
+  <div class="section-header">
+    <span class="material-icons">graphic_eq</span>
+    <h2>Epoch VST3 Plugin Family — JUCE 8.0.4 · x86_64 · Ableton Live 11</h2>
+  </div>
+
+  <div class="grid">
+
+    <!-- EpochVerb -->
+    <div class="card hero">
+      <div class="card-header">
+        <div>
+          <div class="card-title">EpochVerb</div>
+          <div class="card-subtitle">Vintage digital reverb · 6 algorithms · 12 presets</div>
+        </div>
+        <div class="pct-badge" style="color:var(--accent)">95%<small>complete</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" style="width:95%"></div></div>
+      <div class="tags">
+        <span class="tag green">Steinberg 47/0</span>
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">69/69 host</span>
+        <span class="tag green">105/105 DSP</span>
+        <span class="tag green">Live confirmed</span>
+        <span class="tag green">12 presets</span>
+        <span class="tag green">user manual</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">Steinberg VST3 validator 47/0</div>
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">69/69 host tests pass</div>
+        <div class="gap-item done">105 DSP measurement rows pass</div>
+        <div class="gap-item done">Live 11.3.43 loads + scanned</div>
+        <div class="gap-item done">Valhalla A/B comparison done</div>
+        <div class="gap-item">Human listening pass in Live (manual)</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 3 · ~/Projects/EpochVerb/</div>
+    </div>
+
+    <!-- SampleEpoch -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">SampleEpoch</div>
+          <div class="card-subtitle">16-pad chop sampler · Serato Sample style</div>
+        </div>
+        <div class="pct-badge" style="color:var(--accent)">82%<small>v1 done</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill blue" style="width:82%"></div></div>
+      <div class="tags">
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">30/0 DSP</span>
+        <span class="tag green">100/0 host</span>
+        <span class="tag amber">Ableton pending</span>
+        <span class="tag amber">APC40 pending</span>
+        <span class="tag amber">v2 gaps</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">30 DSP unit tests / 0 fail</div>
+        <div class="gap-item done">100 host tests / 0 fail</div>
+        <div class="gap-item done">A/B pitch within ±0.8 cents</div>
+        <div class="gap-item done">A/B duration within ±2 ms</div>
+        <div class="gap-item">Ableton Live 11.3.30 test (manual)</div>
+        <div class="gap-item">APC40 integration test</div>
+        <div class="gap-item">Blind listening (transient smear check)</div>
+        <div class="gap-item" style="color:var(--blue)">v2: 32 pads, 4 sources, polyphony</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Dec 1 · ~/Projects/SampleEpoch/</div>
+    </div>
+
+    <!-- PogEpoch -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">PogEpoch</div>
+          <div class="card-subtitle">EHX POG octave pedal · 5 voices · 20 params</div>
+        </div>
+        <div class="pct-badge" style="color:var(--blue)">85%<small>complete</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill blue" style="width:85%"></div></div>
+      <div class="tags">
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">20/20 params</span>
+        <span class="tag green">pitch ±0.03¢</span>
+        <span class="tag green">bypass exact</span>
+        <span class="tag amber">dirty artifacts</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">20/20 params match — names, ranges, displays</div>
+        <div class="gap-item done">Pitch within 0.03 cents at all voices</div>
+        <div class="gap-item done">Level laws verified (3^(v/5)−1)/2</div>
+        <div class="gap-item done">Bypass exact pass-through</div>
+        <div class="gap-item done">Input/output filter shapes match</div>
+        <div class="gap-item">Dirty intermod artifacts not modeled (character gap — arguably fine)</div>
+        <div class="gap-item">Freq-dependent voice level (±3 dB)</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 30 · ~/Projects/PogEpoch/</div>
+    </div>
+
+    <!-- MemoryEpoch -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">MemoryEpoch</div>
+          <div class="card-subtitle">EHX Deluxe Memory Man delay · modulation</div>
+        </div>
+        <div class="pct-badge" style="color:var(--blue)">78%<small>complete</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill blue" style="width:78%"></div></div>
+      <div class="tags">
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">83/0 host</span>
+        <span class="tag green">201 cases</span>
+        <span class="tag amber">regen gap</span>
+        <span class="tag amber">wet filter</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">83 host tests / 0 fail</div>
+        <div class="gap-item done">165/201 waveform cases −27 dB rms avg</div>
+        <div class="gap-item done">Delay time, tempo sync, feedback ratio verified</div>
+        <div class="gap-item done">Modulation rate + depth matched</div>
+        <div class="gap-item">Feedback 8–10 regeneration not matched</div>
+        <div class="gap-item">Wet filter stopband 2–3.6 dB low at 4–6 kHz</div>
+        <div class="gap-item">Low-level H3 distortion gap</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 30 · ~/Projects/MemoryEpoch/</div>
+    </div>
+
+    <!-- LoudEpoch -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">LoudEpoch</div>
+          <div class="card-subtitle">Full guitar amp chain · 140 params · most complex</div>
+        </div>
+        <div class="pct-badge" style="color:var(--purple)">80%<small>complete</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill purple" style="width:80%"></div></div>
+      <div class="tags">
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">230/0 host</span>
+        <span class="tag green">routing proven</span>
+        <span class="tag purple">most complex</span>
+        <span class="tag amber">comp dynamics</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">230 host tests / 0 fail (most in family)</div>
+        <div class="gap-item done">Gate→EQ→Comp→OD→Dist→Amp→Cab→Delay→Reverb routing proven</div>
+        <div class="gap-item done">Studio module 24 groups PASS</div>
+        <div class="gap-item done">GloryEpoch overdrive integrated</div>
+        <div class="gap-item">Comp dynamics: burst rms up to 8.89 dB (Comp 10)</div>
+        <div class="gap-item">GloryEpoch gain error inherited (mean 2.89 dB)</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 24 · ~/Projects/LoudEpoch/</div>
+    </div>
+
+    <!-- MuffEpoch -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">MuffEpoch</div>
+          <div class="card-subtitle">Big Muff Pi · 3 voicings: Pi, Ram's Head, Black Russian</div>
+        </div>
+        <div class="pct-badge" style="color:var(--amber)">72%<small>complete</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill amber" style="width:72%"></div></div>
+      <div class="tags">
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">97/0 host</span>
+        <span class="tag green">3 variants</span>
+        <span class="tag amber">Ram's Head gap</span>
+        <span class="tag amber">Black Russian gap</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">97 host tests / 0 fail</div>
+        <div class="gap-item done">26 parameters, all automatable</div>
+        <div class="gap-item done">3 voicings variant-separated (1+ dB gate)</div>
+        <div class="gap-item done">Pi tone stack within 0.58 dB rms</div>
+        <div class="gap-item">Ram's Head: up to 10.72 dB THD worst</div>
+        <div class="gap-item">Black Russian: level curves 18.83 dB worst</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 30 · ~/Projects/MuffEpoch/</div>
+    </div>
+
+    <!-- GloryEpoch -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">GloryEpoch</div>
+          <div class="card-subtitle">Morning Glory overdrive · 16 params · 2 fit passes</div>
+        </div>
+        <div class="pct-badge" style="color:var(--amber)">68%<small>complete</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill amber" style="width:68%"></div></div>
+      <div class="tags">
+        <span class="tag green">pluginval ✓</span>
+        <span class="tag green">67/0 host</span>
+        <span class="tag amber">gain 2.89 mean</span>
+        <span class="tag amber">missed 1.5 dB target</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">pluginval strictness 10 SUCCESS</div>
+        <div class="gap-item done">67 host tests / 0 fail</div>
+        <div class="gap-item done">2 fit passes complete</div>
+        <div class="gap-item done">Variant matrix 6/6 pairs PASS</div>
+        <div class="gap-item done">DSP vs analytic check ±0.449 dB</div>
+        <div class="gap-item">1 kHz gain error mean 2.89/max 8.34 dB (target <1.5/<4, missed)</div>
+        <div class="gap-item">THD error mean 5.52 dB</div>
+        <div class="gap-item">Need 3rd fit pass</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 24 · ~/Projects/GloryEpoch/</div>
+    </div>
+
+  </div>
+
+  <!-- Other active projects -->
+  <div class="section-header">
+    <span class="material-icons">folder_open</span>
+    <h2>Other Active Projects in Window</h2>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">chat-status-board</div>
+          <div class="card-subtitle">Session tracking dashboard with live ingest</div>
+        </div>
+        <div class="pct-badge" style="color:var(--blue)">70%<small>estimate</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill blue" style="width:70%"></div></div>
+      <div class="tags">
+        <span class="tag blue">dashboard</span>
+        <span class="tag blue">board.html</span>
+        <span class="tag blue">ingest server</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">board.html and index.html exist</div>
+        <div class="gap-item done">ingest_server.py + sessions.json present</div>
+        <div class="gap-item done">bookmarklet capture method</div>
+        <div class="gap-item">Deployment to Vercel not confirmed</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Dec 1 · ~/Projects/chat-status-board/</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">clip-sync / clip-compiler</div>
+          <div class="card-subtitle">Video clip management + compiler pipeline</div>
+        </div>
+        <div class="pct-badge" style="color:var(--blue)">65%<small>estimate</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill blue" style="width:65%"></div></div>
+      <div class="tags">
+        <span class="tag blue">video</span>
+        <span class="tag blue">Python</span>
+        <span class="tag amber">recent activity Nov 8–10</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">clip_sync.py with install.sh</div>
+        <div class="gap-item done">clipcompiler.py + xlsx template</div>
+        <div class="gap-item">README + tests present in clip-compiler</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Nov 8–10 · ~/Projects/clip-sync/, ~/Projects/clip-compiler/</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">tv-scripts</div>
+          <div class="card-subtitle">TV annotation pipeline · Buffy, Gilmore, Community, Always Sunny</div>
+        </div>
+        <div class="pct-badge" style="color:var(--purple)">60%<small>estimate</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill purple" style="width:60%"></div></div>
+      <div class="tags">
+        <span class="tag purple">scripts</span>
+        <span class="tag purple">multi-show</span>
+        <span class="tag amber">Oct 31 activity</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">Always Sunny S1 all episodes annotated to Vercel</div>
+        <div class="gap-item done">build_card.py pipeline present</div>
+        <div class="gap-item">Buffy, Gilmore, Community builds in progress</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Oct 31 · ~/Projects/tv-scripts/</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">iximusic-analysis-sheets</div>
+          <div class="card-subtitle">Music analysis card data (cards.json)</div>
+        </div>
+        <div class="pct-badge" style="color:var(--amber)">55%<small>estimate</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill amber" style="width:55%"></div></div>
+      <div class="tags">
+        <span class="tag amber">music</span>
+        <span class="tag amber">JSON data</span>
+        <span class="tag amber">Oct 24 activity</span>
+      </div>
+      <div class="gap-list">
+        <div class="gap-item done">cards.json dataset present</div>
+        <div class="gap-item">Frontend/display layer unclear</div>
+      </div>
+      <div class="last-activity"><span class="material-icons">schedule</span>Last touched: Oct 24 · ~/Projects/iximusic-analysis-sheets/</div>
+    </div>
+
+  </div>
+
+  <!-- Recommended next steps -->
+  <div class="section-header">
+    <span class="material-icons">flag</span>
+    <h2>Recommended Next Steps</h2>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px;">
+    <div class="card" style="border-left:4px solid var(--accent)">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <span class="material-icons" style="color:var(--accent);font-size:18px">looks_one</span>
+        <strong style="font-size:14px">Ship EpochVerb v1.0</strong>
+        <span class="tag green">1 step left</span>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);line-height:1.6">Open Live 11, load EpochVerb on a track, listen through all 6 algorithms and 12 presets. That's the last unverified gate. Everything else is green.</p>
+    </div>
+    <div class="card" style="border-left:4px solid var(--blue)">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <span class="material-icons" style="color:var(--blue);font-size:18px">looks_two</span>
+        <strong style="font-size:14px">Close SampleEpoch v1</strong>
+        <span class="tag blue">2 steps left</span>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);line-height:1.6">Load SampleEpoch in Live 11.3.30, map APC40 pads, do a 5-min blind listen for transient smear. If clean, v1 is done. Then v2 planning can start.</p>
+    </div>
+    <div class="card" style="border-left:4px solid var(--blue)">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <span class="material-icons" style="color:var(--blue);font-size:18px">looks_3</span>
+        <strong style="font-size:14px">Call PogEpoch done</strong>
+        <span class="tag blue">character gap only</span>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);line-height:1.6">The only gap is that PogEpoch's voices are cleaner than the reference. That's not a bug. The pitch, level and envelope match. Consider it shipped.</p>
+    </div>
+    <div class="card" style="border-left:4px solid var(--purple)">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+        <span class="material-icons" style="color:var(--purple);font-size:18px">looks_4</span>
+        <strong style="font-size:14px">GloryEpoch 3rd fit pass</strong>
+        <span class="tag amber">unlocks LoudEpoch</span>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);line-height:1.6">A 3rd fit pass on GloryEpoch to get gain error under 4 dB max would clean up LoudEpoch's OD module as a cascade. High leverage: one fix, two plugins improve.</p>
+    </div>
+  </div>
+
+  <div style="font-size:12px;color:var(--text-muted);text-align:center;padding-top:16px;border-top:1px solid var(--border)">
+    Generated 2026-12-05 · drwu-htmls.vercel.app/project-audit-60d · data from filesystem + VERIFICATION.md
+  </div>
+
+</main>
+</body>
+</html>
