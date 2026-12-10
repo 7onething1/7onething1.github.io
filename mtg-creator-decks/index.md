@@ -2,31 +2,31 @@
 
 Live: https://drwu-htmls.vercel.app/mtg-creator-decks
 
-Standard deck videos from 28 tracked creators, each with its decklist link,
-colors, archetype, and a spike-or-brew read. Generated 2026-12-03.
+Standard deck videos from 30 tracked creators, each with its decklist link,
+colors, archetype, and a spike-or-brew read. Generated 2026-12-10.
 
 ## Current state
 
 | Measure | Value |
 |---|---|
-| Decks on the page | **215** |
-| With real price and wildcard numbers | **215** |
-| ├ from Moxfield (signed-in browser) | 96 |
+| Decks on the page | **253** |
+| With real price and wildcard numbers | **253** |
+| ├ from Moxfield (signed-in browser) | 94 |
 | ├ from Aetherhub (signed-in browser) | 9 |
-| ├ from the video description | 107 |
-| └ from MTGGoldfish | 0 |
+| ├ from the video description | 146 |
+| └ from MTGGoldfish | 1 |
 | Decklist walled | **0** |
-| Creators | 28 |
-| Carrying a publish date | 215 |
-| Newest video | 2026-12-03 |
-| Colors counted off the real list | 213 |
-| Colors taken from the creator's title | 0 |
+| Creators | 30 |
+| Carrying a publish date | 253 |
+| Newest video | 2026-12-10 |
+| Colors counted off the real list | 250 |
+| Colors taken from the creator's title | 1 |
 | Still unlabelled | 2 |
-| Running a card new in The Hobbit (HOB) | **62** |
-| Running a card new in Star Trek (TRK) | **215** |
+| Running a card new in The Hobbit (HOB) | **73** |
+| Running a card new in Star Trek (TRK) | **253** |
 | ├ rares+mythics still needed, cheapest | **0** |
 | ├ rares+mythics still needed, median | **10** |
-| Dropped as not Standard | **55** |
+| Dropped as not Standard | **58** |
 | Quarantined by the 2026-10-12 bans | **0** |
 
 ## Quarantined by the 2026-10-12 bans
@@ -35,7 +35,7 @@ Wizards banned 0 cards in Standard on 2026-10-12:
 .
 Source: [Banned and Restricted Announcement, October 12, 2026](https://magic.wizards.com/en/news/announcements/banned-and-restricted-october-12-2026).
 
-**0 of 215 decks on this page run one of them.**
+**0 of 253 decks on this page run one of them.**
 
 | Card | Copies | Decks |
 |---|---|---|
@@ -55,8 +55,8 @@ is banned.
 
 ## What the format gate removed
 
-A title cannot tell you a format. 55 decks were held back because under
-90% of their card copies are Standard-legal per Scryfall: LegenVD 29, CROKEYZ 10, CovertGoBlue 6, d00mwake 5, Strictly Better MtG 2, MTG Arena Original Decks 1, PowrDragon 1, Redd Cat MTG 1.
+A title cannot tell you a format. 58 decks were held back because under
+90% of their card copies are Standard-legal per Scryfall: LegenVD 29, CROKEYZ 11, CovertGoBlue 6, d00mwake 6, Strictly Better MtG 2, MTG Arena Original Decks 1, PowrDragon 1, Redd Cat MTG 1, Shahar Shenhar 1.
 Those are Pauper lists, 100-card Brawl decks and Alchemy rebalances published on channels
 whose titles read as Arena Standard. Their prices were real numbers answering the wrong
 question. The split is clean, 182 decks at 97% legal or better against 13 at 58% or
@@ -69,23 +69,23 @@ from this build, so the ledger cannot drift from the page.
 
 | # | Asked | Chat | State |
 |---|---|---|---|
-| 1 | At least 7 decks per creator | 07-11 | 12 of 28 creators clear 7. Capped at the source: MTG Creative Combos 6, from 7 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); MTG Malone 5, from 41 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); MTG Arena Original Decks 4, from 11 videos the feed reached (11 post no decklist link); MYTHIC MIKE 4, from 6 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Daikke 4, from 8 videos the feed reached (8 post no decklist link); AbojiiMTG 3, from 48 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); rickinator9 3, from 3 videos the feed reached (3 post no decklist link); MTG On The Play 3, from 8 videos the feed reached (5 post no decklist link); Strictly Better MtG 2, from 59 videos the feed reached (48 post no decklist link); Bastian MTG 2, from 22 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Redd Cat MTG 2, from 3 videos the feed reached (3 post no decklist link); choko MTG 2, from 2 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Arstall 1, from 109 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Javier Dominguez 1, from 1 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Noah Michaud 1, from 1 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Brandon (ChatGPT brew) 1, from 7 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach) |
-| 2 | Read the description for deck links | 07-11 | 107 decks priced straight from the description |
-| 3 | Popular / spike vs jank-or-brew categories | 07-11 | 31 spike, 174 standard, 10 brew |
+| 1 | At least 7 decks per creator | 07-11 | 16 of 30 creators clear 7. Capped at the source: MTG On The Play 6, from 17 videos the feed reached (10 post no decklist link); MTG Malone 5, from 41 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); rickinator9 5, from 8 videos the feed reached (8 post no decklist link); AbojiiMTG 4, from 50 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); MTG Arena Original Decks 4, from 11 videos the feed reached (11 post no decklist link); ProAdvencher 4, from 8 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); MYTHIC MIKE 3, from 8 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Strictly Better MtG 2, from 61 videos the feed reached (49 post no decklist link); Bastian MTG 2, from 29 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Arstall 1, from 110 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Javier Dominguez 1, from 1 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Noah Michaud 1, from 1 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Brandon (ChatGPT brew) 1, from 7 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); d0mdeluxe 1, from 6 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach) |
+| 2 | Read the description for deck links | 07-11 | 146 decks priced straight from the description |
+| 3 | Popular / spike vs jank-or-brew categories | 07-11 | 31 spike, 209 standard, 13 brew |
 | 4 | Color buttons that work as OFF switches | 07-19 | Done. Every color starts on, clicking one hides every deck needing it |
-| 5 | Link the decklist host | 07-11 | 169 of 215 carry a Moxfield / Aetherhub / Goldfish link |
+| 5 | Link the decklist host | 07-11 | 189 of 253 carry a Moxfield / Aetherhub / Goldfish link |
 | 6 | Sort by price, and by wildcards, off the Arena export | 07-18 | Both sorts live, seeded from the collection export at 2026-11-27 |
-| 7 | Also link into kc-card-finder | 07-19 | 215 of 215 pass their full list to the finder |
+| 7 | Also link into kc-card-finder | 07-19 | 253 of 253 pass their full list to the finder |
 | 8 | Replace "Standard brew" with colors and archetype | 07-19 | Done. 2 cards still read a generic label |
-| 9 | Show price and wildcards on the page | 07-19 | On every priced card, 215 of 215 |
-| 10 | Creator name on each card when sorted by price | 07-24 | On all 215 cards, revealed the moment a global sort flattens the grid |
+| 9 | Show price and wildcards on the page | 07-19 | On every priced card, 253 of 253 |
+| 10 | Creator name on each card when sorted by price | 07-24 | On all 253 cards, revealed the moment a global sort flattens the grid |
 | 11 | Update for Ashlizzle's latest | 07-24 | 14 Ashlizzle decks, newest 2026-12-01 |
-| 12 | Deck tech, gameplan, sideboard plan | 07-18 | 17 of 215 cards carry a measured gameplan, 5 of those also break out the cards past the first 60. 3 list their main cards as well |
+| 12 | Deck tech, gameplan, sideboard plan | 07-18 | 20 of 253 cards carry a measured gameplan, 5 of those also break out the cards past the first 60. 4 list their main cards as well |
 
 ## What a gameplan says, and what it cannot
 
 Each **Gameplan** block is counted off that deck's own list against Scryfall mana
-value, type line and oracle text (17 of 215 decks; the rest have no
+value, type line and oracle text (20 of 253 decks; the rest have no
 reachable list). It reports the creature and spell split, the land count, the
 average mana value, how many cards cost one or two, where the curve tops out, and
 how many answers the list holds by category.
@@ -111,8 +111,8 @@ Two limits:
   the same basis as the number shown. Lands are identified from the Scryfall type line
   rather than the card name, because a name test calls **Boomerang Basics** a land and
   it is a Sorcery; a double-faced spell is judged by its front face. Across the priced
-  corpus the manabase is 45% of the median deck price, and 621 of
-  1092 decks need fewer rare-plus-mythic wildcards without it. The buy link is
+  corpus the manabase is 46% of the median deck price, and 656 of
+  1155 decks need fewer rare-plus-mythic wildcards without it. The buy link is
   deliberately left alone: it still carts the complete deck, lands included, because
   that is what you have to own to play it.
 - **Wildcards to build.** What Arena charges after subtracting owned cards, bucketed by
@@ -137,7 +137,7 @@ page to see its source.
 
 ## How the walled decks were opened
 
-Anonymous HTTP is the closed layer. The data behind it stays reachable. Verified 2026-12-03:
+Anonymous HTTP is the closed layer. The data behind it stays reachable. Verified 2026-12-10:
 Moxfield answers 403 behind Cloudflare on both its API host and its public page after the
 301, and Aetherhub answers 403 to curl host-wide, including its own /Docs pages. The
 signed-in browser reaches both. Moxfield's own `api2` endpoint returns 200 when called from
@@ -147,10 +147,10 @@ those nodes. That pass closed the last 74 decks on 2026-07-19.
 
 | Host | Links | Reached by |
 |---|---|---|
-| moxfield | 124 | signed-in browser |
-| aetherhub | 34 | signed-in browser |
-| untapped | 28 | video description |
-| mtggoldfish | 3 | anonymous HTTP |
+| moxfield | 139 | signed-in browser |
+| aetherhub | 38 | signed-in browser |
+| untapped | 30 | video description |
+| mtggoldfish | 4 | anonymous HTTP |
 | magic.gg | 2 | video description |
 | chatgpt | 1 | video description |
 
