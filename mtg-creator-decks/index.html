@@ -143,7 +143,7 @@ body.nolands .nlgrp{display:inline-flex}
   <div class=grp><span class=lab title="Colours start on. Click one to switch it off and hide every deck that needs it.">Colors off</span><button class="cbtn W" data-color="W" onclick="tc(this)" title="Switch white off: hides every deck that needs white">W</button><button class="cbtn U" data-color="U" onclick="tc(this)" title="Switch blue off: hides every deck that needs blue">U</button><button class="cbtn B" data-color="B" onclick="tc(this)" title="Switch black off: hides every deck that needs black">B</button><button class="cbtn R" data-color="R" onclick="tc(this)" title="Switch red off: hides every deck that needs red">R</button><button class="cbtn G" data-color="G" onclick="tc(this)" title="Switch green off: hides every deck that needs green">G</button><button class="allb" onclick="callc(true)" title="All five colours back on">all</button></div>
   <div class=grp><span class=lab>Type</span><button class="catbtn" data-cat="spike" onclick="tcat(this)" style="--c:#b85450">Spike / Meta <b>40</b></button><button class="catbtn" data-cat="standard" onclick="tcat(this)" style="--c:#5B8C8A">Standard <b>265</b></button><button class="catbtn" data-cat="brew" onclick="tcat(this)" style="--c:#7A5A6E">Jank / Brew <b>14</b></button></div>
   
-  <div class=grp><span class=lab>Set</span><button class="hbtn" id=hbtn onclick="thob(this)" title="Show only decks running at least one card that is NEW in The Hobbit. Reprints such as the basic lands and Settle the Wreckage do not count.">Hobbit only <b>90</b></button><button class="hbtn tbtn" id=tbtn onclick="ttrk(this)" title="Show only decks running at least one card that is NEW in Star Trek. The set reprints a pile of Standard staples and those do not count.">Star Trek only <b>286</b></button></div>
+  <div class=grp><span class=lab>Set</span><button class="hbtn" id=hbtn onclick="thob(this)" title="Show only decks running at least one card that is NEW in The Hobbit. Reprints such as the basic lands and Settle the Wreckage do not count.">Hobbit only <b>90</b></button><button class="hbtn tbtn" id=tbtn onclick="ttrk(this)" title="Show only decks running at least one card that is NEW in Star Trek. The set reprints a pile of Standard staples and those do not count.">Star Trek only <b>286</b></button></div><div class=grp><span class=lab>Month</span><button class="hbtn" id=decbtn onclick="tdec(this)" title="Show only decks from videos published this month.">December only <b>115</b></button></div>
   <div class=grp><span class=lab title="Price and wildcards for the non-land cards only. Lands are half the paper cost of a typical deck here.">Lands</span>
     <button class=sbtn id=nlbtn onclick="tnl(this)" title="Switch the price and wildcard counts to the non-land cards only. Sorting and the wildcard-budget highlight follow.">Lands off</button>
     <button class=sbtn id=sbbtn onclick="tsb(this)" title="Switch the price and wildcard counts to the MAINDECK only, dropping the sideboard. Only decks whose source actually marks a sideboard move; the rest already show a maindeck figure and carry no SB badge. Composes with Lands off.">Sideboard off <b>62</b></button>
@@ -249,7 +249,8 @@ function apply(){
     var banOK = SHOWBAN || c.getAttribute('data-banned')!=='1';
     var hobOK = !HOBONLY || c.getAttribute('data-hob')==='1';
     var trkOK = !TRKONLY || c.getAttribute('data-trk')==='1';
-    var show = colOK && catOK && qOK && banOK && hobOK && trkOK; c.classList.toggle('hide',!show); if(show)n++;
+    var decOK = !DECONLY || (c.getAttribute('data-pub')||'').slice(0,6)===DECM;
+    var show = colOK && catOK && qOK && banOK && hobOK && trkOK && decOK; c.classList.toggle('hide',!show); if(show)n++;
     var wr=c.getAttribute(nlk('data-wcr')), wm=c.getAttribute(nlk('data-wcm'));
     c.classList.toggle('afford', _hl && wr!=='' && wm!=='' && wr!==null && wm!==null
                                  && (budr===null || parseInt(wr,10)<=budr)
@@ -325,6 +326,8 @@ function tc(b){var c=b.dataset.color; if(OFFC.has(c)){OFFC.delete(c);b.classList
 function callc(on){OFFC.clear(); if(!on){"WUBRG".split('').forEach(function(c){OFFC.add(c);});}
   document.querySelectorAll('.cbtn').forEach(function(b){b.classList.toggle('off',!on);}); apply();}
 function tcat(b){var c=b.dataset.cat; if(SELCAT.has(c)){SELCAT.delete(c);b.classList.remove('on');}else{SELCAT.add(c);b.classList.add('on');} apply();}
+var DECONLY=false, DECM='202612';
+function tdec(b){DECONLY=!DECONLY;b.classList.toggle('on',DECONLY);apply();}
 function thob(b){HOBONLY=!HOBONLY;b.classList.toggle('on',HOBONLY);apply();}
 function ttrk(b){TRKONLY=!TRKONLY;b.classList.toggle('on',TRKONLY);apply();}
 function tsb(b){
