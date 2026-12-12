@@ -9,21 +9,21 @@ colors, archetype, and a spike-or-brew read. Generated 2026-12-11.
 
 | Measure | Value |
 |---|---|
-| Decks on the page | **319** |
-| With real price and wildcard numbers | **311** |
-| ├ from Moxfield (signed-in browser) | 151 |
+| Decks on the page | **324** |
+| With real price and wildcard numbers | **316** |
+| ├ from Moxfield (signed-in browser) | 156 |
 | ├ from Aetherhub (signed-in browser) | 9 |
 | ├ from the video description | 148 |
 | └ from MTGGoldfish | 0 |
 | Decklist walled | **8** |
 | Creators | 32 |
-| Carrying a publish date | 319 |
+| Carrying a publish date | 324 |
 | Newest video | 2026-12-11 |
-| Colors counted off the real list | 306 |
+| Colors counted off the real list | 311 |
 | Colors taken from the creator's title | 6 |
 | Still unlabelled | 7 |
-| Running a card new in The Hobbit (HOB) | **90** |
-| Running a card new in Star Trek (TRK) | **286** |
+| Running a card new in The Hobbit (HOB) | **91** |
+| Running a card new in Star Trek (TRK) | **290** |
 | ├ rares+mythics still needed, cheapest | **0** |
 | ├ rares+mythics still needed, median | **10** |
 | Dropped as not Standard | **58** |
@@ -35,7 +35,7 @@ Wizards banned 0 cards in Standard on 2026-10-12:
 .
 Source: [Banned and Restricted Announcement, October 12, 2026](https://magic.wizards.com/en/news/announcements/banned-and-restricted-october-12-2026).
 
-**0 of 319 decks on this page run one of them.**
+**0 of 324 decks on this page run one of them.**
 
 | Card | Copies | Decks |
 |---|---|---|
@@ -71,21 +71,21 @@ from this build, so the ledger cannot drift from the page.
 |---|---|---|---|
 | 1 | At least 7 decks per creator | 07-11 | 18 of 32 creators clear 7. Capped at the source: MTG Malone 5, from 41 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); AbojiiMTG 5, from 50 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Bastian MTG 5, from 31 videos the feed reached (15 post no decklist link); rickinator9 5, from 9 videos the feed reached (9 post no decklist link); Strictly Better MtG 4, from 62 videos the feed reached (49 post no decklist link); MTG Arena Original Decks 4, from 11 videos the feed reached (11 post no decklist link); MYTHIC MIKE 4, from 8 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); ProAdvencher 4, from 8 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Arstall 1, from 111 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Javier Dominguez 1, from 1 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Noah Michaud 1, from 1 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); Brandon (ChatGPT brew) 1, from 7 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); d0mdeluxe 1, from 6 videos the feed reached (RSS serves only the latest 15 uploads, so older decks are out of reach); kingdom Key Games 1, from 9 videos the feed reached (5 post no decklist link) |
 | 2 | Read the description for deck links | 07-11 | 148 decks priced straight from the description |
-| 3 | Popular / spike vs jank-or-brew categories | 07-11 | 40 spike, 265 standard, 14 brew |
+| 3 | Popular / spike vs jank-or-brew categories | 07-11 | 40 spike, 270 standard, 14 brew |
 | 4 | Color buttons that work as OFF switches | 07-19 | Done. Every color starts on, clicking one hides every deck needing it |
-| 5 | Link the decklist host | 07-11 | 250 of 319 carry a Moxfield / Aetherhub / Goldfish link |
+| 5 | Link the decklist host | 07-11 | 255 of 324 carry a Moxfield / Aetherhub / Goldfish link |
 | 6 | Sort by price, and by wildcards, off the Arena export | 07-18 | Both sorts live, seeded from the collection export at 2026-11-27 |
-| 7 | Also link into kc-card-finder | 07-19 | 311 of 319 pass their full list to the finder |
+| 7 | Also link into kc-card-finder | 07-19 | 316 of 324 pass their full list to the finder |
 | 8 | Replace "Standard brew" with colors and archetype | 07-19 | Done. 7 cards still read a generic label |
-| 9 | Show price and wildcards on the page | 07-19 | On every priced card, 311 of 319 |
-| 10 | Creator name on each card when sorted by price | 07-24 | On all 319 cards, revealed the moment a global sort flattens the grid |
-| 11 | Update for Ashlizzle's latest | 07-24 | 17 Ashlizzle decks, newest 2026-12-09 |
-| 12 | Deck tech, gameplan, sideboard plan | 07-18 | 31 of 319 cards carry a measured gameplan, 6 of those also break out the cards past the first 60. 6 list their main cards as well |
+| 9 | Show price and wildcards on the page | 07-19 | On every priced card, 316 of 324 |
+| 10 | Creator name on each card when sorted by price | 07-24 | On all 324 cards, revealed the moment a global sort flattens the grid |
+| 11 | Update for Ashlizzle's latest | 07-24 | 19 Ashlizzle decks, newest 2026-12-11 |
+| 12 | Deck tech, gameplan, sideboard plan | 07-18 | 32 of 324 cards carry a measured gameplan, 6 of those also break out the cards past the first 60. 6 list their main cards as well |
 
 ## What a gameplan says, and what it cannot
 
 Each **Gameplan** block is counted off that deck's own list against Scryfall mana
-value, type line and oracle text (31 of 319 decks; the rest have no
+value, type line and oracle text (32 of 324 decks; the rest have no
 reachable list). It reports the creature and spell split, the land count, the
 average mana value, how many cards cost one or two, where the curve tops out, and
 how many answers the list holds by category.
@@ -111,8 +111,8 @@ Two limits:
   the same basis as the number shown. Lands are identified from the Scryfall type line
   rather than the card name, because a name test calls **Boomerang Basics** a land and
   it is a Sorcery; a double-faced spell is judged by its front face. Across the priced
-  corpus the manabase is 46% of the median deck price, and 683 of
-  1210 decks need fewer rare-plus-mythic wildcards without it. The buy link is
+  corpus the manabase is 46% of the median deck price, and 687 of
+  1216 decks need fewer rare-plus-mythic wildcards without it. The buy link is
   deliberately left alone: it still carts the complete deck, lands included, because
   that is what you have to own to play it.
 - **Wildcards to build.** What Arena charges after subtracting owned cards, bucketed by
@@ -147,7 +147,7 @@ those nodes. That pass closed the last 74 decks on 2026-07-19.
 
 | Host | Links | Reached by |
 |---|---|---|
-| moxfield | 187 | signed-in browser |
+| moxfield | 192 | signed-in browser |
 | aetherhub | 53 | signed-in browser |
 | untapped | 37 | video description |
 | mtggoldfish | 5 | anonymous HTTP |
