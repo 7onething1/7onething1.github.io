@@ -152,7 +152,7 @@ File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.
 
 ## D set, 82.0 BPM
 
-File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ### Row 1 bed: Weird Fishes / Arpeggi (Radiohead)
 
@@ -174,7 +174,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ### Row 10 bed: On Track (Tame Impala)
 
-- Row 10: Shift Your Gaze (The Life and Times), verse, G Ionian?, 10 s
+- Row 10: Running Redlights (The Life and Times), verse, B Aeolian?, 48 s
 - Row 11: A Chorus of Crickets (The Life and Times), chorus, G Mixolydian / B Phrygian?, 16 s
 - Row 12: A Chorus of Crickets (The Life and Times), hook, Gb Ionian?, 7 s
 
@@ -198,7 +198,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 - Row 25: Old Souls (The Life and Times), phrase, Gb Phrygian?, 8 s
 - Row 26: Weird Fishes / Arpeggi (Radiohead), verse, D Ionian?, 20 s
 - Row 27: Tragic Boogie (The Life and Times), verse, A Mixolydian?, 40 s
-- Row 28: Running Redlights (The Life and Times), verse, B Aeolian?, 48 s
+- Row 28: Shift Your Gaze (The Life and Times), verse, G Ionian?, 10 s
 - Row 35: Tragic Boogie (The Life and Times), verse, D Ionian?, 12 s
 - Row 36: Instant Destiny (Tame Impala), verse, D Ionian?, 50 s
 
@@ -297,7 +297,7 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.
 
 ## E set, 124.0 BPM
 
-File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ### Row 1 bed: Nude (Radiohead)
 
@@ -319,7 +319,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ### Row 10 bed: Let It Happen (Tame Impala)
 
-- Row 10: Sunset (Beach House), verse, E Ionian?, 13 s
+- Row 10: Gravity (A Perfect Circle), chorus, B Aeolian?, 40 s
 - Row 11: Sunset (Beach House), verse, E Ionian?, 13 s
 - Row 12: Sunset (Beach House), verse, E Ionian?, 13 s
 
@@ -343,7 +343,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 - Row 29: Sunset (Beach House), phrase, B Ionian?, 9 s
 - Row 30: Gravity (A Perfect Circle), chorus, B Aeolian?, 40 s
 - Row 31: It Might Be Time (Tame Impala), verse, B Mixolydian?, 30 s
-- Row 32: Gravity (A Perfect Circle), chorus, B Aeolian?, 40 s
+- Row 32: Sunset (Beach House), verse, E Ionian?, 13 s
 - Row 33: Gravity (A Perfect Circle), chorus, E Aeolian?, 40 s
 - Row 35: Sunset (Beach House), verse, E Ionian?, 12 s
 - Row 36: Lost In Yesterday (Tame Impala), verse, Ab Phrygian?, 39 s
@@ -388,7 +388,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ## B set, 120.0 BPM
 
-File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
+File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
 
 ### Row 1 bed: Crimes (A Perfect Circle)
 
@@ -416,7 +416,7 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
 
 ### Row 13 bed: Lost In Yesterday (Tame Impala)
 
-- Row 13: Sunset (Beach House), verse, B Mixolydian?, 12 s
+- Row 13: Sunset (Beach House), phrase, E Ionian?, 10 s
 - Row 14: Lost In Yesterday (Tame Impala), verse, Eb Phrygian?, 40 s
 - Row 15: House of Cards (Radiohead), phrase, Db Aeolian?, 8 s
 
@@ -451,7 +451,7 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
 - Row 37: Sunset (Beach House), phrase, E Ionian?, 11 s
 - Row 39: Sunset (Beach House), verse, E Ionian?, 51 s
 - Row 40: Gravity (A Perfect Circle), hook, Gb Mixolydian / Gb Dorian?, 10 s
-- Row 41: Sunset (Beach House), phrase, E Ionian?, 10 s
+- Row 41: Sunset (Beach House), verse, B Mixolydian?, 12 s
 
 ### Experimental
 
