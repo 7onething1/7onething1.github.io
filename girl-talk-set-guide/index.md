@@ -834,85 +834,91 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ## Bb set, 165.0 BPM
 
-File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
+File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
 
 ### Row 1 bed: Coat of Arms (The Life and Times)
 
 - Row 1: Shift Your Gaze (The Life and Times), verse, Bb Phrygian?, 10 s
 - Row 2: Shift Your Gaze (The Life and Times), verse, F Ionian?, 10 s
 - Row 3: Some People (Goldfrapp), phrase, D Ionian?, 8 s
-- Also fits, cleanest first: row 13 Some People verse
+- Row 4: New Romance (Beach House), verse, F Ionian?, 19 s
+- Also fits, cleanest first: row 18 Some People verse
 
-### Row 4 bed: Instant Destiny (Tame Impala)
+### Row 5 bed: Instant Destiny (Tame Impala)
 
-- Row 4: Today (Smashing Pumpkins), verse, C Aeolian?, 28 s
-- Row 5: Hummer (Smashing Pumpkins), hook, Db Mixolydian?, 9 s
-- Row 6: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian?, 7 s
-- Also fits, cleanest first: row 12 Posthumous Forgiveness verse; row 10 Hummer phrase; row 13 Some People verse
+- Row 5: Today (Smashing Pumpkins), verse, C Aeolian?, 28 s
+- Row 6: Hummer (Smashing Pumpkins), hook, Db Mixolydian?, 9 s
+- Row 7: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian?, 7 s
+- Row 8: Running Redlights (The Life and Times), verse, D Aeolian?, 48 s
+- Also fits, cleanest first: row 17 Posthumous Forgiveness verse; row 13 Hummer phrase; row 20 A Chorus of Crickets chorus; row 18 Some People verse
 
-### Row 7 bed: Posthumous Forgiveness (Tame Impala)
+### Row 9 bed: Posthumous Forgiveness (Tame Impala)
 
-- Row 7: Bodysnatchers (Radiohead), phrase, D Dorian?, 9 s
+- Row 9: Bodysnatchers (Radiohead), phrase, D Dorian?, 9 s
+- Row 10: Shift Your Gaze (The Life and Times), chorus, D Phrygian?, 28 s
 
-### Row 8 bed: New Romance (Beach House)
+### Row 11 bed: New Romance (Beach House)
 
-- Row 8: Shift Your Gaze (The Life and Times), chorus, D Phrygian?, 10 s
-- Row 9: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian?, 10 s
-- Row 10: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian?, 9 s
-- Also fits, cleanest first: row 5 Hummer hook; row 16 A Chorus of Crickets chorus
+- Row 11: Shift Your Gaze (The Life and Times), chorus, D Phrygian?, 10 s
+- Row 12: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian?, 10 s
+- Row 13: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian?, 9 s
+- Row 14: Old Souls (The Life and Times), verse, Ab Lydian?, 19 s
+- Also fits, cleanest first: row 6 Hummer hook; row 22 A Chorus of Crickets chorus
 
-### Row 11 bed: Coat of Arms (The Life and Times)
+### Row 15 bed: Coat of Arms (The Life and Times)
 
-- Also fits, cleanest first: row 12 Posthumous Forgiveness verse; row 9 Hummer chorus; row 13 Some People verse; row 7 Bodysnatchers phrase; row 16 A Chorus of Crickets chorus
+- Row 16: New Romance (Beach House), verse, Bb major / C Mixolydian?, 24 s
+- Also fits, cleanest first: row 17 Posthumous Forgiveness verse; row 12 Hummer chorus; row 18 Some People verse; row 9 Bodysnatchers phrase; row 22 A Chorus of Crickets chorus
 
-### Row 12 bed: Instant Destiny (Tame Impala)
+### Row 17 bed: Instant Destiny (Tame Impala)
 
-- Row 12: Posthumous Forgiveness (Tame Impala), verse, D Phrygian?, 9 s
-- Row 13: Some People (Goldfrapp), verse, D Aeolian?, 18 s
-- Row 14: A Chorus of Crickets (The Life and Times), hook, G Ionian?, 7 s
-- Also fits, cleanest first: row 26 New Romance verse; row 8 Shift Your Gaze chorus; row 10 Hummer phrase; row 20 Old Souls phrase
+- Row 17: Posthumous Forgiveness (Tame Impala), verse, D Phrygian?, 9 s
+- Row 18: Some People (Goldfrapp), verse, D Aeolian?, 18 s
+- Row 19: A Chorus of Crickets (The Life and Times), hook, G Ionian?, 7 s
+- Row 20: A Chorus of Crickets (The Life and Times), chorus, Eb Mixolydian / G Phrygian?, 16 s
+- Also fits, cleanest first: row 32 New Romance verse; row 11 Shift Your Gaze chorus; row 13 Hummer phrase; row 26 Old Souls phrase
 
-### Row 33 bed: The Lucid Dream (The Life and Times), 131.9 BPM, not in 4/4 (12-beat?)
+### Row 39 bed: The Lucid Dream (The Life and Times), 131.9 BPM, not in 4/4 (12-beat?)
 
-- Row 33: ESP (Beach House), verse, D Phrygian?, 20 s
-- Row 34: Nude (Radiohead), verse, Gb Phrygian?, 15 s
-- Row 35: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s
+- Row 39: ESP (Beach House), verse, D Phrygian?, 20 s
+- Row 40: Nude (Radiohead), verse, Gb Phrygian?, 15 s
+- Row 41: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s
 
 ### Vocals for any bed
 
-- Row 15: Instant Destiny (Tame Impala), verse, Bb Ionian?, 32 s
-- Row 16: A Chorus of Crickets (The Life and Times), chorus, Bb Mixolydian / D Phrygian?, 16 s
-- Row 17: Over and Over (Beach House), hook, Eb Lydian?, 7 s
-- Row 18: Weird Fishes / Arpeggi (Radiohead), phrase, Bb Ionian?, 8 s
-- Row 19: Weird Fishes / Arpeggi (Radiohead), verse, F Mixolydian?, 20 s
-- Row 20: Old Souls (The Life and Times), phrase, G Aeolian?, 7 s
-- Row 21: Weird Fishes / Arpeggi (Radiohead), verse, Bb Ionian / A Phrygian?, 14 s
-- Row 22: Shift Your Gaze (The Life and Times), verse, Bb Ionian?, 10 s
-- Row 23: New Romance (Beach House), verse, Bb Ionian?, 19 s
-- Row 26: New Romance (Beach House), verse, Eb major / F Mixolydian?, 24 s
-- Row 31: Over and Over (Beach House), verse, D Phrygian?, 36 s
-- Row 32: New Romance (Beach House), verse, Eb Ionian?, 19 s
+- Row 21: Instant Destiny (Tame Impala), verse, Bb Ionian?, 32 s
+- Row 22: A Chorus of Crickets (The Life and Times), chorus, Bb Mixolydian / D Phrygian?, 16 s
+- Row 23: Over and Over (Beach House), hook, Eb Lydian?, 7 s
+- Row 24: Weird Fishes / Arpeggi (Radiohead), phrase, Bb Ionian?, 8 s
+- Row 25: Weird Fishes / Arpeggi (Radiohead), verse, F Mixolydian?, 20 s
+- Row 26: Old Souls (The Life and Times), phrase, G Aeolian?, 7 s
+- Row 27: Weird Fishes / Arpeggi (Radiohead), verse, Bb Ionian / A Phrygian?, 14 s
+- Row 28: Shift Your Gaze (The Life and Times), verse, Bb Ionian?, 10 s
+- Row 29: New Romance (Beach House), verse, Bb Ionian?, 19 s
+- Row 32: New Romance (Beach House), verse, Eb major / F Mixolydian?, 24 s
+- Row 37: Over and Over (Beach House), verse, D Phrygian?, 36 s
+- Row 38: New Romance (Beach House), verse, Eb Ionian?, 19 s
 
 ### Experimental
 
-- Row 37: Gravity (A Perfect Circle), chorus, F Aeolian / G Aeolian?, 10 s
-- Row 37: Gravity (A Perfect Circle), hook, C Mixolydian / C Dorian?, 7 s
-- Row 38: The Noose (A Perfect Circle), verse, G Aeolian / C minor?, 23 s
-- Row 38: The Lucid Dream (The Life and Times), phrase, G Aeolian?, 6 s
-- Row 39: Let It Happen (Tame Impala), verse, G Aeolian?, 18 s
-- Row 39: Runaway (Beach House), chorus, Bb Ionian?, 23 s
-- Row 40: Gravity (A Perfect Circle), chorus, G Phrygian / G Aeolian?, 14 s
-- Row 41: Through Me (Beach House), chorus, D Phrygian?, 45 s
-- Row 42: Through Me (Beach House), chorus, G Aeolian?, 25 s
-- Row 43: Masquerade (Beach House), chorus, Bb Ionian / A Phrygian?, 15 s
-- Row 44: Borderline (Tame Impala), verse, F Mixolydian?, 47 s
-- Row 44: House of Cards (Radiohead), chorus, G Dorian / G Aeolian?, 14 s
-- Row 45: Let It Happen (Tame Impala), verse, G Aeolian?, 17 s
-- Row 46: The Noose (A Perfect Circle), verse, Bb Ionian?, 20 s
-- Row 47: The Noose (A Perfect Circle), verse, G Phrygian / G Aeolian?, 36 s
-- Row 48: Runaway (Beach House), verse, Bb Ionian?, 23 s
-- Row 49: Through Me (Beach House), verse, D Phrygian?, 20 s
-- Row 50: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s. Row 50: with the The Lucid Dream bed, looping cleanly every 24 beats
+- Row 43: Gravity (A Perfect Circle), chorus, F Aeolian / G Aeolian?, 10 s
+- Row 43: Gravity (A Perfect Circle), hook, C Mixolydian / C Dorian?, 7 s
+- Row 44: The Noose (A Perfect Circle), verse, G Aeolian / C minor?, 23 s
+- Row 44: The Lucid Dream (The Life and Times), phrase, G Aeolian?, 6 s
+- Row 45: Let It Happen (Tame Impala), verse, G Aeolian?, 18 s
+- Row 45: Runaway (Beach House), chorus, Bb Ionian?, 23 s
+- Row 46: Gravity (A Perfect Circle), chorus, G Phrygian / G Aeolian?, 14 s
+- Row 47: Through Me (Beach House), chorus, D Phrygian?, 45 s
+- Row 48: Through Me (Beach House), chorus, G Aeolian?, 25 s
+- Row 49: Masquerade (Beach House), chorus, Bb Ionian / A Phrygian?, 15 s
+- Row 50: Borderline (Tame Impala), verse, F Mixolydian?, 47 s
+- Row 50: House of Cards (Radiohead), chorus, G Dorian / G Aeolian?, 14 s
+- Row 51: Let It Happen (Tame Impala), verse, G Aeolian?, 17 s
+- Row 52: The Noose (A Perfect Circle), verse, Bb Ionian?, 20 s
+- Row 53: The Noose (A Perfect Circle), verse, G Phrygian / G Aeolian?, 36 s
+- Row 54: Runaway (Beach House), verse, Bb Ionian?, 23 s
+- Row 55: Through Me (Beach House), verse, D Phrygian?, 20 s
+- Row 56: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s. Row 56: with the The Lucid Dream bed, looping cleanly every 24 beats
 
 ## F set, 87.2 BPM
 
