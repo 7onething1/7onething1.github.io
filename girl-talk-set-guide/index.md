@@ -4,7 +4,7 @@ Nobody has opened these versions in Live or listened to them yet. Keys with a qu
 
 ## C set, 80.0 BPM
 
-File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 
 ### Row 1 bed: Today (Smashing Pumpkins)
 
@@ -22,7 +22,7 @@ File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3
 
 ### Row 7 bed: Let It Eat (The Life and Times)
 
-- Row 7: Shift Your Gaze (The Life and Times), verse, C Phrygian?, 10 s
+- Row 7: Shift Your Gaze (The Life and Times), verse, C Mixolydian?, 10 s
 - Row 8: Charlotte St. (The Life and Times), verse, E Aeolian?, 23 s
 - Row 9: Hummer (Smashing Pumpkins), chorus, D Mixolydian?, 10 s
 - Also fits, cleanest first: row 39 Charlotte St. verse; row 5 A Chorus of Crickets chorus; row 10 Some People phrase; row 23 A Chorus of Crickets hook; row 13 Bodysnatchers phrase; row 21 Weird Fishes / Arpeggi verse; row 25 Hummer hook; row 43 Weird Fishes / Arpeggi verse; row 1 Hummer hook; row 6 Old Souls phrase; row 12 Hummer phrase; row 15 Coda phrase; row 20 Old Souls phrase; row 31 On Track chorus; row 17 On Track chorus; row 32 Running Redlights verse; row 24 Posthumous Forgiveness verse; row 16 Posthumous Forgiveness verse; row 29 New Romance verse; row 44 Posthumous Forgiveness verse; row 22 Instant Destiny chorus; row 4 Clowns verse; row 37 Tragic Boogie verse; row 27 Instant Destiny verse
@@ -38,7 +38,7 @@ File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3
 
 - Row 13: Bodysnatchers (Radiohead), phrase, D Dorian?, 8 s
 - Row 14: A Chorus of Crickets (The Life and Times), phrase, E Dorian?, 10 s
-- Row 15: Coda (The Life and Times), phrase, G Ionian?, 9 s
+- Row 15: Coda (The Life and Times), phrase, G Dorian?, 9 s
 - Also fits, cleanest first: row 25 Hummer hook; row 20 Old Souls phrase; row 24 Posthumous Forgiveness verse; row 16 Posthumous Forgiveness verse; row 29 New Romance verse; row 32 Running Redlights verse; row 4 Clowns verse; row 44 Posthumous Forgiveness verse; row 31 On Track chorus; row 17 On Track chorus
 
 ### Vocals for any bed
@@ -85,7 +85,7 @@ File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3
 
 ## G set, 84.1 BPM
 
-File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.als
+File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r3.als
 
 ### Row 1 bed: All I Need (Radiohead)
 
@@ -98,7 +98,7 @@ File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.
 
 - Row 4: Over and Over (Beach House), verse, C Lydian?, 11 s
 - Row 5: Over and Over (Beach House), verse, C Lydian?, 11 s
-- Row 6: Shift Your Gaze (The Life and Times), verse, C Phrygian?, 10 s
+- Row 6: Shift Your Gaze (The Life and Times), verse, C Mixolydian?, 10 s
 - Also fits, cleanest first: row 19 A Chorus of Crickets hook; row 1 Some People phrase; row 3 Bodysnatchers phrase; row 10 Tragic Boogie verse; row 2 Hummer chorus; row 31 Running Redlights verse; row 20 Instant Destiny chorus
 
 ### Row 7 bed: Hummer (Smashing Pumpkins)
@@ -161,7 +161,7 @@ File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.
 
 ## D set, 82.0 BPM
 
-File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 
 ### Row 1 bed: Weird Fishes / Arpeggi (Radiohead)
 
@@ -188,7 +188,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 - Row 10: Running Redlights (The Life and Times), verse, B Aeolian?, 48 s
 - Row 11: A Chorus of Crickets (The Life and Times), chorus, G Mixolydian / B Phrygian?, 16 s
-- Row 12: A Chorus of Crickets (The Life and Times), hook, Gb Ionian?, 7 s
+- Row 12: A Chorus of Crickets (The Life and Times), hook, Gb Dorian?, 7 s
 - Also fits, cleanest first: row 6 Old Souls phrase; row 9 Old Souls phrase; row 22 Old Souls phrase; row 36 Instant Destiny verse
 
 ### Row 13 bed: Old Souls (The Life and Times)
@@ -233,7 +233,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ## A set, 118.9 BPM
 
-File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
+File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
 
 ### Row 1 bed: The Outsider (A Perfect Circle)
 
@@ -318,7 +318,7 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.
 
 ## E set, 124.0 BPM
 
-File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
 
 ### Row 1 bed: Nude (Radiohead), not in 4/4 (12-beat)
 
@@ -360,7 +360,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 - Row 20: True Love Waits (Radiohead), hook, B Ionian?, 11 s
 - Row 21: Gravity (A Perfect Circle), hook, Gb Aeolian / Ab Aeolian?, 14 s
 - Row 22: Gravity (A Perfect Circle), hook, Gb Aeolian / Ab Phrygian?, 14 s
-- Row 23: Nude (Radiohead), phrase, Ab Mixolydian?, 8 s
+- Row 23: Nude (Radiohead), phrase, Ab Phrygian?, 8 s
 - Row 25: Lost In Yesterday (Tame Impala), verse, Gb minor / B Dorian?, 32 s
 - Row 26: Gravity (A Perfect Circle), chorus, Db Aeolian?, 14 s
 - Row 27: Lost In Yesterday (Tame Impala), verse, Gb Dorian / Eb Phrygian?, 38 s
@@ -415,7 +415,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 
 ## B set, 120.0 BPM
 
-File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
+File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
 
 ### Row 1 bed: Crimes (A Perfect Circle)
 
@@ -595,7 +595,7 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
 
 ## Db set, 117.0 BPM
 
-File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ### Row 1 bed: Lullaby (A Perfect Circle) + One More Year (Tame Impala)
 
@@ -611,7 +611,7 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 ### Row 5 bed: One More Year (Tame Impala)
 
 - Row 5: One More Hour (Tame Impala), verse, Ab Ionian?, 12 s
-- Row 6: Monster Love (Goldfrapp), verse, Bb Aeolian?, 24 s
+- Row 6: Monster Love (Goldfrapp), verse, Bb Mixolydian?, 24 s
 - Row 7: House of Cards (Radiohead), hook, Bb Dorian / Bb Aeolian?, 10 s
 - Also fits, cleanest first: row 20 Gravity chorus; row 16 Gravity chorus; row 17 House of Cards hook; row 30 Gravity chorus; row 21 Lost In Yesterday verse
 
@@ -664,7 +664,7 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ### Experimental
 
-- Row 42: Nude (Radiohead), phrase, Ab Mixolydian?, 8 s. Silent: the PHRASE track is off
+- Row 42: Nude (Radiohead), phrase, Ab Phrygian?, 8 s. Silent: the PHRASE track is off
 - Row 43: Through Me (Beach House), chorus, F Phrygian?, 64 s
 - Row 44: High School Sweethearts (Melanie Martinez), chorus, Eb Dorian?, 57 s
 - Row 45: High School Sweethearts (Melanie Martinez), verse, Eb Dorian?, 33 s
@@ -675,11 +675,11 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ## Ab set, 118.8 BPM
 
-File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 
 ### Row 1 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
-- Row 1: Disarm (Smashing Pumpkins), verse, C Aeolian?, 21 s
+- Row 1: Disarm (Smashing Pumpkins), verse, Db major?, 21 s
 - Row 2: Gravity (A Perfect Circle), verse, C Aeolian?, 17 s
 - Row 3: Gravity (A Perfect Circle), hook, F Mixolydian / F Dorian?, 10 s
 - Also fits, cleanest first: row 18 Let It Happen verse; row 35 Let It Happen verse; row 36 Finale verse; row 7 Lost In Yesterday verse; row 28 Is It True verse; row 9 Lost In Yesterday phrase; row 24 Lost In Yesterday phrase; row 4 Sunset verse; row 33 Sunset verse; row 12 House of Cards phrase; row 15 Sunset verse; row 11 House of Cards hook; row 20 House of Cards hook; row 37 Lost In Yesterday verse; row 27 Lost In Yesterday verse; row 5 The Politics of Driving verse; row 10 Let It Happen verse; row 29 Finale verse; row 14 Disarm phrase
@@ -707,7 +707,7 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 
 ### Row 13 bed: Blue (A Perfect Circle)
 
-- Row 13: Nude (Radiohead), verse, A Phrygian?, 17 s
+- Row 13: Nude (Radiohead), verse, Eb major?, 17 s
 - Row 14: Disarm (Smashing Pumpkins), phrase, A Aeolian?, 9 s
 - Also fits, cleanest first: row 7 Lost In Yesterday verse; row 11 House of Cards hook; row 20 House of Cards hook; row 37 Lost In Yesterday verse; row 10 Let It Happen verse; row 18 Let It Happen verse; row 36 Finale verse; row 23 Gravity chorus; row 27 Lost In Yesterday verse
 
@@ -761,7 +761,7 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 
 ## Eb set, 80.0 BPM
 
-File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ### Row 1 bed: New Romance (Beach House)
 
@@ -786,7 +786,7 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ### Row 9 bed: Shift Your Gaze (The Life and Times)
 
-- Row 9: Shift Your Gaze (The Life and Times), verse, C Phrygian?, 10 s
+- Row 9: Shift Your Gaze (The Life and Times), verse, C Mixolydian?, 10 s
 - Row 10: Shift Your Gaze (The Life and Times), verse, G Ionian?, 10 s
 - Row 11: Old Souls (The Life and Times), phrase, Ab Lydian?, 8 s
 - Also fits, cleanest first: row 3 Bodysnatchers phrase; row 5 Old Souls phrase; row 14 Old Souls phrase; row 17 New Romance verse; row 26 Running Redlights verse
@@ -810,7 +810,7 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 - Row 26: Running Redlights (The Life and Times), verse, C Aeolian?, 50 s
 - Row 27: Shift Your Gaze (The Life and Times), chorus, C Phrygian?, 29 s
 - Row 28: Tragic Boogie (The Life and Times), verse, Ab Dorian?, 40 s
-- Row 30: Charlotte St. (The Life and Times), verse, E Aeolian?, 28 s
+- Row 30: Charlotte St. (The Life and Times), verse, Ab Ionian?, 28 s
 - Row 31: Cologne Cerrone Houdini (Goldfrapp), chorus, Db Mixolydian?, 23 s
 - Row 32: Shift Your Gaze (The Life and Times), chorus, C Phrygian?, 29 s
 - Row 36: Posthumous Forgiveness (Tame Impala), verse, G Phrygian?, 64 s
@@ -834,11 +834,11 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ## Bb set, 165.0 BPM
 
-File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
+File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r6.als
 
 ### Row 1 bed: Coat of Arms (The Life and Times)
 
-- Row 1: Shift Your Gaze (The Life and Times), verse, Bb Phrygian?, 10 s
+- Row 1: Shift Your Gaze (The Life and Times), verse, Bb Mixolydian?, 10 s
 - Row 2: Shift Your Gaze (The Life and Times), verse, F Ionian?, 10 s
 - Row 3: Some People (Goldfrapp), phrase, D Ionian?, 8 s
 - Row 4: New Romance (Beach House), verse, F Ionian?, 19 s
@@ -872,15 +872,15 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5
 ### Row 16 bed: Instant Destiny (Tame Impala)
 
 - Row 16: Posthumous Forgiveness (Tame Impala), verse, D Phrygian?, 9 s
-- Row 17: Some People (Goldfrapp), verse, D Aeolian?, 18 s
-- Row 18: A Chorus of Crickets (The Life and Times), hook, G Ionian?, 7 s
+- Row 17: Some People (Goldfrapp), verse, Bb Ionian?, 18 s
+- Row 18: A Chorus of Crickets (The Life and Times), hook, G Dorian?, 7 s
 - Row 19: A Chorus of Crickets (The Life and Times), chorus, Eb Mixolydian / G Phrygian?, 16 s
 - Also fits, cleanest first: row 31 New Romance verse; row 10 Shift Your Gaze chorus; row 12 Hummer phrase; row 25 Old Souls phrase
 
 ### Row 38 bed: The Lucid Dream (The Life and Times), 131.9 BPM, not in 4/4 (12-beat?)
 
 - Row 38: ESP (Beach House), verse, D Phrygian?, 20 s
-- Row 39: Nude (Radiohead), verse, Gb Phrygian?, 15 s
+- Row 39: Nude (Radiohead), verse, C major?, 15 s
 - Row 40: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s
 
 ### Vocals for any bed
@@ -921,7 +921,7 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5
 
 ## F set, 87.2 BPM
 
-File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r2.als
+File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r3.als
 
 ### Row 1 bed: Thrill Ride (The Life and Times)
 
