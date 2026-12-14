@@ -8,38 +8,38 @@ File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6
 
 ### Row 1 bed: Today (Smashing Pumpkins)
 
-- Row 1: Hummer (Smashing Pumpkins), hook, D Mixolydian?, 10 s
+- Row 1: Hummer (Smashing Pumpkins), hook, D Mixolydian (song level)?, 10 s
 - Row 2: Hummer (Smashing Pumpkins), hook, A Mixolydian?, 10 s
-- Row 3: Bodysnatchers (Radiohead), phrase, Db Dorian?, 8 s
+- Row 3: Bodysnatchers (Radiohead), phrase, Db Dorian (song level)?, 8 s
 - Row 4: All I Need (Radiohead), verse, Gb Aeolian?, 46 s
 - Also fits, cleanest first: row 36 New Romance verse; row 37 The Rip chorus; row 35 The Rip chorus; row 11 Some People phrase; row 10 Hummer chorus; row 7 Old Souls phrase; row 13 Hummer phrase; row 22 Old Souls phrase; row 34 Running Redlights verse; row 17 Posthumous Forgiveness verse; row 18 Posthumous Forgiveness verse
 
 ### Row 5 bed: Instant Destiny (Tame Impala)
 
-- Row 5: Clowns (Goldfrapp), verse, F Ionian?, 19 s
+- Row 5: Clowns (Goldfrapp), verse, F Ionian (song level)?, 19 s
 - Row 6: A Chorus of Crickets (The Life and Times), chorus, F Mixolydian / A Phrygian?, 16 s
-- Row 7: Old Souls (The Life and Times), phrase, F Lydian?, 8 s
+- Row 7: Old Souls (The Life and Times), phrase, F Lydian (song level)?, 8 s
 - Also fits, cleanest first: row 14 Bodysnatchers phrase; row 27 Hummer hook; row 1 Hummer hook; row 15 A Chorus of Crickets phrase; row 16 Coda phrase; row 22 Old Souls phrase; row 26 Posthumous Forgiveness verse; row 34 Running Redlights verse; row 18 Posthumous Forgiveness verse; row 17 Posthumous Forgiveness verse
 
 ### Row 8 bed: Let It Eat (The Life and Times)
 
-- Row 8: Shift Your Gaze (The Life and Times), verse, C Mixolydian?, 10 s
-- Row 9: Charlotte St. (The Life and Times), verse, E Aeolian?, 23 s
-- Row 10: Hummer (Smashing Pumpkins), chorus, D Mixolydian?, 10 s
+- Row 8: Shift Your Gaze (The Life and Times), verse, C Mixolydian (measured)?, 10 s
+- Row 9: Charlotte St. (The Life and Times), verse, E Aeolian (song level)?, 23 s
+- Row 10: Hummer (Smashing Pumpkins), chorus, D Mixolydian (song level)?, 10 s
 - Also fits, cleanest first: row 41 Charlotte St. verse; row 6 A Chorus of Crickets chorus; row 11 Some People phrase; row 25 A Chorus of Crickets hook; row 14 Bodysnatchers phrase; row 23 Weird Fishes / Arpeggi verse; row 27 Hummer hook; row 45 Weird Fishes / Arpeggi verse; row 1 Hummer hook; row 7 Old Souls phrase; row 13 Hummer phrase; row 16 Coda phrase; row 22 Old Souls phrase; row 33 On Track chorus; row 19 On Track chorus; row 34 Running Redlights verse; row 26 Posthumous Forgiveness verse; row 18 Posthumous Forgiveness verse; row 31 New Romance verse; row 46 Posthumous Forgiveness verse; row 24 Instant Destiny chorus; row 5 Clowns verse; row 39 Tragic Boogie verse; row 29 Instant Destiny verse
 
 ### Row 11 bed: Old Souls (The Life and Times)
 
-- Row 11: Some People (Goldfrapp), phrase, B Ionian?, 9 s
-- Row 12: Old Souls (The Life and Times), verse, F Lydian?, 20 s
-- Row 13: Hummer (Smashing Pumpkins), phrase, E Mixolydian?, 8 s
+- Row 11: Some People (Goldfrapp), phrase, B Ionian (measured)?, 9 s
+- Row 12: Old Souls (The Life and Times), verse, F Lydian (song level)?, 20 s
+- Row 13: Hummer (Smashing Pumpkins), phrase, E Mixolydian (song level)?, 8 s
 - Also fits, cleanest first: row 6 A Chorus of Crickets chorus; row 25 A Chorus of Crickets hook; row 3 Bodysnatchers phrase; row 2 Hummer hook; row 10 Hummer chorus; row 1 Hummer hook; row 18 Posthumous Forgiveness verse; row 33 On Track chorus; row 19 On Track chorus; row 34 Running Redlights verse
 
 ### Row 14 bed: Coat of Arms (The Life and Times)
 
-- Row 14: Bodysnatchers (Radiohead), phrase, D Dorian?, 8 s
+- Row 14: Bodysnatchers (Radiohead), phrase, D Dorian (song level)?, 8 s
 - Row 15: A Chorus of Crickets (The Life and Times), phrase, E Dorian?, 10 s
-- Row 16: Coda (The Life and Times), phrase, G Dorian?, 9 s
+- Row 16: Coda (The Life and Times), phrase, G Dorian (measured)?, 9 s
 - Row 17: Posthumous Forgiveness (Tame Impala), verse, C Lydian?, 51 s
 - Also fits, cleanest first: row 27 Hummer hook; row 22 Old Souls phrase; row 26 Posthumous Forgiveness verse; row 18 Posthumous Forgiveness verse; row 31 New Romance verse; row 34 Running Redlights verse; row 5 Clowns verse; row 46 Posthumous Forgiveness verse; row 33 On Track chorus; row 19 On Track chorus
 
@@ -86,36 +86,36 @@ File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6
 
 ## G set, 84.1 BPM
 
-File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r5.als
+File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r6.als
 
 ### Row 1 bed: All I Need (Radiohead)
 
-- Row 1: Some People (Goldfrapp), phrase, B Ionian?, 8 s
-- Row 2: Hummer (Smashing Pumpkins), chorus, D Mixolydian?, 10 s
-- Row 3: Bodysnatchers (Radiohead), phrase, E Dorian?, 7 s
+- Row 1: Some People (Goldfrapp), phrase, B Ionian (measured)?, 8 s
+- Row 2: Hummer (Smashing Pumpkins), chorus, D Mixolydian (song level)?, 10 s
+- Row 3: Bodysnatchers (Radiohead), phrase, E Dorian (song level)?, 7 s
 - Row 4: Posthumous Forgiveness (Tame Impala), verse, A Dorian / E Phrygian?, 70 s
-- Also fits, cleanest first: row 33 Over and Over verse; row 25 New Romance verse; row 29 A Chorus of Crickets chorus; row 5 Over and Over verse; row 8 Over and Over verse; row 30 Coda verse; row 24 Cherub Rock chorus; row 26 A Chorus of Crickets hook; row 28 A Chorus of Crickets hook; row 31 A Chorus of Crickets chorus; row 6 Over and Over verse; row 12 Coda verse; row 10 Some People phrase; row 9 Over and Over hook; row 13 Coda verse; row 32 Running Redlights verse; row 18 Runaway verse; row 21 Instant Destiny chorus; row 27 Best Friend verse; row 14 Instant Destiny verse
+- Also fits, cleanest first: row 33 Over and Over verse; row 25 New Romance verse; row 29 A Chorus of Crickets chorus; row 5 Over and Over verse; row 8 Over and Over verse; row 30 Coda verse; row 24 Cherub Rock chorus; row 26 A Chorus of Crickets hook; row 28 A Chorus of Crickets hook; row 31 A Chorus of Crickets chorus; row 6 Over and Over verse; row 12 Coda verse; row 10 Some People phrase; row 9 Over and Over hook; row 13 Coda verse; row 32 Running Redlights verse; row 18 Runaway verse; row 27 Best Friend verse; row 21 Instant Destiny chorus; row 14 Instant Destiny verse
 
 ### Row 5 bed: Over and Over (Beach House)
 
-- Row 5: Over and Over (Beach House), verse, C Lydian?, 11 s
-- Row 6: Over and Over (Beach House), verse, C Lydian?, 11 s
-- Row 7: Shift Your Gaze (The Life and Times), verse, C Mixolydian?, 10 s
+- Row 5: Over and Over (Beach House), verse, C Lydian (song level)?, 11 s
+- Row 6: Over and Over (Beach House), verse, C Lydian (song level)?, 11 s
+- Row 7: Shift Your Gaze (The Life and Times), verse, C Mixolydian (measured)?, 10 s
 - Also fits, cleanest first: row 20 A Chorus of Crickets hook; row 1 Some People phrase; row 3 Bodysnatchers phrase; row 11 Tragic Boogie verse; row 2 Hummer chorus; row 4 Posthumous Forgiveness verse; row 32 Running Redlights verse; row 21 Instant Destiny chorus
 
 ### Row 8 bed: Hummer (Smashing Pumpkins)
 
-- Row 8: Over and Over (Beach House), verse, C Lydian?, 11 s
-- Row 9: Over and Over (Beach House), hook, C Lydian?, 7 s
-- Row 10: Some People (Goldfrapp), phrase, D Ionian?, 8 s
+- Row 8: Over and Over (Beach House), verse, C Lydian (song level)?, 11 s
+- Row 9: Over and Over (Beach House), hook, C Lydian (song level)?, 7 s
+- Row 10: Some People (Goldfrapp), phrase, D Ionian (measured)?, 8 s
 - Also fits, cleanest first: row 5 Over and Over verse; row 1 Some People phrase; row 6 Over and Over verse; row 11 Tragic Boogie verse; row 13 Coda verse; row 15 On Track chorus; row 4 Posthumous Forgiveness verse; row 25 New Romance verse; row 22 New Romance verse; row 34 Runaway verse; row 33 Over and Over verse; row 32 Running Redlights verse
 
 ### Row 11 bed: Charlotte St. (The Life and Times)
 
 - Row 11: Tragic Boogie (The Life and Times), verse, D Ionian?, 12 s
-- Row 12: Coda (The Life and Times), verse, G Ionian?, 11 s
-- Row 13: Coda (The Life and Times), verse, G Ionian?, 10 s
-- Also fits, cleanest first: row 19 Shift Your Gaze chorus; row 29 A Chorus of Crickets chorus; row 20 A Chorus of Crickets hook; row 1 Some People phrase; row 26 A Chorus of Crickets hook; row 28 A Chorus of Crickets hook; row 31 A Chorus of Crickets chorus; row 6 Over and Over verse; row 2 Hummer chorus; row 32 Running Redlights verse; row 15 On Track chorus; row 33 Over and Over verse; row 25 New Romance verse; row 4 Posthumous Forgiveness verse; row 27 Best Friend verse; row 34 Runaway verse; row 21 Instant Destiny chorus
+- Row 12: Coda (The Life and Times), verse, G Ionian (song level)?, 11 s
+- Row 13: Coda (The Life and Times), verse, G Ionian (song level)?, 10 s
+- Also fits, cleanest first: row 19 Shift Your Gaze chorus; row 29 A Chorus of Crickets chorus; row 20 A Chorus of Crickets hook; row 1 Some People phrase; row 26 A Chorus of Crickets hook; row 28 A Chorus of Crickets hook; row 31 A Chorus of Crickets chorus; row 6 Over and Over verse; row 2 Hummer chorus; row 32 Running Redlights verse; row 15 On Track chorus; row 33 Over and Over verse; row 25 New Romance verse; row 27 Best Friend verse; row 4 Posthumous Forgiveness verse; row 34 Runaway verse; row 21 Instant Destiny chorus
 
 ### Row 36 bed: Let It Eat (The Life and Times), 77.1 BPM
 
@@ -166,41 +166,41 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 
 ### Row 1 bed: Weird Fishes / Arpeggi (Radiohead)
 
-- Row 1: Over and Over (Beach House), verse, D Lydian?, 11 s
-- Row 2: Some People (Goldfrapp), phrase, Db Ionian?, 8 s
+- Row 1: Over and Over (Beach House), verse, D Lydian (song level)?, 11 s
+- Row 2: Some People (Goldfrapp), phrase, Db Ionian (measured)?, 8 s
 - Row 3: Weird Fishes / Arpeggi (Radiohead), phrase, D Ionian?, 8 s
 - Also fits, cleanest first: row 13 Today verse; row 15 Some People verse; row 11 A Chorus of Crickets chorus; row 17 Some People phrase; row 39 Tragic Boogie verse; row 14 Over and Over verse; row 22 Shift Your Gaze chorus; row 40 Instant Destiny verse; row 10 Running Redlights verse; row 21 Instant Destiny verse
 
 ### Row 4 bed: Jigsaw Falling Into Place (Radiohead)
 
-- Row 4: Old Souls (The Life and Times), verse, G Lydian?, 19 s
-- Row 5: Hummer (Smashing Pumpkins), hook, E Mixolydian?, 10 s
+- Row 4: Old Souls (The Life and Times), verse, G Lydian (song level)?, 19 s
+- Row 5: Hummer (Smashing Pumpkins), hook, E Mixolydian (song level)?, 10 s
 - Row 6: Old Souls (The Life and Times), phrase, Gb Phrygian / Gb Aeolian?, 7 s
 - Also fits, cleanest first: row 40 Instant Destiny verse; row 15 Some People verse; row 17 Some People phrase; row 39 Tragic Boogie verse; row 1 Over and Over verse; row 19 Bodysnatchers phrase; row 3 Weird Fishes / Arpeggi phrase; row 9 Old Souls phrase; row 26 Old Souls phrase; row 24 Instant Destiny chorus; row 27 Posthumous Forgiveness verse; row 21 Instant Destiny verse; row 13 Today verse; row 10 Running Redlights verse; row 23 New Romance verse
 
 ### Row 7 bed: Tragic Boogie (The Life and Times)
 
-- Row 7: Videotape (Radiohead), verse, B Aeolian?, 12 s
-- Row 8: Bodysnatchers (Radiohead), phrase, Eb Dorian?, 7 s
-- Row 9: Old Souls (The Life and Times), phrase, G Lydian?, 7 s
+- Row 7: Videotape (Radiohead), verse, B Aeolian (measured)?, 12 s
+- Row 8: Bodysnatchers (Radiohead), phrase, Eb Dorian (song level)?, 7 s
+- Row 9: Old Souls (The Life and Times), phrase, G Lydian (song level)?, 7 s
 - Also fits, cleanest first: row 40 Instant Destiny verse; row 22 Shift Your Gaze chorus; row 4 Old Souls verse; row 11 A Chorus of Crickets chorus; row 17 Some People phrase; row 1 Over and Over verse; row 28 Hummer hook; row 2 Some People phrase; row 5 Hummer hook; row 3 Weird Fishes / Arpeggi phrase; row 6 Old Souls phrase; row 26 Old Souls phrase; row 14 Over and Over verse; row 15 Some People verse; row 27 Posthumous Forgiveness verse; row 10 Running Redlights verse; row 23 New Romance verse; row 24 Instant Destiny chorus; row 13 Today verse
 
 ### Row 10 bed: On Track (Tame Impala)
 
 - Row 10: Running Redlights (The Life and Times), verse, B Aeolian?, 48 s
 - Row 11: A Chorus of Crickets (The Life and Times), chorus, G Mixolydian / B Phrygian?, 16 s
-- Row 12: A Chorus of Crickets (The Life and Times), hook, Gb Dorian?, 7 s
-- Row 13: Today (Smashing Pumpkins), verse, B Aeolian?, 28 s
+- Row 12: A Chorus of Crickets (The Life and Times), hook, Gb Dorian (measured)?, 7 s
+- Row 13: Today (Smashing Pumpkins), verse, B Aeolian (song level)?, 28 s
 - Row 14: Over and Over (Beach House), verse, B Phrygian?, 36 s
-- Row 15: Some People (Goldfrapp), verse, A Ionian?, 18 s
+- Row 15: Some People (Goldfrapp), verse, A Ionian (measured)?, 18 s
 - Row 16: Posthumous Forgiveness (Tame Impala), verse, C Lydian?, 50 s
 - Also fits, cleanest first: row 6 Old Souls phrase; row 9 Old Souls phrase; row 26 Old Souls phrase; row 40 Instant Destiny verse
 
 ### Row 17 bed: Old Souls (The Life and Times)
 
-- Row 17: Some People (Goldfrapp), phrase, Db Ionian?, 9 s
-- Row 18: Over and Over (Beach House), chorus, D Lydian?, 22 s
-- Row 19: Bodysnatchers (Radiohead), phrase, Db Dorian?, 7 s
+- Row 17: Some People (Goldfrapp), phrase, Db Ionian (measured)?, 9 s
+- Row 18: Over and Over (Beach House), chorus, D Lydian (song level)?, 22 s
+- Row 19: Bodysnatchers (Radiohead), phrase, Db Dorian (song level)?, 7 s
 - Also fits, cleanest first: row 15 Some People verse; row 22 Shift Your Gaze chorus; row 7 Videotape verse; row 11 A Chorus of Crickets chorus; row 25 A Chorus of Crickets hook; row 39 Tragic Boogie verse; row 1 Over and Over verse; row 8 Bodysnatchers phrase; row 5 Hummer hook; row 3 Weird Fishes / Arpeggi phrase; row 40 Instant Destiny verse; row 27 Posthumous Forgiveness verse; row 10 Running Redlights verse; row 20 On Track chorus; row 23 New Romance verse
 
 ### Vocals for any bed
@@ -243,8 +243,8 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.
 ### Row 1 bed: The Outsider (A Perfect Circle)
 
 - Row 1: Sunset (Beach House), verse, B Mixolydian?, 10 s
-- Row 2: Sunset (Beach House), verse, E Ionian?, 10 s
-- Row 3: House of Cards (Radiohead), verse, E Mixolydian?, 11 s
+- Row 2: Sunset (Beach House), verse, E Ionian (song level)?, 10 s
+- Row 3: House of Cards (Radiohead), verse, E Mixolydian (song level)?, 11 s
 - Row 4: Lost In Yesterday (Tame Impala), verse, F Phrygian?, 40 s
 - Also fits, cleanest first: row 16 Gravity chorus; row 20 Gravity hook; row 18 Lost In Yesterday phrase; row 6 House of Cards hook; row 14 House of Cards verse; row 5 Let It Happen verse; row 13 Lost In Yesterday verse; row 19 Gravity chorus; row 33 Lost In Yesterday verse; row 8 One More Hour verse
 
@@ -252,22 +252,22 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.
 
 - Row 5: Let It Happen (Tame Impala), verse, Db Aeolian?, 24 s
 - Row 6: House of Cards (Radiohead), hook, Db Dorian / Db Aeolian?, 10 s
-- Row 7: House of Cards (Radiohead), phrase, Gb Mixolydian?, 9 s
-- Row 8: One More Hour (Tame Impala), verse, Gb Ionian?, 12 s
+- Row 7: House of Cards (Radiohead), phrase, Gb Mixolydian (song level)?, 9 s
+- Row 8: One More Hour (Tame Impala), verse, Gb Ionian (measured)?, 12 s
 - Also fits, cleanest first: row 18 Lost In Yesterday phrase; row 9 Sunset verse; row 17 House of Cards hook; row 14 House of Cards verse; row 33 Lost In Yesterday verse; row 23 Lost In Yesterday verse; row 25 Somewhere Else chorus; row 19 Gravity chorus; row 4 Lost In Yesterday verse; row 35 The Noose verse
 
 ### Row 9 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
-- Row 9: Sunset (Beach House), verse, E Ionian?, 13 s
-- Row 10: Gravity (A Perfect Circle), verse, Db Aeolian?, 17 s
+- Row 9: Sunset (Beach House), verse, E Ionian (song level)?, 13 s
+- Row 10: Gravity (A Perfect Circle), verse, Db Aeolian (song level)?, 17 s
 - Row 11: Gravity (A Perfect Circle), hook, Gb Mixolydian / Gb Dorian?, 10 s
 - Row 12: Through Me (Beach House), chorus, A Ionian?, 63 s
 - Also fits, cleanest first: row 8 One More Hour verse; row 24 House of Cards chorus; row 18 Lost In Yesterday phrase; row 1 Sunset verse; row 7 House of Cards phrase; row 2 Sunset verse; row 6 House of Cards hook; row 17 House of Cards hook; row 33 Lost In Yesterday verse; row 23 Lost In Yesterday verse; row 5 Let It Happen verse
 
 ### Row 13 bed: The Outsider (A Perfect Circle)
 
-- Row 13: Lost In Yesterday (Tame Impala), verse, Db Ionian?, 15 s
-- Row 14: House of Cards (Radiohead), verse, Gb Mixolydian?, 13 s
+- Row 13: Lost In Yesterday (Tame Impala), verse, Db Ionian (song level)?, 15 s
+- Row 14: House of Cards (Radiohead), verse, Gb Mixolydian (song level)?, 13 s
 - Also fits, cleanest first: row 20 Gravity hook; row 18 Lost In Yesterday phrase; row 1 Sunset verse; row 6 House of Cards hook; row 17 House of Cards hook; row 4 Lost In Yesterday verse; row 33 Lost In Yesterday verse; row 23 Lost In Yesterday verse; row 8 One More Hour verse; row 16 Gravity chorus
 
 ### Row 15 bed: Crimes (A Perfect Circle)
@@ -286,19 +286,19 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.
 
 ### Row 38 bed: Quiet (Smashing Pumpkins), 98.1 BPM
 
-- Row 38: Weak And Powerless (A Perfect Circle), verse, Ab Aeolian?, 40 s
+- Row 38: Weak And Powerless (A Perfect Circle), verse, Ab Aeolian (measured)?, 40 s
 - Row 39: Breathe Deeper (Tame Impala), verse, E Mixolydian / E Ionian?, 11 s
-- Row 40: Present Tense (Radiohead), phrase, Gb Aeolian?, 9 s
+- Row 40: Present Tense (Radiohead), phrase, Gb Aeolian (measured)?, 9 s
 - Row 41: Borderline (Tame Impala), verse, E Mixolydian?, 39 s
-- Row 42: Reckoner (Radiohead), verse, E Aeolian?, 35 s
+- Row 42: Reckoner (Radiohead), verse, E Aeolian (measured)?, 35 s
 - Row 43: Breathe Deeper (Tame Impala), verse, Eb Ionian?, 21 s
 - Row 44: Masquerade (Beach House), chorus, A Ionian / Ab Phrygian?, 12 s
 - Row 45: Breathe Deeper (Tame Impala), verse, E Ionian / Eb Phrygian?, 32 s
-- Row 46: VOID (Melanie Martinez), chorus, E major?, 39 s
-- Row 47: High School Sweethearts (Melanie Martinez), verse, D major?, 50 s
-- Row 48: Tomorrow's Dust (Tame Impala), verse, E major?, 29 s
-- Row 49: DEATH (Melanie Martinez), verse, Db major?, 33 s
-- Row 50: Road to Somewhere (Goldfrapp), chorus, D major?, 27 s
+- Row 46: VOID (Melanie Martinez), chorus, E major (measured)?, 39 s
+- Row 47: High School Sweethearts (Melanie Martinez), verse, D major (measured)?, 50 s
+- Row 48: Tomorrow's Dust (Tame Impala), verse, E major (measured)?, 29 s
+- Row 49: DEATH (Melanie Martinez), verse, Db major (measured)?, 33 s
+- Row 50: Road to Somewhere (Goldfrapp), chorus, D major (measured)?, 27 s
 
 ### Vocals for any bed
 
@@ -331,7 +331,7 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.
 - Row 60: New Romance (Beach House), verse, E Mixolydian?, 13 s
 - Row 61: Cologne Cerrone Houdini (Goldfrapp), chorus, A Mixolydian?, 31 s
 - Row 62: Weird Fishes / Arpeggi (Radiohead), verse, A Ionian?, 19 s
-- Row 64: Sunset (Beach House), verse, E Ionian?, 13 s. Row 64: with the Gravity bed, looping cleanly every 28 beats
+- Row 64: Sunset (Beach House), verse, E Ionian (song level)?, 13 s. Row 64: with the Gravity bed, looping cleanly every 28 beats
 
 ## E set, 124.0 BPM
 
@@ -339,21 +339,21 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
 
 ### Row 1 bed: Nude (Radiohead), not in 4/4 (12-beat)
 
-- Row 1: One More Hour (Tame Impala), verse, Gb Ionian?, 12 s
-- Row 2: Lost In Yesterday (Tame Impala), verse, B Ionian?, 12 s
-- Row 3: One More Hour (Tame Impala), verse, Db Ionian?, 46 s
+- Row 1: One More Hour (Tame Impala), verse, Gb Ionian (measured)?, 12 s
+- Row 2: Lost In Yesterday (Tame Impala), verse, B Ionian (song level)?, 12 s
+- Row 3: One More Hour (Tame Impala), verse, Db Ionian (measured)?, 46 s
 - Also fits, cleanest first: row 33 Gravity chorus; row 21 Gravity chorus; row 28 Gravity hook; row 44 Gravity chorus; row 29 Gravity hook; row 35 Gravity hook; row 48 Gravity chorus; row 8 Lost In Yesterday phrase; row 25 The Lucid Dream phrase; row 42 Sunset verse; row 49 The Noose verse; row 47 The Noose verse; row 50 The Noose verse
 
 ### Row 4 bed: Sunset (Beach House)
 
 - Row 4: Sunset (Beach House), verse, B Mixolydian?, 9 s
 - Row 5: Finale (Beach House), verse, D Ionian?, 17 s
-- Row 6: Disarm (Smashing Pumpkins), verse, E Ionian?, 36 s
+- Row 6: Disarm (Smashing Pumpkins), verse, E Ionian (measured)?, 36 s
 - Also fits, cleanest first: row 7 One More Hour verse; row 46 Finale verse; row 19 Gravity chorus; row 38 It Might Be Time verse; row 26 Let It Happen verse; row 17 Finale verse; row 56 Let It Happen verse; row 57 Let It Happen verse; row 58 Let It Happen verse; row 15 Monster Love verse; row 24 Gravity chorus; row 1 One More Hour verse; row 2 Lost In Yesterday verse; row 28 Gravity hook; row 16 Gravity chorus; row 29 Gravity hook; row 35 Gravity hook; row 48 Gravity chorus; row 8 Lost In Yesterday phrase; row 18 The Lucid Dream phrase; row 25 The Lucid Dream phrase; row 43 Lost In Yesterday verse; row 3 One More Hour verse; row 34 Lost In Yesterday verse; row 37 Gravity chorus; row 32 Lost In Yesterday verse; row 12 Gravity chorus; row 40 Gravity chorus; row 52 Lost In Yesterday verse; row 60 Finale verse
 
 ### Row 7 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
-- Row 7: One More Hour (Tame Impala), verse, B Ionian?, 62 s
+- Row 7: One More Hour (Tame Impala), verse, B Ionian (measured)?, 62 s
 - Row 8: Lost In Yesterday (Tame Impala), phrase, Db minor / Db Aeolian?, 7 s
 - Row 9: Only You Know (Beach House), phrase, Eb Phrygian?, 10 s
 - Row 10: Through Me (Beach House), chorus, Gb Ionian?, 60 s
@@ -363,12 +363,12 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
 ### Row 12 bed: Let It Happen (Tame Impala)
 
 - Row 12: Gravity (A Perfect Circle), chorus, B Aeolian?, 40 s
-- Row 13: Sunset (Beach House), verse, E Ionian?, 13 s
-- Row 14: Sunset (Beach House), verse, E Ionian?, 13 s
-- Row 15: Monster Love (Goldfrapp), verse, B Mixolydian?, 22 s
+- Row 13: Sunset (Beach House), verse, E Ionian (song level)?, 13 s
+- Row 14: Sunset (Beach House), verse, E Ionian (song level)?, 13 s
+- Row 15: Monster Love (Goldfrapp), verse, B Mixolydian (measured)?, 22 s
 - Row 16: Gravity (A Perfect Circle), chorus, Gb Phrygian?, 14 s
 - Row 17: Finale (Beach House), verse, G Lydian?, 25 s
-- Row 18: The Lucid Dream (The Life and Times), phrase, D Lydian?, 8 s
+- Row 18: The Lucid Dream (The Life and Times), phrase, D Lydian (song level)?, 8 s
 - Row 19: Gravity (A Perfect Circle), chorus, E Mixolydian?, 36 s
 - Also fits, cleanest first: row 37 Gravity chorus; row 40 Gravity chorus; row 5 Finale verse; row 43 Lost In Yesterday verse; row 2 Lost In Yesterday verse; row 32 Lost In Yesterday verse
 
@@ -384,7 +384,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
 - Row 27: True Love Waits (Radiohead), hook, B Ionian?, 11 s
 - Row 28: Gravity (A Perfect Circle), hook, Gb Aeolian / Ab Aeolian?, 14 s
 - Row 29: Gravity (A Perfect Circle), hook, Gb Aeolian / Ab Phrygian?, 14 s
-- Row 30: Nude (Radiohead), phrase, Ab Phrygian?, 8 s
+- Row 30: Nude (Radiohead), phrase, Ab Phrygian (measured)?, 8 s
 - Row 32: Lost In Yesterday (Tame Impala), verse, Gb minor / B Dorian?, 32 s
 - Row 33: Gravity (A Perfect Circle), chorus, Db Aeolian?, 14 s
 - Row 34: Lost In Yesterday (Tame Impala), verse, Gb Dorian / Eb Phrygian?, 38 s
@@ -392,7 +392,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
 - Row 36: Sunset (Beach House), phrase, B Ionian?, 9 s
 - Row 37: Gravity (A Perfect Circle), chorus, B Aeolian?, 40 s
 - Row 38: It Might Be Time (Tame Impala), verse, B Mixolydian?, 30 s
-- Row 39: Sunset (Beach House), verse, E Ionian?, 13 s
+- Row 39: Sunset (Beach House), verse, E Ionian (song level)?, 13 s
 - Row 40: Gravity (A Perfect Circle), chorus, E Aeolian?, 40 s
 - Row 42: Sunset (Beach House), verse, E Ionian?, 12 s
 - Row 43: Lost In Yesterday (Tame Impala), verse, Ab Phrygian?, 39 s
@@ -432,8 +432,8 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
 - Row 72: The Noose (A Perfect Circle), verse, E Ionian?, 48 s
 - Row 73: The Noose (A Perfect Circle), verse, E Ionian?, 48 s
 - Row 74: Let It Happen (Tame Impala), verse, Db Aeolian?, 24 s
-- Row 75: One More Hour (Tame Impala), verse, Gb Ionian?, 12 s. Row 75: with the Nude bed, looping cleanly every 24 beats
-- Row 76: One More Hour (Tame Impala), verse, B Ionian?, 62 s. Row 76: with the Gravity bed, looping cleanly every 28 beats
+- Row 75: One More Hour (Tame Impala), verse, Gb Ionian (measured)?, 12 s. Row 75: with the Nude bed, looping cleanly every 24 beats
+- Row 76: One More Hour (Tame Impala), verse, B Ionian (measured)?, 62 s. Row 76: with the Gravity bed, looping cleanly every 28 beats
 
 ## B set, 120.0 BPM
 
@@ -441,30 +441,30 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r6.als
 
 ### Row 1 bed: Crimes (A Perfect Circle)
 
-- Row 1: The Politics of Driving (The Life and Times), verse, Ab Ionian?, 22 s
-- Row 2: House of Cards (Radiohead), chorus, Gb Mixolydian?, 8 s
+- Row 1: The Politics of Driving (The Life and Times), verse, Ab Ionian (measured)?, 22 s
+- Row 2: House of Cards (Radiohead), chorus, Gb Mixolydian (song level)?, 8 s
 - Row 3: Let It Happen (Tame Impala), verse, Eb Aeolian?, 24 s
 - Also fits, cleanest first: row 16 Lost In Yesterday verse; row 21 Lost In Yesterday verse; row 14 Let It Happen verse; row 37 Somewhere Else chorus; row 10 One More Hour verse; row 5 Lost In Yesterday verse; row 25 Is It True verse; row 31 Gravity hook; row 39 Gravity hook; row 48 Gravity hook; row 6 Lost In Yesterday phrase; row 15 Sunset phrase; row 32 Lost In Yesterday phrase; row 4 Sunset verse; row 12 Sunset verse; row 17 House of Cards phrase; row 26 Let It Happen verse; row 8 One More Hour verse; row 43 Finale verse; row 18 Disarm verse; row 23 Gravity chorus; row 42 Gravity chorus; row 30 Gravity chorus
 
 ### Row 4 bed: Only You Know (Beach House)
 
 - Row 4: Sunset (Beach House), verse, B Mixolydian?, 10 s
-- Row 5: Lost In Yesterday (Tame Impala), verse, B Ionian?, 12 s
+- Row 5: Lost In Yesterday (Tame Impala), verse, B Ionian (song level)?, 12 s
 - Row 6: Lost In Yesterday (Tame Impala), phrase, Db minor / Db Aeolian?, 7 s
 - Row 7: True Love Waits (Radiohead), hook, B Ionian?, 11 s
 - Also fits, cleanest first: row 8 One More Hour verse; row 37 Somewhere Else chorus; row 42 Gravity chorus; row 10 One More Hour verse; row 30 Gravity chorus; row 13 Gravity chorus; row 41 Gravity hook; row 36 House of Cards chorus; row 31 Gravity hook; row 39 Gravity hook; row 48 Gravity hook; row 15 Sunset phrase; row 32 Lost In Yesterday phrase; row 17 House of Cards phrase; row 33 Lost In Yesterday verse; row 16 Lost In Yesterday verse; row 14 Let It Happen verse; row 26 Let It Happen verse; row 47 Sunset verse; row 40 Lost In Yesterday verse; row 23 Gravity chorus; row 21 Lost In Yesterday verse
 
 ### Row 8 bed: Finale (Beach House)
 
-- Row 8: One More Hour (Tame Impala), verse, Db Ionian?, 48 s
-- Row 9: House of Cards (Radiohead), verse, Gb Mixolydian?, 8 s
-- Row 10: One More Hour (Tame Impala), verse, Gb Ionian?, 12 s
+- Row 8: One More Hour (Tame Impala), verse, Db Ionian (measured)?, 48 s
+- Row 9: House of Cards (Radiohead), verse, Gb Mixolydian (song level)?, 8 s
+- Row 10: One More Hour (Tame Impala), verse, Gb Ionian (measured)?, 12 s
 - Row 11: The Noose (A Perfect Circle), verse, G Ionian?, 50 s
 - Also fits, cleanest first: row 16 Lost In Yesterday verse; row 23 Gravity chorus; row 37 Somewhere Else chorus; row 5 Lost In Yesterday verse; row 13 Gravity chorus; row 41 Gravity hook; row 34 Is It True verse; row 31 Gravity hook; row 39 Gravity hook; row 48 Gravity hook; row 15 Sunset phrase; row 4 Sunset verse; row 47 Sunset verse; row 26 Let It Happen verse; row 40 Lost In Yesterday verse; row 42 Gravity chorus; row 33 Lost In Yesterday verse; row 30 Gravity chorus; row 18 Disarm verse; row 21 Lost In Yesterday verse
 
 ### Row 12 bed: Is It True (Tame Impala)
 
-- Row 12: Sunset (Beach House), verse, Gb Ionian?, 13 s
+- Row 12: Sunset (Beach House), verse, Gb Ionian (song level)?, 13 s
 - Row 13: Gravity (A Perfect Circle), chorus, Gb Aeolian / Ab Phrygian?, 14 s
 - Row 14: Let It Happen (Tame Impala), verse, Eb Aeolian?, 24 s
 - Also fits, cleanest first: row 16 Lost In Yesterday verse; row 40 Lost In Yesterday verse; row 10 One More Hour verse; row 5 Lost In Yesterday verse; row 6 Lost In Yesterday phrase; row 32 Lost In Yesterday phrase; row 8 One More Hour verse; row 33 Lost In Yesterday verse; row 43 Finale verse; row 21 Lost In Yesterday verse
@@ -478,13 +478,13 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r6.als
 
 ### Row 18 bed: The Outsider (A Perfect Circle)
 
-- Row 18: Disarm (Smashing Pumpkins), verse, Db Ionian?, 35 s
-- Row 19: The Politics of Driving (The Life and Times), verse, Bb Aeolian?, 19 s
-- Row 20: House of Cards (Radiohead), verse, Gb Mixolydian?, 10 s
+- Row 18: Disarm (Smashing Pumpkins), verse, Db Ionian (measured)?, 35 s
+- Row 19: The Politics of Driving (The Life and Times), verse, Bb Aeolian (measured)?, 19 s
+- Row 20: House of Cards (Radiohead), verse, Gb Mixolydian (song level)?, 10 s
 - Row 21: Lost In Yesterday (Tame Impala), verse, Gb Ionian?, 18 s
-- Row 22: The Nurse Who Loved Me (A Perfect Circle), verse, F Aeolian?, 16 s
+- Row 22: The Nurse Who Loved Me (A Perfect Circle), verse, F Aeolian (measured)?, 16 s
 - Row 23: Gravity (A Perfect Circle), chorus, Gb Mixolydian?, 37 s
-- Row 24: Disarm (Smashing Pumpkins), phrase, A Aeolian?, 9 s
+- Row 24: Disarm (Smashing Pumpkins), phrase, A Aeolian (measured)?, 9 s
 - Row 25: Is It True (Tame Impala), verse, Db Mixolydian?, 14 s
 - Also fits, cleanest first: row 27 Gravity chorus; row 6 Lost In Yesterday phrase; row 32 Lost In Yesterday phrase; row 2 House of Cards chorus; row 3 Let It Happen verse; row 10 One More Hour verse; row 35 Finale verse
 
@@ -541,13 +541,13 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
 
 - Row 1: Sunset (Beach House), verse, Db Mixolydian?, 9 s
 - Row 2: Gravity (A Perfect Circle), chorus, Ab Aeolian / Bb Phrygian?, 14 s
-- Row 3: The Lucid Dream (The Life and Times), phrase, Db Lydian?, 7 s
+- Row 3: The Lucid Dream (The Life and Times), phrase, Db Lydian (song level)?, 7 s
 - Also fits, cleanest first: row 46 Lost In Yesterday verse; row 30 Lost In Yesterday verse; row 10 Finale verse; row 21 Gravity chorus; row 11 Lost In Yesterday phrase; row 13 Sunset verse; row 17 Sunset verse; row 29 The Lucid Dream phrase; row 27 Lost In Yesterday verse; row 37 Finale verse; row 28 Somewhere Else chorus; row 32 It Might Be Time verse; row 9 Lost In Yesterday verse; row 39 Gravity chorus; row 41 Gravity hook; row 44 Gravity hook
 
 ### Row 4 bed: The Noose (A Perfect Circle)
 
-- Row 4: The Lucid Dream (The Life and Times), verse, Db Lydian?, 20 s
-- Row 5: Disarm (Smashing Pumpkins), verse, Eb Ionian?, 36 s
+- Row 4: The Lucid Dream (The Life and Times), verse, Db Lydian (song level)?, 20 s
+- Row 5: Disarm (Smashing Pumpkins), verse, Eb Ionian (measured)?, 36 s
 - Row 6: Gravity (A Perfect Circle), hook, Ab Mixolydian / Ab Dorian?, 10 s
 - Row 7: Through Me (Beach House), verse, Bb Phrygian?, 19 s
 - Row 8: True Love Waits (Radiohead), phrase, F Phrygian?, 8 s
@@ -555,7 +555,7 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
 
 ### Row 9 bed: The Outsider (A Perfect Circle)
 
-- Row 9: Lost In Yesterday (Tame Impala), verse, Db Ionian?, 12 s
+- Row 9: Lost In Yesterday (Tame Impala), verse, Db Ionian (song level)?, 12 s
 - Row 10: Finale (Beach House), verse, B Ionian?, 18 s
 - Row 11: Lost In Yesterday (Tame Impala), phrase, Eb minor / Eb Aeolian?, 7 s
 - Row 12: Through Me (Beach House), chorus, Gb Ionian?, 61 s
@@ -563,7 +563,7 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
 
 ### Row 13 bed: Only You Know (Beach House)
 
-- Row 13: Sunset (Beach House), verse, Gb Ionian?, 13 s
+- Row 13: Sunset (Beach House), verse, Gb Ionian (song level)?, 13 s
 - Row 14: Is It True (Tame Impala), verse, Db Mixolydian?, 14 s
 - Row 15: Only You Know (Beach House), phrase, F Phrygian?, 10 s
 - Also fits, cleanest first: row 32 It Might Be Time verse; row 36 Gravity hook; row 24 Gravity chorus; row 35 Gravity hook; row 9 Lost In Yesterday verse; row 39 Gravity chorus; row 41 Gravity hook; row 44 Gravity hook; row 2 Gravity chorus; row 21 Gravity chorus; row 11 Lost In Yesterday phrase; row 18 Sunset verse; row 1 Sunset verse; row 17 Sunset verse; row 3 The Lucid Dream phrase; row 29 The Lucid Dream phrase; row 46 Lost In Yesterday verse; row 23 Let It Happen verse; row 25 Let It Happen verse; row 45 Finale verse; row 10 Finale verse; row 30 Lost In Yesterday verse; row 37 Finale verse; row 28 Somewhere Else chorus; row 27 Lost In Yesterday verse
@@ -574,9 +574,9 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
 
 ### Row 17 bed: Happiness (Goldfrapp)
 
-- Row 17: Sunset (Beach House), verse, Gb Ionian?, 13 s
-- Row 18: Sunset (Beach House), verse, Gb Ionian?, 13 s
-- Row 19: Only You Know (Beach House), verse, Db Mixolydian?, 16 s
+- Row 17: Sunset (Beach House), verse, Gb Ionian (song level)?, 13 s
+- Row 18: Sunset (Beach House), verse, Gb Ionian (song level)?, 13 s
+- Row 19: Only You Know (Beach House), verse, Db Mixolydian (song level)?, 16 s
 - Also fits, cleanest first: row 9 Lost In Yesterday verse; row 2 Gravity chorus; row 21 Gravity chorus; row 6 Gravity hook; row 26 Gravity hook; row 13 Sunset verse; row 3 The Lucid Dream phrase; row 29 The Lucid Dream phrase; row 43 The Noose verse; row 23 Let It Happen verse; row 45 Finale verse; row 10 Finale verse; row 46 Lost In Yesterday verse; row 36 Gravity hook; row 27 Lost In Yesterday verse; row 35 Gravity hook; row 37 Finale verse
 
 ### Vocals for any bed
@@ -627,22 +627,22 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
 ### Row 1 bed: Lullaby (A Perfect Circle) + One More Year (Tame Impala)
 
 - Row 2: Let It Happen (Tame Impala), verse, C Aeolian?, 25 s
-- Row 3: Lost In Yesterday (Tame Impala), verse, Db Ionian?, 12 s
-- Row 4: Disarm (Smashing Pumpkins), verse, Db major?, 22 s
-- Row 5: Nude (Radiohead), phrase, Ab Phrygian?, 8 s. Silent: the PHRASE track is off
+- Row 3: Lost In Yesterday (Tame Impala), verse, Db Ionian (song level)?, 12 s
+- Row 4: Disarm (Smashing Pumpkins), verse, Db major (measured)?, 22 s
+- Row 5: Nude (Radiohead), phrase, Ab Phrygian (measured)?, 8 s. Silent: the PHRASE track is off
 - Also fits, cleanest first: row 9 One More Hour verse; row 11 House of Cards hook; row 26 House of Cards hook; row 23 It Might Be Time verse; row 24 Lost In Yesterday verse; row 30 Lost In Yesterday verse; row 19 Lost In Yesterday verse; row 39 Gravity chorus; row 21 The Alligator chorus
 
 ### Row 6 bed: Lost In Yesterday (Tame Impala)
 
-- Row 6: House of Cards (Radiohead), verse, Eb Mixolydian?, 9 s
+- Row 6: House of Cards (Radiohead), verse, Eb Mixolydian (song level)?, 9 s
 - Row 7: Gravity (A Perfect Circle), chorus, Ab Aeolian / Bb Phrygian?, 14 s
 - Row 8: Finale (Beach House), verse, B Ionian?, 18 s
 - Also fits, cleanest first: row 22 Desert Island Disk verse; row 21 The Alligator chorus; row 16 Gravity chorus; row 13 Sunset verse; row 11 House of Cards hook; row 26 House of Cards hook; row 29 Gravity chorus; row 37 House of Cards verse; row 9 One More Hour verse
 
 ### Row 9 bed: One More Year (Tame Impala)
 
-- Row 9: One More Hour (Tame Impala), verse, Ab Ionian?, 12 s
-- Row 10: Monster Love (Goldfrapp), verse, Bb Mixolydian?, 24 s
+- Row 9: One More Hour (Tame Impala), verse, Ab Ionian (measured)?, 12 s
+- Row 10: Monster Love (Goldfrapp), verse, Bb Mixolydian (measured)?, 24 s
 - Row 11: House of Cards (Radiohead), hook, Bb Dorian / Bb Aeolian?, 10 s
 - Also fits, cleanest first: row 29 Gravity chorus; row 23 It Might Be Time verse; row 3 Lost In Yesterday verse; row 25 Gravity chorus; row 26 House of Cards hook; row 2 Let It Happen verse; row 19 Lost In Yesterday verse; row 39 Gravity chorus; row 30 Lost In Yesterday verse; row 21 The Alligator chorus
 
@@ -653,20 +653,20 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
 ### Row 13 bed: Lost In Yesterday (Tame Impala, second loop)
 
 - Row 13: Sunset (Beach House), verse, Db Mixolydian?, 10 s
-- Row 14: The Nurse Who Loved Me (A Perfect Circle), verse, F Aeolian?, 16 s
-- Row 15: The Politics of Driving (The Life and Times), verse, Ab Ionian?, 40 s
+- Row 14: The Nurse Who Loved Me (A Perfect Circle), verse, F Aeolian (measured)?, 16 s
+- Row 15: The Politics of Driving (The Life and Times), verse, Ab Ionian (measured)?, 40 s
 - Also fits, cleanest first: row 22 Desert Island Disk verse; row 7 Gravity chorus; row 16 Gravity chorus; row 11 House of Cards hook; row 26 House of Cards hook; row 29 Gravity chorus; row 23 It Might Be Time verse; row 4 Disarm verse; row 8 Finale verse; row 9 One More Hour verse; row 21 The Alligator chorus
 
 ### Row 16 bed: One More Year (Tame Impala, second loop)
 
 - Row 16: Gravity (A Perfect Circle), chorus, Ab Aeolian?, 14 s
-- Row 17: House of Cards (Radiohead), hook, F Mixolydian?, 9 s
+- Row 17: House of Cards (Radiohead), hook, F Mixolydian (song level)?, 9 s
 - Row 18: House of Cards (Radiohead), phrase, Bb Aeolian?, 8 s. Silent: the PHRASE track is off
-- Row 19: Lost In Yesterday (Tame Impala), verse, Db Ionian?, 15 s
-- Row 20: Disarm (Smashing Pumpkins), phrase, G Aeolian?, 9 s. Silent: the PHRASE track is off
-- Row 21: The Alligator (Shiner), chorus, Db major?, 19 s
-- Row 22: Desert Island Disk (Radiohead), verse, Db major?, 21 s
-- Row 23: It Might Be Time (Tame Impala), verse, Db major?, 28 s
+- Row 19: Lost In Yesterday (Tame Impala), verse, Db Ionian (song level)?, 15 s
+- Row 20: Disarm (Smashing Pumpkins), phrase, G Aeolian (measured)?, 9 s. Silent: the PHRASE track is off
+- Row 21: The Alligator (Shiner), chorus, Db major (measured)?, 19 s
+- Row 22: Desert Island Disk (Radiohead), verse, Db major (measured)?, 21 s
+- Row 23: It Might Be Time (Tame Impala), verse, Db major (measured)?, 28 s
 - Also fits, cleanest first: row 30 Lost In Yesterday verse; row 8 Finale verse; row 28 Lost In Yesterday verse; row 29 Gravity chorus; row 9 One More Hour verse; row 14 The Nurse Who Loved Me verse
 
 ### Vocals for any bed
@@ -714,8 +714,8 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
 
 ### Row 1 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
-- Row 1: Disarm (Smashing Pumpkins), verse, Db major?, 21 s
-- Row 2: Gravity (A Perfect Circle), verse, C Aeolian?, 17 s
+- Row 1: Disarm (Smashing Pumpkins), verse, Db major (measured)?, 21 s
+- Row 2: Gravity (A Perfect Circle), verse, C Aeolian (song level)?, 17 s
 - Row 3: Gravity (A Perfect Circle), hook, F Mixolydian / F Dorian?, 10 s
 - Row 4: Through Me (Beach House), chorus, Ab Ionian?, 63 s
 - Also fits, cleanest first: row 8 Lost In Yesterday verse; row 22 Let It Happen verse; row 40 Let It Happen verse; row 41 Finale verse; row 9 One More Hour verse; row 10 Lost In Yesterday verse; row 32 Is It True verse; row 12 Lost In Yesterday phrase; row 28 Lost In Yesterday phrase; row 5 Sunset verse; row 37 Sunset verse; row 15 House of Cards phrase; row 19 Sunset verse; row 14 House of Cards hook; row 24 House of Cards hook; row 42 Lost In Yesterday verse; row 31 Lost In Yesterday verse; row 39 Through Me chorus; row 6 The Politics of Driving verse; row 13 Let It Happen verse; row 33 Finale verse; row 18 Disarm phrase
@@ -723,16 +723,16 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
 ### Row 5 bed: Glimmer (Tame Impala)
 
 - Row 5: Sunset (Beach House), verse, Bb Mixolydian?, 10 s
-- Row 6: The Politics of Driving (The Life and Times), verse, Bb Ionian?, 39 s
-- Row 7: House of Cards (Radiohead), hook, F Mixolydian?, 9 s
+- Row 6: The Politics of Driving (The Life and Times), verse, Bb Ionian (measured)?, 39 s
+- Row 7: House of Cards (Radiohead), hook, F Mixolydian (song level)?, 9 s
 - Row 8: Lost In Yesterday (Tame Impala), verse, G Phrygian?, 40 s
-- Row 9: One More Hour (Tame Impala), verse, F Ionian?, 12 s
+- Row 9: One More Hour (Tame Impala), verse, F Ionian (measured)?, 12 s
 - Also fits, cleanest first: row 27 Gravity chorus; row 10 Lost In Yesterday verse; row 12 Lost In Yesterday phrase; row 28 Lost In Yesterday phrase; row 29 House of Cards chorus; row 37 Sunset verse; row 14 House of Cards hook; row 39 Through Me chorus; row 21 House of Cards verse
 
 ### Row 10 bed: Cherub Rock (Smashing Pumpkins)
 
-- Row 10: Lost In Yesterday (Tame Impala), verse, Eb Ionian?, 12 s
-- Row 11: House of Cards (Radiohead), verse, F Mixolydian?, 9 s
+- Row 10: Lost In Yesterday (Tame Impala), verse, Eb Ionian (song level)?, 12 s
+- Row 11: House of Cards (Radiohead), verse, F Mixolydian (song level)?, 9 s
 - Row 12: Lost In Yesterday (Tame Impala), phrase, F minor / F Aeolian?, 7 s
 - Also fits, cleanest first: row 8 Lost In Yesterday verse; row 31 Lost In Yesterday verse; row 41 Finale verse; row 32 Is It True verse; row 28 Lost In Yesterday phrase; row 5 Sunset verse; row 14 House of Cards hook; row 20 House of Cards verse; row 24 House of Cards hook; row 39 Through Me chorus; row 42 Lost In Yesterday verse
 
@@ -740,21 +740,21 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
 
 - Row 13: Let It Happen (Tame Impala), verse, C Aeolian?, 24 s
 - Row 14: House of Cards (Radiohead), hook, C Dorian / C Aeolian?, 10 s
-- Row 15: House of Cards (Radiohead), phrase, F Mixolydian?, 9 s
+- Row 15: House of Cards (Radiohead), phrase, F Mixolydian (song level)?, 9 s
 - Row 16: Through Me (Beach House), verse, C Phrygian?, 27 s
 - Also fits, cleanest first: row 41 Finale verse; row 9 One More Hour verse; row 10 Lost In Yesterday verse; row 17 Nude verse; row 12 Lost In Yesterday phrase; row 28 Lost In Yesterday phrase; row 37 Sunset verse; row 24 House of Cards hook; row 8 Lost In Yesterday verse; row 42 Lost In Yesterday verse; row 22 Let It Happen verse; row 40 Let It Happen verse; row 31 Lost In Yesterday verse; row 27 Gravity chorus; row 45 Lost In Yesterday verse; row 21 House of Cards verse; row 18 Disarm phrase
 
 ### Row 17 bed: Blue (A Perfect Circle)
 
-- Row 17: Nude (Radiohead), verse, Eb major?, 17 s
-- Row 18: Disarm (Smashing Pumpkins), phrase, A Aeolian?, 9 s
+- Row 17: Nude (Radiohead), verse, Eb major (measured)?, 17 s
+- Row 18: Disarm (Smashing Pumpkins), phrase, A Aeolian (measured)?, 9 s
 - Also fits, cleanest first: row 9 One More Hour verse; row 10 Lost In Yesterday verse; row 14 House of Cards hook; row 24 House of Cards hook; row 42 Lost In Yesterday verse; row 13 Let It Happen verse; row 22 Let It Happen verse; row 41 Finale verse; row 8 Lost In Yesterday verse; row 27 Gravity chorus; row 31 Lost In Yesterday verse
 
 ### Row 19 bed: The Outsider (A Perfect Circle)
 
-- Row 19: Sunset (Beach House), verse, Eb Ionian?, 10 s
-- Row 20: House of Cards (Radiohead), verse, Eb Mixolydian?, 11 s
-- Row 21: House of Cards (Radiohead), verse, Eb Mixolydian?, 12 s
+- Row 19: Sunset (Beach House), verse, Eb Ionian (song level)?, 10 s
+- Row 20: House of Cards (Radiohead), verse, Eb Mixolydian (song level)?, 11 s
+- Row 21: House of Cards (Radiohead), verse, Eb Mixolydian (song level)?, 12 s
 - Also fits, cleanest first: row 10 Lost In Yesterday verse; row 18 Disarm phrase; row 23 Gravity chorus; row 12 Lost In Yesterday phrase; row 28 Lost In Yesterday phrase; row 5 Sunset verse; row 14 House of Cards hook; row 8 Lost In Yesterday verse; row 13 Let It Happen verse; row 41 Finale verse; row 27 Gravity chorus; row 42 Lost In Yesterday verse; row 9 One More Hour verse; row 33 Finale verse
 
 ### Row 38 bed: Crimes (A Perfect Circle, other section, no drums)
@@ -805,35 +805,35 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 
 ### Row 2 bed: Today (Smashing Pumpkins)
 
-- Row 3: Some People (Goldfrapp), verse, Ab Ionian?, 19 s
-- Row 4: Some People (Goldfrapp), phrase, C Ionian?, 8 s
+- Row 3: Some People (Goldfrapp), verse, Ab Ionian (measured)?, 19 s
+- Row 4: Some People (Goldfrapp), phrase, C Ionian (measured)?, 8 s
 - Row 5: Instant Destiny (Tame Impala), verse, Bb Ionian?, 52 s
 - Row 6: New Romance (Beach House), verse, B Mixolydian?, 20 s
 - Row 7: On Track (Tame Impala), chorus, C Aeolian?, 82 s
-- Row 8: A Chorus of Crickets (The Life and Times), hook, E Dorian?, 8 s
+- Row 8: A Chorus of Crickets (The Life and Times), hook, E Dorian (measured)?, 8 s
 - Also fits, cleanest first: row 19 Old Souls phrase; row 22 Old Souls phrase; row 21 Posthumous Forgiveness verse; row 44 Posthumous Forgiveness verse; row 25 New Romance verse
 
 ### Row 9 bed: Dull Knives (The Life and Times)
 
-- Row 9: Bodysnatchers (Radiohead), phrase, D Dorian?, 8 s
-- Row 10: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian?, 10 s
+- Row 9: Bodysnatchers (Radiohead), phrase, D Dorian (song level)?, 8 s
+- Row 10: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian (song level)?, 10 s
 - Row 11: Old Souls (The Life and Times), phrase, F Phrygian / F Aeolian?, 8 s
 - Also fits, cleanest first: row 39 Cologne Cerrone Houdini chorus; row 30 Cologne Cerrone Houdini chorus; row 20 Weird Fishes / Arpeggi verse; row 4 Some People phrase; row 29 Hummer hook; row 5 Instant Destiny verse; row 23 Posthumous Forgiveness verse; row 35 Shift Your Gaze chorus; row 31 Shift Your Gaze chorus; row 40 Shift Your Gaze chorus; row 28 Instant Destiny chorus; row 7 On Track chorus
 
 ### Row 12 bed: Charlotte St. (The Life and Times)
 
-- Row 12: Posthumous Forgiveness (Tame Impala), verse, Eb Phrygian?, 10 s
+- Row 12: Posthumous Forgiveness (Tame Impala), verse, Eb Phrygian (song level)?, 10 s
 - Row 13: Tragic Boogie (The Life and Times), verse, Eb Ionian?, 13 s
-- Row 14: Bodysnatchers (Radiohead), phrase, C Dorian?, 9 s
-- Row 15: Today (Smashing Pumpkins), verse, Db Aeolian?, 28 s
+- Row 14: Bodysnatchers (Radiohead), phrase, C Dorian (song level)?, 9 s
+- Row 15: Today (Smashing Pumpkins), verse, Db Aeolian (song level)?, 28 s
 - Row 16: Over and Over (Beach House), verse, Bb Phrygian?, 37 s
 - Also fits, cleanest first: row 3 Some People verse; row 4 Some People phrase; row 22 Old Souls phrase; row 36 Tragic Boogie verse; row 35 Shift Your Gaze chorus; row 31 Shift Your Gaze chorus; row 40 Shift Your Gaze chorus; row 34 Running Redlights verse
 
 ### Row 17 bed: Shift Your Gaze (The Life and Times)
 
-- Row 17: Shift Your Gaze (The Life and Times), verse, C Mixolydian?, 10 s
+- Row 17: Shift Your Gaze (The Life and Times), verse, C Mixolydian (measured)?, 10 s
 - Row 18: Shift Your Gaze (The Life and Times), verse, G Ionian?, 10 s
-- Row 19: Old Souls (The Life and Times), phrase, Ab Lydian?, 8 s
+- Row 19: Old Souls (The Life and Times), phrase, Ab Lydian (song level)?, 8 s
 - Also fits, cleanest first: row 4 Some People phrase; row 9 Bodysnatchers phrase; row 11 Old Souls phrase; row 22 Old Souls phrase; row 5 Instant Destiny verse; row 25 New Romance verse; row 3 Some People verse; row 34 Running Redlights verse
 
 ### Vocals for any bed
@@ -855,7 +855,7 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 - Row 34: Running Redlights (The Life and Times), verse, C Aeolian?, 50 s
 - Row 35: Shift Your Gaze (The Life and Times), chorus, C Phrygian?, 29 s
 - Row 36: Tragic Boogie (The Life and Times), verse, Ab Dorian?, 40 s
-- Row 38: Charlotte St. (The Life and Times), verse, Ab Ionian?, 28 s
+- Row 38: Charlotte St. (The Life and Times), verse, Ab Ionian (measured)?, 28 s
 - Row 39: Cologne Cerrone Houdini (Goldfrapp), chorus, Db Mixolydian?, 23 s
 - Row 40: Shift Your Gaze (The Life and Times), chorus, C Phrygian?, 29 s
 - Row 44: Posthumous Forgiveness (Tame Impala), verse, G Phrygian?, 64 s
@@ -882,56 +882,56 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8
 
 ### Row 1 bed: Coat of Arms (The Life and Times)
 
-- Row 1: Shift Your Gaze (The Life and Times), verse, Bb Mixolydian?, 10 s
+- Row 1: Shift Your Gaze (The Life and Times), verse, Bb Mixolydian (measured)?, 10 s
 - Row 2: Shift Your Gaze (The Life and Times), verse, F Ionian?, 10 s
-- Row 3: Some People (Goldfrapp), phrase, D Ionian?, 8 s
+- Row 3: Some People (Goldfrapp), phrase, D Ionian (measured)?, 8 s
 - Row 4: New Romance (Beach House), verse, F Ionian?, 19 s
 - Row 5: Hummer (Smashing Pumpkins), phrase, G Ionian?, 9 s
-- Row 6: All I Need (Radiohead), phrase, D Aeolian?, 10 s
+- Row 6: All I Need (Radiohead), phrase, D Aeolian (song level)?, 10 s
 - Row 7: Charlotte St. (The Life and Times), verse, G Ionian?, 28 s
 - Row 8: Cologne Cerrone Houdini (Goldfrapp), chorus, D Mixolydian?, 23 s
 - Row 9: Cherub Rock (Smashing Pumpkins), chorus, Gb Phrygian?, 18 s
-- Row 10: Some People (Goldfrapp), phrase, C Ionian?, 9 s
-- Row 11: Rocket (Smashing Pumpkins), verse, C major?, 16 s
-- Row 12: Tragic Boogie (The Life and Times), verse, C major?, 14 s
-- Row 13: DEATH (Melanie Martinez), verse, G major?, 15 s
-- Row 14: Jigsaw Falling Into Place (Radiohead), verse, Bb major?, 54 s
+- Row 10: Some People (Goldfrapp), phrase, C Ionian (measured)?, 9 s
+- Row 11: Rocket (Smashing Pumpkins), verse, C major (measured)?, 16 s
+- Row 12: Tragic Boogie (The Life and Times), verse, C major (measured)?, 14 s
+- Row 13: DEATH (Melanie Martinez), verse, G major (measured)?, 15 s
+- Row 14: Jigsaw Falling Into Place (Radiohead), verse, Bb major (measured)?, 54 s
 - Also fits, cleanest first: row 45 Some People verse
 
 ### Row 15 bed: Instant Destiny (Tame Impala)
 
-- Row 15: Today (Smashing Pumpkins), verse, C Aeolian?, 28 s
-- Row 16: Hummer (Smashing Pumpkins), hook, Db Mixolydian?, 9 s
-- Row 17: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian?, 7 s
+- Row 15: Today (Smashing Pumpkins), verse, C Aeolian (song level)?, 28 s
+- Row 16: Hummer (Smashing Pumpkins), hook, Db Mixolydian (song level)?, 9 s
+- Row 17: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian (song level)?, 7 s
 - Row 18: A Chorus of Crickets (The Life and Times), phrase, F Dorian?, 10 s
-- Row 19: Old Souls (The Life and Times), phrase, Gb Lydian?, 7 s
+- Row 19: Old Souls (The Life and Times), phrase, Gb Lydian (song level)?, 7 s
 - Row 20: Runaway (Beach House), chorus, Bb Ionian?, 23 s
 - Also fits, cleanest first: row 5 Hummer phrase; row 44 Posthumous Forgiveness verse; row 35 Hummer phrase; row 25 Blue verse; row 47 A Chorus of Crickets chorus; row 31 Blue verse; row 11 Rocket verse; row 45 Some People verse
 
 ### Row 21 bed: Posthumous Forgiveness (Tame Impala)
 
-- Row 21: Bodysnatchers (Radiohead), phrase, D Dorian?, 9 s
+- Row 21: Bodysnatchers (Radiohead), phrase, D Dorian (song level)?, 9 s
 - Row 22: Shift Your Gaze (The Life and Times), chorus, D Phrygian?, 28 s
-- Row 23: Some People (Goldfrapp), phrase, C Ionian?, 8 s
-- Row 24: Over and Over (Beach House), hook, B Lydian?, 7 s
-- Row 25: Blue (A Perfect Circle), verse, F major?, 57 s
-- Row 26: Videotape (Radiohead), verse, F major?, 15 s
-- Row 27: Jigsaw Falling Into Place (Radiohead), verse, Db major?, 49 s
-- Row 28: The Numbers (Radiohead), verse, B major?, 23 s
-- Row 29: Thrill Ride (The Life and Times), verse, Eb major?, 16 s
-- Row 30: All I Need (Radiohead), phrase, A major?, 10 s
-- Row 31: Blue (A Perfect Circle), verse, Ab major?, 47 s
-- Row 32: Over and Over (Beach House), chorus, B major?, 7 s
+- Row 23: Some People (Goldfrapp), phrase, C Ionian (measured)?, 8 s
+- Row 24: Over and Over (Beach House), hook, B Lydian (song level)?, 7 s
+- Row 25: Blue (A Perfect Circle), verse, F major (measured)?, 57 s
+- Row 26: Videotape (Radiohead), verse, F major (measured)?, 15 s
+- Row 27: Jigsaw Falling Into Place (Radiohead), verse, Db major (measured)?, 49 s
+- Row 28: The Numbers (Radiohead), verse, B major (measured)?, 23 s
+- Row 29: Thrill Ride (The Life and Times), verse, Eb major (measured)?, 16 s
+- Row 30: All I Need (Radiohead), phrase, A major (measured)?, 10 s
+- Row 31: Blue (A Perfect Circle), verse, Ab major (measured)?, 47 s
+- Row 32: Over and Over (Beach House), chorus, B major (measured)?, 7 s
 
 ### Row 33 bed: New Romance (Beach House)
 
-- Row 33: Shift Your Gaze (The Life and Times), chorus, D Phrygian?, 10 s
-- Row 34: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian?, 10 s
-- Row 35: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian?, 9 s
-- Row 36: Old Souls (The Life and Times), verse, Ab Lydian?, 19 s
+- Row 33: Shift Your Gaze (The Life and Times), chorus, D Phrygian (song level)?, 10 s
+- Row 34: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian (song level)?, 10 s
+- Row 35: Hummer (Smashing Pumpkins), phrase, Eb Mixolydian (song level)?, 9 s
+- Row 36: Old Souls (The Life and Times), verse, Ab Lydian (song level)?, 19 s
 - Row 37: Posthumous Forgiveness (Tame Impala), verse, C Phrygian?, 71 s
-- Row 38: Coda (The Life and Times), phrase, F Dorian?, 9 s
-- Row 39: Over and Over (Beach House), chorus, Db Lydian?, 22 s
+- Row 38: Coda (The Life and Times), phrase, F Dorian (measured)?, 9 s
+- Row 39: Over and Over (Beach House), chorus, Db Lydian (song level)?, 22 s
 - Row 40: Posthumous Forgiveness (Tame Impala), verse, G Phrygian?, 62 s
 - Also fits, cleanest first: row 5 Hummer phrase; row 23 Some People phrase; row 16 Hummer hook; row 25 Blue verse; row 49 A Chorus of Crickets chorus
 
@@ -943,28 +943,28 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8
 
 ### Row 44 bed: Instant Destiny (Tame Impala)
 
-- Row 44: Posthumous Forgiveness (Tame Impala), verse, D Phrygian?, 9 s
-- Row 45: Some People (Goldfrapp), verse, Bb Ionian?, 18 s
-- Row 46: A Chorus of Crickets (The Life and Times), hook, G Dorian?, 7 s
+- Row 44: Posthumous Forgiveness (Tame Impala), verse, D Phrygian (song level)?, 9 s
+- Row 45: Some People (Goldfrapp), verse, Bb Ionian (measured)?, 18 s
+- Row 46: A Chorus of Crickets (The Life and Times), hook, G Dorian (measured)?, 7 s
 - Row 47: A Chorus of Crickets (The Life and Times), chorus, Eb Mixolydian / G Phrygian?, 16 s
 - Also fits, cleanest first: row 59 New Romance verse; row 26 Videotape verse; row 23 Some People phrase; row 33 Shift Your Gaze chorus; row 18 A Chorus of Crickets phrase; row 29 Thrill Ride verse; row 35 Hummer phrase; row 53 Old Souls phrase; row 14 Jigsaw Falling Into Place verse; row 25 Blue verse; row 11 Rocket verse
 
 ### Row 66 bed: The Lucid Dream (The Life and Times), 131.9 BPM, not in 4/4 (12-beat?)
 
-- Row 66: ESP (Beach House), verse, D Phrygian?, 20 s
-- Row 67: Nude (Radiohead), verse, C major?, 15 s
-- Row 68: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s
+- Row 66: ESP (Beach House), verse, D Phrygian (song level)?, 20 s
+- Row 67: Nude (Radiohead), verse, C major (measured)?, 15 s
+- Row 68: The Lucid Dream (The Life and Times), phrase, F Lydian (song level)?, 7 s
 - Row 69: Through Me (Beach House), chorus, F Aeolian?, 31 s
-- Row 70: The Nurse Who Loved Me (A Perfect Circle), verse, G Aeolian?, 15 s
+- Row 70: The Nurse Who Loved Me (A Perfect Circle), verse, G Aeolian (measured)?, 15 s
 - Row 71: Gravity (A Perfect Circle), chorus, F Aeolian / G Aeolian?, 13 s
-- Row 72: One More Hour (Tame Impala), verse, F Ionian?, 11 s
+- Row 72: One More Hour (Tame Impala), verse, F Ionian (measured)?, 11 s
 - Row 73: High School Sweethearts (Melanie Martinez), verse, F Dorian?, 42 s
-- Row 74: Disarm (Smashing Pumpkins), phrase, B Aeolian?, 8 s
+- Row 74: Disarm (Smashing Pumpkins), phrase, B Aeolian (measured)?, 8 s
 - Row 75: Through Me (Beach House), chorus, F Aeolian?, 31 s
 - Row 76: Gravity (A Perfect Circle), chorus, F Aeolian?, 13 s
 - Row 77: Gravity (A Perfect Circle), chorus, G Phrygian?, 13 s
-- Row 78: So Far So (Shiner), phrase, G major?, 13 s
-- Row 79: Airs (Hooray For Earth), phrase, Db major?, 11 s
+- Row 78: So Far So (Shiner), phrase, G major (measured)?, 13 s
+- Row 79: Airs (Hooray For Earth), phrase, Db major (measured)?, 11 s
 
 ### Vocals for any bed
 
@@ -999,7 +999,7 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8
 - Row 91: The Noose (A Perfect Circle), verse, G Phrygian / G Aeolian?, 36 s
 - Row 92: Runaway (Beach House), verse, Bb Ionian?, 23 s
 - Row 93: Through Me (Beach House), verse, D Phrygian?, 20 s
-- Row 94: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s. Row 94: with the The Lucid Dream bed, looping cleanly every 24 beats
+- Row 94: The Lucid Dream (The Life and Times), phrase, F Lydian (song level)?, 7 s. Row 94: with the The Lucid Dream bed, looping cleanly every 24 beats
 
 ## F set, 87.2 BPM
 
@@ -1007,53 +1007,53 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r5.
 
 ### Row 1 bed: Thrill Ride (The Life and Times)
 
-- Row 1: Over and Over (Beach House), verse, C Lydian?, 10 s
-- Row 2: Hummer (Smashing Pumpkins), hook, C Mixolydian?, 9 s
-- Row 3: Some People (Goldfrapp), phrase, B Ionian?, 8 s
+- Row 1: Over and Over (Beach House), verse, C Lydian (song level)?, 10 s
+- Row 2: Hummer (Smashing Pumpkins), hook, C Mixolydian (song level)?, 9 s
+- Row 3: Some People (Goldfrapp), phrase, B Ionian (measured)?, 8 s
 - Also fits, cleanest first: row 11 Some People verse; row 23 Mea Culpa verse; row 8 Some People phrase; row 10 Some People phrase; row 13 Bodysnatchers phrase; row 29 Coda phrase; row 30 Over and Over verse; row 40 Over and Over verse; row 15 Instant Destiny verse; row 48 Runaway verse; row 32 New Romance verse; row 45 New Romance verse; row 27 Instant Destiny chorus; row 16 On Track chorus
 
 ### Row 4 bed: Mea Culpa (The Life and Times)
 
 - Row 4: A Chorus of Crickets (The Life and Times), chorus, F Mixolydian / A Phrygian?, 15 s
-- Row 5: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian?, 10 s
-- Row 6: Hummer (Smashing Pumpkins), phrase, D Mixolydian?, 7 s
+- Row 5: Hummer (Smashing Pumpkins), chorus, Eb Mixolydian (song level)?, 10 s
+- Row 6: Hummer (Smashing Pumpkins), phrase, D Mixolydian (song level)?, 7 s
 - Also fits, cleanest first: row 32 New Romance verse; row 8 Some People phrase; row 10 Some People phrase; row 7 All I Need verse; row 14 All I Need phrase; row 9 All I Need phrase; row 30 Over and Over verse; row 40 Over and Over verse; row 19 Coda verse; row 15 Instant Destiny verse; row 16 On Track chorus
 
 ### Row 7 bed: Tragic Boogie (The Life and Times)
 
-- Row 7: All I Need (Radiohead), verse, D Aeolian?, 10 s
-- Row 8: Some People (Goldfrapp), phrase, C Ionian?, 8 s
-- Row 9: All I Need (Radiohead), phrase, D Aeolian?, 10 s
+- Row 7: All I Need (Radiohead), verse, D Aeolian (song level)?, 10 s
+- Row 8: Some People (Goldfrapp), phrase, C Ionian (measured)?, 8 s
+- Row 9: All I Need (Radiohead), phrase, D Aeolian (song level)?, 10 s
 - Also fits, cleanest first: row 45 New Romance verse; row 42 All I Need verse; row 47 All I Need verse; row 26 New Romance verse; row 32 New Romance verse; row 23 Mea Culpa verse; row 10 Some People phrase; row 38 Masquerade hook; row 5 Hummer chorus; row 2 Hummer hook; row 29 Coda phrase; row 6 Hummer phrase; row 39 Masquerade phrase; row 15 Instant Destiny verse; row 16 On Track chorus; row 27 Instant Destiny chorus; row 33 Runaway chorus; row 48 Runaway verse; row 43 Runaway chorus; row 30 Over and Over verse; row 40 Over and Over verse; row 44 Runaway chorus
 
 ### Row 10 bed: Bodysnatchers (Radiohead)
 
-- Row 10: Some People (Goldfrapp), phrase, D Ionian?, 8 s
-- Row 11: Some People (Goldfrapp), verse, A Ionian?, 17 s
+- Row 10: Some People (Goldfrapp), phrase, D Ionian (measured)?, 8 s
+- Row 11: Some People (Goldfrapp), verse, A Ionian (measured)?, 17 s
 - Also fits, cleanest first: row 26 New Romance verse; row 33 Runaway chorus; row 43 Runaway chorus; row 44 Runaway chorus; row 8 Some People phrase; row 2 Hummer hook; row 6 Hummer phrase; row 23 Mea Culpa verse; row 30 Over and Over verse; row 40 Over and Over verse
 
 ### Row 12 bed: Coda (The Life and Times)
 
-- Row 12: Coda (The Life and Times), phrase, Eb Ionian?, 10 s
-- Row 13: Bodysnatchers (Radiohead), phrase, C Dorian?, 7 s
-- Row 14: All I Need (Radiohead), phrase, D Aeolian?, 9 s
+- Row 12: Coda (The Life and Times), phrase, Eb Ionian (song level)?, 10 s
+- Row 13: Bodysnatchers (Radiohead), phrase, C Dorian (song level)?, 7 s
+- Row 14: All I Need (Radiohead), phrase, D Aeolian (song level)?, 9 s
 - Also fits, cleanest first: row 8 Some People phrase; row 10 Some People phrase; row 7 All I Need verse; row 38 Masquerade hook; row 5 Hummer chorus; row 9 All I Need phrase; row 42 All I Need verse; row 47 All I Need verse
 
 ### Row 49 bed: Tomorrow's Dust (Tame Impala), 99.0 BPM
 
-- Row 49: Quiet (Smashing Pumpkins), hook, C Aeolian?, 9 s
-- Row 50: Reckoner (Radiohead), verse, E Aeolian?, 35 s
+- Row 49: Quiet (Smashing Pumpkins), hook, C Aeolian (song level)?, 9 s
+- Row 50: Reckoner (Radiohead), verse, E Aeolian (measured)?, 35 s
 - Row 51: Quiet (Smashing Pumpkins), hook, A Phrygian?, 9 s
-- Row 52: Present Tense (Radiohead), phrase, Gb Aeolian?, 9 s
+- Row 52: Present Tense (Radiohead), phrase, Gb Aeolian (measured)?, 9 s
 - Row 53: Breathe Deeper (Tame Impala), verse, D Mixolydian / D Ionian?, 11 s
 - Row 54: Borderline (Tame Impala), verse, G Mixolydian?, 39 s
-- Row 55: Weak And Powerless (A Perfect Circle), verse, A Aeolian?, 40 s
+- Row 55: Weak And Powerless (A Perfect Circle), verse, A Aeolian (measured)?, 40 s
 - Row 56: Breathe Deeper (Tame Impala), verse, Eb Ionian?, 21 s
-- Row 57: VOID (Melanie Martinez), verse, A major?, 22 s
-- Row 58: Road to Somewhere (Goldfrapp), verse, Ab major?, 18 s
-- Row 59: High School Sweethearts (Melanie Martinez), verse, C major?, 20 s
-- Row 60: A&E (Goldfrapp), chorus, G major?, 36 s
-- Row 61: Weak And Powerless (A Perfect Circle), verse, F major?, 34 s
+- Row 57: VOID (Melanie Martinez), verse, A major (measured)?, 22 s
+- Row 58: Road to Somewhere (Goldfrapp), verse, Ab major (measured)?, 18 s
+- Row 59: High School Sweethearts (Melanie Martinez), verse, C major (measured)?, 20 s
+- Row 60: A&E (Goldfrapp), chorus, G major (measured)?, 36 s
+- Row 61: Weak And Powerless (A Perfect Circle), verse, F major (measured)?, 34 s
 
 ### Vocals for any bed
 
