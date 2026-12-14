@@ -219,7 +219,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ## A set, 118.9 BPM
 
-File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
+File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
 
 ### Row 1 bed: The Outsider (A Perfect Circle)
 
@@ -233,7 +233,7 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.
 - Row 5: House of Cards (Radiohead), hook, Db Dorian / Db Aeolian?, 10 s
 - Row 6: House of Cards (Radiohead), phrase, Gb Mixolydian?, 9 s
 
-### Row 7 bed: Gravity (A Perfect Circle)
+### Row 7 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
 - Row 7: Sunset (Beach House), verse, E Ionian?, 13 s
 - Row 8: Gravity (A Perfect Circle), verse, Db Aeolian?, 17 s
@@ -297,9 +297,9 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.
 
 ## E set, 124.0 BPM
 
-File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 
-### Row 1 bed: Nude (Radiohead)
+### Row 1 bed: Nude (Radiohead), not in 4/4 (12-beat)
 
 - Row 1: One More Hour (Tame Impala), verse, Gb Ionian?, 12 s
 - Row 2: Lost In Yesterday (Tame Impala), verse, B Ionian?, 12 s
@@ -311,7 +311,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 - Row 5: Finale (Beach House), verse, D Ionian?, 17 s
 - Row 6: Disarm (Smashing Pumpkins), verse, E Ionian?, 36 s
 
-### Row 7 bed: Gravity (A Perfect Circle)
+### Row 7 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
 - Row 7: One More Hour (Tame Impala), verse, B Ionian?, 62 s
 - Row 8: Lost In Yesterday (Tame Impala), phrase, Db minor / Db Aeolian?, 7 s
@@ -474,7 +474,7 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
 
 ## Gb set, 122.3 BPM
 
-File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
+File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
 
 ### Row 1 bed: Let It Happen (Tame Impala)
 
@@ -500,7 +500,7 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
 - Row 11: Is It True (Tame Impala), verse, Db Mixolydian?, 14 s
 - Row 12: Only You Know (Beach House), phrase, F Phrygian?, 10 s
 
-### Row 13 bed: Gravity (A Perfect Circle)
+### Row 13 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
 
 ### Row 14 bed: Happiness (Goldfrapp)
@@ -627,9 +627,9 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
 
 ## Ab set, 118.8 BPM
 
-File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
-### Row 1 bed: Gravity (A Perfect Circle)
+### Row 1 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
 - Row 1: Disarm (Smashing Pumpkins), verse, C Aeolian?, 21 s
 - Row 2: Gravity (A Perfect Circle), verse, C Aeolian?, 17 s
@@ -774,7 +774,7 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ## Bb set, 165.0 BPM
 
-File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
+File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
 
 ### Row 1 bed: Coat of Arms (The Life and Times)
 
@@ -807,7 +807,7 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2
 - Row 13: Some People (Goldfrapp), verse, D Aeolian?, 18 s
 - Row 14: A Chorus of Crickets (The Life and Times), hook, G Ionian?, 7 s
 
-### Row 33 bed: The Lucid Dream (The Life and Times), 131.9 BPM
+### Row 33 bed: The Lucid Dream (The Life and Times), 131.9 BPM, not in 4/4 (12-beat?)
 
 - Row 33: ESP (Beach House), verse, D Phrygian?, 20 s
 - Row 34: Nude (Radiohead), verse, Gb Phrygian?, 15 s
