@@ -169,7 +169,7 @@ git add -A
 if git diff --cached --quiet; then
   echo "no changes to push."
 else
-  git -c user.email="7onething1@gmail.com" -c user.name="7onething1" \
+  git -c user.email="20505869+7onething1@users.noreply.github.com" -c user.name="7onething1" \
     commit -q -m "shelf: ${ROUTES[*]:-refresh}"
   pushed=0
   for attempt in 1 2 3 4 5; do

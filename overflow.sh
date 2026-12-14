@@ -104,11 +104,11 @@ if [ "${#changed[@]}" -eq 0 ]; then
 fi
 # Naming the paths makes git commit record only those paths, so a change
 # another chat has staged stays staged and stays out of this commit.
-git -c user.email="7onething1@gmail.com" -c user.name="7onething1" \
+git -c user.email="20505869+7onething1@users.noreply.github.com" -c user.name="7onething1" \
   commit -q -m "overflow: $*" -- "${changed[@]}"
 
 commit_tree() {
-  git -c user.email="7onething1@gmail.com" -c user.name="7onething1" commit-tree "$@"
+  git -c user.email="20505869+7onething1@users.noreply.github.com" -c user.name="7onething1" commit-tree "$@"
 }
 # Catch up with a remote that moved on, without touching other chats' files.
 # git rebase refuses to start while any tracked file is dirty, and --autostash
