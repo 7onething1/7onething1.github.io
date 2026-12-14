@@ -219,7 +219,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 
 ## A set, 118.9 BPM
 
-File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
+File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
 
 ### Row 1 bed: The Outsider (A Perfect Circle)
 
@@ -294,10 +294,11 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.
 - Row 46: Cologne Cerrone Houdini (Goldfrapp), chorus, A Mixolydian?, 31 s
 - Row 47: Weird Fishes / Arpeggi (Radiohead), verse, A Ionian?, 19 s
 - Row 48: The Noose (A Perfect Circle), verse, Db Phrygian / Db Aeolian?, 50 s
+- Row 49: Sunset (Beach House), verse, E Ionian?, 13 s. Row 49: with the Gravity bed, looping cleanly every 28 beats
 
 ## E set, 124.0 BPM
 
-File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
 
 ### Row 1 bed: Nude (Radiohead), not in 4/4 (12-beat)
 
@@ -385,6 +386,8 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 - Row 65: The Noose (A Perfect Circle), verse, E Ionian?, 48 s
 - Row 66: The Noose (A Perfect Circle), verse, E Ionian?, 48 s
 - Row 67: Let It Happen (Tame Impala), verse, Db Aeolian?, 24 s
+- Row 68: One More Hour (Tame Impala), verse, Gb Ionian?, 12 s. Row 68: with the Nude bed, looping cleanly every 24 beats
+- Row 69: One More Hour (Tame Impala), verse, B Ionian?, 62 s. Row 69: with the Gravity bed, looping cleanly every 28 beats
 
 ## B set, 120.0 BPM
 
@@ -474,7 +477,7 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
 
 ## Gb set, 122.3 BPM
 
-File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
+File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
 
 ### Row 1 bed: Let It Happen (Tame Impala)
 
@@ -551,10 +554,11 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
 - Row 51: Instant Destiny (Tame Impala), verse, Db Mixolydian?, 44 s
 - Row 51: House of Cards (Radiohead), chorus, Eb Dorian / Eb Aeolian?, 21 s
 - Row 52: Through Me (Beach House), verse, Bb Phrygian?, 19 s
+- Row 53: Finale (Beach House), verse, B Ionian?, 18 s. Row 53: with the Gravity bed, looping cleanly every 28 beats
 
 ## Db set, 117.0 BPM
 
-File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ### Row 1 bed: Lullaby (A Perfect Circle) + One More Year (Tame Impala)
 
@@ -576,8 +580,8 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
 
 ### Row 9 bed: Lost In Yesterday (Tame Impala, second loop)
 
-- Row 9: The Nurse Who Loved Me (A Perfect Circle), verse, F Aeolian?, 16 s
-- Row 10: Sunset (Beach House), verse, Db Mixolydian?, 10 s
+- Row 9: Sunset (Beach House), verse, Db Mixolydian?, 10 s
+- Row 10: The Nurse Who Loved Me (A Perfect Circle), verse, F Aeolian?, 16 s
 - Row 11: The Politics of Driving (The Life and Times), verse, Ab Ionian?, 40 s
 
 ### Row 12 bed: One More Year (Tame Impala, second loop)
@@ -597,9 +601,9 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
 - Row 21: Lost In Yesterday (Tame Impala), verse, Bb minor?, 41 s
 - Row 22: Gravity (A Perfect Circle), chorus, Bb Aeolian?, 19 s
 - Row 23: House of Cards (Radiohead), phrase, Bb Aeolian?, 8 s. Silent: the PHRASE track is off
-- Row 24: Finale (Beach House), verse, Gb Lydian?, 26 s. The main bed stops on this row
+- Row 24: Finale (Beach House), verse, Gb Lydian?, 26 s. Drums and bass only from here: the music part is a nearly silent clip
 - Row 25: House of Cards (Radiohead), hook, Db Dorian / Db Aeolian?, 10 s
-- Row 26: Is It True (Tame Impala), verse, Ab Mixolydian?, 24 s. The main bed stops on this row
+- Row 26: Is It True (Tame Impala), verse, Ab Mixolydian?, 24 s. Drums and bass only from here: the music part is a nearly silent clip
 - Row 27: House of Cards (Radiohead), chorus, Ab Mixolydian?, 22 s. Loops
 - Row 28: House of Cards (Radiohead), verse, Db Mixolydian?, 36 s
 - Row 29: Finale (Beach House), verse, Eb Dorian?, 32 s
@@ -624,10 +628,11 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
 - Row 46: Through Me (Beach House), chorus, Bb Aeolian?, 35 s
 - Row 47: Through Me (Beach House), verse, Db Ionian?, 19 s
 - Row 48: High School Sweethearts (Melanie Martinez), verse, Eb Dorian?, 48 s
+- Row 49: House of Cards (Radiohead), chorus, Ab Mixolydian?, 33 s. Loops. Row 49: comes back every 64 beats
 
 ## Ab set, 118.8 BPM
 
-File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
 
 ### Row 1 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
@@ -702,6 +707,7 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
 - Row 46: Shift Your Gaze (The Life and Times), chorus, C Phrygian?, 39 s
 - Row 47: Through Me (Beach House), verse, C Phrygian?, 27 s
 - Row 48: Tomorrow's Dust (Tame Impala), verse, Eb Mixolydian?, 36 s
+- Row 49: Finale (Beach House), verse, Db Ionian?, 18 s. Row 49: with the Gravity bed, looping cleanly every 28 beats
 
 ## Eb set, 80.0 BPM
 
@@ -774,7 +780,7 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
 
 ## Bb set, 165.0 BPM
 
-File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
+File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
 
 ### Row 1 bed: Coat of Arms (The Life and Times)
 
@@ -847,6 +853,7 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3
 - Row 47: The Noose (A Perfect Circle), verse, G Phrygian / G Aeolian?, 36 s
 - Row 48: Runaway (Beach House), verse, Bb Ionian?, 23 s
 - Row 49: Through Me (Beach House), verse, D Phrygian?, 20 s
+- Row 50: The Lucid Dream (The Life and Times), phrase, F Lydian?, 7 s. Row 50: with the The Lucid Dream bed, looping cleanly every 24 beats
 
 ## F set, 87.2 BPM
 
