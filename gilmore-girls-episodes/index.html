@@ -47,13 +47,13 @@
 <header>
   <div class="kicker">Gilmore Girls · episode-level anatomy index</div>
   <h1>Gilmore Girls, episode by episode</h1>
-  <p class="sub">An episode-level analysis index on the TV-anatomy-OS pattern: per episode, a scene map, the character arcs, and the theme, each grounded in verbatim lines from the local transcripts. Built one episode per pass; the index now spans into Season 5.</p>
+  <p class="sub">An episode-level analysis index on the TV-anatomy-OS pattern: per episode, a scene map, the character arcs, and the theme, each grounded in verbatim lines from the local transcripts. Built one episode per pass; the index now covers Seasons 1 through 5.</p>
   <div class="chips">
     <span class="chip"><b>21</b> of 21 season-1 episodes</span>
     <span class="chip"><b>22</b> of 22 season-2 episodes</span>
     <span class="chip"><b>22</b> of 22 season-3 episodes</span>
     <span class="chip"><b>22</b> of 22 season-4 episodes</span>
-    <span class="chip"><b>21</b> of 22 season-5 episodes</span>
+    <span class="chip"><b>22</b> of 22 season-5 episodes</span>
     <span class="chip"><b>153</b> episodes inventoried</span>
     <span class="chip"><b>3</b> artifacts per episode</span>
     <span class="chip">verbatim-grounded</span>
@@ -1295,7 +1295,17 @@ const EPS5 = [
     {t:"Mitchum sits Rory down after the staff meeting and gives his verdict on her future in journalism", q:"And I have to tell you, you don't got it."},
     {t:"Emily, quoted on Pol Pot and anthrax, settles the matter through a closed door", q:"And we won't talk about it again, ever."},
     {t:"Rory borrows Melville's narrator to tell Logan what kind of night she is having", q:"I feel like knocking people's hats off."}],
-   arc:"Kirk, who has saved $247,868 from eleven years of odd jobs, outbids Luke for the Twickum house, and Luke takes his case to the town elders in their steam room, where one of them recalls his nine years of waiting for Lorelai and the rest agree to let him have it. Lorelai comes home tipsy with Luke from the magazine party in New York, finds herself craving an apple as she did when she was carrying Rory, and confides in a doctor and her daughter but never in Luke, while Sookie delivers a girl named Martha and sends Jackson off for a vasectomy the same day. Emily trades in her sponsored ballerina Pola for a Russian dancer named Mikhail, and Lorelai's cover story arrives at the house with its jokes about her mother, one of them about Stalin, who killed Mikhail's family. Mitchum tells Rory she would make a great assistant, and she skips Friday dinner for the engagement party of Logan's sister, quarrels with him beside the yacht, talks him into taking a boat that is not theirs, and ends the night on the phone asking Lorelai to come and get her."},
+   arc:"Kirk, who has saved $247,868 from eleven years of odd jobs, outbids Luke for the Twickham house, and Luke takes his case to the town elders in their steam room, where one of them recalls his nine years of waiting for Lorelai and the rest agree to let him have it. Lorelai comes home tipsy with Luke from the magazine party in New York, finds herself craving an apple as she did when she was carrying Rory, and confides in a doctor and her daughter but never in Luke, while Sookie delivers a girl named Martha and sends Jackson off for a vasectomy the same day. Emily trades in her sponsored ballerina Pola for a Russian dancer named Mikhail, and Lorelai's cover story arrives at the house with its jokes about her mother, one of them about Stalin, who killed Mikhail's family. Mitchum tells Rory she would make a great assistant, and she skips Friday dinner for the engagement party of Logan's sister, quarrels with him beside the yacht, talks him into taking a boat that is not theirs, and ends the night on the phone asking Lorelai to come and get her."},
+  {code:"S05E22", title:"A House Is Not a Home",
+   theme:"The Season 5 finale has Rory leave Yale on the word of one publisher, and the plan Lorelai made for her daughter is taken over by the parents she went to for help.",
+   beats:[
+    {t:"Lorelai, waiting at the Bridgeport police desk, vouches for a daughter who has just been booked", q:"But on the whole, the kid is an angel."},
+    {t:"At Weston's, Rory repeats Mitchum's verdict as settled fact", q:"He said I can't do it, so I can't do it."},
+    {t:"Mrs. Kim refuses to let Lane come home because the band has hit a rut", q:"Kims don't give up."},
+    {t:"Luke, inside the three days he has to back out, finds Taylor and gives up the Twickham house", q:"Forget the whole damn thing, I don't need it anymore."},
+    {t:"Richard and Emily tell Lorelai what they have decided without her", q:"She will be moving into the pool house here with us."},
+    {t:"Lorelai, after hearing Luke plan how to get Rory back to class, asks him a question", q:"Luke, will you marry me?"}],
+   arc:"Lorelai collects Rory from jail with ink on her hands and a June 3 court date, and the next day Rory tells her at Weston's that she is not going back to Yale. Lorelai asks Richard and Emily to help her talk Rory out of it at Friday dinner, and they agree, until Rory comes to the house and tells Richard that everything is falling apart; by the time Lorelai arrives to plan the evening, they have given Rory the pool house and promised to find her a job. Luke signs for the Twickham house, learns that Lorelai is still mulling the offer from the Durham Group, blurts out a question about kids that he will not explain, and cancels the purchase without telling her he had made it. Mrs. Kim books Lane's band for two months on the Seventh-day Adventist circuit she once played with a tambourine band, and Lorelai, listening to Luke promise to drive Rory to school and sit through her classes, proposes to him."},
 ];
 
 function clean(s){return (s||"").replace(/[—–]/g,", ").replace(/…|\.\.\./g,",").replace(/ ,/g,",");}
