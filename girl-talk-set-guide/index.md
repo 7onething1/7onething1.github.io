@@ -1297,3 +1297,13 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r10
 - Slow Sigil - Baby Audio (Slow Sigil (witch house)), 75.0 BPM
 - Slow Sigil (Slow Sigil (witch house)), 75.0 BPM
 - Stadium Lights (Stadium Lights (Stadium loops)), 115.0 BPM
+
+## Mashup previews, unranked and unheard
+
+- 01: Dreams Tonite (Alvvays) over Doused (DIIV), 85 BPM
+- 02: Andromeda (Weyes Blood) over The Day The World Went Away (Nine Inch Nails), 130.1 BPM
+- 03: Tomorrow's Dust (Tame Impala) over What Is the Light? (The Flaming Lips), 100 BPM
+- 05: How Long Have You Known (DIIV) over IS THIS A CULT? (Melanie Martinez), 73 BPM
+- 06: The Day The World Went Away (Nine Inch Nails) over Everybody Wants to Love You (live) (Japanese Breakfast), 129.9 BPM
+- 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
+- 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
