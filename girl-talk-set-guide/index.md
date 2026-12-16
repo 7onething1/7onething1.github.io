@@ -1279,23 +1279,24 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r11
 
 ## Other ready sets
 
-- RapSet_Prototype_v1 (Girl Talk Rap Set)
-- RapSet_v1 (Girl Talk Rap Set)
-- GTOB_IDS_Audition (Girl Talk Oberheim IDS), 80.0 BPM
-- Recording v3 - Song 6 (90bpm) (Indie rock Recording), 90.0 BPM
-- 02_Taxi_Lights_160bpm_v2 (Indie rock sets 02-09 repaired), 160.0 BPM
-- 03_After_Hours_Parish_107bpm_v2 (Indie rock sets 02-09 repaired), 107.0 BPM
-- 04_Slow_Build_Harbor_80bpm_v2 (Indie rock sets 02-09 repaired), 80.0 BPM
-- 05_Straight_Line_Summer_120bpm_v2 (Indie rock sets 02-09 repaired), 120.0 BPM
-- 06_Three_Porches_159bpm_v2 (Indie rock sets 02-09 repaired), 159.0 BPM
-- 07_Fourth_Floor_Feedback_90bpm_v2 (Indie rock sets 02-09 repaired), 90.0 BPM
-- 08_Ledger_Lines_166bpm_v2 (Indie rock sets 02-09 repaired), 166.0 BPM
-- 09_Fun_Ish_130bpm_v2 (Indie rock sets 02-09 repaired), 130.0 BPM
-- Salt Air Cassette (Salt Air Cassette (chillwave)), 100.0 BPM
-- Slow Sigil - All 1272 Pack WAVs (Slow Sigil (witch house)), 75.0 BPM
-- Slow Sigil - Baby Audio (Slow Sigil (witch house)), 75.0 BPM
-- Slow Sigil (Slow Sigil (witch house)), 75.0 BPM
-- Stadium Lights (Stadium Lights (Stadium loops)), 115.0 BPM
+- Song 1, 4:15 (Finished Girl Talk songs), 82.0 BPM, folder _outputs/girl-talk-song-2026-12-15
+- RapSet_Prototype_v1 (Girl Talk Rap Set), folder _outputs/rap-set-plan/prototype_v1
+- RapSet_v1 (Girl Talk Rap Set), folder _outputs/rap-set-plan/set_v1
+- GTOB_IDS_Audition (Girl Talk Oberheim IDS), 80.0 BPM, folder _outputs/girl-talk-oberheim-midi/als
+- Recording v3 - Song 6 (90bpm) (Indie rock Recording), 90.0 BPM, folder _outputs/indie-rock-recording
+- 02_Taxi_Lights_160bpm_v2 (Indie rock sets 02-09 repaired), 160.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 03_After_Hours_Parish_107bpm_v2 (Indie rock sets 02-09 repaired), 107.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 04_Slow_Build_Harbor_80bpm_v2 (Indie rock sets 02-09 repaired), 80.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 05_Straight_Line_Summer_120bpm_v2 (Indie rock sets 02-09 repaired), 120.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 06_Three_Porches_159bpm_v2 (Indie rock sets 02-09 repaired), 159.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 07_Fourth_Floor_Feedback_90bpm_v2 (Indie rock sets 02-09 repaired), 90.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 08_Ledger_Lines_166bpm_v2 (Indie rock sets 02-09 repaired), 166.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- 09_Fun_Ish_130bpm_v2 (Indie rock sets 02-09 repaired), 130.0 BPM, folder _outputs/indie-rock-drum-sets/sets_repaired
+- Salt Air Cassette (Salt Air Cassette (chillwave)), 100.0 BPM, folder _outputs/chillwave-song/Chillwave Song Project
+- Slow Sigil - All 1272 Pack WAVs (Slow Sigil (witch house)), 75.0 BPM, folder _outputs/witch-house-song/Slow Sigil Project
+- Slow Sigil - Baby Audio (Slow Sigil (witch house)), 75.0 BPM, folder _outputs/witch-house-song/Slow Sigil Project
+- Slow Sigil (Slow Sigil (witch house)), 75.0 BPM, folder _outputs/witch-house-song/Slow Sigil Project
+- Stadium Lights (Stadium Lights (Stadium loops)), 115.0 BPM, folder _outputs/stadium-song/Stadium Song Project
 
 ## Mashup previews, unranked and unheard
 
