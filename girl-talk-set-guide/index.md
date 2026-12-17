@@ -1282,6 +1282,8 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r11
 - Song 1, 4:15 (Finished Girl Talk songs), 82.0 BPM, folder _outputs/girl-talk-song-2026-12-15
 - Song 1 doubled, 8:23 (Finished Girl Talk songs), 82.0 BPM, folder _outputs/girl-talk-song-2026-12-15
 - Song 2, more singers, 4:02 (Finished Girl Talk songs), 87.2 BPM, folder _outputs/girl-talk-song-02-2026-12-16
+- Song 3, one rap, 4:41 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-song-03-one-rap-2026-12-16
+- Rap song, fixed version, 5:11 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
 - RapSet_Prototype_v1 (Girl Talk Rap Set), folder _outputs/rap-set-plan/prototype_v1
 - RapSet_v1 (Girl Talk Rap Set), folder _outputs/rap-set-plan/set_v1
 - GTOB_IDS_Audition (Girl Talk Oberheim IDS), 80.0 BPM, folder _outputs/girl-talk-oberheim-midi/als
