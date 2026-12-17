@@ -1,6 +1,30 @@
 # Girl Talk mashups
 
-New: two longer runs built from clips in the current APC40 sets. They were assembled by script, not recorded in Ableton. The Stray Kids vocals are not in a set yet. Everything on this page uses the stems from before the lossless redo.
+Three longer runs built from clips in the current APC40 sets. They were assembled by script, not recorded in Ableton. Run 3 is the newest and uses some of the cleaner stems. Runs 1 and 2 and the December 8 tests use the old ones. The Stray Kids vocals are not in a set yet.
+
+## Run 3, 165 BPM, a full song shape
+
+[Play](run4-bb-165bpm-multi-clip.flac), 2:19
+
+- 0:00 Hummer (Smashing Pumpkins) over Instant Destiny (Tame Impala)
+- 0:11 Videotape (Radiohead) over Instant Destiny (second loop) (Tame Impala)
+- 0:17 Bodysnatchers (Radiohead) over Instant Destiny (second loop) (Tame Impala)
+- 0:23 Over And Over (Beach House) over New Romance (Beach House)
+- 0:29 Hummer (Smashing Pumpkins) over New Romance (Beach House)
+- 0:32 Hummer (Smashing Pumpkins) over New Romance (Beach House), drums from Posthumous Forgiveness
+- 0:34 All I Need (Radiohead) over Posthumous Forgiveness (Tame Impala)
+- 0:46 Some People (Goldfrapp) over Coat of Arms (The Life and Times)
+- 0:58 A Chorus Of Crickets (The Life and Times) over Coat of Arms (second loop) (The Life and Times)
+- 1:09 A Chorus Of Crickets (The Life and Times) over Instant Destiny (second loop) (Tame Impala)
+- 1:17 On Track (Tame Impala) over Instant Destiny (second loop) (Tame Impala)
+- 1:18 On Track (Tame Impala) over Instant Destiny (second loop) (Tame Impala), drums from Instant Destiny
+- 1:21 Old Souls (The Life and Times) over Instant Destiny (Tame Impala)
+- 1:28 Today (Smashing Pumpkins) over Instant Destiny (Tame Impala)
+- 1:33 All I Need (Radiohead) over Posthumous Forgiveness (Tame Impala)
+- 1:44 Charlotte St (The Life and Times) over Coat of Arms (The Life and Times)
+- 1:53 Charlotte St (The Life and Times) over Coat of Arms (The Life and Times), drums from Posthumous Forgiveness
+- 1:56 All I Need (Radiohead) over Posthumous Forgiveness (Tame Impala)
+- 2:08 Shift Your Gaze (The Life and Times) over Instant Destiny (Tame Impala)
 
 ## Run 1, 84 BPM, with Melanie Martinez
 
