@@ -1352,6 +1352,25 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14
 - Song 2, more singers, 4:02 (Finished Girl Talk songs), 87.2 BPM, folder _outputs/girl-talk-song-02-2026-12-16
 - Song 3, one rap, 4:41 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-song-03-one-rap-2026-12-16
 - Rap song, fixed version, 5:11 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
+- Run 1, G set, 84 BPM (not opened in Ableton yet) (Girl Talk runs), 84.1 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/G
+- Run 2, B set, 120 BPM (not opened in Ableton yet) (Girl Talk runs), 120.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/B
+- Run 3, Bb set, 165 BPM (not opened in Ableton yet) (Girl Talk runs), 165.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/Bb
+- D set, APC40 version (not opened in Ableton yet) (APC40 versions), 82.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/D
+- Db2 set, APC40 version (not opened in Ableton yet) (APC40 versions), 117.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/Db
+- F set, APC40 version (not opened in Ableton yet) (APC40 versions), 87.2 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/F
+- Rap set Run 4 (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/runs_v1
+- Rap set Run 3 (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/runs_v1
+- Rap set Run 2 (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/runs_v1
+- Rap set v5, rap 5 below music (Music +5, the chosen balance) (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/raps_up_v1
+- Prototype v5, rap 5 below music (Music +5, the chosen balance) (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/raps_up_v1
+- Rap set v4, rap 4 above (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/raps_up_v1
+- Prototype v4, rap 4 above (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/raps_up_v1
+- Rap set v3, rap raised (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/raps_up_v1
+- Prototype v3, rap raised (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/raps_up_v1
+- Rap set v2 (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/set_v1
+- Prototype v2 (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/prototype_v1
+- Rap set v1, match 1 only (not opened in Ableton yet) (Girl Talk Rap Set), folder _outputs/rap-set-plan/set_v1
+- Rap song, first version, 5:11 (not opened in Ableton yet) (Girl Talk Rap Set), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
 - RapSet_Prototype_v1 (Girl Talk Rap Set), folder _outputs/rap-set-plan/prototype_v1
 - RapSet_v1 (Girl Talk Rap Set), folder _outputs/rap-set-plan/set_v1
 - GTOB_IDS_Audition (Girl Talk Oberheim IDS), 80.0 BPM, folder _outputs/girl-talk-oberheim-midi/als

@@ -54,7 +54,7 @@ cache read $1.50/Mtok) as a scale reference. Actual billing was a $200/month Cla
 
 ## Next step
 
-Submit at `support.claude.com` under billing, signed in as `7onething1@gmail.com`. Paste the message
+Submit at `support.claude.com` under billing, signed in as `[your Claude account email]`. Paste the message
 block from the live page. Ask explicitly for a human reviewer. Do not delete the `.jsonl` transcripts
 while the request is open.
 

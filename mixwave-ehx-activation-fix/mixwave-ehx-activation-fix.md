@@ -23,7 +23,7 @@ nothing owed.
 
 ## The purchase, and where it actually stalled
 
-The checkout used **brandonxchavez@gmail.com**, which is Gmail account `u/2` in the same Chrome
+The checkout used **[the store account]**, which is Gmail account `u/2` in the same Chrome
 profile. Both order emails are there, and both order status pages confirm delivery.
 
 | Item | Status | Evidence |
@@ -48,7 +48,7 @@ That step was done, so the licenses reached the account. **Deposit is not activa
 been waiting in the Available bin ever since.
 
 The two mailboxes hold different halves of the story, which is what made this look like a delivery
-failure. `7onething1@gmail.com` holds only marketing. `brandonxchavez@gmail.com` holds the orders:
+failure. `[the main account]` holds only marketing. `[the store account]` holds the orders:
 
 ```
 MixWave  | #MW58682 | Your order is complete    | 4 Aug 4:56 PM   Big Muff
@@ -125,7 +125,7 @@ checkin time = 195 seconds ago
 
 ## License state
 
-iLok cloud session open under `7onething1@gmail.com`. 25 authorizations active, zero MixWave.
+iLok cloud session open under `[the main account]`. 25 authorizations active, zero MixWave.
 
 Active: Universal Audio (175B & 176, Warm 4, Dream 65, PolyMAX, SSL G Bus, SSL E Channel,
 Teletronix LA-2A, Teletronix LA-3A, Waterfall B3, Lexicon 224, Pultec Passive EQ, Fairchild Tube
