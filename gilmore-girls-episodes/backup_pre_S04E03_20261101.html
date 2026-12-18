@@ -40,29 +40,19 @@
   footer b{color:var(--ink)}
   @media(max-width:540px){h1{font-size:1.6rem}}
 </style>
-<style id="kidmode-css">
-.mode-btn{position:fixed;top:12px;right:12px;z-index:9999;padding:9px 16px;border:none;border-radius:999px;background:#4E8079;color:#fff;font:600 14px/1 system-ui,-apple-system,sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.22)}
-body.kids .mode-btn{background:#B4503E}
-body.kids .mode-btn::before{content:"🧒  "}
-#kidpanel{display:none}
-body.kids #kidpanel{display:block;max-width:760px;margin:62px auto 12px;background:#fff7e8;border:2px solid #4E8079;border-radius:18px;padding:20px 24px;font:18px/1.7 system-ui,-apple-system,sans-serif;color:#2b2820}
-body.kids #kidpanel h3{font-family:"Fredoka","Comic Sans MS",sans-serif;color:#4E8079;margin:0 0 8px;font-size:22px}
-body.kids #kidpanel b{color:#B4503E}
-body.kids{font-size:1.04em}
-</style>
 </head>
 <body>
 
-<div id="kidpanel"><h3>Kid mode 🧒</h3><p>This page is <b>Gilmore Girls, episode by episode</b>. It is one of the projects Brandon built and put online. The grown-up details are below, tap Grown-up mode to read them the normal way.</p></div>
 <div class="wrap">
 <header>
   <div class="kicker">Gilmore Girls · episode-level anatomy index</div>
   <h1>Gilmore Girls, episode by episode</h1>
   <p class="sub">An episode-level analysis index on the TV-anatomy-OS pattern: per episode, a scene map, the character arcs, and the theme, each grounded in verbatim lines from the local transcripts. Built one episode per pass; the index now spans into Season 3.</p>
   <div class="chips">
-    <span class="chip"><b>21</b> of 22 season-1 episodes</span>
+    <span class="chip"><b>21</b> of 21 season-1 episodes</span>
     <span class="chip"><b>22</b> of 22 season-2 episodes</span>
-    <span class="chip"><b>18</b> of 22 season-3 episodes</span>
+    <span class="chip"><b>22</b> of 22 season-3 episodes</span>
+    <span class="chip"><b>2</b> of 22 season-4 episodes</span>
     <span class="chip"><b>153</b> episodes inventoried</span>
     <span class="chip"><b>3</b> artifacts per episode</span>
     <span class="chip">verbatim-grounded</span>
@@ -73,6 +63,8 @@ body.kids{font-size:1.04em}
   <div class="grid-s1" id="grid2"></div>
   <div style="font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gb-maroon);margin-top:14px">Season 3</div>
   <div class="grid-s1" id="grid3"></div>
+  <div style="font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gb-maroon);margin-top:14px">Season 4</div>
+  <div class="grid-s1" id="grid4"></div>
 </header>
 
 <h2 style="color:var(--gb-maroon);font-size:1.25rem;margin:34px 0 4px;border-bottom:3px solid var(--gb-orange);padding-bottom:4px;display:inline-block">Season 1</h2>
@@ -81,6 +73,8 @@ body.kids{font-size:1.04em}
 <div id="episodes-s2"></div>
 <h2 style="color:var(--gb-maroon);font-size:1.25rem;margin:40px 0 4px;border-bottom:3px solid var(--gb-orange);padding-bottom:4px;display:inline-block">Season 3</h2>
 <div id="episodes-s3"></div>
+<h2 style="color:var(--gb-maroon);font-size:1.25rem;margin:40px 0 4px;border-bottom:3px solid var(--gb-orange);padding-bottom:4px;display:inline-block">Season 4</h2>
+<div id="episodes-s4"></div>
 
 <footer>
   <p><b>Method.</b> Each episode's transcript at <code>~/Projects/tv-scripts/text/GilmoreGirls-*.txt</code> is grepped for its load-bearing beats, and every claim is anchored to a verbatim line. Scene map, character arcs, and theme map mirror the community-agentic-os per-episode schema. One episode per pass; this page redeploys as the index grows.</p>
@@ -739,14 +733,101 @@ const EPS3 = [
    {t:"Emily reads the repayment as the end of the arrangement that bought the Fridays", q:"You are released from your obligation, Lorelai"},
    {t:"Lorelai refuses Rory's version of her own parents", q:"it was not all warm and it was definitely not all fuzzy"}],
   arc:"Rory tells the Friday table she picked Yale and both grandparents deny ever having wanted it, which retires the one position the family has been arguing from for three years. Richard then books his own daughter through his secretary for a coffee meeting and hands her a check for seventy-five thousand dollars, the payout on a real-estate investment he made in her name the night she was born, and he describes it as a legal obligation he cannot avoid, which is the framing that lets her take it. Lorelai spends the money on the one thing it buys outright, the Chilton debt, and hands Emily the full repayment in the middle of her own birthday dinner, and Emily hears it as the cancellation of Friday nights, since the loan was what bought those Fridays in the first place. Richard's instruction to keep the money quiet surfaces in the same scene, so Emily ends the evening holding two people who kept it from her and goes upstairs releasing Lorelai from an obligation nobody wanted said out loud. Around that, Luke spends his five donated handyman hours finding out Jess drives to Wal-Mart instead of school, offers a raise and car insurance to buy the attendance back, gets refused, and then delivers the entire surveillance report to Nicole's parents as his answer about children, and Rory spends the week holding the town's pizza vendors to a plan they keep trying to shrink, so the party arrives with a pizza big enough to have been worth the fight and a daughter telling her mother the loan should have been repaid some other way."},
+ {code:"S03E19", title:"Keg! Max!",
+  theme:"Every private arrangement in the episode gets taken out in public, and none of them survives the night.",
+  beats:[
+   {t:"The first Friday with no Hartford dinner finds Richard hosting sixty people", q:"I think we wound up with 55 or 60"},
+   {t:"Chilton installs Lorelai as Grad Night treasurer while she is not in the room", q:"we took a little vote and you won"},
+   {t:"Jess hears the attendance count that already decided his senior year", q:"Thirty-one days you've been out"},
+   {t:"Paris argues the yacht venue by handing the Boosters a casualty list", q:"I've also included a list of maritime disasters from the past fifty years"},
+   {t:"Max asks for measured distance in the same talk where he admits he cannot hold it", q:"I can't be held responsible for what I do around you"},
+   {t:"Lane ends the Young Chui cover story by phone after a beer and a half", q:"The charade is over"},
+   {t:"Jess turns the argument upstairs back onto Rory", q:"I did not invite you up here"}],
+  arc:"The first Friday without a Hartford dinner leaves Lorelai and Rory with nothing planned, and the guilty check-in call Rory makes finds Richard throwing a party for sixty people, which converts the rift into a joke at their daughters' expense. Chilton pulls Lorelai back inside through a threatening letter and a Booster Club vote taken before she arrived, so she spends the week holding a cash box she is eighteen dollars short on and standing ten feet from Max Medina, who asks for permanent distance in the same conversation where he says he cannot be held responsible for what he does near her. Kyle's party then runs the other three collapses at once: Jess learns from the principal that thirty-one absences cost him the diploma and the prom, Lane drinks a beer and a half and ends the Young Chui arrangement in a phone call to her mother, and Rory follows Jess upstairs into an argument that leaves her unable to say what she did wrong. Dean walks in on the end of it, the brawl pulls in Dave and Young Chui over the same prom date problem, and the police shut the party down with a broken Hummel on the floor."},
+ {code:"S03E20", title:"Say Goodnight, Gracie",
+  theme:"Fran's death moves the Dragonfly into reach on the same weekend three other households have their futures settled by somebody other than the person living inside them.",
+  beats:[
+   {t:"Fran dies and Sookie goes straight to the property, then straight to the guilt", q:"we wished for the property, not this!"},
+   {t:"Dave recites a character reference to Mrs. Kim and lands the real request last", q:"I really, really want to take your daughter to the prom"},
+   {t:"Lorelai closes the inn with the estate lawyer during the funeral procession", q:"if the check clears, it's all yours"},
+   {t:"Dean delivers the engagement to Rory as a decision already finished", q:"I asked Lindsay to marry me"},
+   {t:"Jimmy identifies himself across the diner counter after Luke warned him off", q:"I'm your father"},
+   {t:"Luke's ultimatum about repeating twelfth grade ends the arrangement", q:"Then you gotta go"}],
+  arc:"The morning after Kyle's party, Luke writes the check that keeps charges from being filed and converts every dollar Jess earns at the diner into restitution, and Lorelai's guilty call to Hartford gets Emily restating that she cancelled an obligation rather than a relationship. Fran Weston dies that afternoon, and Sookie and Lorelai spend the day holding real grief alongside the knowledge that the Dragonfly Inn is now a property with no heir, a position they resolve by trailing the estate lawyer through the funeral walk until he tells them the sale is theirs for a cleared check. The same two days close the other three households by the same method, with Mrs. Kim granting the prom after Dave reads her his list of qualifications and then reads the entire Bible overnight chasing a line that turns out to be Shakespeare, and Dean handing Rory his engagement as finished news with the newspaper announcement already set to run. Jimmy arrives, gets threatened by Luke in the town square, and introduces himself to Jess at the diner counter anyway, and when Luke's ultimatum about repeating twelfth grade meets Jess's refusal, the episode ends with Jess on a bus telling Rory he could not get prom tickets."},
+ {code:"S03E21", title:"Here Comes the Son",
+  theme:"Jess crosses the country to ask his father for a month of floor space, and the same request for room gets made and refused in Hartford on the same night.",
+  beats:[
+   {t:"Rory meets finals week with a schedule that leaves no slack", q:"Every single moment of every single day from now until graduation is accounted for"},
+   {t:"Luke finds the safe and the room emptied, and reports it as relief", q:"Exactly like gone gone"},
+   {t:"Luke names the verdict he has already passed on himself", q:"I failed him"},
+   {t:"The Yale aid letter reads the repaid seventy-five thousand as money still in hand", q:"my daughter did not qualify for financial aid"},
+   {t:"Rory hands Paris the college advice she has never applied to her own family", q:"Just decide whatever it is you wanna do and do it"},
+   {t:"Emily moves dinner off seven o'clock to avoid owing an invitation", q:"I don't have a dinnertime, Lorelai"},
+   {t:"Lorelai stops managing the Hartford rift and closes it", q:"I can't come back here anymore, I'm done"},
+   {t:"Jimmy grounds his refusal in the only thing he can prove about himself", q:"I left you because I wasn't a father"},
+   {t:"Jess strips the ask down to what he actually came for", q:"I just need a place to crash"},
+   {t:"Rory learns from her own yearbook what the school already decided", q:"One more stupid speech that I have to write"}],
+  arc:"Rory enters finals week behind a schedule that accounts for every moment until graduation, and the one item it cannot absorb is the Yale letter denying aid, which reads Richard's seventy-five thousand dollars as money the household still holds. Lorelai spends a phone call explaining to a financial aid officer that the check went straight back to the people who wrote it, so the single act that bought the Chilton debt back now prices Yale out of reach. Jess leaves Stars Hollow without telling anyone, which Luke discovers at the safe and delivers to Lorelai as a relief he does not sound convinced by, and the hour follows Jess to Venice, where Sasha keeps a house of strays and Jimmy keeps a hot dog stand and a grievance about pickle labels. The two Hartford scenes stage the refusal Jimmy is working toward, with Emily pushing dinner past seven o'clock so that no rule of manners can force an invitation, which is what finally gets Lorelai to say out loud that she is done coming back. Jimmy's no runs longer and lands more honestly, since he grounds it in never having been a father and in a five-year run of barely holding his own life together, and he still hands the decision to Sasha, so Jess ends the hour holding a maybe and Rory ends it learning from her own yearbook that she was named valedictorian and owes one more speech."},
+ {code:"S03E22", title:"Those Are Strings, Pinocchio",
+  theme:"The Season 3 finale has Rory negotiate her own way into Yale, and the price she agrees to reaches Lorelai before the graduation is over.",
+  beats:[
+   {t:"Rory names the gap between the plan and the gear", q:"I never actually pictured us with backpacks"},
+   {t:"Lorelai reads the Alaska cruise as a proposal and Luke refuses the reading", q:"Romantic cruises say commitment, my friend"},
+   {t:"Luke's inspection clears the Dragonfly as worth the repair money", q:"You're gonna spend money, but it's not a pit"},
+   {t:"John delivers the owners' direction on the Independence Inn", q:"Mom's leaning toward selling"},
+   {t:"Lorelai throws a party for the closing and relabels it", q:"Nothing but exciting new challenges"},
+   {t:"The lost income takes her share of the Dragonfly with it", q:"I can't swing my share of the money"},
+   {t:"The Yale aid denial traces back to the repaid seventy-five thousand", q:"it made it look like we have money"},
+   {t:"Rory prices her own tuition deal in Hartford", q:"I will reinstate Friday night dinners with me"},
+   {t:"Rory holds the loan structure against Richard's push to gift it", q:"I want it to be a loan, because otherwise it's too easy"},
+   {t:"Lorelai names the attachment that gives the hour its title", q:"Hello, Pinocchio, those are strings"},
+   {t:"Rory scores the arrangement as having no loser", q:"It's a win-win-win situation"},
+   {t:"The valedictory address puts Lorelai above the books", q:"the person I most wanted to be was her"},
+   {t:"Rory closes the Jess line herself on a silent call", q:"I may have loved you, but I just need to let it go"},
+   {t:"Lorelai leaves Luke one instruction before his trip", q:"Don't get engaged"},
+   {t:"Mother and daughter mark Chilton on the way out", q:"People need to know we were here"}],
+  arc:"The Independence Inn closes for good in the week Rory graduates, and Lorelai answers it with champagne, Herb Alpert and a speech about new challenges that nobody at Sookie's table believes. The closing takes her steady income, so the Dragonfly bid she and Sookie had already won on Luke's inspection goes dead, and the Yale aid denial compounds it, since Richard's repaid seventy-five thousand dollars still reads on paper as money the household holds. Rory settles both problems in one visit to Hartford, offering Richard and Emily a loan repaid in installments plus a standing Friday night dinner, and she keeps it structured as a loan when Richard pushes to make it a gift. Lorelai hears the terms at the ceremony and names them as strings, which is where the episode gets its title, and Rory answers that the dinners were her own idea and obligate only her. The valedictory address names Richard and Emily twin pillars and puts Lorelai above every book Rory has lived inside, and the hour closes on three goodbyes, with Rory ending the Jess line on a silent phone call, Lorelai handing Luke one instruction about Nicole, and the two of them scratching reversed initials into a Chilton baseboard."},
+];
+
+const EPS4 = [
+ {code:"S04E01", title:"Ballrooms and Biscotti",
+  theme:"Rory's planned last week at home shrinks to two days, and everyone who believed they held a claim on her time moves to collect it at once.",
+  beats:[
+   {t:"Lorelai lays out a scheduled goodbye week", q:"The final week of Rory Gilmore's life"},
+   {t:"A misread letter deletes the week", q:"My orientation is Saturday"},
+   {t:"Taylor prices the refused appearance as Yale distance", q:"Just consider yourself passed"},
+   {t:"Rory names the fear the fight leaves behind", q:"I don't want to be the anti-town girl"},
+   {t:"Rory holds the Hartford deal she signed alone", q:"This is why I get to go to Yale"},
+   {t:"Lorelai discovers the deal never bound her", q:"Oddly liberating feeling"},
+   {t:"Emily audits the trip against her own address book", q:"You didn't look up one of our friends?"},
+   {t:"Emily collects on the empty chair", q:"Tonight is my night with Rory"},
+   {t:"Luke's cruise returns three announcements at once", q:"We got married"},
+   {t:"Lorelai states the stake in the hostage night", q:"This is my last night with my daughter"},
+   {t:"The salvaged tradition arrives damaged and accepted", q:"They're all broken"}],
+  arc:"Lorelai and Rory land back in Stars Hollow with a written schedule for the last week before Yale, and a date Rory copied down wrong cuts that week to two days. The compression forces a triage, and the item Lorelai offers to cut is Friday night dinner, which Rory refuses because the dinners are the price she personally agreed to for her tuition. Lorelai registers in the same breath that the deal obligates Rory alone, skips Hartford for the first time, and Emily answers the empty chair by holding Rory through hours of taped ballroom-dancing competitions and informing Lorelai she is under no obligation to them any longer. Around that fight the town files its own claims, with Taylor reading the refused Ice Cream Queen appearance as Yale having already taken Rory, Kirk collecting on a forgotten souvenir, and Luke coming back from the cruise married to Nicole, expecting a child, and already arranging the divorce."},
+ {code:"S04E02", title:"The Lorelais' First Day at Yale",
+  theme:"Move-in day runs on Lorelai's staging of the milestone, and by nightfall both Gilmores have found reasons to postpone the goodbye they drove up to perform.",
+  beats:[
+   {t:"Lorelai hunts a photograph to mark the departure", q:"This is my daughter going off to college"},
+   {t:"Luke revokes the truck mid-driveway over the stick shift", q:"You can't borrow my truck"},
+   {t:"Luke learns a no-fault split has named him the defendant", q:"We accidentally got married and now we want out"},
+   {t:"Lorelai forces a reset at the suite door", q:"You will be in the moment"},
+   {t:"Her character testimony hands the firm nothing usable", q:"when I think of Luke Danes, I think nothing"},
+   {t:"Luke states the only settlement he wants", q:"I want those three hours back"},
+   {t:"Paris arrives as a suitemate with a hired coach", q:"Terrence is my life coach"},
+   {t:"Rory pages her mother back within the afternoon", q:"Four hours at Yale and I'm already homesick"},
+   {t:"Rory measures the homesickness against her legal adulthood", q:"Adults don't want their mommies"},
+   {t:"The misprinted student ID lands on the same nerve", q:"I don't even exist"},
+   {t:"The scheduled goodbye is renegotiated into a sleepover", q:"No, stay the night"}],
+  arc:"The drive to New Haven opens with Lorelai hunting for a photograph that will certify the departure, and every staging fails because Rory is already tracking tours, ID distribution and a campus map that tore in transit. Lorelai answers by forcing a do-over at the suite door, making Rory walk in a second time with nothing scheduled in her head, then leaves twice, once for a second truckload of furnishings she decides the other mothers have made mandatory and once for a goodbye that holds for about four hours. Back in Stars Hollow the divorce turns adversarial on Luke, whose refusal of any settlement reads to Nicole's firm as a bargaining posture, and Lorelai's volunteered character testimony about his hermit life gives them nothing to work against. Rory's page brings Lorelai back to a suite containing Paris, a life coach, a sixteen-year-old suitemate who memorizes conversational facts in advance, and a student ID printed with the wrong name, and the first night becomes a hallway potluck with Lorelai claiming the discarded Yale mattress she had spent two days trying to get out of Luke's truck."},
 ];
 
 function clean(s){return (s||"").replace(/[—–]/g,", ").replace(/…|\.\.\./g,",").replace(/ ,/g,",");}
 document.getElementById('palette').innerHTML = "<b>Palette: The Grand Budapest Hotel</b> (Wes Anderson). Built 2026-06-11.";
 
-function dotGrid(prefix, doneSet){
+function dotGrid(prefix, doneSet, count){
   let g="";
-  for(let e=1;e<=22;e++){
+  for(let e=1;e<=count;e++){
     const code = prefix+String(e).padStart(2,"0");
     g += `<div class="ep-dot ${doneSet.has(code)?'done':'pend'}" title="${code}">${e}</div>`;
   }
@@ -767,13 +848,16 @@ function renderEps(list){
 
 const done1 = new Set(EPS.map(e=>e.code));
 const done2 = new Set(EPS2.map(e=>e.code));
-document.getElementById('grid').innerHTML = dotGrid("S01E", done1);
-document.getElementById('grid2').innerHTML = dotGrid("S02E", done2);
+document.getElementById('grid').innerHTML = dotGrid("S01E", done1, 21);
+document.getElementById('grid2').innerHTML = dotGrid("S02E", done2, 22);
 document.getElementById('episodes').innerHTML = renderEps(EPS);
 document.getElementById('episodes-s2').innerHTML = renderEps(EPS2);
 const done3 = new Set(EPS3.map(e=>e.code));
-document.getElementById('grid3').innerHTML = dotGrid("S03E", done3);
+document.getElementById('grid3').innerHTML = dotGrid("S03E", done3, 22);
 document.getElementById('episodes-s3').innerHTML = renderEps(EPS3);
+const done4 = new Set(EPS4.map(e=>e.code));
+document.getElementById('grid4').innerHTML = dotGrid("S04E", done4, 22);
+document.getElementById('episodes-s4').innerHTML = renderEps(EPS4);
 </script>
 
 </body>

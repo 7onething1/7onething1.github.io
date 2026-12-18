@@ -52,6 +52,7 @@
     <span class="chip"><b>21</b> of 21 season-1 episodes</span>
     <span class="chip"><b>22</b> of 22 season-2 episodes</span>
     <span class="chip"><b>22</b> of 22 season-3 episodes</span>
+    <span class="chip"><b>13</b> of 22 season-4 episodes</span>
     <span class="chip"><b>153</b> episodes inventoried</span>
     <span class="chip"><b>3</b> artifacts per episode</span>
     <span class="chip">verbatim-grounded</span>
@@ -62,6 +63,8 @@
   <div class="grid-s1" id="grid2"></div>
   <div style="font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gb-maroon);margin-top:14px">Season 3</div>
   <div class="grid-s1" id="grid3"></div>
+  <div style="font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gb-maroon);margin-top:14px">Season 4</div>
+  <div class="grid-s1" id="grid4"></div>
 </header>
 
 <h2 style="color:var(--gb-maroon);font-size:1.25rem;margin:34px 0 4px;border-bottom:3px solid var(--gb-orange);padding-bottom:4px;display:inline-block">Season 1</h2>
@@ -70,6 +73,8 @@
 <div id="episodes-s2"></div>
 <h2 style="color:var(--gb-maroon);font-size:1.25rem;margin:40px 0 4px;border-bottom:3px solid var(--gb-orange);padding-bottom:4px;display:inline-block">Season 3</h2>
 <div id="episodes-s3"></div>
+<h2 style="color:var(--gb-maroon);font-size:1.25rem;margin:40px 0 4px;border-bottom:3px solid var(--gb-orange);padding-bottom:4px;display:inline-block">Season 4</h2>
+<div id="episodes-s4"></div>
 
 <footer>
   <p><b>Method.</b> Each episode's transcript at <code>~/Projects/tv-scripts/text/GilmoreGirls-*.txt</code> is grepped for its load-bearing beats, and every claim is anchored to a verbatim line. Scene map, character arcs, and theme map mirror the community-agentic-os per-episode schema. One episode per pass; this page redeploys as the index grows.</p>
@@ -784,6 +789,206 @@ const EPS3 = [
   arc:"The Independence Inn closes for good in the week Rory graduates, and Lorelai answers it with champagne, Herb Alpert and a speech about new challenges that nobody at Sookie's table believes. The closing takes her steady income, so the Dragonfly bid she and Sookie had already won on Luke's inspection goes dead, and the Yale aid denial compounds it, since Richard's repaid seventy-five thousand dollars still reads on paper as money the household holds. Rory settles both problems in one visit to Hartford, offering Richard and Emily a loan repaid in installments plus a standing Friday night dinner, and she keeps it structured as a loan when Richard pushes to make it a gift. Lorelai hears the terms at the ceremony and names them as strings, which is where the episode gets its title, and Rory answers that the dinners were her own idea and obligate only her. The valedictory address names Richard and Emily twin pillars and puts Lorelai above every book Rory has lived inside, and the hour closes on three goodbyes, with Rory ending the Jess line on a silent phone call, Lorelai handing Luke one instruction about Nicole, and the two of them scratching reversed initials into a Chilton baseboard."},
 ];
 
+const EPS4 = [
+ {code:"S04E01", title:"Ballrooms and Biscotti",
+  theme:"Rory's planned last week at home shrinks to two days, and everyone who believed they held a claim on her time moves to collect it at once.",
+  beats:[
+   {t:"Lorelai lays out a scheduled goodbye week", q:"The final week of Rory Gilmore's life"},
+   {t:"A misread letter deletes the week", q:"My orientation is Saturday"},
+   {t:"Taylor prices the refused appearance as Yale distance", q:"Just consider yourself passed"},
+   {t:"Rory names the fear the fight leaves behind", q:"I don't want to be the anti-town girl"},
+   {t:"Rory holds the Hartford deal she signed alone", q:"This is why I get to go to Yale"},
+   {t:"Lorelai discovers the deal never bound her", q:"Oddly liberating feeling"},
+   {t:"Emily audits the trip against her own address book", q:"You didn't look up one of our friends?"},
+   {t:"Emily collects on the empty chair", q:"Tonight is my night with Rory"},
+   {t:"Luke's cruise returns three announcements at once", q:"We got married"},
+   {t:"Lorelai states the stake in the hostage night", q:"This is my last night with my daughter"},
+   {t:"The salvaged tradition arrives damaged and accepted", q:"They're all broken"}],
+  arc:"Lorelai and Rory land back in Stars Hollow with a written schedule for the last week before Yale, and a date Rory copied down wrong cuts that week to two days. The compression forces a triage, and the item Lorelai offers to cut is Friday night dinner, which Rory refuses because the dinners are the price she personally agreed to for her tuition. Lorelai registers in the same breath that the deal obligates Rory alone, skips Hartford for the first time, and Emily answers the empty chair by holding Rory through hours of taped ballroom-dancing competitions and informing Lorelai she is under no obligation to them any longer. Around that fight the town files its own claims, with Taylor reading the refused Ice Cream Queen appearance as Yale having already taken Rory, Kirk collecting on a forgotten souvenir, and Luke coming back from the cruise married to Nicole, expecting a child, and already arranging the divorce."},
+ {code:"S04E02", title:"The Lorelais' First Day at Yale",
+  theme:"Move-in day runs on Lorelai's staging of the milestone, and by nightfall both Gilmores have found reasons to postpone the goodbye they drove up to perform.",
+  beats:[
+   {t:"Lorelai hunts a photograph to mark the departure", q:"This is my daughter going off to college"},
+   {t:"Luke revokes the truck mid-driveway over the stick shift", q:"You can't borrow my truck"},
+   {t:"Luke learns a no-fault split has named him the defendant", q:"We accidentally got married and now we want out"},
+   {t:"Lorelai forces a reset at the suite door", q:"You will be in the moment"},
+   {t:"Her character testimony hands the firm nothing usable", q:"when I think of Luke Danes, I think nothing"},
+   {t:"Luke states the only settlement he wants", q:"I want those three hours back"},
+   {t:"Paris arrives as a suitemate with a hired coach", q:"Terrence is my life coach"},
+   {t:"Rory pages her mother back within the afternoon", q:"Four hours at Yale and I'm already homesick"},
+   {t:"Rory measures the homesickness against her legal adulthood", q:"Adults don't want their mommies"},
+   {t:"The misprinted student ID lands on the same nerve", q:"I don't even exist"},
+   {t:"The scheduled goodbye is renegotiated into a sleepover", q:"No, stay the night"}],
+  arc:"The drive to New Haven opens with Lorelai hunting for a photograph that will certify the departure, and every staging fails because Rory is already tracking tours, ID distribution and a campus map that tore in transit. Lorelai answers by forcing a do-over at the suite door, making Rory walk in a second time with nothing scheduled in her head, then leaves twice, once for a second truckload of furnishings she decides the other mothers have made mandatory and once for a goodbye that holds for about four hours. Back in Stars Hollow the divorce turns adversarial on Luke, whose refusal of any settlement reads to Nicole's firm as a bargaining posture, and Lorelai's volunteered character testimony about his hermit life gives them nothing to work against. Rory's page brings Lorelai back to a suite containing Paris, a life coach, a sixteen-year-old suitemate who memorizes conversational facts in advance, and a student ID printed with the wrong name, and the first night becomes a hallway potluck with Lorelai claiming the discarded Yale mattress she had spent two days trying to get out of Luke's truck."},
+ {code:"S04E03", title:"The Hobbit, the Sofa and Digger Stiles",
+  theme:"Three separate parties move to set the terms of a life that is not theirs, and the one Gilmore who rehearses an objection spends the whole week failing to deliver it.",
+  beats:[
+   {t:"Emily refurnishes the shared common room unasked", q:"My granddaughter's a Yalie now"},
+   {t:"She prices the gift as position rather than comfort", q:"Status matters"},
+   {t:"Rory names what the furniture converts", q:"it kind of makes it my room"},
+   {t:"Lorelai collects on the warning she gave about the loan", q:"she threw in an ottoman"},
+   {t:"Paris reframes the open door as hosting, not attending", q:"Going is passive"},
+   {t:"Lorelai widens the ask past coursework", q:"I'm talking about experiencing things"},
+   {t:"Paris stages a replacement self for the first party", q:"I can wipe out the last 18 years"},
+   {t:"The staged self lasts one evening", q:"This room is closed"},
+   {t:"Sookie accepts the catering job before Lorelai answers", q:"and I just took it"},
+   {t:"The menu fight is a fight over whose party it is", q:"Kids aren't gonna eat this"},
+   {t:"Sookie turns one afternoon into a verdict on the pregnancy", q:"I'm gonna be a bad mother"},
+   {t:"Jason states the proposition flatly", q:"I want to be your partner"},
+   {t:"He names revenge as part of the motive", q:"I really want to piss off my dad"},
+   {t:"Richard files the arrangement as drama he gets to enjoy", q:"It's downright Elizabethan"},
+   {t:"Emily breaks with him over the father, not the deal", q:"He is the boy's father"},
+   {t:"The confrontation Rory rehearsed all week never lands", q:"It wasn't the right moment"}],
+  arc:"Emily replaces Rory's entire common room with twenty-five thousand dollars of furniture and a wired entertainment center, having measured the suite during class hours and talked her way past the freshman counselor, and Rory keeps all of it after Lorelai recites the exact speech Emily would answer an objection with. The confrontation Rory then resolves to deliver at Friday dinner gets pre-empted by Richard's own announcement and dies unspoken, which makes the loan Rory signed for her tuition the second thing in two episodes that binds her alone. Paris treats the hallway party as the instrument that will retire eighteen years of her own reputation, forces the open door over Rory's objection, recruits Lorelai by telephone to argue her side, then clears the room herself once the Hartford legacy pair Emily sent to befriend Rory start holding court on voter ignorance and sunscreen. Sookie books a Lord of the Rings birthday party before Lorelai has agreed to the catering company at all, cooks a chafing-dish menu no eight-year-old will touch, and reads the hour as proof she should not be having a child, so Lorelai runs the party on frozen pizza and self-decorated cupcakes and talks her back off the verdict, and in Hartford Jason Stiles buys into Richard's firm on a motive that is half ambition and half revenge on his father, which delights Richard and costs him Emily's support in the same conversation."},
+ {code:"S04E04", title:"Chicken or Beef?",
+  theme:"Three separate blockades in one week turn out to be tolls nobody actually had standing to charge, and Lorelai pays every one before finding out the price was invented.",
+  beats:[
+   {t:"Kirk installs an alarm in the house with nobody home", q:"the pretty spinster living all alone"},
+   {t:"The staircase becomes a route to be read rather than walked", q:"Just follow the Post-its"},
+   {t:"Rory walks into the town square mid-decoration for her ex's wedding", q:"Frost the town"},
+   {t:"Michel answers the Dragonfly offer by holding his leverage", q:"I'll think about it"},
+   {t:"Dean converts the accidental meeting into an invitation", q:"Come to my wedding"},
+   {t:"The invitation is priced as a catering choice", q:"Chicken or beef?"},
+   {t:"Rory and Lorelai hand the decision to something outside themselves", q:"Fate's making us"},
+   {t:"Luke rejects the premise instead of the conclusion", q:"There is no fate"},
+   {t:"Taylor halts the groundbreaking by mail", q:"have a historical day"},
+   {t:"Lorelai rehearses the business voice before she has to use it", q:"the personal from the business"},
+   {t:"The town meeting swallows the presentation whole", q:"The Happiest Doughnut"},
+   {t:"Taylor finally names the actual price", q:"I want an ice-cream truck"},
+   {t:"The thing Lorelai traded for was never Luke's to withhold", q:"It's a public street"},
+   {t:"She files the week as a conversion rather than a swindle", q:"The meek shall not inherit the earth!"},
+   {t:"The groom says the wrong name in Luke's apartment", q:"Why didn't she love me?"},
+   {t:"Luke spends what he heard on four words to Rory", q:"Don't go to Dean's wedding"},
+   {t:"The closing frame inverts who owns the inn", q:"it's like we're a part of its life"}],
+  arc:"Kirk wires a security system into the house in Lorelai's absence, cranks the siren past reason on purpose, and leaves the staircase as a Post-it path neither Gilmore can read the next morning, which sets the shape of the week, an obstacle installed by someone who meant well and consulted nobody. Rory walks into the square mid-decoration for Dean's wedding after Lane forgets to warn her, and the accident pushes Dean into an invitation he delivers as a catering question, which the Gilmores accept by assigning the decision to fate rather than owning it, over Luke's flat refusal of the whole category. Taylor stops the Dragonfly groundbreaking with a mailed cease-and-desist, buries the presentation under a fourth-grader's story contest, invents a dawn walk-through and a transparent porch built over the rotting one, and names his real price only at the end, an ice-cream truck on a public street Luke never controlled and would have conceded on request, so Lorelai reads her own capitulation as a business education and announces a new self with pointy teeth. Luke carries the drunk groom upstairs, hears Rory's name where Lindsay's belongs, and spends that knowledge the next morning telling Rory to stay away from the church without saying why, which closes the week with the two Gilmores holding sledgehammers for a staged demolition photograph at an inn Lorelai describes as outliving them both."},
+ {code:"S04E05", title:"The Fundamental Things Apply",
+  theme:"Rory's first college date turns dating into a procedure she was never taught, and the people advising her cannot agree that any procedure exists.",
+  beats:[
+   {t:"Babette prescribes bulbs for the emptied house", q:"distract me from my current emptiness"},
+   {t:"Lorelai reclassifies Rory's entire romantic record", q:"You did not date"},
+   {t:"Rory's stated objection to Trevor is a water bottle", q:"He carries a bottle of water"},
+   {t:"Rory engineers the invitation without issuing one", q:"I just made sure he knew I was available."},
+   {t:"Emily audits the method rather than the boy", q:"How you conduct yourself socially"},
+   {t:"Lorelai reads the designer's Hartford job as a leak", q:"Natalie knows my mother."},
+   {t:"She names the premise her whole life runs on", q:"the complete, total separation of my life"},
+   {t:"Luke traces the bad week to tickets bought on faith", q:"I broke my own rule."},
+   {t:"Lorelai reassigns the ritual Rory's absence vacated", q:"Tomorrow night is usually movie night."},
+   {t:"Paris convenes the suite as a tribunal", q:"This meeting is about healing"},
+   {t:"The date fails on logistics rather than on Trevor", q:"Everyone is staring because they know"},
+   {t:"The borrowed excuse fails by working too well", q:"But we made up the draft."},
+   {t:"Luke and Lorelai split on how recognition happens", q:"within seconds of meeting them"},
+   {t:"Lorelai's counter-method requires volume", q:"a girl's got to hunt a little"},
+   {t:"Emily pries the promise loose and reads it as a ban", q:"she'd made you certain promises"},
+   {t:"Rory declines the boy who needed no procedure", q:"I don't think so, but thanks."}],
+  arc:"Rory turns down a classmate's casual dinner invitation over a water bottle and a semester in Barcelona, and Lorelai answers by auditing the record and ruling that two long relationships do not amount to having dated. Rory reverses herself by narrating her own hunger at Trevor until he issues the invitation, then spends Saturday night finding that the ritual carries mechanics nobody taught her, a shared side of the table, a forgotten roster of his siblings, and an anecdote about restaurant mints that stops the conversation cold. Lorelai spends the same evening installing Luke in the movie-night slot Rory's absence vacated, where his rule against planning more than two days out gets traced back to Yankees tickets bought for a marriage already ending, and the two of them argue the question Rory phones in about, Luke holding that recognition takes seconds and Lorelai holding that a person works through a long run of non-contenders first. Around that argument Lorelai learns the Dragonfly's designer remodeled Emily's second floor, extracts a promise of separation that Emily pries loose within a day by leaning on the woman directly, and the week closes with Marty asking Rory for coffee on the night she has decided the whole apparatus is a pointless societal ritual."},
+ {code:"S04E06", title:"An Affair to Remember",
+  theme:"A party the man it was thrown for never heard about gets cancelled by him, and the week measures what each Gilmore does when the work they built is ruled out of date.",
+  beats:[
+   {t:"Emily's neighborhood grievance turns on a question of scale", q:"King-size, Lorelai, king-size"},
+   {t:"The partnership gets photographed before it is signed", q:"Important men doing important things"},
+   {t:"Richard hands Emily the whole event with one condition", q:"Just make sure it's dignified"},
+   {t:"Sookie books the Gilmore job for what it pays", q:"Nothing pays like your mother does"},
+   {t:"Emily builds a trap out of a flyer that was never sent", q:"There is no flyer"},
+   {t:"Lorelai answers the grievance by invoking the contract", q:"Then fire us, Mom"},
+   {t:"The contract is granted in the form of an audition", q:"I'd like you to do a test meal, Lorelai."},
+   {t:"Lorelai reads the approval as a predator's game", q:"The whale was just toying with us"},
+   {t:"Jason substitutes a weekend he believes sells better", q:"I've organized a trip to Atlantic City"},
+   {t:"He prices the old format as the thing to discard", q:"Let's not give our clients canapés, Richard"},
+   {t:"Emily delivers the firing as a report on taste", q:"and the people who plan them"},
+   {t:"She files 36 years of the work under someone else's name", q:"I do this for your father"},
+   {t:"Lorelai names the job the decision eliminated", q:"you put her out of work"},
+   {t:"The dinner is accepted on the ground that it will offend", q:"Yes, my mother would hate it"},
+   {t:"Kirk rehearses the date on tape before living it", q:"Talking, eating, making conversation"},
+   {t:"The date fails his script by going well", q:"This is not how it's supposed to go"},
+   {t:"Lorelai refuses the complaint instead of solving it", q:"You are gonna suck it up"},
+   {t:"Rory buys her adaptability back for twenty dollars", q:"I'll give you $20 for the tree"}],
+  arc:"Emily treats the catering contract as the occasion to collect on never having been told the company existed, manufacturing a flyer Lorelai never sent and then granting the job only after a tasting staged as an audition in her own dining room, with Sookie in her eighth month carrying courses back and forth. Lorelai gets through it by insisting the arrangement is a business transaction rather than a favor, and that footing collapses two days later when Jason, who was never told about the party at all, sells Richard a client weekend in Atlantic City and the canapés along with the woman who planned them become the thing being retired. Emily comes to the house to fire the caterers and does it as a neutral report on changing taste, offers receipts, and files her own 36 years of this work as something done for Richard, so Lorelai drives to Jason's office to demand the party back and gets an apology for Emily, a flat refusal to reverse the decision, and a dinner invitation she accepts on the stated ground that her mother would hate it. Around that, Kirk tapes a full dress rehearsal of his date and panics at the diner when the real one goes well, and Rory loses the single tree on campus she had certified as the perfect place to work, gets told to stop complaining rather than be rescued, and recovers the spot for twenty dollars using her own freshly announced theory of going with the flow as the argument."},
+ {code:"S04E07", title:"The Festival of Living Art",
+  theme:"A week in which three people are judged on an old record instead of a present performance, and each verdict is overturned by the person it was meant to settle.",
+  beats:[
+   {t:"Taylor takes on an obligation another town dropped", q:"I offered Stars Hollow to be the host"},
+   {t:"Jackson reveals the delivery plan as a done decision", q:"We're skipping the hospital"},
+   {t:"Bo prices his presence at the birth in lost wages", q:"I get time-and-a-half on Saturdays"},
+   {t:"The midwife reassigns every adult to a single purpose", q:"We're all here to serve the baby"},
+   {t:"Lorelai is cut from her role over a seven-year-old record", q:"You flinched"},
+   {t:"Patty sides with the town's memory against her", q:"The whole town saw it"},
+   {t:"Rory offers to withhold her own casting as leverage", q:"You'll be the Renoir girl, end of story"},
+   {t:"Kirk builds a performance out of research", q:"Christ ate a lot of lentils"},
+   {t:"A half-shipped prop nearly ends the festival", q:"We're missing half the table"},
+   {t:"Kirk argues the festival back open while still in character", q:"This is but a crisis of faith"},
+   {t:"Luke does the job he spent the week refusing", q:"Christ's table was broken, so I fixed it"},
+   {t:"The band grades the guitarist on his birth year", q:"dude rocks, but dude's too old"},
+   {t:"Gil's account of the band he lost reverses the vote", q:"But I'm not stopping this time"},
+   {t:"Sookie's panic is that the pregnancy has no exit", q:"It's not coming out"},
+   {t:"Lorelai answers the panic with evidence instead of advice", q:"It's my baby box"},
+   {t:"Nicole reframes the divorce as something pausable", q:"We can postpone it"},
+   {t:"Lorelai concedes the charge on her way to the curtain", q:"I am a big fat flincher"},
+   {t:"Rory's instruction is nerve rather than technique", q:"This is mental"},
+   {t:"The tableau's feud spills onstage", q:"Christ, Judas, stop fighting"},
+   {t:"A frozen finale is broken by the thing everyone was waiting for", q:"It's Sookie's baby pager"}],
+  arc:"Taylor inherits a festival another town dropped after a flood and spends the week defending a borrowed obligation against a prop table that arrives half shipped, a Christ and a Judas who will not stop fighting, and his own readiness to pack it in, and what argues him back into it is Kirk refusing to break character long enough to ask whether a long road makes the destination worth less. Lorelai loses the Renoir role to a flinch the town remembers better than she does, gets it back only because Rory threatens to withhold her own casting as the original Anthea, and then reaches the curtain having admitted the charge is true, so the scene meant to clear her becomes a test of nerve her daughter can answer only by telling her to close her eyes and go be still. In the garage, Lane's band audits a guitarist on his birth year rather than his playing and votes him out, and the vote reverses when Gil narrates the band he already lost to fighting over money and the years he then spent not touching the instrument, which turns the age they were counting against him into the one thing none of them has yet. Sookie, two weeks past due and managed by a midwife who has sent both husbands out for balloons, arrives at one in the morning convinced the pregnancy has no exit, and Lorelai sets aside the arguing to open a box from 1984 and hand over the mementos instead of the wisdom that was demanded, which is the same move Nicole makes at the diner when she asks to postpone the divorce and date, both of them proposing that a thing already lived through is the evidence it can be done again."},
+ {code:"S04E08", title:"Die Jerk",
+  theme:"Rory is told to print what she actually thinks, and the week counts what a plain statement costs once the person it lands on can walk up and answer it.",
+  beats:[
+   {t:"Doyle spikes the recital review on one word", q:"It was just a bit of a yawn"},
+   {t:"The second rejection names what was missing", q:"Just write what you think"},
+   {t:"Rory defends the line to the woman it describes", q:"No, I compared you to a hippo"},
+   {t:"Doyle rules the damage part of the job", q:"Hurting people's feelings is what we do"},
+   {t:"Luke describes his marriage as a paused errand", q:"We put it on hold"},
+   {t:"Lane's dreaded heirloom turns out to be stock", q:"It's just a jug"}],
+  arc:"Doyle spikes Rory's careful recital review as a yawn and crosses out the next one for hiding what she thought, so she writes the ballet the way she and Lorelai mocked it, bra strap and hippo included, and he loves it. The dancer traces her to the dining hall and the words on the dorm door turn out to be the reply, and the same review gets quoted back with relish at the Gilmore table, where Jason has talked his way into dinner over a cheeseburger and spends it collecting restaurant tips from Emily that he claims are for clients. Doyle refuses a re-review even after learning nothing can be undone, since the show closed early, and tells her the hurt comes with the byline, so she stays on the paper and accepts having made an enemy. Around her, Lorelai walks out of Luke's on finding Nicole there, presses him about a divorce put on hold until the word hassle comes out of him, and leaves hungry a second time, and Lane works up the nerve to refuse the marriage jug only to learn Mrs. Kim has tons of them and invented the story to stop a six-year-old crying."},
+ {code:"S04E09", title:"Ted Koppel's Big Night Out",
+  theme:"The Harvard-Yale game runs the Gilmores through a day of fixed rituals, and the one ritual Richard kept off the schedule is the one that splits the family and sends Lorelai to say yes to Jason.",
+  beats:[
+   {t:"Lorelai turns Jason down on pedigree", q:"You come from my world."},
+   {t:"Luke stakes his diner on the new hire", q:"This town gave me a chance"},
+   {t:"Lorelai jokes with the woman Emily rations to one hello", q:"You're my almost-mommy."},
+   {t:"Emily learns about the lunches", q:"So you've lied to me for the last 39 years."},
+   {t:"Emily turns the blame on the uninvited daughter", q:"You weren't even supposed to come."},
+   {t:"Jason reads the reversal correctly", q:"Whatever it is your mother did today"}],
+  arc:"Lorelai refuses Jason's China Garden reservation because he works with her father and comes from her parents' circle, then talks her way onto Rory's Harvard-Yale outing to save her daughter a day alone with the grandparents, and is walked through Handsome Dan, the fun flask and a tailgate where Richard beams over his granddaughter. Back in Stars Hollow, Luke defends his hire Brennon so firmly that the town takes its lunches to Weston's, and he tells them they have run out of passes for the kid. At the game Lorelai teases Pennilyn Lott, the woman Emily allows one hello and one goodbye a year, and a stray remark about the inn reveals that Richard has lunched with her every year of his marriage, so Emily turns on him and then on Lorelai for coming at all. Lorelai calls Jason, the coveted private room feels like quarantine, the tacos are refused, and the date ends with the two of them sharing back-room chips in a supermarket from the stolen fun flask, where he guesses that her mother is the reason she said yes."},
+ {code:"S04E10", title:"The Nanny and the Professor",
+  theme:"Three people keep their new attachments off the record, and each secret ends up taxing the people standing nearest to it.",
+  beats:[
+   {t:"Michel's babysitting audition ends with Davey under the bed", q:"He doesn't roll the baby under the bed."},
+   {t:"Rory reports that Paris has traded Jamie for a man her grandfather's age", q:"He went to school with Grandpa."},
+   {t:"Jason assigns Lorelai the guest room", q:"I am the world's lightest sleeper."},
+   {t:"Paris comes home late and Rory refuses the details", q:"I smell like pipe tobacco."},
+   {t:"Crystal at the fibromyalgia function tests the secret", q:"This is what I mean about keeping secrets."},
+   {t:"The professor greets Rory on the first day of class", q:"We meet again."}],
+  arc:"Tobin returns from a failed stint as a Mormon to work as Sookie's nanny, and Michel, sure the newcomer means to replace him, volunteers to babysit, invents a blanket game called baby crepe, and rolls Davey under the bed, where Lorelai finds both of them and tells Michel the rivalry lives only in his head. At Yale, Rory comes back early to quiet and finds Paris pretending to have been skiing with Jamie, and she tells Lorelai that Paris is actually seeing Asher Flemming, a sixty-year-old professor who went to school with Richard, then covers for her at the Daily News hat night and asks to hear nothing when Paris comes in late. Lorelai and Jason begin sleeping together, his chronic insomnia sends her to a fully stocked guest room, and she insists they say nothing to her parents because he is in business with Richard, so she first hears through Emily's dinner gossip that he took a date named Crystal to a charity function. Jason argues that the secret will keep producing scenes like this one, Lorelai holds her position and tells him to take Crystal, and Rory sits down in her new seminar to find Flemming at the front of the room, greeting her through the grandfather they share."},
+ {code:"S04E11", title:"In the Clamor and the Clangor",
+  theme:"Stan's restored church bells keep time over a town where three people discover how much they never said out loud.",
+  beats:[
+   {t:"At Stan's funeral Lorelai and Rory count the town's deaths and pick a fifth", q:"That means the fifth hasn't happened yet."},
+   {t:"Luke lets slip at the counter that he moved in with Nicole three weeks earlier", q:"Litchfield is another county."},
+   {t:"Luke shovels Lorelai's walk and erupts at her for caring", q:"I owe you nothing!"},
+   {t:"Hep Alien reaches CBGB's and the booker cancels the set to an empty room", q:"It means you're bumped."},
+   {t:"Breaking the bells in the tower, Lorelai proves Luke never moved and he presses her for the reason", q:"Because I don't want you to move."},
+   {t:"Lane offers Mrs. Kim an honest bargain about the band and college", q:"Children do not make the rules."}],
+  arc:"The bells Stan paid to restore become the episode's metronome, and every character runs off their beat. Luke hides a half move to Litchfield, then charges Lorelai with judging him when she finds the unmade bed and the blender, and her answer in the bell tower is the plainest she has given him. Lane sneaks out for a CBGB's gig that never happens and returns home to tell her mother the truth, which costs her the house. Rory's misread of William's cocktail story runs the same current at Yale, where speaking up first turns out to be the humiliating move."},
+ {code:"S04E12", title:"A Family Matter",
+  theme:"Every household in the episode runs on what goes unsaid, and every attempt to clean up that silence leaves a fresh stain.",
+  beats:[
+   {t:"Liz turns up at the diner and Luke presses her on the son she let go", q:"I'm great at trying, aren't I?"},
+   {t:"Lorelai steers Jason away from the diner after he tailgated Luke's truck", q:"he is the keeper of the coffee."},
+   {t:"Paris breaks up with Jamie by phone on his birthday and credits Rory", q:"Rory showed me the light."},
+   {t:"Emily laughs off the idea of Lorelai and Jason, and Lorelai says nothing", q:"A match made in heaven."},
+   {t:"Coop brings back the stolen car with Jess in it, and Luke rants to Lorelai about family", q:"Show me a happy family, just one."},
+   {t:"Rory reads the bread, the cheese and the missing cable channels as a budget", q:"You're not having money problems?"}],
+  arc:"Liz walks back into the diner after three years with a beaded jewelry booth, a reunion to attend and a new boyfriend she calls the one, and Luke answers her with the inventory of every rescue he has paid for and the reminder that she gave up on Jess. Lorelai spends Jason's morning off ducking the diner because he tailgated Luke's truck on the way in, and after Emily's phone call nearly catches them she promises to tell her mother at Friday dinner, then goes quiet when Emily laughs at the very idea of the pairing. At Yale, Rory's talk with a lonely Jamie leads her to push Paris toward a choice, and Paris makes it in one blunt phone call on his birthday, blaming Rory. Coop tows the stolen Rambler home with Jess inside, Luke tells Lorelai that families are a spill nobody can scrub out, and Rory, reading cheap bread and lost cable channels, asks her mother outright whether money is short."},
+ {code:"S04E13", title:"Nag Hammadi Is Where They Found the Gnostic Gospels",
+  theme:"Everyone in the episode is told to stop helping, and the people who hear it hardest are the ones who never learned another way to love.",
+  beats:[
+   {t:"Lorelai flags down Luke's truck, finds Liz at the wheel, and hears Luke described as a Greek god", q:"He's like my hero, you know."},
+   {t:"Jess turns Luke's plan to rescue Liz from T.J. into a verdict on Luke himself", q:"No one is asking for your help."},
+   {t:"A beer-soaked Luke climbs Lorelai's tree to keep his window promise and repeats the charge against himself", q:"It is my big problem."},
+   {t:"Emily, a table short at the manuscript benefit, casts Lorelai and Jason as a couple for show", q:"You two pretend you're together."},
+   {t:"Liz apologizes to Luke for the secret calls with Jess and thanks him for trying", q:"It never hurts to take a shot."},
+   {t:"Rory outruns Jess, demands an explanation for the silent year, and gets three words", q:"I love you."}],
+  arc:"Lorelai's cracked window waits on Luke because paying a stranger would earn her a lecture, while Liz parks an earring tree on the diner counter, tells Lorelai her brother fixes every mess she makes, and introduces T.J., the man she calls her guy. When Luke tries to recruit Jess against T.J., Jess calls him a martyr who meddles in lives that never asked, and Luke drinks, climbs Lorelai's tree, bleeds on her floor and repeats the charge word for word. In Hartford Emily pads a half-empty table by pairing Lorelai with Jason, and a frosty meeting with his father Floyd sends Richard into war-room mode over a question about golf. At the Firelight festival Liz thanks Luke for trying with Jess, Luke tells T.J. what he thinks of permission, Lorelai warns Jess that Rory has moved on, and Jess chases Rory down the street to say what he never said before he left."}
+];
+
 function clean(s){return (s||"").replace(/[—–]/g,", ").replace(/…|\.\.\./g,",").replace(/ ,/g,",");}
 document.getElementById('palette').innerHTML = "<b>Palette: The Grand Budapest Hotel</b> (Wes Anderson). Built 2026-06-11.";
 
@@ -817,6 +1022,9 @@ document.getElementById('episodes-s2').innerHTML = renderEps(EPS2);
 const done3 = new Set(EPS3.map(e=>e.code));
 document.getElementById('grid3').innerHTML = dotGrid("S03E", done3, 22);
 document.getElementById('episodes-s3').innerHTML = renderEps(EPS3);
+const done4 = new Set(EPS4.map(e=>e.code));
+document.getElementById('grid4').innerHTML = dotGrid("S04E", done4, 22);
+document.getElementById('episodes-s4').innerHTML = renderEps(EPS4);
 </script>
 
 </body>
