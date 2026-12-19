@@ -44,6 +44,7 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 
 
 
+
 ## Abandoned and unfinished work
 
 Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs were checked; 84 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 55 .als files on the Black drive and 631 older revision .als files in clean_build are not listed on this page.
