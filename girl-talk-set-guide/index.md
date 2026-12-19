@@ -39,6 +39,83 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 - Plugin activation and the APC40 hookup.
 - Listening, and the final say by ear.
 
+## Abandoned and unfinished work
+
+Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 12 prepped songs were checked; 7 are in no current set. 20 .als files on the Black drive and 615 older revision .als files in clean_build are not listed on this page.
+
+### Prepped songs
+
+| Song | Stemmed | 48k | Vocal cuts | In a current set |
+|---|---|---|---|---|
+| Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes |
+| Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes |
+| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no |
+| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no |
+| Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no |
+| The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes |
+| Be Sweet (Japanese Breakfast) | no (2 stems) | 0 of 2 | 2 | yes |
+| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no |
+| The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no |
+| The Wretched (Nine Inch Nails) | yes | 6 of 6 | 5 | yes |
+| We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no |
+| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair |
+
+### Black drive .als files not listed here
+
+| File | Folder |
+|---|---|
+| GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als | Black / Girl Talk |
+| GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als | Black / Girl Talk |
+| GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als | Black / Girl Talk |
+| Run 1 - G set 84 BPM.als | Black / Girl Talk Runs |
+| Run 3 - Bb set 165 BPM.als | Black / Girl Talk Runs |
+| Run 2 - B set 120 BPM.als | Black / Girl Talk Runs |
+| RapSet_Prototype_v4_rap_plus4.als | Black / Girl Talk Rap Set |
+| Run4.als | Black / Girl Talk Rap Set |
+| RapSet_v3.als | Black / Girl Talk Rap Set |
+| Run3.als | Black / Girl Talk Rap Set |
+| RapSet_Prototype_v1.als | Black / Girl Talk Rap Set |
+| Run2.als | Black / Girl Talk Rap Set |
+| RapSet_v2.als | Black / Girl Talk Rap Set |
+| RapSet_v4_rap_plus4.als | Black / Girl Talk Rap Set |
+| RapSet_Prototype_v2.als | Black / Girl Talk Rap Set |
+| RapSet_Prototype_v3.als | Black / Girl Talk Rap Set |
+| RapSet_v1.als | Black / Girl Talk Rap Set |
+| GT_RapSong01.als | Black / Girl Talk Rap Set |
+| RapSet_Prototype_v5_rap_minus5.als | Black / Girl Talk Rap Set |
+| RapSet_v5_rap_minus5.als | Black / Girl Talk Rap Set |
+
+### Older revisions in clean_build not listed here
+
+| Folder | .als files |
+|---|---|
+| clean_build/v1 | 41 |
+| clean_build/v1/audition | 12 |
+| clean_build/v1/families/A | 46 |
+| clean_build/v1/families/Ab | 41 |
+| clean_build/v1/families/B | 44 |
+| clean_build/v1/families/Bb | 44 |
+| clean_build/v1/families/D | 47 |
+| clean_build/v1/families/Db | 51 |
+| clean_build/v1/families/E | 38 |
+| clean_build/v1/families/Eb | 34 |
+| clean_build/v1/families/F | 60 |
+| clean_build/v1/families/G | 41 |
+| clean_build/v1/families/Gb | 33 |
+| clean_build/v1/instruments | 2 |
+| clean_build/v1/render_test | 12 |
+| clean_build/v1/render_test_v2 | 8 |
+| clean_build/v1/set_repair_2026-12-13/native_A | 1 |
+| clean_build/v1/set_repair_2026-12-13/native_all | 15 |
+| clean_build/v1/set_repair_2026-12-13/native_keys2 | 4 |
+| clean_build/v1/set_repair_2026-12-13/native_r2 | 15 |
+| clean_build/v1/set_repair_2026-12-13/native_r3 | 1 |
+| clean_build/v1/set_repair_2026-12-13/native_rip | 1 |
+| clean_build/v1/set_repair_2026-12-13/native_swap | 4 |
+| clean_build/v1/set_repair_2026-12-13/native_tempo | 5 |
+| clean_build/v1/top10_set | 11 |
+| clean_build/v1/work/drafts | 4 |
+
 ## C set, 80.0 BPM
 
 File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
