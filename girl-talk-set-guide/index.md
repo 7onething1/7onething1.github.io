@@ -2427,3 +2427,35 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14
 - 06: The Day The World Went Away (Nine Inch Nails) over Everybody Wants to Love You (live) (Japanese Breakfast), 129.9 BPM
 - 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
 - 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
+
+## Bands on this page
+
+27 bands, generated from the set tables, vocal lists, previews, finished songs and the abandoned-work table on this page by bands_lists.py.
+
+- A Perfect Circle
+- Alvvays
+- The Appleseed Cast
+- Atmosphere
+- Beach House
+- Bilal
+- Brandy
+- DIIV (stemming in progress, no cuts yet)
+- The Flaming Lips
+- Freeway
+- Goldfrapp
+- HADES
+- Hooray For Earth
+- Japanese Breakfast
+- Laufey
+- The Life and Times
+- Melanie Martinez
+- Michael Jackson
+- Nine Inch Nails
+- OutKast
+- Portishead
+- Radiohead
+- Shiner
+- Smashing Pumpkins
+- Stray Kids
+- Tame Impala
+- Weyes Blood
