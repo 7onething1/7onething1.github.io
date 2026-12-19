@@ -42,6 +42,7 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 
 
 
+
 ## Abandoned and unfinished work
 
 Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs were checked; 84 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 55 .als files on the Black drive and 631 older revision .als files in clean_build are not listed on this page.
@@ -52,88 +53,88 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 |---|---|---|---|---|---|
 | Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes, but removed in Dec 13 repair (alvvays_archie_marry_me_02) | in a current set |
 | Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes, but removed in Dec 13 repair (alvvays_dreams_tonite_33) | in a current set |
-| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no | open: queued for the revival set |
-| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no | open: queued for the revival set |
-| Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no | open: queued for the revival set |
+| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no | in GT_Revival_01.als |
+| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no | in GT_Revival_01.als |
+| Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
 | The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) | in a current set |
-| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | open: queued for the revival set |
-| The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no | open: queued for the revival set |
-| We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no | open: queued for the revival set |
-| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | open: queued for the revival set |
-| The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
-| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | open: queued for the revival set |
-| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | open: queued for the revival set |
-| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) | open: queued for the revival set |
-| The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | in GT_Revival_01.als |
+| The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no | in GT_Revival_01.als |
+| We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no | in GT_Revival_01.als |
+| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | no usable cuts: every cut that passed the judge failed the usability checks (words x5, speech-like x4) |
+| The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x9) |
+| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | in GT_Revival_01.als |
+| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | in GT_Revival_01.als |
+| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) | in GT_Revival_01.als |
+| The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no | rejected by judge: best 11.1 clashes per 100 notes over Bb row 99 (27 notes, +0 st), limit 4.7 |
+| The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
 | The Appleseed Cast The Argument () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (the_argument_12) | in a current set |
-| The Appleseed Cast 05 Santa Maria () | not traced | 0 of 0 | 16 | no | open: queued for the revival set |
-| The Appleseed Cast 09 Kilgore Trout () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
-| The Appleseed Cast Flowers Falling From Dying Hands () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| The Appleseed Cast 05 Santa Maria () | not traced | 0 of 0 | 16 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x2) |
+| The Appleseed Cast 09 Kilgore Trout () | not traced | 0 of 0 | 9 | no | rejected by judge: best 14.7 clashes per 100 notes over Bb row 99 (34 notes, -1 st), limit 4.7 |
+| The Appleseed Cast Flowers Falling From Dying Hands () | not traced | 0 of 0 | 5 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x4) |
+| The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no | rejected by judge: best 16.4 clashes per 100 notes over Bb row 99 (61 notes, +1 st), limit 4.7 |
 | The Appleseed Cast And Nothing Less () | not traced | 0 of 0 | 10 | yes, but removed in Dec 13 repair (and_nothing_less_04) | in a current set |
-| The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) | open: queued for the revival set |
-| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no | open: queued for the revival set |
-| The Appleseed Cast Clearing Life () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
-| The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) | open: queued for the revival set |
-| The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x1) |
+| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) | in GT_Revival_01.als |
+| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no | in GT_Revival_01.als |
+| The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x2) |
+| The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no | in GT_Revival_01.als |
+| The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no | rejected by judge: best 14.3 clashes per 100 notes over Bb row 99 (21 notes, -2 st), limit 4.7 |
+| The Appleseed Cast Clearing Life () | not traced | 0 of 0 | 1 | no | in GT_Revival_01.als |
+| The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x1) |
 | Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) | in a current set |
-| Portishead Silence () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
-| A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| Portishead Silence () | not traced | 0 of 0 | 6 | no | in GT_Revival_01.als |
+| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no | in GT_Revival_01.als |
+| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x2) |
+| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
 | Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) | in a current set |
 | Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) | in a current set |
-| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| Portishead Hunter () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| Stray Kids Do It () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
-| Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| Brandy Best Friend () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
-| Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| Bilal Fast Lane () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
-| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| Laufey Second Best () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
-| Laufey Clockwork () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| Laufey Lover Girl () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
-| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| Portishead Hunter () | not traced | 0 of 0 | 6 | no | in GT_Revival_01.als |
+| Stray Kids Do It () | not traced | 0 of 0 | 1 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x2) |
+| Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no | no usable cuts: every cut that passed the judge failed the usability checks (speech-like x1, words x2) |
+| Brandy Best Friend () | not traced | 0 of 0 | 4 | no | no usable cuts: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added |
+| Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no | no usable cuts: every cut that passed the judge failed the usability checks (edge x4, speech-like x1) |
+| Bilal Fast Lane () | not traced | 0 of 0 | 2 | no | no usable cuts: every cut that passed the judge failed the usability checks (edge x2) |
+| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | no usable cuts: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183) |
+| Laufey Second Best () | not traced | 0 of 0 | 4 | no | in GT_Revival_01.als |
+| Laufey Clockwork () | not traced | 0 of 0 | 2 | no | no usable cuts: every cut that passed the judge failed the usability checks (speech-like x2) |
+| Laufey Lover Girl () | not traced | 0 of 0 | 2 | no | in GT_Revival_01.als |
+| Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x1) |
+| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no | in GT_Revival_01.als |
+| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no | in GT_Revival_01.als |
 | Hooray For Earth Airs () | not traced | 0 of 0 | 8 | yes, but removed in Dec 13 repair (hooray_for_earth_airs_05) | in a current set |
-| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no | open: queued for the revival set |
-| Shiner Jackie () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
-| Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no | open: queued for the revival set |
-| Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
-| Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
-| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no | open: queued for the revival set |
-| Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
-| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
-| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
-| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no | open: queued for the revival set |
-| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
-| Shiner Endless Summer () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no | open: queued for the revival set |
-| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
-| Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
-| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| Shiner Lazarus () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
-| Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
-| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
-| Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
-| Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
+| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no | in GT_Revival_01.als |
+| Shiner Jackie () | not traced | 0 of 0 | 4 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no | rejected by judge: best 7.7 clashes per 100 notes over Bb row 99 (26 notes, +0 st), limit 4.7 |
+| Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no | in GT_Revival_01.als |
+| Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no | in GT_Revival_01.als |
+| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no | in GT_Revival_01.als |
+| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no | in GT_Revival_01.als |
+| Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no | rejected by judge: best 5.9 clashes per 100 notes over Bb row 99 (17 notes, +2 st), limit 4.7 |
+| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no | in GT_Revival_01.als |
+| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no | in GT_Revival_01.als |
+| Shiner Endless Summer () | not traced | 0 of 0 | 5 | no | in GT_Revival_01.als |
+| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no | in GT_Revival_01.als |
+| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no | in GT_Revival_01.als |
+| Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no | in GT_Revival_01.als |
+| Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no | rejected by judge: best 6.7 clashes per 100 notes over Bb row 99 (15 notes, -2 st), limit 4.7 |
+| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no | in GT_Revival_01.als |
+| Shiner Lazarus () | not traced | 0 of 0 | 3 | no | in GT_Revival_01.als |
+| Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no | in GT_Revival_01.als |
+| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | in GT_Revival_01.als |
+| Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no | rejected by judge: best 8.9 clashes per 100 notes over Bb row 99 (90 notes, -1 st), limit 4.7 |
+| Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no | no usable cuts: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added |
 
 ### Black drive and rap .als files
 
