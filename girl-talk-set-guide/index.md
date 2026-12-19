@@ -41,128 +41,170 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 
 
 
+
 ## Abandoned and unfinished work
 
-Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs were checked; 84 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 20 .als files on the Black drive and 615 older revision .als files in clean_build are not listed on this page.
+Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs were checked; 84 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 55 .als files on the Black drive and 631 older revision .als files in clean_build are not listed on this page.
 
 ### Prepped songs
 
-| Song | Stemmed | 48k | Vocal cuts | In a current set |
-|---|---|---|---|---|
-| Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes, but removed in Dec 13 repair (alvvays_archie_marry_me_02) |
-| Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes, but removed in Dec 13 repair (alvvays_dreams_tonite_33) |
-| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no |
-| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no |
-| Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no |
-| The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) |
-| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no |
-| The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no |
-| We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no |
-| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) |
-| The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no |
-| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no |
-| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) |
-| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) |
-| The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no |
-| The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no |
-| The Appleseed Cast The Argument () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (the_argument_12) |
-| The Appleseed Cast 05 Santa Maria () | not traced | 0 of 0 | 16 | no |
-| The Appleseed Cast 09 Kilgore Trout () | not traced | 0 of 0 | 9 | no |
-| The Appleseed Cast Flowers Falling From Dying Hands () | not traced | 0 of 0 | 5 | no |
-| The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no |
-| The Appleseed Cast And Nothing Less () | not traced | 0 of 0 | 10 | yes, but removed in Dec 13 repair (and_nothing_less_04) |
-| The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no |
-| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) |
-| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no |
-| The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no |
-| The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no |
-| The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no |
-| The Appleseed Cast Clearing Life () | not traced | 0 of 0 | 1 | no |
-| The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) |
-| The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no |
-| Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) |
-| Portishead Silence () | not traced | 0 of 0 | 6 | no |
-| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no |
-| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no |
-| A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no |
-| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no |
-| A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no |
-| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no |
-| Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) |
-| Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) |
-| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no |
-| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no |
-| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no |
-| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no |
-| Portishead Hunter () | not traced | 0 of 0 | 6 | no |
-| Stray Kids Do It () | not traced | 0 of 0 | 1 | no |
-| Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no |
-| Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no |
-| Brandy Best Friend () | not traced | 0 of 0 | 4 | no |
-| Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no |
-| Bilal Fast Lane () | not traced | 0 of 0 | 2 | no |
-| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no |
-| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no |
-| Laufey Second Best () | not traced | 0 of 0 | 4 | no |
-| Laufey Clockwork () | not traced | 0 of 0 | 2 | no |
-| Laufey Lover Girl () | not traced | 0 of 0 | 2 | no |
-| Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no |
-| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no |
-| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no |
-| Hooray For Earth Airs () | not traced | 0 of 0 | 8 | yes, but removed in Dec 13 repair (hooray_for_earth_airs_05) |
-| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no |
-| Shiner Jackie () | not traced | 0 of 0 | 4 | no |
-| Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no |
-| Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no |
-| Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no |
-| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no |
-| Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no |
-| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no |
-| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no |
-| Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no |
-| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no |
-| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no |
-| Shiner Endless Summer () | not traced | 0 of 0 | 5 | no |
-| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no |
-| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no |
-| Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no |
-| Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no |
-| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no |
-| Shiner Lazarus () | not traced | 0 of 0 | 3 | no |
-| Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no |
-| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no |
-| Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no |
-| Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no |
+| Song | Stemmed | 48k | Vocal cuts | In a current set | Status |
+|---|---|---|---|---|---|
+| Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes, but removed in Dec 13 repair (alvvays_archie_marry_me_02) | in a current set |
+| Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes, but removed in Dec 13 repair (alvvays_dreams_tonite_33) | in a current set |
+| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no | open: queued for the revival set |
+| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no | open: queued for the revival set |
+| Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no | open: queued for the revival set |
+| The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) | in a current set |
+| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | open: queued for the revival set |
+| The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no | open: queued for the revival set |
+| We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no | open: queued for the revival set |
+| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | open: queued for the revival set |
+| The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
+| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | open: queued for the revival set |
+| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | open: queued for the revival set |
+| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) | open: queued for the revival set |
+| The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| The Appleseed Cast The Argument () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (the_argument_12) | in a current set |
+| The Appleseed Cast 05 Santa Maria () | not traced | 0 of 0 | 16 | no | open: queued for the revival set |
+| The Appleseed Cast 09 Kilgore Trout () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
+| The Appleseed Cast Flowers Falling From Dying Hands () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| The Appleseed Cast And Nothing Less () | not traced | 0 of 0 | 10 | yes, but removed in Dec 13 repair (and_nothing_less_04) | in a current set |
+| The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) | open: queued for the revival set |
+| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no | open: queued for the revival set |
+| The Appleseed Cast Clearing Life () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) | open: queued for the revival set |
+| The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) | in a current set |
+| Portishead Silence () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
+| A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) | in a current set |
+| Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) | in a current set |
+| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| Portishead Hunter () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| Stray Kids Do It () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| Brandy Best Friend () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
+| Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| Bilal Fast Lane () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| Laufey Second Best () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
+| Laufey Clockwork () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| Laufey Lover Girl () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no | open: queued for the revival set |
+| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| Hooray For Earth Airs () | not traced | 0 of 0 | 8 | yes, but removed in Dec 13 repair (hooray_for_earth_airs_05) | in a current set |
+| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no | open: queued for the revival set |
+| Shiner Jackie () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
+| Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no | open: queued for the revival set |
+| Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no | open: queued for the revival set |
+| Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
+| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no | open: queued for the revival set |
+| Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
+| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no | open: queued for the revival set |
+| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
+| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no | open: queued for the revival set |
+| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
+| Shiner Endless Summer () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no | open: queued for the revival set |
+| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
+| Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
+| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| Shiner Lazarus () | not traced | 0 of 0 | 3 | no | open: queued for the revival set |
+| Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no | open: queued for the revival set |
+| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | open: queued for the revival set |
+| Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no | open: queued for the revival set |
+| Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no | open: queued for the revival set |
 
-### Black drive .als files not listed here
+### Black drive and rap .als files
 
-| File | Folder |
-|---|---|
-| GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als | Black / Girl Talk |
-| GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als | Black / Girl Talk |
-| GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als | Black / Girl Talk |
-| Run 1 - G set 84 BPM.als | Black / Girl Talk Runs |
-| Run 3 - Bb set 165 BPM.als | Black / Girl Talk Runs |
-| Run 2 - B set 120 BPM.als | Black / Girl Talk Runs |
-| RapSet_Prototype_v4_rap_plus4.als | Black / Girl Talk Rap Set |
-| Run4.als | Black / Girl Talk Rap Set |
-| RapSet_v3.als | Black / Girl Talk Rap Set |
-| Run3.als | Black / Girl Talk Rap Set |
-| RapSet_Prototype_v1.als | Black / Girl Talk Rap Set |
-| Run2.als | Black / Girl Talk Rap Set |
-| RapSet_v2.als | Black / Girl Talk Rap Set |
-| RapSet_v4_rap_plus4.als | Black / Girl Talk Rap Set |
-| RapSet_Prototype_v2.als | Black / Girl Talk Rap Set |
-| RapSet_Prototype_v3.als | Black / Girl Talk Rap Set |
-| RapSet_v1.als | Black / Girl Talk Rap Set |
-| GT_RapSong01.als | Black / Girl Talk Rap Set |
-| RapSet_Prototype_v5_rap_minus5.als | Black / Girl Talk Rap Set |
-| RapSet_v5_rap_minus5.als | Black / Girl Talk Rap Set |
+| File | Folder | Status | Replaced by or points to |
+|---|---|---|---|
+| GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Eb/GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als |
+| GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als |
+| GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/A/GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als |
+| GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als |
+| GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als |
+| GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als |
+| GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als |
+| GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r15.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/E/GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r15.als |
+| GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als |
+| GT_Top10_v2d.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/top10_set/GT_Top10_v2d.als |
+| GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als |
+| GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14.als |
+| GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Gb/GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als |
+| GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Ab/GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als |
+| GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als |
+| GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als |
+| Run 1 - G set 84 BPM.als | Black / Girl Talk Runs | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als |
+| Run 3 - Bb set 165 BPM.als | Black / Girl Talk Runs | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als |
+| Run 2 - B set 120 BPM.als | Black / Girl Talk Runs | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als |
+| GT_Song03.als | Black / Girl Talk Rap Set | alias on Black drive | points to girl-talk-song-03-one-rap-2026-12-16/GT_Song03.als |
+| RapSet_Prototype_v4_rap_plus4.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_Prototype_v4_rap_plus4.als |
+| Run4.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/runs_v1/Run4.als |
+| RapSet_v3.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_v3.als |
+| Run3.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/runs_v1/Run3.als |
+| RapSet_Prototype_v1.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/prototype_v1/RapSet_Prototype_v1.als |
+| Run2.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/runs_v1/Run2.als |
+| RapSet_v2.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/set_v1/RapSet_v2.als |
+| RapSet_v4_rap_plus4.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_v4_rap_plus4.als |
+| GT_RapSong01_v2.als | Black / Girl Talk Rap Set | alias on Black drive | points to girl-talk-rap-song-01-2026-12-16/GT_RapSong01_v2.als |
+| RapSet_Prototype_v2.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/prototype_v1/RapSet_Prototype_v2.als |
+| RapSet_Prototype_v3.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_Prototype_v3.als |
+| RapSet_v1.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/set_v1/RapSet_v1.als |
+| GT_RapSong01.als | Black / Girl Talk Rap Set | alias on Black drive | points to girl-talk-rap-song-01-2026-12-16/GT_RapSong01.als |
+| RapSet_Prototype_v5_rap_minus5.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_Prototype_v5_rap_minus5.als |
+| RapSet_v5_rap_minus5.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_v5_rap_minus5.als |
+| RapSet_Prototype_v1.als | rap-set-plan/prototype_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
+| RapSet_Prototype_v2.als | rap-set-plan/prototype_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
+| Run4.als | rap-set-plan/runs_v1 | ready |  |
+| Run3.als | rap-set-plan/runs_v1 | ready |  |
+| Run2.als | rap-set-plan/runs_v1 | ready |  |
+| RapSet_v1_M1only.als | rap-set-plan/set_v1 | superseded | RapSet_v5_rap_minus5.als |
+| RapSet_v2.als | rap-set-plan/set_v1 | superseded | RapSet_v5_rap_minus5.als |
+| RapSet_v1.als | rap-set-plan/set_v1 | superseded | RapSet_v5_rap_minus5.als |
+| RapSet_Prototype_v4_rap_plus4.als | rap-set-plan/raps_up_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
+| RapSet_v3.als | rap-set-plan/raps_up_v1 | superseded | RapSet_v5_rap_minus5.als |
+| RapSet_v4_rap_plus4.als | rap-set-plan/raps_up_v1 | superseded | RapSet_v5_rap_minus5.als |
+| RapSet_Prototype_v3.als | rap-set-plan/raps_up_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
+| RapSet_Prototype_v5_rap_minus5.als | rap-set-plan/raps_up_v1 | ready |  |
+| RapSet_v5_rap_minus5.als | rap-set-plan/raps_up_v1 | ready |  |
+| GT_RapSong01_v2.als | girl-talk-rap-song-01-2026-12-16 | ready |  |
+| GT_RapSong01.als | girl-talk-rap-song-01-2026-12-16 | superseded | GT_RapSong01_v2.als |
+| GT_RapSong01_v2_apc40.als | girl-talk-rap-song-01-2026-12-16 | ready |  |
+| scratch.als | girl-talk-rap-song-01-2026-12-16/work/fit | superseded | the current set for its key family (manifest_current.json) |
+| GT_Song03.als | girl-talk-song-03-one-rap-2026-12-16 | ready |  |
+| GT_Song03_apc40.als | girl-talk-song-03-one-rap-2026-12-16 | ready |  |
 
-### Older revisions in clean_build not listed here
+### Older revisions in clean_build (all superseded by the current set for their key family)
 
 | Folder | .als files |
 |---|---|
+| /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16 | 1 |
+| /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/work/fit | 1 |
+| /Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1 | 2 |
+| /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1 | 6 |
+| /Users/drwu/Projects/_outputs/rap-set-plan/runs_v1 | 3 |
+| /Users/drwu/Projects/_outputs/rap-set-plan/set_v1 | 3 |
 | clean_build/v1 | 41 |
 | clean_build/v1/audition | 12 |
 | clean_build/v1/families/A | 46 |
@@ -189,6 +231,52 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 | clean_build/v1/set_repair_2026-12-13/native_tempo | 5 |
 | clean_build/v1/top10_set | 11 |
 | clean_build/v1/work/drafts | 4 |
+
+<details><summary>/Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16 (1)</summary>
+
+- GT_RapSong01.als
+
+</details>
+
+<details><summary>/Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/work/fit (1)</summary>
+
+- scratch.als
+
+</details>
+
+<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1 (2)</summary>
+
+- RapSet_Prototype_v1.als
+- RapSet_Prototype_v2.als
+
+</details>
+
+<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1 (6)</summary>
+
+- RapSet_Prototype_v3.als
+- RapSet_Prototype_v4_rap_plus4.als
+- RapSet_Prototype_v5_rap_minus5.als
+- RapSet_v3.als
+- RapSet_v4_rap_plus4.als
+- RapSet_v5_rap_minus5.als
+
+</details>
+
+<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/runs_v1 (3)</summary>
+
+- Run2.als
+- Run3.als
+- Run4.als
+
+</details>
+
+<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/set_v1 (3)</summary>
+
+- RapSet_v1.als
+- RapSet_v1_M1only.als
+- RapSet_v2.als
+
+</details>
 
 <details><summary>clean_build/v1 (41)</summary>
 
