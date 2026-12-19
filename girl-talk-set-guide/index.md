@@ -2,6 +2,43 @@
 
 Nobody has opened these versions in Live or listened to them yet. Keys with a question mark are best estimates.
 
+## Since Dec 17
+
+Added Dec 19, 2026. Everything here comes from files on disk. Nobody has opened any of it in Live or listened to it.
+
+### Rap song 1, version 2 (5:11)
+
+GT_RapSong01_v2.als and GT_RapSong01_v2_apc40.als. 114 bars at 88 BPM, 11 vocals (5 verses, 6 hooks), 8 bed songs. Two fixes. Volume jump: the jump from the intro into verse 1 went from +3.91 LU to +2.18 LU (intro music clip gain raised 6.5 dB, plus one new intro bass clip from Not Too Much). Peak 2 now sits 1.55 LU above the verse average. Peak 1 is level with the verses at -17.03 LUFS; it could not be lifted a full LU under the -6 dBFS bed ceiling. Vocal edges: 8 of the 22 edges were cutting into words and were re-cut, the other 14 sit in real gaps and were kept. Balance is unchanged, music 5 LU above the rap. Version 1 is untouched. Folder _outputs/girl-talk-rap-song-01-2026-12-16.
+
+### Song 3, one rap, nine sung (4:41)
+
+GT_Song03.als and GT_Song03_apc40.als. 103 bars at 88 BPM, 10 vocals: 9 sung and 1 rap (Atmosphere, Gotta Lotta Walls, verse 1, bars 46 to 62, not a verse used in rap song 1). Six singers, none with more than two clips: Smashing Pumpkins, Beach House, The Life and Times, Tame Impala, Goldfrapp, Radiohead. 9 bed songs, 17 bed switches, 61 timeline clips, 0 missing samples. Every vocal is 5.0 LU under its bed. Sung vocals move at most 2 semitones; five vocals are stretched 5 to 7.3 percent and are flagged in the song map. Weakest fit by the judge: the Goldfrapp vocal (58.3), over a quiet sparse bed. Folder _outputs/girl-talk-song-03-one-rap-2026-12-16.
+
+### APC40 versions of both songs (Dec 18)
+
+GT_RapSong01_v2_apc40.als and GT_Song03_apc40.als were written on Dec 18. Each copies the song's clips into the APC40 layout from Song 2 (script build_apc40.py), keeping that layout's tracks, racks and returns. Both files carry a Live 11.3.30 header and 8 audio tracks, with 146 and 122 clips (every arrangement clip is mirrored as a session clip). Not opened in Live, and the APC40 itself has not been tried.
+
+### Rap set plan v6 and the Hooray For Earth slots
+
+RAP_SET_PLAN_v6.md and HOORAY_FOR_EARTH_SLOTS_2026-12-17.md. Four slots that plan v2 gave to the two banned artists are now sung Hooray For Earth passages: What'd You Let Go over Instant Destiny, True Loves over Jackie, Hey over Feeling Yourself Disintegrate, and the hook Last, First over Some People. Each has a backup. The judge found no hard fail on any of the eight picks, with composition scores from 66.9 to 79.8. Two caveats stay: two slots play at about 70 BPM instead of the planned 76 and 79, and nobody has listened. No .als was built from v6.
+
+### The 12 key-family sets
+
+No set file has changed since the Dec 17 versions. The file names for all 12 key-family sets on this page match the manifest dated Dec 17. Round 6 results already shown here: every one of the 68 beds has 20 or more different clean vocals, and 48 of 439 old-audio slots were rebuilt.
+
+### Decisions in force
+
+- Rap balance is settled at Music +5: the rap sits 5 LU below the music.
+- The next songs have one rap and the rest sung. Song 3 follows that, and later songs should spread across more singers.
+- The two banned artists are out of the rap set, and the plan names no replacement from them. Hooray For Earth fills those slots.
+- The judge stays frozen at v2.3, so no scorer changed. Every number above is a measurement, and none of it has been heard.
+
+### Waiting on you
+
+- Opening the new sets and songs in Live.
+- Plugin activation and the APC40 hookup.
+- Listening, and the final say by ear.
+
 ## C set, 80.0 BPM
 
 File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
@@ -1352,6 +1389,9 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14
 - Song 2, more singers, 4:02 (Finished Girl Talk songs), 87.2 BPM, folder _outputs/girl-talk-song-02-2026-12-16
 - Song 3, one rap, 4:41 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-song-03-one-rap-2026-12-16
 - Rap song, fixed version, 5:11 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
+- Rap song, version 2, 5:11 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
+- Rap song, version 2, APC40 layout (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
+- Song 3, APC40 layout (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-song-03-one-rap-2026-12-16
 - Run 1, G set, 84 BPM (not opened in Ableton yet) (Girl Talk runs), 84.1 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/G
 - Run 2, B set, 120 BPM (not opened in Ableton yet) (Girl Talk runs), 120.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/B
 - Run 3, Bb set, 165 BPM (not opened in Ableton yet) (Girl Talk runs), 165.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/Bb

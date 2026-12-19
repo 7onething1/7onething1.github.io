@@ -4,6 +4,56 @@
 
 Companion to `index.html` in this folder, which has the color wheel, the vocal cards with bars, and the filterable vocals-by-scenes grid.
 
+## Since Dec 4
+
+Added Dec 19, 2026. This page itself, its 18 scenes and the grid are the Dec 4 build and were not re-scored. What follows is the key work done since, all read from files on disk. Nobody has listened to any of it.
+
+### Key reads for the Hooray For Earth passages
+
+Plan v6 of the rap set fills four open slots with sung Hooray For Earth passages (HOORAY_FOR_EARTH_SLOTS_2026-12-17.md). Each key below is read from the instrumental stems of the song under that passage (guitar, other, piano and bass). Treat each one as a collection of seven notes. Margins run from 0.001 to 0.032, so the home note is a best guess and the other modes of the same notes fit nearly as well. The judge (frozen v2.3) found no hard fail on any of the eight passages.
+
+| Slot | Hooray For Earth song | Span | Best key read | Margin | Same notes, other home note | Bass leans on | Confidence |
+|---|---|---|---|---|---|---|---|
+| Hustler Musik slot | What'd You Let Go | 119.40 to 143.84 s | Db Phrygian | 0.020 | E Mixolydian, Gb Aeolian, D Lydian | Db, E, D | Medium |
+| Hustler Musik backup | Keys | 133.24 to 160.02 s | B Phrygian | 0.003 | A Dorian, C Lydian, D Mixolydian | C, B, A | Low to medium |
+| A Milli slot | True Loves | 3.72 to 32.42 s | Eb Lydian | 0.001 | D Phrygian | Eb, E, D | Low to medium |
+| A Milli backup | Wayout | 66.48 to 97.86 s | C Lydian | 0.012 | B Phrygian, E Aeolian, G Ionian | C, Gb, B | Medium |
+| 6 Foot 7 Foot slot | Hey | 103.00 to 140.28 s | D Ionian | 0.019 | G Lydian, A Mixolydian | D, G, Db | Medium |
+| 6 Foot 7 Foot backup | Wayout | 255.50 to 281.46 s | D Mixolydian | 0.005 | A Dorian, C Lydian, G Ionian | D, C, A | Medium |
+| Hook slot | Last, First | 32.10 to 50.28 s | Db Lydian | 0.032 | C Phrygian, Ab Ionian, Bb Dorian, F Aeolian | Db, C, G | Medium |
+| Hook backup | What'd You Let Go | 226.12 to 239.88 s | Db Phrygian | 0.021 | Gb Aeolian, D Lydian, E Mixolydian | Db, Gb, D | Medium |
+
+### Key labels in the 15 set files
+
+- KEY_CONFLICTS_44.csv, closed Dec 13: 44 clips were checked. 27 are corrected, with the key family backed by at least two bed votes and the home note answered. 17 are uncertain and keep their best-supported key with a question mark: 15 where the family is backed but the home note is not, and 2 where the family itself has under two votes.
+- Dec 13, Goldfrapp: five clip names corrected in sets A, B, C and Eb, names only. The Cologne Cerrone Houdini clips are the chorus (D Mixolydian by chart and bass), though the clip names said Verse. Clowns stays at the likely song key with a question mark, since the chart's chord order was not found in the measured bass.
+- Dec 14, labels checked against the sung notes: QA flagged 31 placements. Relabelled so at least 90 percent of the sung time sits inside the label: Shift Your Gaze 00, Chorus of Crickets 07, Coda 00, Monster Love, Some People, Nude 00, Nude 06 and 07, Disarm 05 and Charlotte St. For Nude 06 and 07 and Disarm 05 the label names the scale only, since the home note is unknown.
+- Kept and marked weak because no scale holds 90 percent of the notes: Bodysnatchers 03 and 06, Disarm 03, Quiet 05, Is It True and Tragic Boogie. Cologne keeps its chart and bass label, though the sung notes fit Db Ionian better, at about 95 percent.
+
+
+### How the new songs use the key work
+
+The rap verses are unpitched, so they carry no key and no shift. In Song 3 (one rap, nine sung) every sung vocal moves at most 2 semitones in Live. No sung vocal is shifted in the file itself. The shifts and stretches below come from its song map.
+
+| Vocal | Song | Live transpose | Stretch to 88 BPM |
+|---|---|---|---|
+| S1 | Cherub Rock (Smashing Pumpkins) | 0 st | +0.80% |
+| S2 | New Romance (Beach House) | 0 st | +6.67% |
+| S3 | Mea Culpa (The Life and Times) | -2 st | -2.65% |
+| S4 | On Track (Tame Impala) | +1 st | +7.32% |
+| S5 | Some People (Goldfrapp) | +2 st | +1.62% |
+| S6 | Masquerade (Beach House) | +2 st | -5.68% |
+| S7 | Instant Destiny (Tame Impala) | -2 st | +6.02% |
+| S8 | Mea Culpa (The Life and Times) | 0 st | -2.65% |
+| S9 | All I Need (Radiohead) | +2 st | 0.00% |
+
+- Rap balance is settled at Music +5, with the rap 5 LU below the music.
+- The two banned artists are out of the rap set.
+- Later songs should spread across more singers. Song 3 uses six, none more than twice.
+
+
+What has not changed: the judge is frozen at v2.3, no set has been opened in Live, and nothing here has been heard.
+
 ## Color wheel (circle of fifths, clockwise from C)
 
 Colors next to each other on the wheel are keys one sharp or flat apart. Same color means the same seven notes.
