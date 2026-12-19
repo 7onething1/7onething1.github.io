@@ -39,26 +39,100 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 - Plugin activation and the APC40 hookup.
 - Listening, and the final say by ear.
 
+
+
 ## Abandoned and unfinished work
 
-Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 12 prepped songs were checked; 7 are in no current set. 20 .als files on the Black drive and 615 older revision .als files in clean_build are not listed on this page.
+Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs were checked; 84 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 20 .als files on the Black drive and 615 older revision .als files in clean_build are not listed on this page.
 
 ### Prepped songs
 
 | Song | Stemmed | 48k | Vocal cuts | In a current set |
 |---|---|---|---|---|
-| Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes |
-| Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes |
+| Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes, but removed in Dec 13 repair (alvvays_archie_marry_me_02) |
+| Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes, but removed in Dec 13 repair (alvvays_dreams_tonite_33) |
 | Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no |
 | Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no |
 | Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no |
-| The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes |
-| Be Sweet (Japanese Breakfast) | no (2 stems) | 0 of 2 | 2 | yes |
+| The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) |
 | Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no |
 | The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no |
-| The Wretched (Nine Inch Nails) | yes | 6 of 6 | 5 | yes |
 | We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no |
-| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair |
+| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) |
+| The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no |
+| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no |
+| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) |
+| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) |
+| The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no |
+| The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no |
+| The Appleseed Cast The Argument () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (the_argument_12) |
+| The Appleseed Cast 05 Santa Maria () | not traced | 0 of 0 | 16 | no |
+| The Appleseed Cast 09 Kilgore Trout () | not traced | 0 of 0 | 9 | no |
+| The Appleseed Cast Flowers Falling From Dying Hands () | not traced | 0 of 0 | 5 | no |
+| The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no |
+| The Appleseed Cast And Nothing Less () | not traced | 0 of 0 | 10 | yes, but removed in Dec 13 repair (and_nothing_less_04) |
+| The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no |
+| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) |
+| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no |
+| The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no |
+| The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no |
+| The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no |
+| The Appleseed Cast Clearing Life () | not traced | 0 of 0 | 1 | no |
+| The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) |
+| The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no |
+| Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) |
+| Portishead Silence () | not traced | 0 of 0 | 6 | no |
+| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no |
+| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no |
+| A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no |
+| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no |
+| A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no |
+| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no |
+| Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) |
+| Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) |
+| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no |
+| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no |
+| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no |
+| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no |
+| Portishead Hunter () | not traced | 0 of 0 | 6 | no |
+| Stray Kids Do It () | not traced | 0 of 0 | 1 | no |
+| Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no |
+| Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no |
+| Brandy Best Friend () | not traced | 0 of 0 | 4 | no |
+| Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no |
+| Bilal Fast Lane () | not traced | 0 of 0 | 2 | no |
+| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no |
+| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no |
+| Laufey Second Best () | not traced | 0 of 0 | 4 | no |
+| Laufey Clockwork () | not traced | 0 of 0 | 2 | no |
+| Laufey Lover Girl () | not traced | 0 of 0 | 2 | no |
+| Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no |
+| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no |
+| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no |
+| Hooray For Earth Airs () | not traced | 0 of 0 | 8 | yes, but removed in Dec 13 repair (hooray_for_earth_airs_05) |
+| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no |
+| Shiner Jackie () | not traced | 0 of 0 | 4 | no |
+| Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no |
+| Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no |
+| Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no |
+| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no |
+| Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no |
+| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no |
+| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no |
+| Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no |
+| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no |
+| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no |
+| Shiner Endless Summer () | not traced | 0 of 0 | 5 | no |
+| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no |
+| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no |
+| Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no |
+| Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no |
+| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no |
+| Shiner Lazarus () | not traced | 0 of 0 | 3 | no |
+| Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no |
+| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no |
+| Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no |
+| Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no |
 
 ### Black drive .als files not listed here
 
@@ -116,6 +190,752 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 12 prepped songs w
 | clean_build/v1/top10_set | 11 |
 | clean_build/v1/work/drafts | 4 |
 
+<details><summary>clean_build/v1 (41)</summary>
+
+- GT_Clean_C_pilot.als
+- GT_Clean_C_pilot_keys.als
+- GT_Clean_C_pilot_keys_parked.als
+- GT_Clean_C_pilot_keys_r2.als
+- GT_Clean_C_pilot_keys_r2_parked.als
+- GT_Clean_C_pilot_keys_r3.als
+- GT_Clean_C_pilot_keys_r3_parked.als
+- GT_Clean_C_pilot_keys_rF.als
+- GT_Clean_C_pilot_keys_rF_parked.als
+- GT_Clean_C_pilot_keys_rK.als
+- GT_Clean_C_pilot_keys_rK_parked.als
+- GT_Clean_C_pilot_keys_rN.als
+- GT_Clean_C_pilot_keys_rN_parked.als
+- GT_Clean_C_pilot_keys_rS.als
+- GT_Clean_C_pilot_keys_rS_parked.als
+- GT_Clean_C_pilot_keys_rT.als
+- GT_Clean_C_pilot_keys_rT_parked.als
+- GT_Clean_C_pilot_keys_rT_parked_keyfix.als
+- GT_Clean_C_pilot_keys_rT_stretchfix.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_fix3.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2_ripcut.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
+- GT_Clean_C_pilot_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/audition (12)</summary>
+
+- GT_Audition_A.als
+- GT_Audition_Ab.als
+- GT_Audition_B.als
+- GT_Audition_Bb.als
+- GT_Audition_C.als
+- GT_Audition_D.als
+- GT_Audition_Db.als
+- GT_Audition_E.als
+- GT_Audition_Eb.als
+- GT_Audition_G.als
+- GT_Audition_Gb.als
+- GT_Audition_Jigsaw.als
+
+</details>
+
+<details><summary>clean_build/v1/families/A (46)</summary>
+
+- GT_Clean_A.als
+- GT_Clean_A_keys.als
+- GT_Clean_A_keys_parked.als
+- GT_Clean_A_keys_r2.als
+- GT_Clean_A_keys_r2_parked.als
+- GT_Clean_A_keys_r3.als
+- GT_Clean_A_keys_r3_parked.als
+- GT_Clean_A_keys_rF.als
+- GT_Clean_A_keys_rF_parked.als
+- GT_Clean_A_keys_rK.als
+- GT_Clean_A_keys_rK_parked.als
+- GT_Clean_A_keys_rN.als
+- GT_Clean_A_keys_rN_parked.als
+- GT_Clean_A_keys_rS.als
+- GT_Clean_A_keys_rS_parked.als
+- GT_Clean_A_keys_rT.als
+- GT_Clean_A_keys_rT_parked.als
+- GT_Clean_A_keys_rT_parked_keyfix.als
+- GT_Clean_A_keys_rU.als
+- GT_Clean_A_keys_rU_stretchfix.als
+- GT_Clean_A_keys_rU_stretchfix_fix2.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_fix3.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix6.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r10.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r11.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r12.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r6.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r9.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo_keys2.als
+- GT_Clean_A_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/Ab (41)</summary>
+
+- GT_Clean_Ab.als
+- GT_Clean_Ab_keys.als
+- GT_Clean_Ab_keys_parked.als
+- GT_Clean_Ab_keys_r2.als
+- GT_Clean_Ab_keys_r2_parked.als
+- GT_Clean_Ab_keys_r3.als
+- GT_Clean_Ab_keys_r3_parked.als
+- GT_Clean_Ab_keys_rF.als
+- GT_Clean_Ab_keys_rF_parked.als
+- GT_Clean_Ab_keys_rK.als
+- GT_Clean_Ab_keys_rK_parked.als
+- GT_Clean_Ab_keys_rN.als
+- GT_Clean_Ab_keys_rN_parked.als
+- GT_Clean_Ab_keys_rS.als
+- GT_Clean_Ab_keys_rS_parked.als
+- GT_Clean_Ab_keys_rT.als
+- GT_Clean_Ab_keys_rT_parked.als
+- GT_Clean_Ab_keys_rT_parked_keyfix.als
+- GT_Clean_Ab_keys_rU.als
+- GT_Clean_Ab_keys_rU_stretchfix.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_fix3.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
+- GT_Clean_Ab_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/B (44)</summary>
+
+- GT_Clean_B.als
+- GT_Clean_B_keys.als
+- GT_Clean_B_keys_parked.als
+- GT_Clean_B_keys_parked_r3.als
+- GT_Clean_B_keys_parked_r4.als
+- GT_Clean_B_keys_r2.als
+- GT_Clean_B_keys_r3.als
+- GT_Clean_B_keys_r4.als
+- GT_Clean_B_keys_rF.als
+- GT_Clean_B_keys_rF_parked.als
+- GT_Clean_B_keys_rK.als
+- GT_Clean_B_keys_rK_parked.als
+- GT_Clean_B_keys_rN.als
+- GT_Clean_B_keys_rN_parked.als
+- GT_Clean_B_keys_rS.als
+- GT_Clean_B_keys_rS_parked.als
+- GT_Clean_B_keys_rT.als
+- GT_Clean_B_keys_rT_parked.als
+- GT_Clean_B_keys_rT_parked_keyfix.als
+- GT_Clean_B_keys_rU.als
+- GT_Clean_B_keys_rU_stretchfix.als
+- GT_Clean_B_keys_rU_stretchfix_fix2.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_fix3.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_keys2.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r11.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r12.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r6.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r7.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r8.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als
+- GT_Clean_B_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/Bb (44)</summary>
+
+- GT_Clean_Bb.als
+- GT_Clean_Bb_keys.als
+- GT_Clean_Bb_keys_r2.als
+- GT_Clean_Bb_keys_r2_parked.als
+- GT_Clean_Bb_keys_r3.als
+- GT_Clean_Bb_keys_rF.als
+- GT_Clean_Bb_keys_rF_parked.als
+- GT_Clean_Bb_keys_rK.als
+- GT_Clean_Bb_keys_rK_parked.als
+- GT_Clean_Bb_keys_rN.als
+- GT_Clean_Bb_keys_rN_parked.als
+- GT_Clean_Bb_keys_rS.als
+- GT_Clean_Bb_keys_rS_parked.als
+- GT_Clean_Bb_keys_rT.als
+- GT_Clean_Bb_keys_rT_parked.als
+- GT_Clean_Bb_keys_rT_parked_keyfix.als
+- GT_Clean_Bb_keys_rT_stretchfix.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_fix3.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix6.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r10.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r11.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r12.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r6.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r9.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
+- GT_Clean_Bb_keys_rT_warpfix.als
+- GT_Clean_Bb_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/D (47)</summary>
+
+- GT_Clean_D.als
+- GT_Clean_D_keys.als
+- GT_Clean_D_keys_r2.als
+- GT_Clean_D_keys_r2_parked.als
+- GT_Clean_D_keys_r3.als
+- GT_Clean_D_keys_r3_parked.als
+- GT_Clean_D_keys_rK.als
+- GT_Clean_D_keys_rK_parked.als
+- GT_Clean_D_keys_rN.als
+- GT_Clean_D_keys_rN_parked.als
+- GT_Clean_D_keys_rS.als
+- GT_Clean_D_keys_rS_parked.als
+- GT_Clean_D_keys_rT.als
+- GT_Clean_D_keys_rT_parked.als
+- GT_Clean_D_keys_rT_parked_keyfix.als
+- GT_Clean_D_keys_rT_stretchfix.als
+- GT_Clean_D_keys_rT_stretchfix_fix2.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_fix3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r2.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r4.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r5.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r6.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r7.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r8.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r9.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
+- GT_Clean_D_t7.als
+- GT_Clean_D_t7_tempofix.als
+- GT_Clean_D_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/Db (51)</summary>
+
+- GT_Clean_Db.als
+- GT_Clean_Db2_keys.als
+- GT_Clean_Db2_keys_parked.als
+- GT_Clean_Db2_keys_r2.als
+- GT_Clean_Db2_keys_r2_parked.als
+- GT_Clean_Db2_keys_r3.als
+- GT_Clean_Db2_keys_r3_parked.als
+- GT_Clean_Db2_keys_rF.als
+- GT_Clean_Db2_keys_rF_parked.als
+- GT_Clean_Db2_keys_rK.als
+- GT_Clean_Db2_keys_rK_parked.als
+- GT_Clean_Db2_keys_rN.als
+- GT_Clean_Db2_keys_rN_parked.als
+- GT_Clean_Db2_keys_rS.als
+- GT_Clean_Db2_keys_rS_parked.als
+- GT_Clean_Db2_keys_rT.als
+- GT_Clean_Db2_keys_rT_parked.als
+- GT_Clean_Db2_keys_rT_parked_keyfix.als
+- GT_Clean_Db2_keys_rU.als
+- GT_Clean_Db2_keys_rU_stretchfix.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_fix3.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r2.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r3.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r4.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r5.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r6.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r7.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r8.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r9.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
+- GT_Clean_Db_t7.als
+
+</details>
+
+<details><summary>clean_build/v1/families/E (38)</summary>
+
+- GT_Clean_E.als
+- GT_Clean_E_keys.als
+- GT_Clean_E_keys_parked.als
+- GT_Clean_E_keys_r2.als
+- GT_Clean_E_keys_r2_parked.als
+- GT_Clean_E_keys_r3.als
+- GT_Clean_E_keys_rK.als
+- GT_Clean_E_keys_rK_parked.als
+- GT_Clean_E_keys_rN.als
+- GT_Clean_E_keys_rN_parked.als
+- GT_Clean_E_keys_rS.als
+- GT_Clean_E_keys_rS_parked.als
+- GT_Clean_E_keys_rS_parked_keyfix.als
+- GT_Clean_E_keys_rS_stretchfix.als
+- GT_Clean_E_keys_rS_stretchfix_fix2.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_fix3.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
+- GT_Clean_E_keys_rS_warpfix.als
+- GT_Clean_E_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/Eb (34)</summary>
+
+- GT_Clean_Eb.als
+- GT_Clean_Eb_keys.als
+- GT_Clean_Eb_keys_parked.als
+- GT_Clean_Eb_keys_r2.als
+- GT_Clean_Eb_keys_r2_parked.als
+- GT_Clean_Eb_keys_r3.als
+- GT_Clean_Eb_keys_r3_parked.als
+- GT_Clean_Eb_keys_rN.als
+- GT_Clean_Eb_keys_rN_parked.als
+- GT_Clean_Eb_keys_rS.als
+- GT_Clean_Eb_keys_rS_parked.als
+- GT_Clean_Eb_keys_rT.als
+- GT_Clean_Eb_keys_rT_parked.als
+- GT_Clean_Eb_keys_rT_parked_keyfix.als
+- GT_Clean_Eb_keys_rT_stretchfix.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_fix3.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
+- GT_Clean_Eb_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/F (60)</summary>
+
+- GT_Clean_F.als
+- GT_Clean_F_keys.als
+- GT_Clean_F_keys_parked.als
+- GT_Clean_F_keys_r2.als
+- GT_Clean_F_keys_r2_parked.als
+- GT_Clean_F_keys_r3.als
+- GT_Clean_F_keys_r3_parked.als
+- GT_Clean_F_keys_r4.als
+- GT_Clean_F_keys_r4_parked.als
+- GT_Clean_F_keys_rF.als
+- GT_Clean_F_keys_rF_parked.als
+- GT_Clean_F_keys_rK.als
+- GT_Clean_F_keys_rK_parked.als
+- GT_Clean_F_keys_rN.als
+- GT_Clean_F_keys_rN_parked.als
+- GT_Clean_F_keys_rS.als
+- GT_Clean_F_keys_rS_parked.als
+- GT_Clean_F_keys_rS_parked_keyfix.als
+- GT_Clean_F_keys_rS_stretchfix.als
+- GT_Clean_F_keys_rS_stretchfix_fix2.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_fix3.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r10.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r11.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r12.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r13.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r2.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r3.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r4.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r5.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r6.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r7.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r8.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r9.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_tempo.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r10.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r11.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r12.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r13.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r2.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r3.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r4.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r5.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r6.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r7.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r8.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r9.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_tempo.als
+- GT_Clean_F_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/G (41)</summary>
+
+- GT_Clean_G.als
+- GT_Clean_G_keys.als
+- GT_Clean_G_keys_parked.als
+- GT_Clean_G_keys_r2.als
+- GT_Clean_G_keys_r2_parked.als
+- GT_Clean_G_keys_r3.als
+- GT_Clean_G_keys_r3_parked.als
+- GT_Clean_G_keys_rF.als
+- GT_Clean_G_keys_rF_parked.als
+- GT_Clean_G_keys_rK.als
+- GT_Clean_G_keys_rK_parked.als
+- GT_Clean_G_keys_rN.als
+- GT_Clean_G_keys_rN_parked.als
+- GT_Clean_G_keys_rS.als
+- GT_Clean_G_keys_rS_parked.als
+- GT_Clean_G_keys_rT.als
+- GT_Clean_G_keys_rT_parked.als
+- GT_Clean_G_keys_rT_parked_keyfix.als
+- GT_Clean_G_keys_rT_stretchfix.als
+- GT_Clean_G_keys_rT_stretchfix_fix2.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_fix3.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r10.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r3.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r4.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r5.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r6.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r7.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r8.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r9.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_tempo.als
+- GT_Clean_G_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/families/Gb (33)</summary>
+
+- GT_Clean_Gb.als
+- GT_Clean_Gb_keys.als
+- GT_Clean_Gb_keys_parked.als
+- GT_Clean_Gb_keys_r2.als
+- GT_Clean_Gb_keys_r2_parked.als
+- GT_Clean_Gb_keys_r3.als
+- GT_Clean_Gb_keys_r3_parked.als
+- GT_Clean_Gb_keys_rN.als
+- GT_Clean_Gb_keys_rN_parked.als
+- GT_Clean_Gb_keys_rS.als
+- GT_Clean_Gb_keys_rS_parked.als
+- GT_Clean_Gb_keys_rT.als
+- GT_Clean_Gb_keys_rT_parked.als
+- GT_Clean_Gb_keys_rT_parked_keyfix.als
+- GT_Clean_Gb_keys_rT_stretchfix.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_fix3.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_fix3.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r6.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r7.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r8.als
+- GT_Clean_Gb_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/instruments (2)</summary>
+
+- GT_Clean_C_pilot_instruments.als
+- GT_Clean_C_pilot_instruments_tempofix.als
+
+</details>
+
+<details><summary>clean_build/v1/render_test (12)</summary>
+
+- GT_RenderTest_A.als
+- GT_RenderTest_Ab.als
+- GT_RenderTest_B.als
+- GT_RenderTest_Bb.als
+- GT_RenderTest_C.als
+- GT_RenderTest_D.als
+- GT_RenderTest_Db.als
+- GT_RenderTest_E.als
+- GT_RenderTest_Eb.als
+- GT_RenderTest_F.als
+- GT_RenderTest_G.als
+- GT_RenderTest_Gb.als
+
+</details>
+
+<details><summary>clean_build/v1/render_test_v2 (8)</summary>
+
+- GT_RenderTest_v2.als
+- GT_RenderTest_v2_part1.als
+- GT_RenderTest_v2_part2.als
+- GT_RenderTest_v2_part3.als
+- GT_RenderTest_v2b.als
+- GT_RenderTest_v2b_part1.als
+- GT_RenderTest_v2b_part2.als
+- GT_RenderTest_v2b_part3.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_A (1)</summary>
+
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_all (15)</summary>
+
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_keys2 (4)</summary>
+
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo_keys2.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_keys2.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_r2 (15)</summary>
+
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
+- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r2.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
+- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r2.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r2.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.als
+- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_r3 (1)</summary>
+
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_rip (1)</summary>
+
+- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2_ripcut.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_swap (4)</summary>
+
+- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r3.als
+- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
+
+</details>
+
+<details><summary>clean_build/v1/set_repair_2026-12-13/native_tempo (5)</summary>
+
+- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
+- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_tempo.als
+- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_tempo.als
+- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_tempo.als
+
+</details>
+
+<details><summary>clean_build/v1/top10_set (11)</summary>
+
+- GT_Top10.als
+- GT_Top10_n10.als
+- GT_Top10_n11.als
+- GT_Top10_n2.als
+- GT_Top10_n3.als
+- GT_Top10_n5.als
+- GT_Top10_n7.als
+- GT_Top10_n9.als
+- GT_Top10_v2.als
+- GT_Top10_v2b.als
+- GT_Top10_v2c.als
+
+</details>
+
+<details><summary>clean_build/v1/work/drafts (4)</summary>
+
+- draft1.als
+- draft2.als
+- draft3.als
+- draft4.als
+
+</details>
+
+Download: [ABANDONED.csv](ABANDONED.csv) and [ABANDONED_ALS.csv](ABANDONED_ALS.csv).
 ## C set, 80.0 BPM
 
 File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
