@@ -47,9 +47,10 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 
 
 
+
 ## Abandoned and unfinished work
 
-Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs were checked; 84 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 55 .als files on the Black drive and 631 older revision .als files in clean_build are not listed on this page.
+Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 189 prepped songs were checked; 90 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 20 .als files on the Black drive and 632 older revision .als files in clean_build are not listed on this page.
 
 ### Prepped songs
 
@@ -62,9 +63,15 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 | Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 73.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 9.6%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) | in a current set |
 | Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Day The World Went Away (Nine Inch Nails) | yes | 6 of 6 | 2 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| We're In This Together (Nine Inch Nails) | yes | 6 of 6 | 33 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Into The Void (Nine Inch Nails) | yes | 1 of 6 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | rejected: every cut that passed the judge failed the usability checks (words x5, speech-like x4); chord-first pass (frozen v2.3, 2 st, 8% stretch): 10 of 10 cuts ranked, 350 pairs over 7 bed rows, 119 clean pairs from 10 cuts, best 0.0 per 100 notes (57 notes, set F row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Day The World Went Away (Nine Inch Nails) | no (0 stems) | 6 of 0 | 2 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
+| We're In This Together (Nine Inch Nails) | no (0 stems) | 6 of 0 | 33 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
+| Into The Void (Nine Inch Nails) | no (0 stems) | 1 of 0 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | rejected: every cut that passed the judge failed the usability checks (words x5, speech-like x4); chord-first pass (frozen v2.3, 2 st, 8% stretch): 10 of 10 cuts ranked, 350 pairs over 7 bed rows, 119 clean pairs from 10 cuts, best 0.0 per 100 notes (57 notes, set F row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| Druun (DIIV) | no (0 stems) | 0 of 0 | 0 | no | stems culled on 2026-12-21, no sung sections (nothing to cut) |
+| Wait (DIIV) | yes | 6 of 6 | 3 | no | open: queued for the revival set |
+| Oshin Subsume (DIIV) | yes | 6 of 6 | 1 | no | open: queued for the revival set |
+| Diiv-Dopamine (DIIV) | yes | 6 of 6 | 4 | no | open: queued for the revival set |
+| Diiv-Incarnate Devil (DIIV) | yes | 6 of 6 | 5 | no | open: queued for the revival set |
+| Diiv-Healthy Moon (DIIV) | yes | 6 of 6 | 2 | no | open: queued for the revival set |
 | The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no | rejected: every cut that passed the judge failed the usability checks (words x9); chord-first pass (frozen v2.3, 2 st, 8% stretch): 9 of 9 cuts ranked, 1210 pairs over 44 bed rows, 536 clean pairs from 9 cuts, best 0.0 per 100 notes (23 notes, set B row 4) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
 | The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
@@ -88,18 +95,18 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 | The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 10 pairs over 2 bed rows, 7 clean pairs from 1 cuts, best 0.0 per 100 notes (58 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) | in a current set |
 | Portishead Silence () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
-| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
+| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 405 pairs over 37 bed rows, 32 clean pairs from 3 cuts, best 0.0 per 100 notes (59 notes, set B row 67) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 9 of 9 cuts ranked, 405 pairs over 9 bed rows, 76 clean pairs from 9 cuts, best 0.0 per 100 notes (18 notes, set Eb row 25) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
+| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 300 pairs over 20 bed rows, 48 clean pairs from 3 cuts, best 0.0 per 100 notes (43 notes, set Eb row 25) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 3 cuts ranked, 430 pairs over 44 bed rows, 84 clean pairs from 2 cuts, best 0.0 per 100 notes (15 notes, set Ab row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
+| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 435 pairs over 29 bed rows, 21 clean pairs from 3 cuts, best 0.8 per 100 notes (118 notes, set Eb row 25) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) | in a current set |
 | Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) | in a current set |
-| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
-| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
-| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
+| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 5 cuts ranked, 480 pairs over 22 bed rows, 89 clean pairs from 5 cuts, best 0.0 per 100 notes (25 notes, set B row 8) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass: 3 cuts on disk, 0 pairs; cut tempo 71.7/72.1/72.9 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 360 pairs over 24 bed rows, 23 clean pairs from 2 cuts, best 0.0 per 100 notes (31 notes, set C row 19) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 230 pairs over 20 bed rows, 3 clean pairs from 2 cuts, best 0.0 per 100 notes (19 notes, set G row 18) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Portishead Hunter () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
 | Stray Kids Do It () | not traced | 0 of 0 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 160.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 0.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 30 pairs over 2 bed rows, 6 clean pairs from 3 cuts, best 3.0 per 100 notes (67 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
@@ -107,8 +114,8 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 | Brandy Best Friend () | not traced | 0 of 0 | 4 | no | rejected: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added; 4 cuts on disk, none ranked (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no | rejected: every cut that passed the judge failed the usability checks (edge x4, speech-like x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 5 cuts ranked, 520 pairs over 24 bed rows, 130 clean pairs from 5 cuts, best 0.0 per 100 notes (14 notes, set C row 7) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Bilal Fast Lane () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (edge x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 200 pairs over 20 bed rows, 97 clean pairs from 2 cuts, best 0.0 per 100 notes (108 notes, set D row 11) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
-| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | rejected: no lossless FLAC stems for this song (REDO_RESULTS.md redid 14 Life and Times songs, this is not one), and the old MP3-era audio stays out |
+| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 68.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 3.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | rejected: The Life and Times is left out of all picks while its audio quality is checked (REPAIR.md line 183); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 2 cuts ranked, 10 pairs over 2 bed rows, 5 clean pairs from 1 cuts, best 0.0 per 100 notes (26 notes, set A row 53) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Laufey Second Best () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
 | Laufey Clockwork () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (speech-like x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 440 pairs over 44 bed rows, 176 clean pairs from 2 cuts, best 0.5 per 100 notes (206 notes, set B row 67) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Laufey Lover Girl () | not traced | 0 of 0 | 2 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
@@ -144,41 +151,6 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 
 | File | Folder | Status | Replaced by or points to |
 |---|---|---|---|
-| GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Eb/GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als |
-| GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als |
-| GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/A/GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als |
-| GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als |
-| GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als |
-| GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als |
-| GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als |
-| GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r15.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/E/GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r15.als |
-| GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als |
-| GT_Top10_v2d.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/top10_set/GT_Top10_v2d.als |
-| GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als |
-| GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14.als |
-| GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Gb/GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als |
-| GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Ab/GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als |
-| GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als |
-| GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als | Black / Girl Talk | alias on Black drive | points to girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als |
-| Run 1 - G set 84 BPM.als | Black / Girl Talk Runs | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als |
-| Run 3 - Bb set 165 BPM.als | Black / Girl Talk Runs | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als |
-| Run 2 - B set 120 BPM.als | Black / Girl Talk Runs | alias on Black drive | points to girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als |
-| GT_Song03.als | Black / Girl Talk Rap Set | alias on Black drive | points to girl-talk-song-03-one-rap-2026-12-16/GT_Song03.als |
-| RapSet_Prototype_v4_rap_plus4.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_Prototype_v4_rap_plus4.als |
-| Run4.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/runs_v1/Run4.als |
-| RapSet_v3.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_v3.als |
-| Run3.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/runs_v1/Run3.als |
-| RapSet_Prototype_v1.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/prototype_v1/RapSet_Prototype_v1.als |
-| Run2.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/runs_v1/Run2.als |
-| RapSet_v2.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/set_v1/RapSet_v2.als |
-| RapSet_v4_rap_plus4.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_v4_rap_plus4.als |
-| GT_RapSong01_v2.als | Black / Girl Talk Rap Set | alias on Black drive | points to girl-talk-rap-song-01-2026-12-16/GT_RapSong01_v2.als |
-| RapSet_Prototype_v2.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/prototype_v1/RapSet_Prototype_v2.als |
-| RapSet_Prototype_v3.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_Prototype_v3.als |
-| RapSet_v1.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/set_v1/RapSet_v1.als |
-| GT_RapSong01.als | Black / Girl Talk Rap Set | alias on Black drive | points to girl-talk-rap-song-01-2026-12-16/GT_RapSong01.als |
-| RapSet_Prototype_v5_rap_minus5.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_Prototype_v5_rap_minus5.als |
-| RapSet_v5_rap_minus5.als | Black / Girl Talk Rap Set | alias on Black drive | points to rap-set-plan/raps_up_v1/RapSet_v5_rap_minus5.als |
 | RapSet_Prototype_v1.als | rap-set-plan/prototype_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
 | RapSet_Prototype_v2.als | rap-set-plan/prototype_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
 | Run4.als | rap-set-plan/runs_v1 | ready |  |
@@ -226,6 +198,7 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 | clean_build/v1/instruments | 2 |
 | clean_build/v1/render_test | 12 |
 | clean_build/v1/render_test_v2 | 8 |
+| clean_build/v1/revival_01 | 1 |
 | clean_build/v1/set_repair_2026-12-13/native_A | 1 |
 | clean_build/v1/set_repair_2026-12-13/native_all | 15 |
 | clean_build/v1/set_repair_2026-12-13/native_keys2 | 4 |
@@ -914,6 +887,12 @@ Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 183 prepped songs 
 - GT_RenderTest_v2b_part1.als
 - GT_RenderTest_v2b_part2.als
 - GT_RenderTest_v2b_part3.als
+
+</details>
+
+<details><summary>clean_build/v1/revival_01 (1)</summary>
+
+- GT_Revival_01.als
 
 </details>
 
