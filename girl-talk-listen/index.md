@@ -1,10 +1,12 @@
 # Girl Talk mashups
 
+A balance slider sits at the top of the page. It runs from music only to vocal only, and a "Both ears" box mixes the two into both sides. The music is on the left channel and the vocal or rap on the right, so the slider sets the mix while it plays. Run 1 and Run 2 are still the old stereo mix while the split version renders.
+
 Three longer runs built from clips in the current APC40 sets. They were assembled by script, not recorded in Ableton. Run 3 is the newest and uses some of the cleaner stems. Runs 1 and 2 and the December 8 tests use the old ones. The Stray Kids vocals are not in a set yet.
 
 ## Run 3, 165 BPM, a full song shape
 
-[Play](run4-bb-165bpm-multi-clip.flac), 2:19
+[Play](run4-bb-165bpm-multi-clip-lr.flac), 2:19
 
 - 0:00 Hummer (Smashing Pumpkins) over Instant Destiny (Tame Impala)
 - 0:11 Videotape (Radiohead) over Instant Destiny (second loop) (Tame Impala)
@@ -68,13 +70,13 @@ Three longer runs built from clips in the current APC40 sets. They were assemble
 
 These are single mashups from December 8, not part of the multi-clip sets.
 
-- [New Romance over Today](new-romance-over-today.wav): Beach House vocal, Smashing Pumpkins band, 29 s
-- [Today over Instant Destiny](today-over-instant-destiny.wav): Smashing Pumpkins vocal, Tame Impala band, 32 s
-- [Gravity over Archie, Marry Me](gravity-over-archie-marry-me.wav): A Perfect Circle vocal, Alvvays band, 27 s
-- [The Outsider over Instant Destiny](the-outsider-over-instant-destiny.wav): A Perfect Circle vocal, Tame Impala band, 26 s
-- [ESP over Everybody Wants to Love You](esp-over-everybody-wants-to-love-you.wav): Beach House vocal, Japanese Breakfast band, 35 s
-- [Weird Fishes over Let It Eat](weird-fishes-over-let-it-eat.wav): Radiohead vocal, The Life and Times band, 28 s
-- [Instant Destiny over Let It Eat](instant-destiny-over-let-it-eat.wav): Tame Impala vocal, The Life and Times band, 44 s
-- [Charlotte St. over Instant Destiny](charlotte-st-over-instant-destiny.wav): The Life and Times vocal, Tame Impala band, 26 s
-- [Fall of the Angry Clowns over Everybody Wants to Love You](fall-of-the-angry-clowns-over-everybody-wants-to-love-you.wav): The Life and Times vocal, Japanese Breakfast band, 22 s
-- [Dreams Tonite over Old Souls](dreams-tonite-over-old-souls.wav): Alvvays vocal, The Life and Times band, 51 s
+- [New Romance over Today](new-romance-over-today-lr.flac): Beach House vocal, Smashing Pumpkins band, 29 s
+- [Today over Instant Destiny](today-over-instant-destiny-lr.flac): Smashing Pumpkins vocal, Tame Impala band, 32 s
+- [Gravity over Archie, Marry Me](gravity-over-archie-marry-me-lr.flac): A Perfect Circle vocal, Alvvays band, 27 s
+- [The Outsider over Instant Destiny](the-outsider-over-instant-destiny-lr.flac): A Perfect Circle vocal, Tame Impala band, 26 s
+- [ESP over Everybody Wants to Love You](esp-over-everybody-wants-to-love-you-lr.flac): Beach House vocal, Japanese Breakfast band, 35 s
+- [Weird Fishes over Let It Eat](weird-fishes-over-let-it-eat-lr.flac): Radiohead vocal, The Life and Times band, 28 s
+- [Instant Destiny over Let It Eat](instant-destiny-over-let-it-eat-lr.flac): Tame Impala vocal, The Life and Times band, 44 s
+- [Charlotte St. over Instant Destiny](charlotte-st-over-instant-destiny-lr.flac): The Life and Times vocal, Tame Impala band, 26 s
+- [Fall of the Angry Clowns over Everybody Wants to Love You](fall-of-the-angry-clowns-over-everybody-wants-to-love-you-lr.flac): The Life and Times vocal, Japanese Breakfast band, 22 s
+- [Dreams Tonite over Old Souls](dreams-tonite-over-old-souls-lr.flac): Alvvays vocal, The Life and Times band, 51 s
