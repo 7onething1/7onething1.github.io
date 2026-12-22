@@ -1,6 +1,6 @@
 # Girl Talk mashups
 
-A balance slider sits at the top of the page. It runs from music only to vocal only, and a "Both ears" box mixes the two into both sides. The music is on the left channel and the vocal or rap on the right, so the slider sets the mix while it plays. Run 1 and Run 2 are still the old stereo mix while the split version renders.
+A balance slider sits at the top of the page. It runs from music only to vocal only, and a "Both ears" box mixes the two into both sides. The music is on the left channel and the vocal or rap on the right, so the slider sets the mix while it plays.
 
 Three longer runs built from clips in the current APC40 sets. They were assembled by script, not recorded in Ableton. Run 3 is the newest and uses some of the cleaner stems. Runs 1 and 2 and the December 8 tests use the old ones. The Stray Kids vocals are not in a set yet.
 
@@ -30,7 +30,7 @@ Three longer runs built from clips in the current APC40 sets. They were assemble
 
 ## Run 1, 84 BPM, with Melanie Martinez
 
-[Play](run2-g-84bpm-multi-clip.flac), 2:39
+[Play](run2-g-84bpm-multi-clip-lr.flac), 2:39
 
 - 0:00 Blue (A Perfect Circle) over Over and Over (Beach House)
 - 0:22 All I Need (Radiohead) over Hummer (Smashing Pumpkins)
@@ -48,7 +48,7 @@ Three longer runs built from clips in the current APC40 sets. They were assemble
 
 ## Run 2, 120 BPM, with Stray Kids
 
-[Play](run3-b-120bpm-multi-clip-stray-kids.flac), 2:08
+[Play](run3-b-120bpm-multi-clip-stray-kids-lr.flac), 2:08
 
 - 0:00 Asleep In The Trunk (Shiner) over Only You Know (Beach House)
 - 0:16 Ceremony (Stray Kids) over Is It True (Tame Impala)
