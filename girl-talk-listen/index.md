@@ -2,11 +2,11 @@
 
 A balance slider sits at the top of the page. It runs from music only to vocal only, and a "Both ears" box mixes the two into both sides. The music is on the left channel and the vocal or rap on the right, so the slider sets the mix while it plays.
 
-The nine new December 21 runs come first (music left, vocal right, no Run C). Then three longer runs and ten single mashups. Every file was assembled by script, not recorded in Ableton, and nobody has heard any of it yet. The runs were re-rendered on December 21 from the current corrected sets (Round 6, December 17): Run 1 from the G set version r11, Run 2 from the B set version r13, Run 3 from the Bb set version r14. Under each title is where its audio came from, whether its notes were checked against time-aligned chords, and whether a flat 3rd and flat 7th check is logged. The Stray Kids vocals are not in a set yet.
+The ten new December 21 runs come first (music left, vocal right). Then three longer runs and ten single mashups. Every file was assembled by script, not recorded in Ableton, and nobody has heard any of it yet. The runs were re-rendered on December 21 from the current corrected sets (Round 6, December 17): Run 1 from the G set version r11, Run 2 from the B set version r13, Run 3 from the Bb set version r14. Under each title is where its audio came from, whether its notes were checked against time-aligned chords, and whether a flat 3rd and flat 7th check is logged. The Stray Kids vocals are not in a set yet.
 
 ## Runs (Dec 21, music left / vocal right)
 
-Nine runs built on December 21 as bounces of a set with transitions: 8-bar sections, layer entries and drum-swap handoffs. The left channel is music only and the right channel is vocal or rap only, so the balance slider above works on every one. These are offline renders (Rubber Band time-stretch simulation), not Live exports, and nobody has heard them yet. There is no Run C: no bed in its 80 BPM lane sits within one semitone of C, and a larger shift is not allowed. Under each title is the verification result, the beds and vocals, and the provenance line.
+Ten runs built on December 21 as bounces of a set with transitions: 8-bar sections, layer entries and drum-swap handoffs. The left channel is music only and the right channel is vocal or rap only, so the balance slider above works on every one. These are offline renders (Rubber Band time-stretch simulation), not Live exports, and nobody has heard them yet. Run C was built last, at 120 BPM, because no bed at its planned 80 BPM sits within one semitone of C. Under each title is the verification result, the beds and vocals, and the provenance line.
 
 ### Run D, 80 BPM
 
@@ -101,6 +101,26 @@ Whole-clip vocal shifts in semitones: Everybody Wants to Love You -1, Monster Lo
 Repitch log: [GT_B_run_REPITCH_LOG.json](runs/GT_B_run_REPITCH_LOG.json).
 
 Check: 44100 Hz pcm_s16le 2ch, -16.4 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.029, 60% new songs, 31 s long.
+
+### Run C, 120 BPM
+
+[Play](runs/GT_C_run_120bpm_musicL_voxR.wav), 0:47, 3 sections, 2 drum swaps.
+
+Beds: Airs (Hooray For Earth); Now That I'm Back (Frances Quinlan); Somewhere Else (Hooray For Earth).
+
+Vocals: Rare Thing (Frances Quinlan).
+
+Notes: run against time-aligned chords (v2.3 engine), for 1 of 1 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Rare Thing 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Rare Thing +0. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_C_run_REPITCH_LOG.json](runs/GT_C_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, music -18.8 LUFS, vocal -18.0 LUFS, right channel on bed-only stretches -93.3 dBFS, left vs vocal correlation 0.004, 50% new songs, 47 s long.
+
+**Known limit: only one vocal, 8 seconds long, starting at 0:20. The rest is music only. Few vocals fit this key and tempo under the pitch rules.**
 
 ### Run E, 124 BPM
 
