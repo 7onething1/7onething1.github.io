@@ -2,11 +2,17 @@
 
 A balance slider sits at the top of the page. It runs from music only to vocal only, and a "Both ears" box mixes the two into both sides. The music is on the left channel and the vocal or rap on the right, so the slider sets the mix while it plays.
 
-Three longer runs built from clips in the current APC40 sets. They were assembled by script, not recorded in Ableton. Run 3 is the newest and uses some of the cleaner stems. Runs 1 and 2 and the December 8 tests use the old ones. The Stray Kids vocals are not in a set yet.
+Three longer runs and ten single mashups. Every file was assembled by script, not recorded in Ableton, and nobody has heard any of it yet. The runs were re-rendered on December 21 from the current corrected sets (Round 6, December 17): Run 1 from the G set version r11, Run 2 from the B set version r13, Run 3 from the Bb set version r14. Under each title is where its audio came from, whether its notes were checked against time-aligned chords, and whether a flat 3rd and flat 7th check is logged. The Stray Kids vocals are not in a set yet.
 
 ## Run 3, 165 BPM, a full song shape
 
-[Play](run4-bb-165bpm-multi-clip-lr.flac), 2:19
+[Play](run4-bb-165bpm-multi-clip-lr-r6.flac), 2:19
+
+Source: Bb set version r14 (Round 6, December 17), set rows 1, 28, 35, 53, 69, 77 for the beds and 2, 5, 7, 10, 32, 34, 40, 44, 61, 66, 73, 79, 82 for the vocals (the December 16 build used r11, rows 15, 22, 34, 48, 56 are now 28, 35, 53, 69, 77). The clips are the same as in r11, so the audio is the same as before apart from rounding.
+
+Notes and keys: run against time-aligned chords with the frozen judge v2.3 on the rendered vocal (round3/CUES.json and round3/REPORT.md, 0.00 clashes per 100 notes). Flat 3rd and flat 7th: not done, no log.
+
+Vocal clip transposes in this run, as set in the clip: Hummer +0.5 st; Videotape +0.9 st; Bodysnatchers -2.0 st; Over And Over +1.0 st; Hummer -2.2 st; All I Need +2.0 st; Some People -1.0 st; A Chorus Of Crickets +5.0 st; A Chorus Of Crickets +1.9 st; On Track +1.0 st; Old Souls -0.9 st; Today -0.1 st; Charlotte St -0.9 st; Shift Your Gaze -2.0 st. Nobody has heard this yet.
 
 - 0:00 Hummer (Smashing Pumpkins) over Instant Destiny (Tame Impala)
 - 0:11 Videotape (Radiohead) over Instant Destiny (second loop) (Tame Impala)
@@ -30,7 +36,13 @@ Three longer runs built from clips in the current APC40 sets. They were assemble
 
 ## Run 1, 84 BPM, with Melanie Martinez
 
-[Play](run2-g-84bpm-multi-clip-lr.flac), 2:39
+[Play](run2-g-84bpm-multi-clip-lr-r6.flac), 2:39
+
+Source: G set version r11 (Round 6, December 17), set rows 1, 5, 15 for the beds and 2, 3, 8, 9, 10, 13, 17, 37, 40, 46 for the vocals (the December 15 build used r8, older numbers). Cleaner stems are in for the AIN, OAO bass and music, HUM beds and for the Hummer, Bodysnatchers and Cherub Rock vocals; the other vocals still use their old files.
+
+Notes and keys: run against time-aligned chords with the frozen judge v2.3 (round2/CUES.json, 1.22 clashes per 100 notes), on the December 15 render that used the older stems, not rerun on the swapped ones. Flat 3rd and flat 7th: not done, no log.
+
+Vocal clip transposes in this run, as set in the clip: Blue +0.1 st; All I Need -2.0 st; Some People +1.0 st; Death -1.0 st; Blue +0.0 st; Over And Over +0.0 st; Cherub Rock +2.9 st; Bodysnatchers +1.6 st; Hummer -0.1 st; On Track -0.0 st; Over And Over -0.0 st. Nobody has heard this yet.
 
 - 0:00 Blue (A Perfect Circle) over Over and Over (Beach House)
 - 0:22 All I Need (Radiohead) over Hummer (Smashing Pumpkins)
@@ -48,7 +60,13 @@ Three longer runs built from clips in the current APC40 sets. They were assemble
 
 ## Run 2, 120 BPM, with Stray Kids
 
-[Play](run3-b-120bpm-multi-clip-stray-kids-lr.flac), 2:08
+[Play](run3-b-120bpm-multi-clip-stray-kids-lr-r6.flac), 2:08
+
+Source: B set version r13 (Round 6, December 17), set rows 1, 4, 8, 12, 22 for the beds and 5, 15, 19, 31, 32, 36, 37, 59, 71 for the vocals (the December 15 build used r9). Cleaner stems are in for the CRM and OUT beds, the OYK and FIN drums and music, and one vocal (Sunset, row 71); Stray Kids come from segment files outside any set.
+
+Notes and keys: the set vocals were run against time-aligned chords with the frozen judge v2.3 (round2/CUES.json, 0.80 clashes per 100 notes, older-stem render). The two Stray Kids phrases are guessed: tempo and bar phase were estimated from the stem. Flat 3rd and flat 7th: not done, no log.
+
+Vocal clip transposes in this run, as set in the clip: Asleep In The Trunk +1.0 st; Glimmer -0.1 st; Sunset +0.0 st; Somewhere Else -1.0 st; Airs +0.0 st; The Nurse Who Loved Me +1.1 st; One More Hour +0.0 st; Sunset +0.0 st; Lost In Yesterday -2.0 st; Sails -2.1 st; Ceremony -0.02 st; S-Class -0.03 st. Nobody has heard this yet.
 
 - 0:00 Asleep In The Trunk (Shiner) over Only You Know (Beach House)
 - 0:16 Ceremony (Stray Kids) over Is It True (Tame Impala)
@@ -68,15 +86,35 @@ Three longer runs built from clips in the current APC40 sets. They were assemble
 
 ## December 8 tests
 
-These are single mashups from December 8, not part of the multi-clip sets.
+These are single mashups from December 8, not part of the multi-clip sets. Four were re-rendered on December 21 with cleaner stems where the stem swap log proves the swap; six keep their December 8 audio, and the line under each title says why.
 
-- [New Romance over Today](new-romance-over-today-lr.flac): Beach House vocal, Smashing Pumpkins band, 29 s
+- [New Romance over Today](new-romance-over-today-lr-r6.flac): Beach House vocal, Smashing Pumpkins band, 29 s
+  - Source: re-rendered Dec 21 with the same chain as Dec 8; swapped to cleaner stems for bed DRUMS, bed MUSIC (CUT_LOG decision swap, lag 0, corr 0.957 to 0.997, old file byte-identical); kept old for bed BASS, vocal (no swap row). Mashup from the Top 10 candidate bank (clean_build candidate_bank/top10, file 10_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes supported structural 37, ornament 13, unsupported chromatic 5, expressive color 6, contrapuntal tension 1, pitch uncertain 2, recorded in the Top 10 json for 10_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +2.2 st. Nobody has heard this yet.
 - [Today over Instant Destiny](today-over-instant-destiny-lr.flac): Smashing Pumpkins vocal, Tame Impala band, 32 s
+  - Source unchanged: kept the Dec 8 audio: no CUT_LOG swap row for its vocal (keep) and none for the Instant Destiny loops. Mashup from the Top 10 candidate bank (file 03_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes supported structural 22, expressive color 7, unsupported chromatic 4, ornament 3, pitch uncertain 5, recorded in the Top 10 json for 03_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +0.0 st. Nobody has heard this yet.
 - [Gravity over Archie, Marry Me](gravity-over-archie-marry-me-lr.flac): A Perfect Circle vocal, Alvvays band, 27 s
+  - Source unchanged: kept the Dec 8 audio: bed is the Archie, Marry Me whole-mix split and the vocal has no CUT_LOG row. Mashup from the Top 10 candidate bank (file 09_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes pitch uncertain 2, unsupported chromatic 7, ornament 5, supported structural 29, expressive color 9, recorded in the Top 10 json for 09_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +1.0 st. Nobody has heard this yet.
 - [The Outsider over Instant Destiny](the-outsider-over-instant-destiny-lr.flac): A Perfect Circle vocal, Tame Impala band, 26 s
+  - Source unchanged: kept the Dec 8 audio: no CUT_LOG row for the Outsider vocal or the Instant Destiny loops. Mashup from the Top 10 candidate bank (file 05_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes supported structural 25, unsupported chromatic 8, expressive color 9, pitch uncertain 3, recorded in the Top 10 json for 05_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed -1.0 st. Nobody has heard this yet.
 - [ESP over Everybody Wants to Love You](esp-over-everybody-wants-to-love-you-lr.flac): Beach House vocal, Japanese Breakfast band, 35 s
-- [Weird Fishes over Let It Eat](weird-fishes-over-let-it-eat-lr.flac): Radiohead vocal, The Life and Times band, 28 s
-- [Instant Destiny over Let It Eat](instant-destiny-over-let-it-eat-lr.flac): Tame Impala vocal, The Life and Times band, 44 s
+  - Source unchanged: kept the Dec 8 audio: bed is the Audiotree whole-mix split and the vocal has no CUT_LOG row. Mashup from the Top 10 candidate bank (file 14_v3), not a row in a set.
+  - Notes and keys: no judge record exists for this one in its Top 10 json, so it is not shown to be chord-checked. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +2.0 st. Nobody has heard this yet.
+- [Weird Fishes over Let It Eat](weird-fishes-over-let-it-eat-lr-r6.flac): Radiohead vocal, The Life and Times band, 28 s
+  - Source: re-rendered Dec 21 with the same chain as Dec 8; swapped to cleaner stems for bed DRUMS, bed BASS, bed MUSIC (CUT_LOG decision swap, lag 0, corr 0.957 to 0.997, old file byte-identical); kept old for vocal (no swap row). Mashup from the Top 10 candidate bank (clean_build candidate_bank/top10, file 01_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes expressive color 6, unsupported chromatic 6, ornament 5, supported structural 14, contrapuntal tension 1, pitch uncertain 4, recorded in the Top 10 json for 01_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed -1.9 st. Nobody has heard this yet.
+- [Instant Destiny over Let It Eat](instant-destiny-over-let-it-eat-lr-r6.flac): Tame Impala vocal, The Life and Times band, 44 s
+  - Source: re-rendered Dec 21 with the same chain as Dec 8; swapped to cleaner stems for bed DRUMS, bed BASS, bed MUSIC (CUT_LOG decision swap, lag 0, corr 0.957 to 0.997, old file byte-identical); kept old for vocal (no swap row). Mashup from the Top 10 candidate bank (clean_build candidate_bank/top10, file 04_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes expressive color 14, unsupported chromatic 20, supported structural 42, contrapuntal tension 4, ornament 12, pitch uncertain 4, objectionable clash 2, recorded in the Top 10 json for 04_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +2.0 st. Nobody has heard this yet.
 - [Charlotte St. over Instant Destiny](charlotte-st-over-instant-destiny-lr.flac): The Life and Times vocal, Tame Impala band, 26 s
+  - Source unchanged: kept the Dec 8 audio: the chain does not reproduce the existing Charlotte St stems (rebuilt from the stored plan: bed differs by -5 dB residual), so a swapped rebuild cannot be shown to be the same mashup; CUT_LOG has a swap row only for its vocal file, none for the Instant Destiny loops. Mashup from the Top 10 candidate bank (file 02_v2), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes supported structural 15, expressive color 3, ornament 1, recorded in the Top 10 json for 02_v2); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +2.0 st. Nobody has heard this yet.
 - [Fall of the Angry Clowns over Everybody Wants to Love You](fall-of-the-angry-clowns-over-everybody-wants-to-love-you-lr.flac): The Life and Times vocal, Japanese Breakfast band, 22 s
-- [Dreams Tonite over Old Souls](dreams-tonite-over-old-souls-lr.flac): Alvvays vocal, The Life and Times band, 51 s
+  - Source unchanged: kept the Dec 8 audio: bed is the Audiotree whole-mix split and the vocal has no CUT_LOG row. Mashup from the Top 10 candidate bank (file 06_v3), not a row in a set.
+  - Notes and keys: run against the bed chord windows with the frozen judge v2.3 (note classes expressive color 4, supported structural 11, unsupported chromatic 7, objectionable clash 1, ornament 1, recorded in the Top 10 json for 06_v3); this ran on the December 8 build and was not rerun on the new stems. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed +0.0 st. Nobody has heard this yet.
+- [Dreams Tonite over Old Souls](dreams-tonite-over-old-souls-lr-r6.flac): Alvvays vocal, The Life and Times band, 51 s
+  - Source: re-rendered Dec 21 with the same chain as Dec 8; swapped to cleaner stems for bed DRUMS, bed MUSIC (CUT_LOG decision swap, lag 0, corr 0.957 to 0.997, old file byte-identical); kept old for bed BASS, vocal (no swap row). Mashup from the Top 10 candidate bank (clean_build candidate_bank/top10, file 12_v3), not a row in a set.
+  - Notes and keys: no judge record exists for this one in its Top 10 json, so it is not shown to be chord-checked. Flat 3rd and flat 7th: not done, no log. Vocal clip transposed -1.9 st. Nobody has heard this yet.
