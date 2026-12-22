@@ -1,0 +1,42 @@
+[
+ {
+  "vocal_song": "Oshin Subsume",
+  "vocal_artist": "DIIV",
+  "clip": "diiv_oshin_subsume_Db_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/diiv_oshin_subsume_Db_c1.wav",
+  "bed": "Desert Island Disk",
+  "bed_artist": "Radiohead",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/radiohead_desert_island_disk_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/radiohead_desert_island_disk_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/04 - Desert Island Disk/04 - Desert Island Disk-drums.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/04 - Desert Island Disk/04 - Desert Island Disk-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/04 - Desert Island Disk/04 - Desert Island Disk-guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/04 - Desert Island Disk/04 - Desert Island Disk-other.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/04 - Desert Island Disk/04 - Desert Island Disk-piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   2,
+   5
+  ],
+  "chord_source_time_in_song_s": [
+   114.16,
+   122.73
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 0,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": -1,
+  "bed_shift_semitones": 1,
+  "delta_beats": 4,
+  "stretch_ratio": 0.9825,
+  "clashes_per_100": 0.0,
+  "composition_total": 67.122,
+  "n_notes": 17,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_Db_run_REPITCH_LOG.json"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "vocal_song": "LALALALA",
+  "vocal_artist": "Stray Kids",
+  "clip": "stray_kids_lalalala_SK_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/stray_kids_lalalala_SK_c1.wav",
+  "bed": "We're In This Together",
+  "bed_artist": "Nine Inch Nails",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/nine_inch_nails_we_re_in_this_together_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/nine_inch_nails_we_re_in_this_together_bass.wav",
+  "chord_source_original_stems": [
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/drums.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/bass.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/guitar.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/piano.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/other.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   279.36,
+   288.96
+  ],
+  "section": "Intro",
+  "b3b7": 0.0,
+  "supported_colour_count": 4,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": 0,
+  "delta_beats": 0,
+  "stretch_ratio": 1.0014,
+  "clashes_per_100": 0.0,
+  "composition_total": 78.338,
+  "n_notes": 34,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_run_SK_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "Divine",
+  "vocal_artist": "Stray Kids",
+  "clip": "stray_kids_divine_SK_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/stray_kids_divine_SK_c1.wav",
+  "bed": "We're In This Together",
+  "bed_artist": "Nine Inch Nails",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/nine_inch_nails_we_re_in_this_together_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/nine_inch_nails_we_re_in_this_together_bass.wav",
+  "chord_source_original_stems": [
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/drums.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/bass.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/guitar.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/piano.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile/48k/1-05 We're In This Together/other.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   5,
+   8
+  ],
+  "chord_source_time_in_song_s": [
+   288.96,
+   298.56
+  ],
+  "section": "Intro",
+  "b3b7": 0.0,
+  "supported_colour_count": 2,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 0,
+  "bed_shift_semitones": 0,
+  "delta_beats": 16,
+  "stretch_ratio": 0.9518,
+  "clashes_per_100": 0.0,
+  "composition_total": 73.461,
+  "n_notes": 20,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_run_SK_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "BLEEP",
+  "vocal_artist": "Stray Kids",
+  "clip": "stray_kids_bleep_SK_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/stray_kids_bleep_SK_c1.wav",
+  "bed": "Say Enough",
+  "bed_artist": "Hooray For Earth",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/hooray_for_earth_say_enough_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/hooray_for_earth_say_enough_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 03 Say Enough/drums.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 03 Say Enough/bass.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 03 Say Enough/guitar.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 03 Say Enough/other.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 03 Say Enough/piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   158.37,
+   167.78
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 2,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": -1,
+  "bed_shift_semitones": 0,
+  "delta_beats": 0,
+  "stretch_ratio": 0.9549,
+  "clashes_per_100": 0.0,
+  "composition_total": 73.479,
+  "n_notes": 29,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_run_SK_REPITCH_LOG.json"
+ }
+]

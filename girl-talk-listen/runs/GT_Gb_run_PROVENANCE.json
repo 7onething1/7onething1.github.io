@@ -1,0 +1,38 @@
+[
+ {
+  "vocal_song": "Andromeda",
+  "vocal_artist": "Weyes Blood",
+  "clip": "weyes_blood_andromeda_Gb_c2",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/weyes_blood_andromeda_Gb_c2.wav",
+  "bed": "Archie, Marry Me",
+  "bed_artist": "Alvvays",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/alvvays_archie_marry_me_music.wav + ",
+  "chord_source_original_stems": [
+   "/Users/drwu/Projects/_outputs/demucs-vocals/htdemucs/Alvvays - 02 - Archie, Marry Me/no_vocals.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   3,
+   6
+  ],
+  "chord_source_time_in_song_s": [
+   122.01,
+   130.08
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 2,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 0,
+  "bed_shift_semitones": -1,
+  "delta_beats": 8,
+  "stretch_ratio": 0.944,
+  "clashes_per_100": 0.0,
+  "composition_total": 60.677,
+  "n_notes": 15,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_Gb_run_REPITCH_LOG.json"
+ }
+]

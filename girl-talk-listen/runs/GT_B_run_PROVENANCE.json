@@ -1,0 +1,141 @@
+[
+ {
+  "vocal_song": "Everybody Wants to Love You",
+  "vocal_artist": "Japanese Breakfast",
+  "clip": "japanese_breakfast_everybody_wants_to_love_you_B_c0",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/japanese_breakfast_everybody_wants_to_love_you_B_c0.wav",
+  "bed": "So Far So",
+  "bed_artist": "Shiner",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_so_far_so_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_so_far_so_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Cymbals.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Hi Hat.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Kick .wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Snare.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Toms.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-other drum.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Other Guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Rhythm Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Solo Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-other.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   113.11,
+   120.5
+  ],
+  "section": "Intro",
+  "b3b7": 0.0,
+  "supported_colour_count": 4,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": -1,
+  "bed_shift_semitones": -1,
+  "delta_beats": 0,
+  "stretch_ratio": 0.9215,
+  "clashes_per_100": 0.0,
+  "composition_total": 78.362,
+  "n_notes": 12,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_B_run_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "Monster Love",
+  "vocal_artist": "Goldfrapp",
+  "clip": "goldfrapp_monster_love_B_c2",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/goldfrapp_monster_love_B_c2.wav",
+  "bed": "So Far So",
+  "bed_artist": "Shiner",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_so_far_so_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_so_far_so_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Cymbals.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Hi Hat.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Kick .wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Snare.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Toms.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-other drum.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Other Guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Rhythm Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-Solo Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/04 - So Far So/04 - So Far So-other.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   5,
+   8
+  ],
+  "chord_source_time_in_song_s": [
+   120.5,
+   127.89
+  ],
+  "section": "Intro",
+  "b3b7": 0.0,
+  "supported_colour_count": 8,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": -1,
+  "delta_beats": 16,
+  "stretch_ratio": 1.0589,
+  "clashes_per_100": 0.0,
+  "composition_total": 73.523,
+  "n_notes": 40,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_B_run_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "Little Bird",
+  "vocal_artist": "Goldfrapp",
+  "clip": "goldfrapp_little_bird_B_c0",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/goldfrapp_little_bird_B_c0.wav",
+  "bed": "Broken Satellites",
+  "bed_artist": "Shiner",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_broken_satellites_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_broken_satellites_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Cymbals.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Hi Hat.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Kick .wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Snare.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Toms.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-other drum.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Other Guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Rhythm Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-Solo Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-keys.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/09 - Broken Satellites/09 - Broken Satellites-other.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   3,
+   6
+  ],
+  "chord_source_time_in_song_s": [
+   254.9,
+   263.14
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 2,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": -1,
+  "bed_shift_semitones": 1,
+  "delta_beats": 8,
+  "stretch_ratio": 0.9953,
+  "clashes_per_100": 0.0,
+  "composition_total": 68.561,
+  "n_notes": 16,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_B_run_REPITCH_LOG.json"
+ }
+]

@@ -1,0 +1,5 @@
+{
+ "run": "D",
+ "repitched_notes": [],
+ "note": "no note was repitched: every placement reproduced under 10 clashes per 100 with a whole-clip shift of at most 1 semitone, so the repitch step (max 3 notes or 15% of notes per clip) was not needed"
+}

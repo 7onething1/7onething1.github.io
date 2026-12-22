@@ -1,0 +1,122 @@
+[
+ {
+  "vocal_song": "Cathedral Rings",
+  "vocal_artist": "The Appleseed Cast",
+  "clip": "the_appleseed_cast_cathedral_rings_D_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/the_appleseed_cast_cathedral_rings_D_c1.wav",
+  "bed": "Burn The Witch",
+  "bed_artist": "Radiohead",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/radiohead_burn_the_witch_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/radiohead_burn_the_witch_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/01 - Burn The Witch/01 - Burn The Witch-drums.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/01 - Burn The Witch/01 - Burn The Witch-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/01 - Burn The Witch/01 - Burn The Witch-guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/01 - Burn The Witch/01 - Burn The Witch-other.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/01 - Burn The Witch/01 - Burn The Witch-piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   4,
+   7
+  ],
+  "chord_source_time_in_song_s": [
+   184.18,
+   197.07
+  ],
+  "section": "Verse",
+  "b3b7": 0.107,
+  "supported_colour_count": 2,
+  "flat_3rd_or_7th_used": true,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 0,
+  "bed_shift_semitones": 0,
+  "delta_beats": 12,
+  "stretch_ratio": 1.0346,
+  "clashes_per_100": 0.0,
+  "composition_total": 75.189,
+  "n_notes": 28,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_D_run_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "Once Twice Melody",
+  "vocal_artist": "Beach House",
+  "clip": "beach_house_once_twice_melody_D_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/beach_house_once_twice_melody_D_c1.wav",
+  "bed": "Ful Stop",
+  "bed_artist": "Radiohead",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/radiohead_ful_stop_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/radiohead_ful_stop_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/05 - Ful Stop/05 - Ful Stop-drums.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/05 - Ful Stop/05 - Ful Stop-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/05 - Ful Stop/05 - Ful Stop-guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/05 - Ful Stop/05 - Ful Stop-other.wav",
+   "/Volumes/T7 Shield/Moises_Stems/Radiohead-MoonShapedPool/05 - Ful Stop/05 - Ful Stop-piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   4,
+   7
+  ],
+  "chord_source_time_in_song_s": [
+   220.67,
+   233.37
+  ],
+  "section": "Chorus",
+  "b3b7": 0.0265,
+  "supported_colour_count": 3,
+  "flat_3rd_or_7th_used": true,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": -1,
+  "bed_shift_semitones": 0,
+  "delta_beats": 12,
+  "stretch_ratio": 0.9514,
+  "clashes_per_100": 0.0,
+  "composition_total": 78.823,
+  "n_notes": 12,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_D_run_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "Clearing Life",
+  "vocal_artist": "The Appleseed Cast",
+  "clip": "the_appleseed_cast_clearing_life_D_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/the_appleseed_cast_clearing_life_D_c1.wav",
+  "bed": "dopamine",
+  "bed_artist": "DIIV",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/diiv_dopamine_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/diiv_dopamine_bass.wav",
+  "chord_source_original_stems": [
+   "/Users/drwu/Projects/_outputs/demucs-stems/diiv/48k/04-diiv-dopamine/drums.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/diiv/48k/04-diiv-dopamine/bass.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/diiv/48k/04-diiv-dopamine/guitar.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/diiv/48k/04-diiv-dopamine/piano.wav",
+   "/Users/drwu/Projects/_outputs/demucs-stems/diiv/48k/04-diiv-dopamine/other.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   175.81,
+   188.36
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 4,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 0,
+  "bed_shift_semitones": 0,
+  "delta_beats": 0,
+  "stretch_ratio": 1.0379,
+  "clashes_per_100": 0.0,
+  "composition_total": 78.304,
+  "n_notes": 17,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_D_run_REPITCH_LOG.json"
+ }
+]

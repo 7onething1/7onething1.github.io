@@ -1,0 +1,114 @@
+[
+ {
+  "vocal_song": "DEATH",
+  "vocal_artist": "Melanie Martinez",
+  "clip": "melanie_martinez_death_MM_c0",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/melanie_martinez_death_MM_c0.wav",
+  "bed": "Hairy Trees",
+  "bed_artist": "Goldfrapp",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/goldfrapp_hairy_trees_music.wav + ",
+  "chord_source_original_stems": [
+   "/Users/drwu/Projects/_outputs/demucs-vocals/htdemucs/(2003) Black Cherry - 06- Hairy Trees/no_vocals.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   148.91,
+   158.12
+  ],
+  "section": "Chorus",
+  "b3b7": 0.0439,
+  "supported_colour_count": 4,
+  "flat_3rd_or_7th_used": true,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": 0,
+  "delta_beats": 0,
+  "stretch_ratio": 1.0549,
+  "clashes_per_100": 0.0,
+  "composition_total": 70.404,
+  "n_notes": 21,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_run_MM_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "VOID",
+  "vocal_artist": "Melanie Martinez",
+  "clip": "melanie_martinez_void_MM_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/melanie_martinez_void_MM_c1.wav",
+  "bed": "Hairy Trees",
+  "bed_artist": "Goldfrapp",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/goldfrapp_hairy_trees_music.wav + ",
+  "chord_source_original_stems": [
+   "/Users/drwu/Projects/_outputs/demucs-vocals/htdemucs/(2003) Black Cherry - 06- Hairy Trees/no_vocals.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   5,
+   8
+  ],
+  "chord_source_time_in_song_s": [
+   158.12,
+   167.34
+  ],
+  "section": "Chorus",
+  "b3b7": 0.0,
+  "supported_colour_count": 5,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 0,
+  "bed_shift_semitones": 0,
+  "delta_beats": 16,
+  "stretch_ratio": 0.9654,
+  "clashes_per_100": 0.0,
+  "composition_total": 81.993,
+  "n_notes": 30,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_run_MM_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "High School Sweethearts",
+  "vocal_artist": "Melanie Martinez",
+  "clip": "melanie_martinez_high_school_sweethearts_MM_c0",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/melanie_martinez_high_school_sweethearts_MM_c0.wav",
+  "bed": "Pass",
+  "bed_artist": "Hooray For Earth",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/hooray_for_earth_pass_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/hooray_for_earth_pass_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 09 Pass/drums.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 09 Pass/bass.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 09 Pass/guitar.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 09 Pass/other.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 09 Pass/piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   3,
+   6
+  ],
+  "chord_source_time_in_song_s": [
+   270.56,
+   280.16
+  ],
+  "section": "Ending",
+  "b3b7": 0.0215,
+  "supported_colour_count": 4,
+  "flat_3rd_or_7th_used": true,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": 0,
+  "delta_beats": 8,
+  "stretch_ratio": 1.0208,
+  "clashes_per_100": 0.0,
+  "composition_total": 74.61,
+  "n_notes": 31,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_run_MM_REPITCH_LOG.json"
+ }
+]

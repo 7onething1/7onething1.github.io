@@ -11,7 +11,7 @@
 #
 # Guards GitHub's limits, which plain overflow.sh does not:
 #   - refuses a route holding any file over 100 MB (GitHub hard-rejects it)
-#   - refuses to grow the shelf past 900 MB (Pages caps a published site at 1 GB)
+#   - refuses to grow the shelf past 990 MB (Pages caps a published site at 1 GB)
 #   - skips delete/ folders and .DS_Store, so retired material stays local
 #
 # Flags:
@@ -26,7 +26,7 @@ OV="$HOME/Projects/drwu-overflow"
 BUILD_SHELF="$HOME/Projects/drwu-htmls/scripts/build_shelf.py"
 PAGES="https://7onething1.github.io"
 FILE_CAP_MB=100
-BUDGET_MB=900
+BUDGET_MB=990
 
 die() { printf '!! %s\n' "$1" >&2; exit 1; }
 

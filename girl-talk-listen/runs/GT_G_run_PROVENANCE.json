@@ -1,0 +1,42 @@
+[
+ {
+  "vocal_song": "Dreams Tonite",
+  "vocal_artist": "Alvvays",
+  "clip": "alvvays_dreams_tonite_G_c2",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/alvvays_dreams_tonite_G_c2.wav",
+  "bed": "Keys",
+  "bed_artist": "Hooray For Earth",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/hooray_for_earth_keys_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/hooray_for_earth_keys_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 02 Keys/drums.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 02 Keys/bass.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 02 Keys/guitar.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 02 Keys/other.wav",
+   "/Volumes/T7 Shield/BandBooks/HoorayForEarth/3-voicing-derivation/_demucs_6s/htdemucs_6s/Hooray For Earth - Racy - 02 Keys/piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   185.41,
+   196.39
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 2,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 0,
+  "bed_shift_semitones": 0,
+  "delta_beats": 0,
+  "stretch_ratio": 1.0249,
+  "clashes_per_100": 0.0,
+  "composition_total": 66.577,
+  "n_notes": 24,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_G_run_REPITCH_LOG.json"
+ }
+]

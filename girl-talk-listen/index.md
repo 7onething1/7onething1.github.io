@@ -2,7 +2,185 @@
 
 A balance slider sits at the top of the page. It runs from music only to vocal only, and a "Both ears" box mixes the two into both sides. The music is on the left channel and the vocal or rap on the right, so the slider sets the mix while it plays.
 
-Three longer runs and ten single mashups. Every file was assembled by script, not recorded in Ableton, and nobody has heard any of it yet. The runs were re-rendered on December 21 from the current corrected sets (Round 6, December 17): Run 1 from the G set version r11, Run 2 from the B set version r13, Run 3 from the Bb set version r14. Under each title is where its audio came from, whether its notes were checked against time-aligned chords, and whether a flat 3rd and flat 7th check is logged. The Stray Kids vocals are not in a set yet.
+The nine new December 21 runs come first (music left, vocal right, no Run C). Then three longer runs and ten single mashups. Every file was assembled by script, not recorded in Ableton, and nobody has heard any of it yet. The runs were re-rendered on December 21 from the current corrected sets (Round 6, December 17): Run 1 from the G set version r11, Run 2 from the B set version r13, Run 3 from the Bb set version r14. Under each title is where its audio came from, whether its notes were checked against time-aligned chords, and whether a flat 3rd and flat 7th check is logged. The Stray Kids vocals are not in a set yet.
+
+## Runs (Dec 21, music left / vocal right)
+
+Nine runs built on December 21 as bounces of a set with transitions: 8-bar sections, layer entries and drum-swap handoffs. The left channel is music only and the right channel is vocal or rap only, so the balance slider above works on every one. These are offline renders (Rubber Band time-stretch simulation), not Live exports, and nobody has heard them yet. There is no Run C: no bed in its 80 BPM lane sits within one semitone of C, and a larger shift is not allowed. Under each title is the verification result, the beds and vocals, and the provenance line.
+
+### Run D, 80 BPM
+
+[Play](runs/GT_D_run_80bpm_musicL_voxR.wav), 1:35, 4 sections, 3 drum swaps.
+
+Beds: incarnate devil (DIIV); Burn The Witch (Radiohead); Ful Stop (Radiohead); dopamine (DIIV).
+
+Vocals: Cathedral Rings (The Appleseed Cast); Once Twice Melody (Beach House); Clearing Life (The Appleseed Cast).
+
+Notes: run against time-aligned chords (v2.3 engine), for 3 of 3 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Cathedral Rings 0.107 (flat 3rd/7th used); Once Twice Melody 0.026 (flat 3rd/7th used); Clearing Life 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Cathedral Rings +0, Once Twice Melody -1, Clearing Life +0. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_D_run_REPITCH_LOG.json](runs/GT_D_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -16.2 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.020, 57% new songs, 96 s long.
+
+### Run G, 85 BPM
+
+[Play](runs/GT_G_run_85bpm_musicL_voxR.wav), 0:22, 1 sections, 0 drum swaps.
+
+Beds: Keys (Hooray For Earth).
+
+Vocals: Dreams Tonite (Alvvays).
+
+Notes: run against time-aligned chords (v2.3 engine), for 1 of 1 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Dreams Tonite 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Dreams Tonite +0. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_G_run_REPITCH_LOG.json](runs/GT_G_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -16.1 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.014, 50% new songs, 22 s long.
+
+**Shortfall: only 1 section and 1 vocal, shorter than wanted.**
+
+### Run Db, 117 BPM
+
+[Play](runs/GT_Db_run_117bpm_musicL_voxR.wav), 0:16, 1 sections, 0 drum swaps.
+
+Beds: Desert Island Disk (Radiohead).
+
+Vocals: Oshin Subsume (DIIV).
+
+Notes: run against time-aligned chords (v2.3 engine), for 1 of 1 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Oshin Subsume 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Oshin Subsume -1. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_Db_run_REPITCH_LOG.json](runs/GT_Db_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -14.6 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.016, 50% new songs, 16 s long.
+
+**Shortfall: only 1 section and 1 vocal, shorter than wanted.**
+
+### Run Ab, 118 BPM
+
+[Play](runs/GT_Ab_run_118bpm_musicL_voxR.wav), 0:32, 2 sections, 1 drum swaps.
+
+Beds: The Alligator (Shiner); My Mirror Hates Me (Shiner).
+
+Vocals: Dreamer (Laufey); Clockwork (Laufey); The Day The World Went Away (Nine Inch Nails).
+
+Notes: run against time-aligned chords (v2.3 engine), for 3 of 3 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Dreamer 0.000 (not used); Clockwork 0.000 (not used); The Day The World Went Away 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Dreamer +1, Clockwork +1, The Day The World Went Away +1. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_Ab_run_REPITCH_LOG.json](runs/GT_Ab_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -15.0 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.024, 60% new songs, 32 s long.
+
+### Run B, 120 BPM
+
+[Play](runs/GT_B_run_120bpm_musicL_voxR.wav), 0:31, 2 sections, 1 drum swaps.
+
+Beds: So Far So (Shiner); Broken Satellites (Shiner).
+
+Vocals: Everybody Wants to Love You (Japanese Breakfast); Monster Love (Goldfrapp); Little Bird (Goldfrapp).
+
+Notes: run against time-aligned chords (v2.3 engine), for 3 of 3 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Everybody Wants to Love You 0.000 (not used); Monster Love 0.000 (not used); Little Bird 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Everybody Wants to Love You -1, Monster Love +1, Little Bird -1. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_B_run_REPITCH_LOG.json](runs/GT_B_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -16.4 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.029, 60% new songs, 31 s long.
+
+### Run E, 124 BPM
+
+[Play](runs/GT_E_run_124bpm_musicL_voxR.wav), 0:30, 2 sections, 0 drum swaps.
+
+Beds: Lazarus (Shiner); Andromeda (single recording) (Weyes Blood).
+
+Vocals: Happiness (Goldfrapp); Caravan Girl (Goldfrapp); Hunter (Portishead).
+
+Notes: run against time-aligned chords (v2.3 engine), for 3 of 3 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Happiness 0.000 (not used); Caravan Girl 0.000 (not used); Hunter 0.370 (flat 3rd/7th used).
+
+Whole-clip vocal shifts in semitones: Happiness +0, Caravan Girl -1, Hunter +0. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_E_run_REPITCH_LOG.json](runs/GT_E_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -15.6 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.023, 60% new songs, 31 s long.
+
+**Rule miss: the song Andromeda by Weyes Blood is used twice across runs (single recording as the bed here, the Titanic Rising recording as the vocal in Run Gb). They are different audio files but the same title.**
+
+### Run Gb, 124 BPM
+
+[Play](runs/GT_Gb_run_124bpm_musicL_voxR.wav), 0:15, 1 sections, 0 drum swaps.
+
+Beds: Archie, Marry Me (Alvvays).
+
+Vocals: Andromeda (Weyes Blood).
+
+Notes: run against time-aligned chords (v2.3 engine), for 1 of 1 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: Andromeda 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: Andromeda +0. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_Gb_run_REPITCH_LOG.json](runs/GT_Gb_run_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -14.2 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.021, 50% new songs, 15 s long.
+
+**Shortfall: only 1 section and 1 vocal, shorter than wanted.**
+
+### Run SK, Stray Kids vocals only, 100 BPM
+
+[Play](runs/GT_run_SK_100bpm_musicL_voxR.wav), 0:38, 2 sections, 1 drum swaps.
+
+Beds: We're In This Together (Nine Inch Nails); Say Enough (Hooray For Earth).
+
+Vocals: LALALALA (Stray Kids); Divine (Stray Kids); BLEEP (Stray Kids).
+
+Notes: run against time-aligned chords (v2.3 engine), for 3 of 3 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: LALALALA 0.000 (not used); Divine 0.000 (not used); BLEEP 0.000 (not used).
+
+Whole-clip vocal shifts in semitones: LALALALA +1, Divine +0, BLEEP -1. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_run_SK_REPITCH_LOG.json](runs/GT_run_SK_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -16.3 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.017, 100% new songs, 38 s long.
+
+**By instruction every vocal in this run is one artist, so the 2-per-artist cap does not apply.**
+
+### Run MM, Melanie Martinez vocals only, 96 BPM
+
+[Play](runs/GT_run_MM_96bpm_musicL_voxR.wav), 0:59, 3 sections, 0 drum swaps.
+
+Beds: No Love (Hooray For Earth); Hairy Trees (Goldfrapp); Pass (Hooray For Earth).
+
+Vocals: DEATH (Melanie Martinez); VOID (Melanie Martinez); High School Sweethearts (Melanie Martinez).
+
+Notes: run against time-aligned chords (v2.3 engine), for 3 of 3 vocal clips (PROVENANCE notes_method); none were guessed.
+
+Flat 3rd / flat 7th: done by the engine and logged in PROVENANCE, value per clip: DEATH 0.044 (flat 3rd/7th used); VOID 0.000 (not used); High School Sweethearts 0.021 (flat 3rd/7th used).
+
+Whole-clip vocal shifts in semitones: DEATH +1, VOID +0, High School Sweethearts +1. Repitched notes: 0 (limit 3 per clip).
+
+Repitch log: [GT_run_MM_REPITCH_LOG.json](runs/GT_run_MM_REPITCH_LOG.json).
+
+Check: 44100 Hz pcm_s16le 2ch, -16.8 LUFS, right channel on bed-only stretches -90.3 dBFS, left vs vocal correlation 0.013, 50% new songs, 60 s long.
+
+**By instruction every vocal in this run is one artist, so the 2-per-artist cap does not apply.**
 
 ## Run 3, 165 BPM, a full song shape
 

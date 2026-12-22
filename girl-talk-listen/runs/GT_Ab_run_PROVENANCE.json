@@ -1,0 +1,130 @@
+[
+ {
+  "vocal_song": "Dreamer",
+  "vocal_artist": "Laufey",
+  "clip": "laufey_dreamer_Ab_c2",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/laufey_dreamer_Ab_c2.wav",
+  "bed": "The Alligator",
+  "bed_artist": "Shiner",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_the_alligator_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_the_alligator_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-drums-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-bass-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-lead-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-other-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-rhythm-G major-120bpm-441hz.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   1,
+   4
+  ],
+  "chord_source_time_in_song_s": [
+   102.56,
+   110.56
+  ],
+  "section": "Intro",
+  "b3b7": 0.0,
+  "supported_colour_count": 4,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": 1,
+  "delta_beats": 0,
+  "stretch_ratio": 0.9853,
+  "clashes_per_100": 0.0,
+  "composition_total": 66.35,
+  "n_notes": 19,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_Ab_run_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "Clockwork",
+  "vocal_artist": "Laufey",
+  "clip": "laufey_clockwork_Ab_c1",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/laufey_clockwork_Ab_c1.wav",
+  "bed": "The Alligator",
+  "bed_artist": "Shiner",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_the_alligator_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_the_alligator_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-drums-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-bass-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-lead-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-other-G major-120bpm-441hz.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/1-02 The Alligator-G major-120bpm-441hz/1-02 The Alligator-rhythm-G major-120bpm-441hz.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   5,
+   8
+  ],
+  "chord_source_time_in_song_s": [
+   110.56,
+   118.55
+  ],
+  "section": "Intro",
+  "b3b7": 0.0,
+  "supported_colour_count": 1,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": 1,
+  "delta_beats": 16,
+  "stretch_ratio": 0.9595,
+  "clashes_per_100": 0.0,
+  "composition_total": 67.942,
+  "n_notes": 20,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_Ab_run_REPITCH_LOG.json"
+ },
+ {
+  "vocal_song": "The Day The World Went Away",
+  "vocal_artist": "Nine Inch Nails",
+  "clip": "nine_inch_nails_the_day_the_world_went_away_Ab_c0",
+  "clip_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/cuts/nine_inch_nails_the_day_the_world_went_away_Ab_c0.wav",
+  "bed": "My Mirror Hates Me",
+  "bed_artist": "Shiner",
+  "notes_method": "run against time-aligned chords (v2.3 engine)",
+  "chord_source_file": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_my_mirror_hates_me_music.wav + /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/_work/loops/shiner_my_mirror_hates_me_bass.wav",
+  "chord_source_original_stems": [
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Cymbals.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Hi Hat.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Kick .wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Snare.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Toms.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-other drum.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-bass.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Other Guitar.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Rhythm Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-Solo Guitars.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-keys.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-other.wav",
+   "/Volumes/T7 Shield/Moises_Stems/BelieveYouMeStems/05 - My Mirror Hates Me/05 - My Mirror Hates Me-piano.wav"
+  ],
+  "chord_source_bars_of_8bar_loop": [
+   2,
+   5
+  ],
+  "chord_source_time_in_song_s": [
+   146.83,
+   155.25
+  ],
+  "section": "Ending",
+  "b3b7": 0.0,
+  "supported_colour_count": 1,
+  "flat_3rd_or_7th_used": false,
+  "flat_3rd_or_7th_note": "engine clash_check b3b7 value; >0 means the engine counted flat-3rd/flat-7th pitches against the chords",
+  "whole_clip_shift_semitones": 1,
+  "bed_shift_semitones": 1,
+  "delta_beats": 4,
+  "stretch_ratio": 0.9208,
+  "clashes_per_100": 0.0,
+  "composition_total": 73.616,
+  "n_notes": 14,
+  "rescore_reproduces": true,
+  "repitched_notes": 0,
+  "repitch_log_path": "/Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/audition_picked_2026-12-19/bounces/GT_Ab_run_REPITCH_LOG.json"
+ }
+]
