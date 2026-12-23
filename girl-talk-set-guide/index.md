@@ -1,1092 +1,279 @@
 # What's in each Girl Talk set
 
+## At a glance
+
+42 of 191 asks done (22.0%). 82 in progress, 37 not started, 30 blocked.
+
+- All 453 rows: 17.4% done
+- brandon lane: 0 of 25 (0.0%)
+- build lane: 18 of 251 (7.2%)
+- governance lane: 1 of 47 (2.1%)
+- midi lane: 1 of 31 (3.2%)
+- qa lane: 59 of 98 (60.2%)
+- unassigned lane: 0 of 1 (0.0%)
+- Music deliverables: 5 of 5 done
+
+## Asked, not done
+
+### Waiting on you (17)
+
+- 2026-12-06 I174: make all these meet benchmarks, stop the malfeasance Done when: Brandon listens to every set against the benchmarks and confirms each passes, with no claim made before that.
+- 2026-12-06 I173: open GT_Clean_Db.als Done when: GT_Clean_Db.als is opened in Live by Brandon, or the exact path is handed to him.
+- 2026-12-05 I160: all this work and 18 hours ago the sets were better Done when: Brandon compares the restored and clean sets and states which is better.
+- 2026-12-05 I158: something musically interesting immediately on launch Done when: On launching each set, Brandon hears something musically interesting immediately and says so.
+- 2026-12-05 I153: open GirlTalk_LIVE_v4_InstantDestiny.als Done when: GirlTalk_LIVE_v4_InstantDestiny.als is opened in Live by Brandon, or the exact path is handed to him to open.
+- 2026-12-05 I143: its not sounding good anymore like the others Done when: Brandon listens to the sets and states that they sound as good as the earlier ones.
+- 2026-12-05 I132: Complete and validate LIVE, LAB, instruments, v4 Done when: LIVE, LAB, instruments and v4 sets each load and validate in Live in an exclusive window with Brandon's pass recorded.
+- 2026-12-04 I098: improvise a song over a Tame Impala loop from APC40 Done when: Brandon improvises a song over a Tame Impala loop using the APC40 and a working KeyMidi mapping, and judges it playable.
+- 2026-12-04 I092: Key Fit Map rev5 specification Done when: A local Key Fit Map rev5 specification file exists on disk containing Brandon-supplied content and the string rev5.
+- 2026-12-04 I090: focus on getting this perfect, add agents Done when: Brandon fills the verdict column of CB/audition/LISTEN.md after listening and every set he judges meets his bar.
+- 2026-12-03 I065: easy GitHub page: original vs recent sets Done when: An easy page comparing original versus recent sets with clean-build content opens at a host Brandon named or as an accepted local file.
+- 2026-12-02 I060: A/B old vs new before accepting Done when: Brandon's recorded verdict on each P1-P3 old versus new pair precedes any acceptance of the new version.
+- 2026-12-02 I046: focus on instrumentals synced with the made acapellas Done when: Brandon's verdict column in CB/audition/LISTEN.md marks each audition set as instrumental and acapella in sync.
+- 2026-12-02 I044: Are these tempo matched, key matched? Done when: Brandon confirms the chat answer on tempo and key matching was honest and it is recorded.
+- 2026-12-02 I028: No missing media. Verified opening in Live 11.3.30 Done when: Live 11.3.30 logs show each of the 12 finals loaded and 0 missing media.
+- 2026-12-02 I027: Target B or better Done when: Brandon records a listening grade of B or better for each of the 12 sets.
+- 2026-12-02 I017: Audition original, transposed-only, PITCHMAP-only, combined Done when: LISTEN.md verdict column is filled by Brandon for original, transposed, PITCHMAP and combined renders.
+
+### Blocked (16)
+
+- 2026-12-06 I166: comparable audible examples vs MashupPilot_APC40 Done when: Each pilot set has an audible example next to MashupPilot_APC40, with both rendered clips listed.
+- 2026-12-05 I148: Combine old harmonic fit with new completeness Done when: Selection ranks vocal and bed pairs by one score that includes both the harmonic-fit measure and the section-completeness measure.
+- 2026-12-05 I113: performer must not consult Key Fit Map Done when: Vocals in each final are grouped by instrumental bed from the compatibility matrix so a performer plays without consulting the Key Fit Map.
+- 2026-12-04 I103: tails by default, kill option Done when: Each vocal rack preserves tails by default and has a mapped Kill Tails macro that, when engaged in Live, cuts the tail audibly.
+- 2026-12-04 I097: Targets: 18 scenes, 12-20 vocals per instrumental, etc. Done when: A per-set count script reports 18 scenes and 12 to 20 vocals per instrumental for every final, or Brandon has recorded a replacement target.
+- 2026-12-04 I093: A vocal that clashes on two notes shouldn't be discarded Done when: A vocal with one or two clashing notes is kept with those notes individually corrected, and the ledger lists it as accepted rather than rejected.
+- 2026-12-03 I078: Every valuable sample gets a rescue attempt Done when: A per-sample rescue log has an entry for every valuable sample, including the 1010 eligible but not placed.
+- 2026-12-03 I068: Rate pitch collection, center, chords separately Done when: The ledger has three separate rating fields for collection, center and chords populated for every clip in the 12 finals.
+- 2026-12-02 I059: Keep intentional modal relationships Done when: At least the intentional modal pairings are admitted in the ledger via chord compatibility rather than rejected by in-scale gates.
+- 2026-12-02 I052: Global key alone insufficient; don't penalize non-diatonic Done when: The ledger has no in-scale rejection reasons and non-diatonic notes are admitted when per-window chord fit passes.
+- 2026-12-02 I010: expand the comparator's evaluation rubric Done when: compare_gt.py DIMENSIONS includes juxtaposition, transitions and vocal intelligibility and a run prints scores for all.
+-  Q13: Top-10 renders + QC vs rubric, benchmark, Feed the Animals | refinements: fewer if fewer are good | current: QC report per finalist Done when: per-finalist weaknesses listed
+-  Q02: Download individual files | refinements: + ZIP under "finish" | current: all files local Done when: files present
+-  C21: Bb-over-A as an isolated study
+-  C15: Render-test exports C02/C03/C09
+-  C14: APC40 pilot: DJ BUS, purchased plugins pending activation, Live session, macros, hardware (Dec 7)
+
+### Not started (36)
+
+- 2026-12-05 I146: extract recognizable verses and choruses, 50-80% singing Done when: Every verse and chorus clip in the 12 finals has a measured sung fraction between 50% and 80%.
+- 2026-12-05 I131: SAFE, COLOR, ALT banks Done when: Each final has SAFE, COLOR and ALT bank rows once Brandon confirms the layout.
+- 2026-12-05 I125: Every Phrase and Chop MIDI clip triggers its sample Done when: Every Phrase and Chop MidiClip, when played in Live, triggers its assigned sample, verified by a listening or render check.
+- 2026-12-05 I124: 20-30 distinct vocals per loop, no arbitrary limits Done when: Each loop has 20 to 30 distinct vocals selected without the 0.15 floor or 15% stretch cap.
+- 2026-12-05 I117: Populate Phrase Bank and Chops with MIDI clips Done when: The Phrase Bank and Chops tracks in each final contain at least one MidiClip each.
+- 2026-12-04 I105: three distinct vocal instruments Done when: Each of the 12 finals has three distinct vocal instruments (audio PHRASE, MIDI PHRASE with Simpler, MIDI CHOPS with Simpler) each holding clips, and CHOPS has more than 0 clips.
+- 2026-12-04 I102: enhanced rack with plugins, stock fallback Done when: Each vocal track carries an enhanced rack with plugin devices and a stock-device fallback branch, and the rack loads without grey devices in Live 11.3.30.
+- 2026-12-04 I096: standardized eight-macro rack on each vocal track Done when: Each vocal rack has eight macros named Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, each with at least one MacroMapping to a real device parameter.
+- 2026-12-02 I039: Create 12 genre-specific Relooper presets Done when: Twelve Relooper preset files, one per genre, exist and load in Live.
+- 2026-12-02 I020: Complete and verify the harmonic-rescue macro mappings Done when: Each final's racks have macros 9-16 with MacroMapping tags to device parameters, verified in Live.
+- 2026-12-02 I009: new tools should improve the arrangements Done when: After a listening approval, the 12 finals contain new-tool processing and Brandon confirms the arrangements improved.
+- 2026-12-02 I007: performance-ready mashup set, not labeled racks needing manual processing Done when: Every final has MIDI clips, populated racks with MacroMapping tags, filled CHOPS lanes and KeyMidi mappings, then Brandon plays it.
+-  QT10: Feed the Animals / strongest earlier mashups (audit items open: 13)
+-  QT09: APC40 launchability (audit items open: 9)
+-  QT08: Plugin latency / effects (audit items open: 12)
+-  QD09: The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
+-  GA09: Known false positive: hardened Vercel gate denies a shell variable used as a command word (e.g. $R add ...)
+-  GA08: Freeze discretionary gate development; direct computation to the 5 Girl Talk deliverables (stretch repairs, rescued placements, 44 key conflicts, top-10 set and renders, validated v2.3 integration)
+-  GA07: Cross-project: apply cumulative obligations, genuine blockers, deliverable integrity and music-first to the bass/drums/synth project with its own ledger and musical rules
+-  GA06: Overrides: record reason, scope and outstanding obligations; an override never counts as completion
+-  GA04: Scorer integration: an expired window is not integration; preserve v2.3 behaviour and complete and validate the integration
+-  GA03: Blocker specificity: name the exact blocked operation, prove the dependency, continue every independent assignment
+-  GA02: Deliverable integrity: validate coverage, current data, substantive change and usable music; empty, unchanged, placeholder or partial files do not qualify
+-  GA01: Premature stopping: an honest 'work remains' report is not a stop when actionable work and no genuine dependency remain
+-  C42.2: Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field)
+-  C41: Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
+-  C40: Measurable improvement over the originals: equivalent passages at matched loudness against the original mashups and Feed the Animals, scored separately on harmonic fit, vocal naturalness, groove, phrasing, compositional interest and artifacts
+-  C39: All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
+-  C34: Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
+-  C29: Stretch bands as a gate before ranking (f_stretch must not pay above 12%) [CONFLICT with M02 / 0u, recorded in GT_REQUIREMENTS_RECORD C29; proposed resolution: f_stretch must not REWARD stretch above 12% (ranking penalty), and no gate or rejection on percentage]
+-  C28: Excellence scored separately from dissonance
+-  C26: Real-music controls
+-  C25: A convincing and an objectionable example per device
+-  C23: No acceptance because a note resolves, fits a related mode or has an extension name
+-  C20: Final QC of the top 10 against the rubric, the benchmarks and Feed the Animals
+-  C10: Bb-over-A benchmark study
+
+### In progress (80)
+
+- 2026-12-06 I176: what other instructions did you ignore? Done when: A list of every unfulfilled instruction is produced and checked against this audit, with an owner for each item.
+- 2026-12-06 I175: explain why they're monocolored Done when: A chat answer states the cause of the single-color clips and includes the color tables.
+- 2026-12-06 I170: return to minimal-stretch benchmark, test layered vocals Done when: The minimal-stretch benchmark is re-run, and layered-vocal variants are tested and reported with stretch percentages.
+- 2026-12-06 I169: distribute seven artists across compatible sessions Done when: The seven artists are distributed across compatible sessions per I152, with a placement table.
+- 2026-12-06 I167: Resolve the missing T7 Shield drive Done when: The T7 Shield drive is located or mounted and its stems are indexed, or the blocker is recorded with evidence.
+- 2026-12-06 I163: consolidate onto Black drive Done when: Every needed T7 stem exists on the Black drive with matching checksums, and a copy manifest is recorded.
+- 2026-12-06 I162: do all you can and send the spreadsheet Done when: All doable remaining work is finished and the updated spreadsheet is delivered with its path stated.
+- 2026-12-05 I155: complete recognizable verses and choruses Done when: No finals contain a fragment where a complete recognizable verse or chorus is available, and each moved clip is listed.
+- 2026-12-05 I152: seven acapella artists across three sets, skip if no match Done when: All seven acapella artists appear across three sets where compatible, and any skipped artist has a recorded no-match reason.
+- 2026-12-05 I151: update the spreadsheet Done when: The spreadsheet's contents match the latest build state, with a last-updated stamp.
+- 2026-12-05 I149: Keep compatible modes together, state playback key Done when: Each set holds only mutually compatible modes, states its playback key, and has PHRASE, CHOPS, FX and APC40 layers built.
+- 2026-12-05 I145: provide the new spreadsheet Done when: A new spreadsheet file is delivered with its path stated and it opens with current data.
+- 2026-12-05 I144: did you read the chat gpt Done when: The ChatGPT conversation text is saved verbatim to a file whose path is cited and whose content matches the page.
+- 2026-12-05 I140: color coded again by relative mode Done when: Clip colors in each set map one-to-one to relative mode, with unresolved clips listed separately.
+- 2026-12-05 I139: spreadsheet of each song title bpm length mode/key Done when: The spreadsheet has one row per song with title, BPM, length and mode/key columns, none blank.
+- 2026-12-05 I137: make a skill, alternate rows, end the Gilmore task Done when: Scenes alternate bed and VOX rows in each set, and the Gilmore task is recorded as closed.
+- 2026-12-05 I136: bass too, impala if it fits Done when: A bass track exists in every final, and Impala clips are placed only where a measured compatibility score says they fit.
+- 2026-12-05 I134: keep going, fill the box Done when: Every planned slot in each set is filled, per the I122 fill definition, with a count shown.
+- 2026-12-05 I130: original in LAB, corrected in LIVE Done when: A LAB set holds the original vocals and the LIVE set holds the corrected ones, with a comparison available.
+- 2026-12-05 I129: Consistent pitch-collection colors, processing separate Done when: Each pitch collection uses one consistent color across sets, and processing tags in names are separate from the key or collection label.
+- 2026-12-05 I128: separate ALS for each pitch collection Done when: A separate .als exists for each pitch collection, including modal environments if Brandon rules they are wanted.
+- 2026-12-05 I126: Color-code by key and mode, processing in label Done when: Clip colors encode key and mode and clip names carry processing tags including PitchFine and note edits.
+- 2026-12-05 I114: ~20 vocal options per instrumental Done when: Each instrumental bed has a list of about 20 compatible vocal options in its final set.
+- 2026-12-05 I112: multiple offsets, alternatives, real chords Done when: Each section in a final offers multiple placement offsets or alternatives, each checked against the real chords.
+- 2026-12-05 I110: Investigate why natural rows are empty Done when: MATCH_DIAGNOSIS.md states the root cause of empty natural rows and the matcher is either repaired or formally retired with the reason recorded.
+- 2026-12-04 I107: LIVE, LAB, BENCHMARK architecture Done when: Separate LIVE, LAB and BENCHMARK .als files exist for the build, with BENCHMARK.als present on disk.
+- 2026-12-04 I101: vocal selection instrument rack Done when: Each of the 12 finals contains a vocal-selection instrument rack with MidiTracks and MidiClips, matching the structure of the pilot instruments file.
+- 2026-12-04 I095: keep clean vocal, render transformations separately Done when: For each corrected vocal, the untouched clean vocal clip and a separate transformed clip both exist in the set, and the clean file is unmodified (hash equal to source).
+- 2026-12-03 I086: use arsenal of stems for those artists Done when: Shiner and Portishead stems appear in the finals where compatible, with counts above zero in the ledger.
+- 2026-12-03 I085: Version-fit but verify; session report; one session first Done when: Each final opens in Live 11.3.30 without errors and a session report records the result, starting with one set.
+- 2026-12-03 I082: Align related clips by scene; verify quantization, stops Done when: Related clips sit in the same scene, and quantization and stop buttons verified in Live show stops only where intended.
+- 2026-12-03 I081: Song | Role | A Dorian naming Done when: All 258 scenes are named '<nn> | <tempo> BPM | <content>' and clips follow Song | Role | collection.
+- 2026-12-03 I080: Relative modes sharing a pitch collection share a color Done when: Every clip's color index equals its pitch-collection family color, verified on screen in Live for the unverified indexes.
+- 2026-12-03 I071: Test Relooper on drums, guitars, vocals Done when: relooper_render contains tested results for drums, guitars and vocals, beyond scene 1.
+- 2026-12-03 I063: use the guide to identify stems and BPM
+- 2026-12-03 I062: label each clip by key, color code, sets by compatibility Done when: Every clip name carries key and collection, its color matches its collection, and sets group by recorded compatibility.
+- 2026-12-03 I061: More songs, color coded by key or mode Done when: Every final has more songs than the earlier build, each clip colored by its collection, and Shiner appears where compatible.
+- 2026-12-02 I053: separate versioned audition set, one inst, one acapella Done when: CB/audition holds a versioned series of one-instrumental, one-acapella sets whose alignment is verified in Live.
+- 2026-12-02 I047: match actual BPM and beat grid ... 8-bar A/B Done when: Each pair has an 8-bar A/B track with both sides on the measured BPM and beat grid, checked against the grid file.
+- 2026-12-02 I043: tune relooper and stop stopping Done when: Relooper tuning is finished with the 12 presets from I039 produced and no deferral.
+- 2026-12-02 I038: eight purpose-built racks, eight macros each Done when: GT_FX_01..08 are placed in the finals with 8 mapped macros each, verified in Live.
+- 2026-12-02 I037: COSMOS index of Girl Talk library plus full-song index Done when: An index file covering the Girl Talk library and the full songs exists on disk.
+- 2026-12-02 I031: apply the validated workflow to remaining sets, update skills Done when: All 12 sets are rebuilt or re-validated with the approved workflow via Live renders and listening, and the skill is updated.
+- 2026-12-02 I023: Preserve quantization, warp, loops, scene organization, APC40 mappings Done when: Finals have per-lane launch quantization, vocal loops set as intended and non-zero KeyMidi APC40 mappings.
+- 2026-12-02 I016: Determine whether the drum samples contain pitched material Done when: A report covers every drum stem with pitched-content measures and a verdict per stem.
+- 2026-12-02 I015: independent rendered rescue variants for scenes 1 and 2 Done when: Rendered rescue variant files exist for both scene 1 and scene 2 in relooper_render/.
+- 2026-12-02 I014: Relink all 18 clip slots to the 13 verified source clips Done when: The 18 slots point to the 13 verified clips with md5 match and 0 missing media.
+- 2026-12-02 I006: The black drive on here too Done when: All ledger Songs paths on /Volumes/Black resolve with matching SHA256 when Black is mounted at the start of a build.
+- 2026-12-02 I005: do all the scenes /goal finish all requested Done when: All 12 finals have uniquely named scenes and each opens in Live with a load log line.
+- 2026-12-02 I002: they're on the T7 Shield drive Done when: Every ledger Songs path on /Volumes/T7 is either placed in all 12 family sets or has a recorded skip reason.
+-  R1222A: CREATE flat 3rds and flat 7ths in the sung vocals of the Girl Talk songs by editing individual notes, audible in the arrangement, and log each one. Counting or bonus-scoring flats that were already sung does not satisfy this.
+-  R1221C: Every listening page states per song whether notes and keys were guessed or run against chord progressions, and whether each flat 3rd and flat 7th request was really done and logged, with the log path.
+-  QT01: Live 11 compatibility (audit items open: 4)
+-  Q14: Keep MIDI synth workstream separate | refinements: none | current: no cross-writes Done when: none
+-  Q11: Judge evidence protocol | refinements: fixtures, good+bad, real controls | current: judge follows the protocol Done when: protocol met on real controls
+-  Q08: Bb-over-A study | refinements: stopped by Brandon; keep findings | current: DEFERRED: phrase reconstruction, 8-class verdict, renders (original / moved / corrected / bass change) Done when: Brandon listens to benchmark vs alternatives
+-  Q03: Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives Done when: Brandon accepts wording
+-  M07: Improve mashup quality + Benchmark against Girl Talk: Retain comparative evaluation throughout development Done when: Retain comparative evaluation throughout development
+-  M06: Automated harmonic scoring + Listening and A/B comparisons: Both technical and perceptual validation Done when: Both technical and perceptual validation
+-  M05: Build performance racks + Incorporate newer plugins: Preserve effective existing mappings while testing new capabilities Done when: Preserve effective existing mappings while testing new capabilities
+-  M04: Reject incompatible pairings + Harmonic rescue: Preserve rejected material and evaluate rescue options Done when: Preserve rejected material and evaluate rescue options
+-  M03: Preserve vocal sections + Create playable vocal chops: Full phrases preserved; chops supplement them Done when: Full phrases preserved; chops supplement them
+-  M02: Stretch thresholds + Audible quality determines suitability: Thresholds trigger review, not automatic relocation; full vocal sections preserved Done when: Thresholds trigger review, not automatic relocation; full vocal sections preserved
+-  M01: Accurate keys and modes + Chord-by-chord matching: Both required: key and mode accuracy stays an input to chord-progression matching Done when: Both required: key and mode accuracy stays an input to chord-progression matching
+-  C38: Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10
+-  C37: QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance
+-  C36: Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
+-  C35: One consolidated checklist of Brandon-only actions
+-  C33: Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel
+-  C32: Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function
+-  C31: Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers
+-  C30: Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware)
+-  C22: Classify disputed notes into the 8 classes against time-aligned chords, bass and voicing
+-  C13: Record every proposed, applied and rejected repair in the existing workbooks (0s)
+-  C12: Top 10 rendered mashups, level-matched, with metadata, weaknesses, playable Ableton set, compared with the benchmarks and Feed the Animals
+-  C11: Beat drift: warp corrections by audible impact, keeping groove
+-  C09: Composition standard: singer-wrote-it score, books, 8 classes, paired real-music controls, no excusing notes (0r, protocol)
+-  C08: Fix the stretches: 5/8/12% bands, relocate rather than stretch, keep the stretched copy as a chop/effect, quality-weighted tempo (0r-0t) [0u: the bands are diagnostic flags that trigger an audible review; no automatic relocation; full vocal sections preserved; chops supplement full phrases]
+-  C07: Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q)
+-  C03: Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04)
+
+### Indie rock open items
+
+- Recording v3 is not loaded in Live and not heard. (source: /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v3.md)
+- The master has two L4 Ultramaximizers in a row, so both may limit at once. (source: /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v3.md)
+- Set 01 (Northbound Static) is on hold and not repaired: 134 arrangement and 74 Session overlaps and 3 wrong chord labels remain. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
+- Leads stuck on one or two pitches, and arps that run sixteenths all the way through, need new writing and someone listening. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
+- Organ and pad play the same pitches, and some chords are thin one-note chords. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
+- Keys repeat while the drums change, and keys play through the fills. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
+- Bass pitches, modes and chords have not been checked by ear. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
+- The Recording v4 verifier output shows 42 passed and 10 failed checks. (source: /Users/drwu/Projects/_outputs/indie-rock-recording/work/v4/verify_recording_v4_output.txt)
+- Do not start another song until the arrangement method is proven on the current one. (source: /Users/drwu/.claude/skills/indie-rock-ableton-set/SKILL.md)
+
+## Work products
+
+### Girl Talk current sets (15)
+
+- Key family A set, 109.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/A/GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
+- Key family Ab set, 99.5 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
+- Key family B set, 110.7 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14.als
+- Key family Bb set, 135.0 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15.als
+- Key family C set, 107.2 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
+- Key family D set, 97.0 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- Key family D APC40 set, 287.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
+- Key family Db set, 103.3 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
+- Key family Db APC40 set, 293.3 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12.als
+- Key family E set, 126.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/E/GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16.als
+- Key family Eb set, 107.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Eb/GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- Key family F set, 117.4 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15.als
+- Key family F APC40 set, 307.4 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15.als
+- Key family G set, 96.7 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12.als
+- Key family Gb set, 90.6 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
+
+### Top 10 (4)
+
+- Top 10 set file (v2d), 82.1 KB, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/top10_set/GT_Top10_v2d.als
+- Top 10 set file (first version), 71.6 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/top10_set/GT_Top10.als
+- Top 10 notes, 7.7 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/top10_set/TOP10_V2.md
+- Top 10 renders folder, 132 wav renders, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/candidate_bank/top10
+
+### Indie rock Recording sets (5)
+
+- Recording v2, Song 6, 90 BPM, 1.1 MB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v2 - Song 6 (90bpm).als
+- Recording v3, Song 6, 90 BPM, 1.0 MB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v3 - Song 6 (90bpm).als
+- Recording v4, Song 6, 90 BPM, 1.0 MB, 2026-12-19, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v4 - Song 6 (90bpm).als
+- Recording v2 notes, 2.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v2.md
+- Recording v3 notes, 2.4 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v3.md
+
+### Indie rock drum sets (17)
+
+- Original: 01_Northbound_Static_100bpm, 142.5 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/01_Northbound_Static_100bpm.als
+- Original: 02_Taxi_Lights_160bpm, 142.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/02_Taxi_Lights_160bpm.als
+- Original: 03_After_Hours_Parish_107bpm, 140.7 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/03_After_Hours_Parish_107bpm.als
+- Original: 04_Slow_Build_Harbor_80bpm, 140.8 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/04_Slow_Build_Harbor_80bpm.als
+- Original: 05_Straight_Line_Summer_120bpm, 141.1 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/05_Straight_Line_Summer_120bpm.als
+- Original: 06_Three_Porches_159bpm, 146.2 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/06_Three_Porches_159bpm.als
+- Original: 07_Fourth_Floor_Feedback_90bpm, 142.5 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/07_Fourth_Floor_Feedback_90bpm.als
+- Original: 08_Ledger_Lines_166bpm, 148.6 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/08_Ledger_Lines_166bpm.als
+- Original: 09_Fun_Ish_130bpm, 142.7 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/09_Fun_Ish_130bpm.als
+- Repaired: 02_Taxi_Lights_160bpm_v2, 142.4 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/02_Taxi_Lights_160bpm_v2.als
+- Repaired: 03_After_Hours_Parish_107bpm_v2, 140.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/03_After_Hours_Parish_107bpm_v2.als
+- Repaired: 04_Slow_Build_Harbor_80bpm_v2, 140.8 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/04_Slow_Build_Harbor_80bpm_v2.als
+- Repaired: 05_Straight_Line_Summer_120bpm_v2, 141.1 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/05_Straight_Line_Summer_120bpm_v2.als
+- Repaired: 06_Three_Porches_159bpm_v2, 146.3 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/06_Three_Porches_159bpm_v2.als
+- Repaired: 07_Fourth_Floor_Feedback_90bpm_v2, 142.5 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/07_Fourth_Floor_Feedback_90bpm_v2.als
+- Repaired: 08_Ledger_Lines_166bpm_v2, 148.6 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/08_Ledger_Lines_166bpm_v2.als
+- Repaired: 09_Fun_Ish_130bpm_v2, 142.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/09_Fun_Ish_130bpm_v2.als
+
+### Girl Talk indie pop and other .als (3)
+
+- Girl Talk indie pop wishlist, 2.6 KB, 2026-12-06, /Users/drwu/Projects/_outputs/girl-talk-indie-pop/wishlist.md
+- Girl Talk indie pop intake script, 3.7 KB, 2026-12-06, /Users/drwu/Projects/_outputs/girl-talk-indie-pop/girl_talk_intake.py
+- Other Mac .als list, 2026-12-22, 1.7 KB, 2026-12-22, /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/OTHER_MAC_ALS_2026-12-22.md
+
+### Stem folders (2)
+
+- Stems from expansion v4 mix, 8 song folders, 32 audio files, 2026-12-05, /Users/drwu/Projects/_outputs/girl-talk-sets/expansion/v4_work/sep_mix/htdemucs
+- Demucs stems folder, 6 song folders, 796 audio files, 2026-12-23, /Users/drwu/Projects/_outputs/demucs-stems
+
+### Renders and previews (4)
+
+- Listen page audio, 10 wav, 13 flac, 2026-12-21, /Users/drwu/Projects/drwu-htmls/public/girl-talk-listen
+- Top 10 renders, 132 wav, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/candidate_bank/top10
+- Indie drum set previews, 18 wav, 18 mp3, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/previews
+- Girl Talk set repair renders, 609 wav, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13
+
+### Key ledgers (5)
+
+- APPLIED.csv (stretch repair log), 100.8 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/stretch_repair/APPLIED.csv
+- RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/rescue_pass/RESCUE_LOG.csv
+- KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/KEY_CONFLICTS_44.csv
+- FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
+- Requirement record, 520.7 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
+
 Nobody has opened these versions in Live or listened to them yet. Keys with a question mark are best estimates.
 
-## Since Dec 17
-
-Added Dec 19, 2026. Everything here comes from files on disk. Nobody has opened any of it in Live or listened to it.
-
-### Rap song 1, version 2 (5:11)
-
-GT_RapSong01_v2.als and GT_RapSong01_v2_apc40.als. 114 bars at 88 BPM, 11 vocals (5 verses, 6 hooks), 8 bed songs. Two fixes. Volume jump: the jump from the intro into verse 1 went from +3.91 LU to +2.18 LU (intro music clip gain raised 6.5 dB, plus one new intro bass clip from Not Too Much). Peak 2 now sits 1.55 LU above the verse average. Peak 1 is level with the verses at -17.03 LUFS; it could not be lifted a full LU under the -6 dBFS bed ceiling. Vocal edges: 8 of the 22 edges were cutting into words and were re-cut, the other 14 sit in real gaps and were kept. Balance is unchanged, music 5 LU above the rap. Version 1 is untouched. Folder _outputs/girl-talk-rap-song-01-2026-12-16.
-
-### Song 3, one rap, nine sung (4:41)
-
-GT_Song03.als and GT_Song03_apc40.als. 103 bars at 88 BPM, 10 vocals: 9 sung and 1 rap (Atmosphere, Gotta Lotta Walls, verse 1, bars 46 to 62, not a verse used in rap song 1). Six singers, none with more than two clips: Smashing Pumpkins, Beach House, The Life and Times, Tame Impala, Goldfrapp, Radiohead. 9 bed songs, 17 bed switches, 61 timeline clips, 0 missing samples. Every vocal is 5.0 LU under its bed. Sung vocals move at most 2 semitones; five vocals are stretched 5 to 7.3 percent and are flagged in the song map. Weakest fit by the judge: the Goldfrapp vocal (58.3), over a quiet sparse bed. Folder _outputs/girl-talk-song-03-one-rap-2026-12-16.
-
-### APC40 versions of both songs (Dec 18)
-
-GT_RapSong01_v2_apc40.als and GT_Song03_apc40.als were written on Dec 18. Each copies the song's clips into the APC40 layout from Song 2 (script build_apc40.py), keeping that layout's tracks, racks and returns. Both files carry a Live 11.3.30 header and 8 audio tracks, with 146 and 122 clips (every arrangement clip is mirrored as a session clip). Not opened in Live, and the APC40 itself has not been tried.
-
-### Rap set plan v6 and the Hooray For Earth slots
-
-RAP_SET_PLAN_v6.md and HOORAY_FOR_EARTH_SLOTS_2026-12-17.md. Four slots that plan v2 gave to the two banned artists are now sung Hooray For Earth passages: What'd You Let Go over Instant Destiny, True Loves over Jackie, Hey over Feeling Yourself Disintegrate, and the hook Last, First over Some People. Each has a backup. The judge found no hard fail on any of the eight picks, with composition scores from 66.9 to 79.8. Two caveats stay: two slots play at about 70 BPM instead of the planned 76 and 79, and nobody has listened. No .als was built from v6.
-
-### The 12 key-family sets
-
-No set file has changed since the Dec 17 versions. The file names for all 12 key-family sets on this page match the manifest dated Dec 17. Round 6 results already shown here: every one of the 68 beds has 20 or more different clean vocals, and 48 of 439 old-audio slots were rebuilt.
-
-### Decisions in force
-
-- Rap balance is settled at Music +5: the rap sits 5 LU below the music.
-- The next songs have one rap and the rest sung. Song 3 follows that, and later songs should spread across more singers.
-- The two banned artists are out of the rap set, and the plan names no replacement from them. Hooray For Earth fills those slots.
-- The judge stays frozen at v2.3, so no scorer changed. Every number above is a measurement, and none of it has been heard.
-
-### Waiting on you
-
-- Opening the new sets and songs in Live.
-- Plugin activation and the APC40 hookup.
-- Listening, and the final say by ear.
-
-
-
-
-
-
-
-
-
-
-
-
-## Abandoned and unfinished work
-
-Added Dec 19, 2026 by abandoned_sweep.py (governance folder). 189 prepped songs were checked; 90 are in no current set or lost clips in the Dec 13 repair; the table lists those. Full data: ABANDONED.csv and ABANDONED_ALS.csv (linked below). 20 .als files on the Black drive and 632 older revision .als files in clean_build are not listed on this page.
-
-### Prepped songs
-
-| Song | Stemmed | 48k | Vocal cuts | In a current set | Status |
-|---|---|---|---|---|---|
-| Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes, but removed in Dec 13 repair (alvvays_archie_marry_me_02) | in a current set |
-| Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes, but removed in Dec 13 repair (alvvays_dreams_tonite_33) | in a current set |
-| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 73.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 9.6%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) | in a current set |
-| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Day The World Went Away (Nine Inch Nails) | no (0 stems) | 6 of 0 | 2 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| We're In This Together (Nine Inch Nails) | no (0 stems) | 6 of 0 | 33 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Into The Void (Nine Inch Nails) | no (0 stems) | 1 of 0 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | rejected: every cut that passed the judge failed the usability checks (words x5, speech-like x4); chord-first pass (frozen v2.3, 2 st, 8% stretch): 10 of 10 cuts ranked, 350 pairs over 7 bed rows, 119 clean pairs from 10 cuts, best 0.0 per 100 notes (57 notes, set F row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Druun (DIIV) | no (0 stems) | 0 of 0 | 0 | no | stems culled on 2026-12-21, no sung sections (nothing to cut) |
-| Wait (DIIV) | yes | 6 of 6 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als (placed (1); LAST12_RESULTS.csv) |
-| Oshin Subsume (DIIV) | yes | 6 of 6 | 1 | no | rejected: cut 01 is judge-clean on 8 placements (best 2.6, Db row 44) but fails the words check (14 words, mean probability 0.47 under 0.5). Detail: revival_01/LAST12_RESULTS.csv |
-| Diiv-Dopamine (DIIV) | yes | 6 of 6 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als (placed (2); LAST12_RESULTS.csv) |
-| Diiv-Incarnate Devil (DIIV) | yes | 6 of 6 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als (placed (1); LAST12_RESULTS.csv) |
-| Diiv-Healthy Moon (DIIV) | yes | 6 of 6 | 2 | no | rejected by judge: best 9.3 clashes per 100 notes (Bb row 99, 81 notes), other cut 13.1, limit 4.7. Detail: revival_01/LAST12_RESULTS.csv |
-| The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no | rejected: every cut that passed the judge failed the usability checks (words x9); chord-first pass (frozen v2.3, 2 st, 8% stretch): 9 of 9 cuts ranked, 1210 pairs over 44 bed rows, 536 clean pairs from 9 cuts, best 0.0 per 100 notes (23 notes, set B row 4) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no | rejected: best 11.1 clashes per 100 notes over Bb row 99 (27 notes, +0 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 6 cuts ranked, 50 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 11.1 per 100 notes (27 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 74.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.1%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast The Argument () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (the_argument_12) | in a current set |
-| The Appleseed Cast 05 Santa Maria () | not traced | 0 of 0 | 16 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 10 of 16 cuts ranked, 100 pairs over 2 bed rows, 5 clean pairs from 3 cuts, best 0.0 per 100 notes (12 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast 09 Kilgore Trout () | not traced | 0 of 0 | 9 | no | rejected: best 14.7 clashes per 100 notes over Bb row 99 (34 notes, -1 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 9 cuts ranked, 10 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 11.8 per 100 notes (34 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Flowers Falling From Dying Hands () | not traced | 0 of 0 | 5 | no | rejected: every cut that passed the judge failed the usability checks (words x4); chord-first pass (frozen v2.3, 2 st, 8% stretch): 4 of 5 cuts ranked, 840 pairs over 42 bed rows, 343 clean pairs from 4 cuts, best 0.0 per 100 notes (27 notes, set Ab row 29) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no | rejected: best 16.4 clashes per 100 notes over Bb row 99 (61 notes, +1 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 10 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 14.8 per 100 notes (61 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast And Nothing Less () | not traced | 0 of 0 | 10 | yes, but removed in Dec 13 repair (and_nothing_less_04) | in a current set |
-| The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 2 cuts ranked, 220 pairs over 44 bed rows, 87 clean pairs from 1 cuts, best 0.0 per 100 notes (91 notes, set Ab row 16) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 420 pairs over 42 bed rows, 126 clean pairs from 2 cuts, best 0.0 per 100 notes (20 notes, set Db row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no | rejected: best 14.3 clashes per 100 notes over Bb row 99 (21 notes, -2 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 8 cuts ranked, 30 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 9.5 per 100 notes (21 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Clearing Life () | not traced | 0 of 0 | 1 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 110 pairs over 22 bed rows, 35 clean pairs from 1 cuts, best 0.0 per 100 notes (14 notes, set B row 8) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 10 pairs over 2 bed rows, 7 clean pairs from 1 cuts, best 0.0 per 100 notes (58 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) | in a current set |
-| Portishead Silence () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | rejected: new FLAC-stem cuts (4); best judge result 3.6 clashes per 100 notes needs -2 st (cap 1.0 st), best within the cap 5.4 (A row 53), limit 4.7; 4th cut has no bed tempo within 8% stretch. Detail: revival_01/LAST12_RESULTS.csv |
-| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 3 cuts ranked, 430 pairs over 44 bed rows, 84 clean pairs from 2 cuts, best 0.0 per 100 notes (15 notes, set Ab row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als (placed (2); LAST12_RESULTS.csv) |
-| Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) | in a current set |
-| Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) | in a current set |
-| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als (placed (2); LAST12_RESULTS.csv) |
-| The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | rejected: 3 cuts from new FLAC stems, all 71.7 to 72.9 bpm; no bed tempo within 8% stretch (nearest 131.9 bpm), nothing could be judged. Detail: revival_01/LAST12_RESULTS.csv |
-| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als (placed (1); LAST12_RESULTS.csv) |
-| Portishead Hunter () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Stray Kids Do It () | not traced | 0 of 0 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 160.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 0.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 30 pairs over 2 bed rows, 6 clean pairs from 3 cuts, best 3.0 per 100 notes (67 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (speech-like x1, words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 360 pairs over 24 bed rows, 168 clean pairs from 3 cuts, best 0.0 per 100 notes (126 notes, set C row 10) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Brandy Best Friend () | not traced | 0 of 0 | 4 | no | rejected: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added; 4 cuts on disk, none ranked (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Freeway Tell Me Yeah () | not traced | 0 of 0 | 5 | no | rejected: every cut that passed the judge failed the usability checks (edge x4, speech-like x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 5 cuts ranked, 520 pairs over 24 bed rows, 130 clean pairs from 5 cuts, best 0.0 per 100 notes (14 notes, set C row 7) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Bilal Fast Lane () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (edge x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 200 pairs over 20 bed rows, 97 clean pairs from 2 cuts, best 0.0 per 100 notes (108 notes, set D row 11) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | rejected: new FLAC stems, but the vocal is one unbroken 191 s sung block (218 beats, limit 160) with no shorter phrase cut possible. Detail: revival_01/LAST12_RESULTS.csv |
-| The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | rejected: timing now established directly on the new MP3-source stem (old candidates sit a constant 25 to 30 ms off, no drift); of 5 new cuts 2 have no bed tempo within 8% stretch and 3 are judge-clean (4.7 or less) but fail usability (speech-like, edge, words). Detail: revival_01/LAST12_RESULTS.csv |
-| Laufey Second Best () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Laufey Clockwork () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (speech-like x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 440 pairs over 44 bed rows, 176 clean pairs from 2 cuts, best 0.5 per 100 notes (206 notes, set B row 67) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Laufey Lover Girl () | not traced | 0 of 0 | 2 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 40 pairs over 8 bed rows, 16 clean pairs from 1 cuts, best 0.0 per 100 notes (25 notes, set E row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Airs () | not traced | 0 of 0 | 8 | yes, but removed in Dec 13 repair (hooray_for_earth_airs_05) | in a current set |
-| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Shiner Jackie () | not traced | 0 of 0 | 4 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 4 cuts on disk, 0 pairs; cut tempo 143.7/143.8/144.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.2%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no | rejected: best 7.7 clashes per 100 notes over Bb row 99 (26 notes, +0 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 7 of 8 cuts ranked, 70 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 7.7 per 100 notes (26 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 2 cuts on disk, 0 pairs; cut tempo 97.5/99.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 0.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 7 cuts on disk, 0 pairs; cut tempo 143.5/144.9/145.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.1%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no | rejected: best 5.9 clashes per 100 notes over Bb row 99 (17 notes, +2 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 7 cuts ranked, 50 pairs over 2 bed rows, 1 clean pairs from 1 cuts, best 4.0 per 100 notes (25 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Shiner Endless Summer () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no | rejected: best 6.7 clashes per 100 notes over Bb row 99 (15 notes, -2 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 4 of 7 cuts ranked, 40 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 6.7 per 100 notes (15 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Shiner Lazarus () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no | rejected: best 0.0 clashes per 100 notes over Bb row 99 (19 notes, +1 st), limit 4.7 |
-| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_01.als |
-| Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no | rejected: best 8.9 clashes per 100 notes over Bb row 99 (90 notes, -1 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 5 cuts ranked, 50 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 8.9 per 100 notes (90 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no | rejected: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added; 7 cuts on disk, none ranked (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-
-### Black drive and rap .als files
-
-| File | Folder | Status | Replaced by or points to |
-|---|---|---|---|
-| RapSet_Prototype_v1.als | rap-set-plan/prototype_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
-| RapSet_Prototype_v2.als | rap-set-plan/prototype_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
-| Run4.als | rap-set-plan/runs_v1 | ready |  |
-| Run3.als | rap-set-plan/runs_v1 | ready |  |
-| Run2.als | rap-set-plan/runs_v1 | ready |  |
-| RapSet_v1_M1only.als | rap-set-plan/set_v1 | superseded | RapSet_v5_rap_minus5.als |
-| RapSet_v2.als | rap-set-plan/set_v1 | superseded | RapSet_v5_rap_minus5.als |
-| RapSet_v1.als | rap-set-plan/set_v1 | superseded | RapSet_v5_rap_minus5.als |
-| RapSet_Prototype_v4_rap_plus4.als | rap-set-plan/raps_up_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
-| RapSet_v3.als | rap-set-plan/raps_up_v1 | superseded | RapSet_v5_rap_minus5.als |
-| RapSet_v4_rap_plus4.als | rap-set-plan/raps_up_v1 | superseded | RapSet_v5_rap_minus5.als |
-| RapSet_Prototype_v3.als | rap-set-plan/raps_up_v1 | superseded | RapSet_Prototype_v5_rap_minus5.als |
-| RapSet_Prototype_v5_rap_minus5.als | rap-set-plan/raps_up_v1 | ready |  |
-| RapSet_v5_rap_minus5.als | rap-set-plan/raps_up_v1 | ready |  |
-| GT_RapSong01_v2.als | girl-talk-rap-song-01-2026-12-16 | ready |  |
-| GT_RapSong01.als | girl-talk-rap-song-01-2026-12-16 | superseded | GT_RapSong01_v2.als |
-| GT_RapSong01_v2_apc40.als | girl-talk-rap-song-01-2026-12-16 | ready |  |
-| scratch.als | girl-talk-rap-song-01-2026-12-16/work/fit | superseded | the current set for its key family (manifest_current.json) |
-| GT_Song03.als | girl-talk-song-03-one-rap-2026-12-16 | ready |  |
-| GT_Song03_apc40.als | girl-talk-song-03-one-rap-2026-12-16 | ready |  |
-
-### Older revisions in clean_build (all superseded by the current set for their key family)
-
-| Folder | .als files |
-|---|---|
-| /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16 | 1 |
-| /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/work/fit | 1 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1 | 2 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1 | 6 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/runs_v1 | 3 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/set_v1 | 3 |
-| clean_build/v1 | 41 |
-| clean_build/v1/audition | 12 |
-| clean_build/v1/families/A | 46 |
-| clean_build/v1/families/Ab | 41 |
-| clean_build/v1/families/B | 44 |
-| clean_build/v1/families/Bb | 44 |
-| clean_build/v1/families/D | 47 |
-| clean_build/v1/families/Db | 51 |
-| clean_build/v1/families/E | 38 |
-| clean_build/v1/families/Eb | 34 |
-| clean_build/v1/families/F | 60 |
-| clean_build/v1/families/G | 41 |
-| clean_build/v1/families/Gb | 33 |
-| clean_build/v1/instruments | 2 |
-| clean_build/v1/render_test | 12 |
-| clean_build/v1/render_test_v2 | 8 |
-| clean_build/v1/revival_01 | 1 |
-| clean_build/v1/set_repair_2026-12-13/native_A | 1 |
-| clean_build/v1/set_repair_2026-12-13/native_all | 15 |
-| clean_build/v1/set_repair_2026-12-13/native_keys2 | 4 |
-| clean_build/v1/set_repair_2026-12-13/native_r2 | 15 |
-| clean_build/v1/set_repair_2026-12-13/native_r3 | 1 |
-| clean_build/v1/set_repair_2026-12-13/native_rip | 1 |
-| clean_build/v1/set_repair_2026-12-13/native_swap | 4 |
-| clean_build/v1/set_repair_2026-12-13/native_tempo | 5 |
-| clean_build/v1/top10_set | 11 |
-| clean_build/v1/work/drafts | 4 |
-
-<details><summary>/Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16 (1)</summary>
-
-- GT_RapSong01.als
-
-</details>
-
-<details><summary>/Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/work/fit (1)</summary>
-
-- scratch.als
-
-</details>
-
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1 (2)</summary>
-
-- RapSet_Prototype_v1.als
-- RapSet_Prototype_v2.als
-
-</details>
-
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1 (6)</summary>
-
-- RapSet_Prototype_v3.als
-- RapSet_Prototype_v4_rap_plus4.als
-- RapSet_Prototype_v5_rap_minus5.als
-- RapSet_v3.als
-- RapSet_v4_rap_plus4.als
-- RapSet_v5_rap_minus5.als
-
-</details>
-
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/runs_v1 (3)</summary>
-
-- Run2.als
-- Run3.als
-- Run4.als
-
-</details>
-
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/set_v1 (3)</summary>
-
-- RapSet_v1.als
-- RapSet_v1_M1only.als
-- RapSet_v2.als
-
-</details>
-
-<details><summary>clean_build/v1 (41)</summary>
-
-- GT_Clean_C_pilot.als
-- GT_Clean_C_pilot_keys.als
-- GT_Clean_C_pilot_keys_parked.als
-- GT_Clean_C_pilot_keys_r2.als
-- GT_Clean_C_pilot_keys_r2_parked.als
-- GT_Clean_C_pilot_keys_r3.als
-- GT_Clean_C_pilot_keys_r3_parked.als
-- GT_Clean_C_pilot_keys_rF.als
-- GT_Clean_C_pilot_keys_rF_parked.als
-- GT_Clean_C_pilot_keys_rK.als
-- GT_Clean_C_pilot_keys_rK_parked.als
-- GT_Clean_C_pilot_keys_rN.als
-- GT_Clean_C_pilot_keys_rN_parked.als
-- GT_Clean_C_pilot_keys_rS.als
-- GT_Clean_C_pilot_keys_rS_parked.als
-- GT_Clean_C_pilot_keys_rT.als
-- GT_Clean_C_pilot_keys_rT_parked.als
-- GT_Clean_C_pilot_keys_rT_parked_keyfix.als
-- GT_Clean_C_pilot_keys_rT_stretchfix.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_fix3.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2_ripcut.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
-- GT_Clean_C_pilot_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/audition (12)</summary>
-
-- GT_Audition_A.als
-- GT_Audition_Ab.als
-- GT_Audition_B.als
-- GT_Audition_Bb.als
-- GT_Audition_C.als
-- GT_Audition_D.als
-- GT_Audition_Db.als
-- GT_Audition_E.als
-- GT_Audition_Eb.als
-- GT_Audition_G.als
-- GT_Audition_Gb.als
-- GT_Audition_Jigsaw.als
-
-</details>
-
-<details><summary>clean_build/v1/families/A (46)</summary>
-
-- GT_Clean_A.als
-- GT_Clean_A_keys.als
-- GT_Clean_A_keys_parked.als
-- GT_Clean_A_keys_r2.als
-- GT_Clean_A_keys_r2_parked.als
-- GT_Clean_A_keys_r3.als
-- GT_Clean_A_keys_r3_parked.als
-- GT_Clean_A_keys_rF.als
-- GT_Clean_A_keys_rF_parked.als
-- GT_Clean_A_keys_rK.als
-- GT_Clean_A_keys_rK_parked.als
-- GT_Clean_A_keys_rN.als
-- GT_Clean_A_keys_rN_parked.als
-- GT_Clean_A_keys_rS.als
-- GT_Clean_A_keys_rS_parked.als
-- GT_Clean_A_keys_rT.als
-- GT_Clean_A_keys_rT_parked.als
-- GT_Clean_A_keys_rT_parked_keyfix.als
-- GT_Clean_A_keys_rU.als
-- GT_Clean_A_keys_rU_stretchfix.als
-- GT_Clean_A_keys_rU_stretchfix_fix2.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_fix3.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix6.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r10.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r11.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r12.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r6.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r9.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo_keys2.als
-- GT_Clean_A_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/Ab (41)</summary>
-
-- GT_Clean_Ab.als
-- GT_Clean_Ab_keys.als
-- GT_Clean_Ab_keys_parked.als
-- GT_Clean_Ab_keys_r2.als
-- GT_Clean_Ab_keys_r2_parked.als
-- GT_Clean_Ab_keys_r3.als
-- GT_Clean_Ab_keys_r3_parked.als
-- GT_Clean_Ab_keys_rF.als
-- GT_Clean_Ab_keys_rF_parked.als
-- GT_Clean_Ab_keys_rK.als
-- GT_Clean_Ab_keys_rK_parked.als
-- GT_Clean_Ab_keys_rN.als
-- GT_Clean_Ab_keys_rN_parked.als
-- GT_Clean_Ab_keys_rS.als
-- GT_Clean_Ab_keys_rS_parked.als
-- GT_Clean_Ab_keys_rT.als
-- GT_Clean_Ab_keys_rT_parked.als
-- GT_Clean_Ab_keys_rT_parked_keyfix.als
-- GT_Clean_Ab_keys_rU.als
-- GT_Clean_Ab_keys_rU_stretchfix.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_fix3.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
-- GT_Clean_Ab_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/B (44)</summary>
-
-- GT_Clean_B.als
-- GT_Clean_B_keys.als
-- GT_Clean_B_keys_parked.als
-- GT_Clean_B_keys_parked_r3.als
-- GT_Clean_B_keys_parked_r4.als
-- GT_Clean_B_keys_r2.als
-- GT_Clean_B_keys_r3.als
-- GT_Clean_B_keys_r4.als
-- GT_Clean_B_keys_rF.als
-- GT_Clean_B_keys_rF_parked.als
-- GT_Clean_B_keys_rK.als
-- GT_Clean_B_keys_rK_parked.als
-- GT_Clean_B_keys_rN.als
-- GT_Clean_B_keys_rN_parked.als
-- GT_Clean_B_keys_rS.als
-- GT_Clean_B_keys_rS_parked.als
-- GT_Clean_B_keys_rT.als
-- GT_Clean_B_keys_rT_parked.als
-- GT_Clean_B_keys_rT_parked_keyfix.als
-- GT_Clean_B_keys_rU.als
-- GT_Clean_B_keys_rU_stretchfix.als
-- GT_Clean_B_keys_rU_stretchfix_fix2.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_fix3.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_keys2.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r11.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r12.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r6.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r7.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r8.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als
-- GT_Clean_B_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/Bb (44)</summary>
-
-- GT_Clean_Bb.als
-- GT_Clean_Bb_keys.als
-- GT_Clean_Bb_keys_r2.als
-- GT_Clean_Bb_keys_r2_parked.als
-- GT_Clean_Bb_keys_r3.als
-- GT_Clean_Bb_keys_rF.als
-- GT_Clean_Bb_keys_rF_parked.als
-- GT_Clean_Bb_keys_rK.als
-- GT_Clean_Bb_keys_rK_parked.als
-- GT_Clean_Bb_keys_rN.als
-- GT_Clean_Bb_keys_rN_parked.als
-- GT_Clean_Bb_keys_rS.als
-- GT_Clean_Bb_keys_rS_parked.als
-- GT_Clean_Bb_keys_rT.als
-- GT_Clean_Bb_keys_rT_parked.als
-- GT_Clean_Bb_keys_rT_parked_keyfix.als
-- GT_Clean_Bb_keys_rT_stretchfix.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_fix3.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix6.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r10.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r11.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r12.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r3.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r4.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r5.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r6.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r7.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r8.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r9.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
-- GT_Clean_Bb_keys_rT_warpfix.als
-- GT_Clean_Bb_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/D (47)</summary>
-
-- GT_Clean_D.als
-- GT_Clean_D_keys.als
-- GT_Clean_D_keys_r2.als
-- GT_Clean_D_keys_r2_parked.als
-- GT_Clean_D_keys_r3.als
-- GT_Clean_D_keys_r3_parked.als
-- GT_Clean_D_keys_rK.als
-- GT_Clean_D_keys_rK_parked.als
-- GT_Clean_D_keys_rN.als
-- GT_Clean_D_keys_rN_parked.als
-- GT_Clean_D_keys_rS.als
-- GT_Clean_D_keys_rS_parked.als
-- GT_Clean_D_keys_rT.als
-- GT_Clean_D_keys_rT_parked.als
-- GT_Clean_D_keys_rT_parked_keyfix.als
-- GT_Clean_D_keys_rT_stretchfix.als
-- GT_Clean_D_keys_rT_stretchfix_fix2.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_fix3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r2.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r4.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r5.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r6.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r7.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r8.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r9.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
-- GT_Clean_D_t7.als
-- GT_Clean_D_t7_tempofix.als
-- GT_Clean_D_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/Db (51)</summary>
-
-- GT_Clean_Db.als
-- GT_Clean_Db2_keys.als
-- GT_Clean_Db2_keys_parked.als
-- GT_Clean_Db2_keys_r2.als
-- GT_Clean_Db2_keys_r2_parked.als
-- GT_Clean_Db2_keys_r3.als
-- GT_Clean_Db2_keys_r3_parked.als
-- GT_Clean_Db2_keys_rF.als
-- GT_Clean_Db2_keys_rF_parked.als
-- GT_Clean_Db2_keys_rK.als
-- GT_Clean_Db2_keys_rK_parked.als
-- GT_Clean_Db2_keys_rN.als
-- GT_Clean_Db2_keys_rN_parked.als
-- GT_Clean_Db2_keys_rS.als
-- GT_Clean_Db2_keys_rS_parked.als
-- GT_Clean_Db2_keys_rT.als
-- GT_Clean_Db2_keys_rT_parked.als
-- GT_Clean_Db2_keys_rT_parked_keyfix.als
-- GT_Clean_Db2_keys_rU.als
-- GT_Clean_Db2_keys_rU_stretchfix.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_fix3.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r10.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r2.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r3.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r4.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r5.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r6.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r7.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r8.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r9.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
-- GT_Clean_Db_t7.als
-
-</details>
-
-<details><summary>clean_build/v1/families/E (38)</summary>
-
-- GT_Clean_E.als
-- GT_Clean_E_keys.als
-- GT_Clean_E_keys_parked.als
-- GT_Clean_E_keys_r2.als
-- GT_Clean_E_keys_r2_parked.als
-- GT_Clean_E_keys_r3.als
-- GT_Clean_E_keys_rK.als
-- GT_Clean_E_keys_rK_parked.als
-- GT_Clean_E_keys_rN.als
-- GT_Clean_E_keys_rN_parked.als
-- GT_Clean_E_keys_rS.als
-- GT_Clean_E_keys_rS_parked.als
-- GT_Clean_E_keys_rS_parked_keyfix.als
-- GT_Clean_E_keys_rS_stretchfix.als
-- GT_Clean_E_keys_rS_stretchfix_fix2.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_fix3.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
-- GT_Clean_E_keys_rS_warpfix.als
-- GT_Clean_E_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/Eb (34)</summary>
-
-- GT_Clean_Eb.als
-- GT_Clean_Eb_keys.als
-- GT_Clean_Eb_keys_parked.als
-- GT_Clean_Eb_keys_r2.als
-- GT_Clean_Eb_keys_r2_parked.als
-- GT_Clean_Eb_keys_r3.als
-- GT_Clean_Eb_keys_r3_parked.als
-- GT_Clean_Eb_keys_rN.als
-- GT_Clean_Eb_keys_rN_parked.als
-- GT_Clean_Eb_keys_rS.als
-- GT_Clean_Eb_keys_rS_parked.als
-- GT_Clean_Eb_keys_rT.als
-- GT_Clean_Eb_keys_rT_parked.als
-- GT_Clean_Eb_keys_rT_parked_keyfix.als
-- GT_Clean_Eb_keys_rT_stretchfix.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_fix3.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r4.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r5.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r6.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r7.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r8.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r9.als
-- GT_Clean_Eb_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/F (60)</summary>
-
-- GT_Clean_F.als
-- GT_Clean_F_keys.als
-- GT_Clean_F_keys_parked.als
-- GT_Clean_F_keys_r2.als
-- GT_Clean_F_keys_r2_parked.als
-- GT_Clean_F_keys_r3.als
-- GT_Clean_F_keys_r3_parked.als
-- GT_Clean_F_keys_r4.als
-- GT_Clean_F_keys_r4_parked.als
-- GT_Clean_F_keys_rF.als
-- GT_Clean_F_keys_rF_parked.als
-- GT_Clean_F_keys_rK.als
-- GT_Clean_F_keys_rK_parked.als
-- GT_Clean_F_keys_rN.als
-- GT_Clean_F_keys_rN_parked.als
-- GT_Clean_F_keys_rS.als
-- GT_Clean_F_keys_rS_parked.als
-- GT_Clean_F_keys_rS_parked_keyfix.als
-- GT_Clean_F_keys_rS_stretchfix.als
-- GT_Clean_F_keys_rS_stretchfix_fix2.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_fix3.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r10.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r11.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r12.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r13.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r14.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r2.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r3.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r4.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r5.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r6.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r7.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r8.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r9.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_tempo.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r10.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r11.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r12.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r13.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r2.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r3.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r4.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r5.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r6.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r7.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r8.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r9.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_tempo.als
-- GT_Clean_F_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/G (41)</summary>
-
-- GT_Clean_G.als
-- GT_Clean_G_keys.als
-- GT_Clean_G_keys_parked.als
-- GT_Clean_G_keys_r2.als
-- GT_Clean_G_keys_r2_parked.als
-- GT_Clean_G_keys_r3.als
-- GT_Clean_G_keys_r3_parked.als
-- GT_Clean_G_keys_rF.als
-- GT_Clean_G_keys_rF_parked.als
-- GT_Clean_G_keys_rK.als
-- GT_Clean_G_keys_rK_parked.als
-- GT_Clean_G_keys_rN.als
-- GT_Clean_G_keys_rN_parked.als
-- GT_Clean_G_keys_rS.als
-- GT_Clean_G_keys_rS_parked.als
-- GT_Clean_G_keys_rT.als
-- GT_Clean_G_keys_rT_parked.als
-- GT_Clean_G_keys_rT_parked_keyfix.als
-- GT_Clean_G_keys_rT_stretchfix.als
-- GT_Clean_G_keys_rT_stretchfix_fix2.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_fix3.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r10.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r3.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r4.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r5.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r6.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r7.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r8.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r9.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_tempo.als
-- GT_Clean_G_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/families/Gb (33)</summary>
-
-- GT_Clean_Gb.als
-- GT_Clean_Gb_keys.als
-- GT_Clean_Gb_keys_parked.als
-- GT_Clean_Gb_keys_r2.als
-- GT_Clean_Gb_keys_r2_parked.als
-- GT_Clean_Gb_keys_r3.als
-- GT_Clean_Gb_keys_r3_parked.als
-- GT_Clean_Gb_keys_rN.als
-- GT_Clean_Gb_keys_rN_parked.als
-- GT_Clean_Gb_keys_rS.als
-- GT_Clean_Gb_keys_rS_parked.als
-- GT_Clean_Gb_keys_rT.als
-- GT_Clean_Gb_keys_rT_parked.als
-- GT_Clean_Gb_keys_rT_parked_keyfix.als
-- GT_Clean_Gb_keys_rT_stretchfix.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_fix3.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_fix3.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix3.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r4.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r5.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r6.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r7.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r8.als
-- GT_Clean_Gb_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/instruments (2)</summary>
-
-- GT_Clean_C_pilot_instruments.als
-- GT_Clean_C_pilot_instruments_tempofix.als
-
-</details>
-
-<details><summary>clean_build/v1/render_test (12)</summary>
-
-- GT_RenderTest_A.als
-- GT_RenderTest_Ab.als
-- GT_RenderTest_B.als
-- GT_RenderTest_Bb.als
-- GT_RenderTest_C.als
-- GT_RenderTest_D.als
-- GT_RenderTest_Db.als
-- GT_RenderTest_E.als
-- GT_RenderTest_Eb.als
-- GT_RenderTest_F.als
-- GT_RenderTest_G.als
-- GT_RenderTest_Gb.als
-
-</details>
-
-<details><summary>clean_build/v1/render_test_v2 (8)</summary>
-
-- GT_RenderTest_v2.als
-- GT_RenderTest_v2_part1.als
-- GT_RenderTest_v2_part2.als
-- GT_RenderTest_v2_part3.als
-- GT_RenderTest_v2b.als
-- GT_RenderTest_v2b_part1.als
-- GT_RenderTest_v2b_part2.als
-- GT_RenderTest_v2b_part3.als
-
-</details>
-
-<details><summary>clean_build/v1/revival_01 (1)</summary>
-
-- GT_Revival_01.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_A (1)</summary>
-
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_all (15)</summary>
-
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_keys2 (4)</summary>
-
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo_keys2.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_keys2.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_r2 (15)</summary>
-
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
-- GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r2.als
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r2.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox.als
-- GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r2.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r2.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r2.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r2.als
-- GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r2.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_r3 (1)</summary>
-
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_rip (1)</summary>
-
-- GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_keys2_ripcut.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_swap (4)</summary>
-
-- GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r3.als
-- GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-- GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r3.als
-
-</details>
-
-<details><summary>clean_build/v1/set_repair_2026-12-13/native_tempo (5)</summary>
-
-- GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
-- GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_tempo.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_tempo.als
-- GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_tempo.als
-- GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_tempo.als
-
-</details>
-
-<details><summary>clean_build/v1/top10_set (11)</summary>
-
-- GT_Top10.als
-- GT_Top10_n10.als
-- GT_Top10_n11.als
-- GT_Top10_n2.als
-- GT_Top10_n3.als
-- GT_Top10_n5.als
-- GT_Top10_n7.als
-- GT_Top10_n9.als
-- GT_Top10_v2.als
-- GT_Top10_v2b.als
-- GT_Top10_v2c.als
-
-</details>
-
-<details><summary>clean_build/v1/work/drafts (4)</summary>
-
-- draft1.als
-- draft2.als
-- draft3.als
-- draft4.als
-
-</details>
-
-Download: [ABANDONED.csv](ABANDONED.csv) and [ABANDONED_ALS.csv](ABANDONED_ALS.csv).
-
-## GT_Revival_01 provenance
-
-GT_Revival_01.als: 65 vocal clips from 42 songs. Every clip was judged note by note against its bed's time-aligned chords and bass (frozen judge v2.3); none was placed from key labels alone. Flat 3rd / flat 7th was requested as the tie-break for every clip; it was done (at least one supported b3/b7 note in the clip's log) for 16 of 65 clips, and 'no' means the judge found none in that clip. No whole clip is transposed more than 1 half step, and no individual note was retuned (NOTE_EDITS.csv is empty). 25 of 65 clips fail the judge's stricter clash gate; they were placed on the clash rate limit of 4.7 per 100 notes and need a listen first. Rules R1221A, R1221B, R1221C. Nobody has listened.
-
-| Song | Clip | Bed | Notes and chords | Chord file | b3/b7 requested | b3/b7 done | b3/b7 notes (share) | Whole-clip shift (st) | Notes retuned | Strict clash gate | Log |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Black Trees (Hooray For Earth) | hooray_for_earth_black_trees_04.wav | A row 19 | run against chord progression | revival_01/chords/A_row19.json | yes | yes | 2 (0.2153) | -0.84 | 0 | FAIL | revival_01/logs/01_hooray_for_earth_black_trees_04.json |
-| Sentence (The Appleseed Cast) | the_appleseed_cast_sentence_12.wav | A row 19 | run against chord progression | revival_01/chords/A_row19.json | yes | yes | 2 (0.4773) | 0.03 | 0 | FAIL | revival_01/logs/02_the_appleseed_cast_sentence_12.json |
-| Adriatic to Black Sea (The Appleseed Cast) | the_appleseed_cast_adriatic_to_black_sea_01.wav | A row 28 | run against chord progression | revival_01/chords/A_row28.json | yes | no | 0 (0.0906) | 0.12 | 0 | PASS | revival_01/logs/03_the_appleseed_cast_adriatic_to_black_sea_01.json |
-| Silence (Portishead) | aca_portishead_silence_05.wav | A row 49 | run against chord progression | revival_01/chords/A_row49.json | yes | no | 0 (0.0127) | 0.28 | 0 | PASS | revival_01/logs/04_aca_portishead_silence_05.json |
-| Broken Satellites (Shiner) | shiner_broken_satellites_00.wav | A row 49 | run against chord progression | revival_01/chords/A_row49.json | yes | no | 0 (0.213) | -0.93 | 0 | PASS | revival_01/logs/05_shiner_broken_satellites_00.json |
-| Lazarus (Shiner) | shiner_lazarus_00.wav | A row 49 | run against chord progression | revival_01/chords/A_row49.json | yes | no | 0 (0.0954) | 0.01 | 0 | PASS | revival_01/logs/06_shiner_lazarus_00.json |
-| Lazarus (Shiner) | shiner_lazarus_01.wav | A row 49 | run against chord progression | revival_01/chords/A_row49.json | yes | no | 0 (0.1094) | 0.04 | 0 | FAIL | revival_01/logs/07_shiner_lazarus_01.json |
-| No Love (Hooray For Earth) | hooray_for_earth_no_love_03.wav | A row 53 | run against chord progression | revival_01/chords/A_row53.json | yes | yes | 1 (0.0371) | 0.83 | 0 | PASS | revival_01/logs/08_hooray_for_earth_no_love_03.json |
-| Say Enough (Hooray For Earth) | hooray_for_earth_say_enough_04.wav | A row 53 | run against chord progression | revival_01/chords/A_row53.json | yes | no | 0 (0.0) | -0.07 | 0 | FAIL | revival_01/logs/09_hooray_for_earth_say_enough_04.json |
-| We're In This Together (Nine Inch Nails) | nine_inch_nails_we_re_in_this_together_14.wav | A row 53 | run against chord progression | revival_01/chords/A_row53.json | yes | no | 0 (0.0378) | 0.8 | 0 | PASS | revival_01/logs/10_nine_inch_nails_we_re_in_this_together_14.json |
-| We're In This Together (Nine Inch Nails) | nine_inch_nails_we_re_in_this_together_25.wav | A row 53 | run against chord progression | revival_01/chords/A_row53.json | yes | yes | 1 (0.0) | 0.76 | 0 | FAIL | revival_01/logs/11_nine_inch_nails_we_re_in_this_together_25.json |
-| Adriatic to Black Sea (The Appleseed Cast) | the_appleseed_cast_adriatic_to_black_sea_02.wav | Ab row 16 | run against chord progression | revival_01/chords/Ab_row16.json | yes | no | 0 (0.0485) | -0.94 | 0 | FAIL | revival_01/logs/12_the_appleseed_cast_adriatic_to_black_sea_02.json |
-| Silence (Portishead) | aca_portishead_silence_04.wav | Ab row 54 | run against chord progression | revival_01/chords/Ab_row54.json | yes | no | 0 (0.0055) | 0.18 | 0 | PASS | revival_01/logs/13_aca_portishead_silence_04.json |
-| Same (Hooray For Earth) | hooray_for_earth_same_05.wav | Ab row 54 | run against chord progression | revival_01/chords/Ab_row54.json | yes | no | 0 (0.0136) | 1.0 | 0 | PASS | revival_01/logs/14_hooray_for_earth_same_05.json |
-| Broken Satellites (Shiner) | shiner_broken_satellites_05.wav | B row 8 | run against chord progression | revival_01/chords/B_row8.json | yes | no | 0 (0.0889) | -0.98 | 0 | FAIL | revival_01/logs/15_shiner_broken_satellites_05.json |
-| Not Too Much (Shiner) | shiner_not_too_much_09.wav | B row 8 | run against chord progression | revival_01/chords/B_row8.json | yes | yes | 1 (0.3866) | -0.71 | 0 | PASS | revival_01/logs/16_shiner_not_too_much_09.json |
-| 128 (-Keys- bside) (Hooray For Earth) | hooray_for_earth_128_keys_bside_04.wav | B row 67 | run against chord progression | revival_01/chords/B_row67.json | yes | no | 0 (0.0625) | -0.04 | 0 | PASS | revival_01/logs/17_hooray_for_earth_128_keys_bside_04.json |
-| 128 (-Keys- bside) (Hooray For Earth) | hooray_for_earth_128_keys_bside_08.wav | B row 67 | run against chord progression | revival_01/chords/B_row67.json | yes | no | 0 (0.1391) | -0.08 | 0 | PASS | revival_01/logs/18_hooray_for_earth_128_keys_bside_08.json |
-| Caravan Girl (Goldfrapp) | goldfrapp_caravan_girl_02.wav | Bb row 99 | run against chord progression | revival_01/chords/Bb_row99.json | yes | no | 0 (0.0195) | -0.98 | 0 | FAIL | revival_01/logs/19_goldfrapp_caravan_girl_02.json |
-| Eat Yourself (Goldfrapp) | goldfrapp_eat_yourself_03.wav | Bb row 99 | run against chord progression | revival_01/chords/Bb_row99.json | yes | no | 0 (0.0) | -0.08 | 0 | PASS | revival_01/logs/20_goldfrapp_eat_yourself_03.json |
-| Eat Yourself (Goldfrapp) | goldfrapp_eat_yourself_04.wav | Bb row 99 | run against chord progression | revival_01/chords/Bb_row99.json | yes | no | 0 (0.0139) | -0.04 | 0 | PASS | revival_01/logs/21_goldfrapp_eat_yourself_04.json |
-| 10 Storms (The Appleseed Cast) | the_appleseed_cast_10_storms_16.wav | Bb row 99 | run against chord progression | revival_01/chords/Bb_row99.json | yes | no | 0 (0.1911) | -0.76 | 0 | PASS | revival_01/logs/22_the_appleseed_cast_10_storms_16.json |
-| Clearing Life (The Appleseed Cast) | the_appleseed_cast_clearing_life_00.wav | C row 1 | run against chord progression | revival_01/chords/C_row1.json | yes | no | 0 (0.0) | 0.01 | 0 | FAIL | revival_01/logs/23_the_appleseed_cast_clearing_life_00.json |
-| Dull Knives (The Life and Times) | the_life_and_times_dull_knives_14.wav | C row 1 | run against chord progression | revival_01/chords/C_row1.json | yes | no | 0 (0.0) | -0.98 | 0 | PASS | revival_01/logs/24_the_life_and_times_dull_knives_14.json |
-| Let It Eat (The Life and Times) | the_life_and_times_let_it_eat_00.wav | C row 1 | run against chord progression | revival_01/chords/C_row1.json | yes | no | 0 (0.0273) | 0.02 | 0 | PASS | revival_01/logs/25_the_life_and_times_let_it_eat_00.json |
-| North Star Ordination (The Appleseed Cast) | the_appleseed_cast_north_star_ordination_08.wav | C row 19 | run against chord progression | revival_01/chords/C_row19.json | yes | no | 0 (0.0) | 0.98 | 0 | FAIL | revival_01/logs/26_the_appleseed_cast_north_star_ordination_08.json |
-| Dull Knives (The Life and Times) | the_life_and_times_dull_knives_05.wav | C row 19 | run against chord progression | revival_01/chords/C_row19.json | yes | no | 0 (0.0535) | 0.11 | 0 | FAIL | revival_01/logs/27_the_life_and_times_dull_knives_05.json |
-| Crimes (A Perfect Circle) | a_perfect_circle_crimes_04.wav | D row 1 | run against chord progression | revival_01/chords/D_row1.json | yes | no | 0 (0.1043) | 0.12 | 0 | FAIL | revival_01/logs/28_a_perfect_circle_crimes_04.json |
-| Let It Eat (The Life and Times) | the_life_and_times_let_it_eat_01.wav | D row 11 | run against chord progression | revival_01/chords/D_row11.json | yes | yes | 3 (0.076) | 0.02 | 0 | PASS | revival_01/logs/29_the_life_and_times_let_it_eat_01.json |
-| Same (Hooray For Earth) | hooray_for_earth_same_04.wav | Db row 8 | run against chord progression | revival_01/chords/Db_row8.json | yes | no | 0 (0.0) | -1.0 | 0 | FAIL | revival_01/logs/30_hooray_for_earth_same_04.json |
-| Hunter (Portishead) | aca_portishead_hunter_03.wav | E row 1 | run against chord progression | revival_01/chords/E_row1.json | yes | no | 0 (0.0) | 0.09 | 0 | PASS | revival_01/logs/31_aca_portishead_hunter_03.json |
-| Second Best (Laufey) | aca_laufey_second_best_02.wav | E row 19 | run against chord progression | revival_01/chords/E_row19.json | yes | no | 0 (0.0) | -0.98 | 0 | PASS | revival_01/logs/32_aca_laufey_second_best_02.json |
-| Andromeda (Weyes Blood) | weyes_blood_andromeda_03.wav | E row 19 | run against chord progression | revival_01/chords/E_row19.json | yes | no | 0 (0.0) | -0.07 | 0 | PASS | revival_01/logs/33_weyes_blood_andromeda_03.json |
-| Andromeda (single) (Weyes Blood) | weyes_blood_andromeda_single_02.wav | E row 19 | run against chord progression | revival_01/chords/E_row19.json | yes | no | 0 (0.0) | -0.03 | 0 | FAIL | revival_01/logs/34_weyes_blood_andromeda_single_02.json |
-| Andromeda (single) (Weyes Blood) | weyes_blood_andromeda_single_04.wav | E row 19 | run against chord progression | revival_01/chords/E_row19.json | yes | no | 0 (0.0029) | -0.04 | 0 | PASS | revival_01/logs/35_weyes_blood_andromeda_single_04.json |
-| The Day The World Went Away (Nine Inch Nails) | nine_inch_nails_the_day_the_world_went_away_01.wav | E row 22 | run against chord progression | revival_01/chords/E_row22.json | yes | yes | 9 (0.0644) | 0.09 | 0 | FAIL | revival_01/logs/36_nine_inch_nails_the_day_the_world_went_away_01.json |
-| Not Too Much (Shiner) | shiner_not_too_much_02.wav | E row 22 | run against chord progression | revival_01/chords/E_row22.json | yes | no | 0 (0.0) | 0.1 | 0 | PASS | revival_01/logs/37_shiner_not_too_much_02.json |
-| Strings (The Appleseed Cast) | the_appleseed_cast_strings_14.wav | E row 22 | run against chord progression | revival_01/chords/E_row22.json | yes | yes | 2 (0.1062) | -0.98 | 0 | PASS | revival_01/logs/38_the_appleseed_cast_strings_14.json |
-| Strings (The Appleseed Cast) | the_appleseed_cast_strings_18.wav | E row 22 | run against chord progression | revival_01/chords/E_row22.json | yes | no | 0 (0.1846) | -0.94 | 0 | PASS | revival_01/logs/39_the_appleseed_cast_strings_18.json |
-| Second Best (Laufey) | aca_laufey_second_best_00.wav | E row 27 | run against chord progression | revival_01/chords/E_row27.json | yes | no | 0 (0.0) | -0.88 | 0 | PASS | revival_01/logs/40_aca_laufey_second_best_00.json |
-| Coat of Arms (The Life and Times) | the_life_and_times_coat_of_arms_00.wav | Eb row 18 | run against chord progression | revival_01/chords/Eb_row18.json | yes | no | 0 (0.2497) | 0.93 | 0 | PASS | revival_01/logs/41_the_life_and_times_coat_of_arms_00.json |
-| Hey (Hooray For Earth) | hooray_for_earth_hey_01.wav | Eb row 34 | run against chord progression | revival_01/chords/Eb_row34.json | yes | no | 0 (0.0944) | 0.97 | 0 | PASS | revival_01/logs/42_hooray_for_earth_hey_01.json |
-| Lover Girl (Laufey) | aca_laufey_lover_girl_01.wav | F row 1 | run against chord progression | revival_01/chords/F_row1.json | yes | yes | 2 (0.0256) | -0.94 | 0 | FAIL | revival_01/logs/43_aca_laufey_lover_girl_01.json |
-| Keys (Hooray For Earth) | hooray_for_earth_keys_03.wav | F row 1 | run against chord progression | revival_01/chords/F_row1.json | yes | yes | 1 (0.134) | 1.0 | 0 | PASS | revival_01/logs/44_hooray_for_earth_keys_03.json |
-| Keys (Hooray For Earth) | hooray_for_earth_keys_08.wav | F row 1 | run against chord progression | revival_01/chords/F_row1.json | yes | yes | 4 (0.0733) | 0.99 | 0 | PASS | revival_01/logs/45_hooray_for_earth_keys_08.json |
-| What'd You Let Go (Racy, Lost) (Hooray For Earth) | hooray_for_earth_what_d_you_let_go_racy_lost_06.wav | F row 1 | run against chord progression | revival_01/chords/F_row1.json | yes | no | 0 (0.0) | -0.99 | 0 | FAIL | revival_01/logs/46_hooray_for_earth_what_d_you_let_go_racy_lost_06.json |
-| What'd You Let Go (Racy, Lost) (Hooray For Earth) | hooray_for_earth_what_d_you_let_go_racy_lost_05.wav | F row 5 | run against chord progression | revival_01/chords/F_row5.json | yes | yes | 1 (0.0733) | 0.0 | 0 | PASS | revival_01/logs/47_hooray_for_earth_what_d_you_let_go_racy_lost_05.json |
-| Lover Girl (Laufey) | aca_laufey_lover_girl_00.wav | F row 11 | run against chord progression | revival_01/chords/F_row11.json | yes | yes | 6 (0.0637) | -0.91 | 0 | FAIL | revival_01/logs/48_aca_laufey_lover_girl_00.json |
-| Endless Summer (Shiner) | shiner_endless_summer_03.wav | F row 11 | run against chord progression | revival_01/chords/F_row11.json | yes | yes | 2 (0.1434) | 0.14 | 0 | FAIL | revival_01/logs/49_shiner_endless_summer_03.json |
-| Hairy Trees (Goldfrapp) | goldfrapp_hairy_trees_20.wav | F row 62 | run against chord progression | revival_01/chords/F_row62.json | yes | no | 0 (0.1473) | 1.0 | 0 | PASS | revival_01/logs/50_goldfrapp_hairy_trees_20.json |
-| No Love (Hooray For Earth) | hooray_for_earth_no_love_00.wav | F row 62 | run against chord progression | revival_01/chords/F_row62.json | yes | no | 0 (0.0) | -0.02 | 0 | PASS | revival_01/logs/51_hooray_for_earth_no_love_00.json |
-| Pass (Hooray For Earth) | hooray_for_earth_pass_05.wav | F row 62 | run against chord progression | revival_01/chords/F_row62.json | yes | no | 0 (0.0965) | 0.02 | 0 | PASS | revival_01/logs/52_hooray_for_earth_pass_05.json |
-| Decline (The Appleseed Cast) | the_appleseed_cast_decline_01.wav | F row 62 | run against chord progression | revival_01/chords/F_row62.json | yes | no | 0 (0.0) | -0.24 | 0 | PASS | revival_01/logs/53_the_appleseed_cast_decline_01.json |
-| Little Bird (Goldfrapp) | goldfrapp_little_bird_00.wav | Gb row 6 | run against chord progression | revival_01/chords/Gb_row6.json | yes | no | 0 (0.0509) | -0.97 | 0 | FAIL | revival_01/logs/54_goldfrapp_little_bird_00.json |
-| Little Bird (Goldfrapp) | goldfrapp_little_bird_02.wav | Gb row 6 | run against chord progression | revival_01/chords/Gb_row6.json | yes | no | 0 (0.0697) | -0.94 | 0 | FAIL | revival_01/logs/55_goldfrapp_little_bird_02.json |
-| Sentence (The Appleseed Cast) | the_appleseed_cast_sentence_09.wav | Gb row 6 | run against chord progression | revival_01/chords/Gb_row6.json | yes | no | 0 (0.2977) | -0.04 | 0 | PASS | revival_01/logs/56_the_appleseed_cast_sentence_09.json |
-| Confetti (The Life and Times) | the_life_and_times_confetti_04.wav | Bb row 53 | run against chord progression | revival_01/chords/Bb_row53.json | yes | yes | 1 (0.0882) | 0.02 | 0 | FAIL | revival_01/logs/57_the_life_and_times_confetti_04.json |
-| Diiv-Dopamine (DIIV) | diiv_diiv_dopamine_04.wav | C row 10 | run against chord progression | revival_01/chords/C_row10.json | yes | yes | 3 (0.0101) | -0.05 | 0 | PASS | revival_01/logs/58_diiv_diiv_dopamine_04.json |
-| Wait (DIIV) | diiv_wait_00.wav | C row 10 | run against chord progression | revival_01/chords/C_row10.json | yes | no | 0 (0.0) | -0.48 | 0 | PASS | revival_01/logs/59_diiv_wait_00.json |
-| Diiv-Dopamine (DIIV) | diiv_diiv_dopamine_02.wav | C row 13 | run against chord progression | revival_01/chords/C_row13.json | yes | no | 0 (0.137) | -0.02 | 0 | FAIL | revival_01/logs/60_diiv_diiv_dopamine_02.json |
-| Diiv-Incarnate Devil (DIIV) | diiv_diiv_incarnate_devil_04.wav | C row 19 | run against chord progression | revival_01/chords/C_row19.json | yes | no | 0 (0.0343) | 0.21 | 0 | PASS | revival_01/logs/61_diiv_diiv_incarnate_devil_04.json |
-| Confetti (The Life and Times) | the_life_and_times_confetti_08.wav | Eb row 34 | run against chord progression | revival_01/chords/Eb_row34.json | yes | no | 0 (0.1301) | 0.08 | 0 | PASS | revival_01/logs/62_the_life_and_times_confetti_08.json |
-| Catching Crumbs (The Life and Times) | the_life_and_times_catching_crumbs_01.wav | G row 1 | run against chord progression | revival_01/chords/G_row1.json | yes | no | 0 (0.0) | 0.0 | 0 | PASS | revival_01/logs/63_the_life_and_times_catching_crumbs_01.json |
-| Fall of the Angry Clowns (The Life and Times) | the_life_and_times_fall_of_the_angry_clowns_03.wav | Gb row 6 | run against chord progression | revival_01/chords/Gb_row6.json | yes | no | 0 (0.1802) | -1.0 | 0 | FAIL | revival_01/logs/64_the_life_and_times_fall_of_the_angry_clowns_03.json |
-| Fall of the Angry Clowns (The Life and Times) | the_life_and_times_fall_of_the_angry_clowns_04.wav | Gb row 18 | run against chord progression | revival_01/chords/Gb_row18.json | yes | no | 0 (0.0586) | -1.0 | 0 | FAIL | revival_01/logs/65_the_life_and_times_fall_of_the_angry_clowns_04.json |
-
-Download: [PROVENANCE.csv](PROVENANCE.csv), [NOTE_EDITS.csv](NOTE_EDITS.csv).
 ## C set, 80.0 BPM
 
-File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
+File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
 
 ### Row 1 bed: Today (Smashing Pumpkins)
 
@@ -1181,7 +368,7 @@ File: GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r1
 
 ## G set, 84.1 BPM
 
-File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11.als
+File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12.als
 
 ### Row 1 bed: All I Need (Radiohead)
 
@@ -1270,7 +457,7 @@ File: GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r11
 
 ## D set, 82.0 BPM
 
-File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
+File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
 
 ### Row 1 bed: Weird Fishes / Arpeggi (Radiohead)
 
@@ -1357,7 +544,7 @@ File: GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
 
 ## A set, 118.9 BPM
 
-File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13.als
+File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
 
 ### Row 1 bed: The Outsider (A Perfect Circle)
 
@@ -1477,7 +664,7 @@ File: GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r13
 
 ## E set, 124.0 BPM
 
-File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r15.als
+File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16.als
 
 ### Row 1 bed: Nude (Radiohead), not in 4/4 (12-beat)
 
@@ -1604,7 +791,7 @@ File: GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r15.als
 
 ## B set, 120.0 BPM
 
-File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als
+File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14.als
 
 ### Row 1 bed: Crimes (A Perfect Circle)
 
@@ -1724,7 +911,7 @@ File: GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r13.als
 
 ## Gb set, 122.3 BPM
 
-File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als
+File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
 
 ### Row 1 bed: Let It Happen (Tame Impala)
 
@@ -1817,7 +1004,7 @@ File: GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r9.als
 
 ## Db set, 117.0 BPM
 
-File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
 
 ### Row 1 bed: Lullaby (A Perfect Circle) + One More Year (Tame Impala)
 
@@ -1916,7 +1103,7 @@ File: GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.al
 
 ## Ab set, 118.8 BPM
 
-File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
+File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
 
 ### Row 1 bed: Gravity (A Perfect Circle), not in 4/4 (7-beat)
 
@@ -2020,7 +1207,7 @@ File: GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
 
 ## Eb set, 80.0 BPM
 
-File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
+File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
 
 ### Row 1 bed: New Romance (Beach House)
 
@@ -2118,7 +1305,7 @@ File: GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r10.als
 
 ## Bb set, 165.0 BPM
 
-File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
+File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15.als
 
 ### Row 1 bed: Coat of Arms (The Life and Times)
 
@@ -2287,7 +1474,7 @@ File: GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r1
 
 ## F set, 87.2 BPM
 
-File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14.als
+File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15.als
 
 ### Row 1 bed: Thrill Ride (The Life and Times)
 
@@ -2434,9 +1621,6 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14
 - Song 2, more singers, 4:02 (Finished Girl Talk songs), 87.2 BPM, folder _outputs/girl-talk-song-02-2026-12-16
 - Song 3, one rap, 4:41 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-song-03-one-rap-2026-12-16
 - Rap song, fixed version, 5:11 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
-- Rap song, version 2, 5:11 (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
-- Rap song, version 2, APC40 layout (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-rap-song-01-2026-12-16
-- Song 3, APC40 layout (not opened in Ableton yet) (Finished Girl Talk songs), 88.0 BPM, folder _outputs/girl-talk-song-03-one-rap-2026-12-16
 - Run 1, G set, 84 BPM (not opened in Ableton yet) (Girl Talk runs), 84.1 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/G
 - Run 2, B set, 120 BPM (not opened in Ableton yet) (Girl Talk runs), 120.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/B
 - Run 3, Bb set, 165 BPM (not opened in Ableton yet) (Girl Talk runs), 165.0 BPM, folder _outputs/girl-talk-sets/clean_build/v1/families/Bb
@@ -2483,35 +1667,3 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r14
 - 06: The Day The World Went Away (Nine Inch Nails) over Everybody Wants to Love You (live) (Japanese Breakfast), 129.9 BPM
 - 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
 - 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
-
-## Bands on this page
-
-27 bands, generated from the set tables, vocal lists, previews, finished songs and the abandoned-work table on this page by bands_lists.py.
-
-- A Perfect Circle
-- Alvvays
-- The Appleseed Cast
-- Atmosphere
-- Beach House
-- Bilal
-- Brandy
-- DIIV (stemming in progress, no cuts yet)
-- The Flaming Lips
-- Freeway
-- Goldfrapp
-- HADES
-- Hooray For Earth
-- Japanese Breakfast
-- Laufey
-- The Life and Times
-- Melanie Martinez
-- Michael Jackson
-- Nine Inch Nails
-- OutKast
-- Portishead
-- Radiohead
-- Shiner
-- Smashing Pumpkins
-- Stray Kids
-- Tame Impala
-- Weyes Blood
