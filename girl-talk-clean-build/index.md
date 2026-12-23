@@ -1,9 +1,110 @@
-# Girl Talk: Clean Build Skill
+# Girl Talk: original sets vs recent sets (Dec 23, 2026)
 
-Installed at `~/.claude/skills/girl-talk-clean-build/`:
-- `SKILL.md` (copied from `/Volumes/Black/Downloads/SKILL.md`)
-- `references/BUILD_CONTRACT.md` (R01 to R30, matching the ledger's Issues tab)
-- `references/LEDGER.md` (13-tab schema)
-- `templates/GirlTalk_Clean_Build_Ledger.xlsx` (149 Songs rows seeded, all UNVERIFIED; 30 Issues; 6 Decisions; 12 Palette families)
+Listen: https://7onething1.github.io/girl-talk-review/ . Set guide: https://7onething1.github.io/girl-talk-set-guide/ . Plan reference: https://7onething1.github.io/girl-talk-plan-vs-clean-build/
 
-Start a new chat with `/girl-talk-clean-build`. The skill has `disable-model-invocation: true`, so only a typed command starts it.
+Vocal clips went from 336 (Dec 4 v2) to 742 (r13). r13 removed 324, refilled 133. Missing files in r13: 0.
+
+## What changed
+- **Built from.** Original: Dec 4 and 5 builds were layered on each other (v2, v3, v3b, v4). Recent: The clean build restarted from original stems and acapellas and logs each change.
+- **Vocal shape.** Original: v2 used short looped phrases. v3 and v4 used whole sections played once. Recent: Whole sections in VERSE, CHORUS and HOOK lanes, plus a PHRASE lane.
+- **Beds.** Original: One key set per pitch collection. Recent: Several loop rows per set, each from the clean build.
+- **Note checking.** Original: Share of sung sound inside the labelled scale and on chord tones. Recent: Note by note against the chords and bass under it (judge v2.3). The two scores cannot be compared directly.
+- **Who may sing.** Original: Any artist. Recent: r13: Radiohead, Smashing Pumpkins and A Perfect Circle are music beds only, never vocals.
+
+## Set by set
+Beds means instrumental loop rows. Vocals means vocal clips (chop pads left out). BPM is the set tempo stored in the file, and some older sets store double time. Lost files counts audio files a set points to that are absent on this Mac today. All counts were read from the set files on Dec 23.
+
+| Set | Version | BPM | Beds | Vocals | Missing files | Saved by |
+|---|---|---|---|---|---|---|
+| C | Dec 4 v2 | 156 | 9 | 25 | 0 | Live 11.3.30 |
+| C | Dec 5 v3b | 158 | 6 | 27 | 0 | Live 11.3.30 |
+| C | Dec 5 v4 | 158 | 6 | 30 | 0 | Live 11.3.30 |
+| C | Clean final | 80 | 5 | 65 | 0 | Live 11.3.30 |
+| C | r13 music-only | 80 | 5 | 45 | 0 | Live 11.3.30 |
+| G | Dec 4 v2 | 144 | 10 | 23 | 0 | Live 11.3.30 |
+| G | Dec 5 v3b | 139 | 5 | 25 | 0 | Live 11.3.30 |
+| G | Dec 5 v4 | 139 | 5 | 31 | 0 | Live 11.3.30 |
+| G | Clean final | 84.1 | 5 | 60 | 0 | Live 11.3.30 |
+| G | r13 music-only | 84.1 | 5 | 50 | 0 | Live 11.3.30 |
+| D | Dec 4 v2 | 144 | 10 | 30 | 0 | Live 11.3.30 |
+| D | Dec 5 v3b | 142 | 6 | 27 | 0 | Live 11.3.30 |
+| D | Dec 5 v4 | 142 | 6 | 33 | 0 | Live 11.3.30 |
+| D | Clean final | 82 | 5 | 57 | 0 | Live 11.3.30 |
+| D | r13 music-only | 82 | 5 | 49 | 0 | Live 11.3.30 |
+| A | Dec 4 v2 | 144 | 10 | 25 | 0 | Live 11.3.30 |
+| A | Dec 5 v3b | 139 | 5 | 27 | 0 | Live 11.3.30 |
+| A | Dec 5 v4 | 139 | 7 | 34 | 0 | Live 11.3.30 |
+| A | Clean final | 118.9 | 8 | 80 | 0 | Live 11.3.30 |
+| A | r13 music-only | 118.9 | 8 | 69 | 0 | Live 11.3.30 |
+| E | Dec 4 v2 | 144 | 8 | 37 | 0 | Live 11.3.30 |
+| E | Dec 5 v3b | 143 | 5 | 39 | 0 | Live 11.3.30 |
+| E | Dec 5 v4 | 143 | 7 | 45 | 0 | Live 11.3.30 |
+| E | Clean final | 124 | 6 | 101 | 0 | Live 11.3.30 |
+| E | r13 music-only | 124 | 6 | 69 | 0 | Live 11.3.30 |
+| B | Dec 4 v2 | 144 | 10 | 30 | 0 | Live 11.3.30 |
+| B | Dec 5 v3b | 142 | 5 | 31 | 0 | Live 11.3.30 |
+| B | Dec 5 v4 | 142 | 6 | 36 | 0 | Live 11.3.30 |
+| B | Clean final | 120 | 6 | 82 | 0 | Live 11.3.30 |
+| B | r13 music-only | 120 | 6 | 65 | 0 | Live 11.3.30 |
+| Gb | Dec 4 v2 | 144 | 10 | 26 | 0 | Live 11.3.30 |
+| Gb | Dec 5 v3b | 136 | 6 | 28 | 0 | Live 11.3.30 |
+| Gb | Dec 5 v4 | 136 | 6 | 31 | 0 | Live 11.3.30 |
+| Gb | Clean final | 122.3 | 7 | 59 | 0 | Live 11.3.30 |
+| Gb | r13 music-only | 122.3 | 7 | 51 | 0 | Live 11.3.30 |
+| Db | Dec 4 v2 | 144 | 10 | 24 | 0 | Live 11.3.30 |
+| Db | Dec 5 v3b | 142 | 6 | 23 | 0 | Live 11.3.30 |
+| Db | Dec 5 v4 | 142 | 6 | 28 | 0 | Live 11.3.30 |
+| Db | Clean final | 117 | 7 | 65 | 0 | Live 11.3.43 |
+| Db | r13 music-only | 117 | 7 | 37 | 0 | Live 11.3.43 |
+| Ab | Dec 4 v2 | 144 | 10 | 22 | 0 | Live 11.3.30 |
+| Ab | Dec 5 v3b | 142 | 6 | 24 | 0 | Live 11.3.30 |
+| Ab | Dec 5 v4 | 142 | 8 | 31 | 0 | Live 11.3.30 |
+| Ab | Clean final | 118.8 | 7 | 66 | 0 | Live 11.3.30 |
+| Ab | r13 music-only | 118.8 | 7 | 56 | 0 | Live 11.3.30 |
+| Eb | Dec 4 v2 | 144 | 10 | 33 | 0 | Live 11.3.30 |
+| Eb | Dec 5 v3b | 142 | 6 | 32 | 0 | Live 11.3.30 |
+| Eb | Dec 5 v4 | 142 | 7 | 38 | 0 | Live 11.3.30 |
+| Eb | Clean final | 80 | 5 | 69 | 0 | Live 11.3.30 |
+| Eb | r13 music-only | 80 | 5 | 61 | 0 | Live 11.3.30 |
+| Bb | Dec 4 v2 | 144 | 10 | 28 | 0 | Live 11.3.30 |
+| Bb | Dec 5 v3b | 139 | 5 | 28 | 0 | Live 11.3.30 |
+| Bb | Dec 5 v4 | 139 | 5 | 33 | 0 | Live 11.3.30 |
+| Bb | Clean final | 165 | 8 | 133 | 0 | Live 11.3.30 |
+| Bb | r13 music-only | 165 | 8 | 111 | 0 | Live 11.3.30 |
+| F | Dec 4 v2 | 144 | 9 | 33 | 0 | Live 11.3.30 |
+| F | Dec 5 v3b | 140 | 5 | 35 | 0 | Live 11.3.30 |
+| F | Dec 5 v4 | 140 | 6 | 40 | 0 | Live 11.3.30 |
+| F | Clean final | 87.2 | 6 | 96 | 0 | Live 11.3.30 |
+| F | r13 music-only | 87.2 | 6 | 79 | 0 | Live 11.3.30 |
+
+| Set | Removed | Refilled | Left empty |
+|---|---|---|---|
+| C | 28 | 8 | 20 |
+| G | 19 | 9 | 10 |
+| D | 20 | 12 | 8 |
+| A | 22 | 11 | 11 |
+| E | 36 | 4 | 32 |
+| B | 25 | 8 | 17 |
+| Gb | 19 | 11 | 8 |
+| Db | 31 | 3 | 28 |
+| Ab | 20 | 10 | 10 |
+| Eb | 25 | 17 | 8 |
+| Bb | 46 | 24 | 22 |
+| F | 33 | 16 | 17 |
+
+## Dec 5 measurements of the original families
+| Family | Wrong key clips | Clash share |
+|---|---|---|
+| v2 | 4% | 0.006 |
+| v3 and v3b | 15% | 0.013 |
+| v4 | 12% | 0.014 |
+
+## Still open
+- Your verdicts on the [review page](https://7onething1.github.io/girl-talk-review/).
+- The 12 r13 sets are candidates. File checks pass. They have not been load tested in Ableton.
+- 191 vocal slots are empty because no allowed vocal fit the bed well enough.
+- The separate APC40 controller copies of sets D, Db and F still need the music-only repair.
+- Single sour note fixing: a pilot passed 5 of 8 tries, out of 395 candidates.
+- In the Db set and its controller copy, the PHRASE track is switched off. It was left as found.
+- Effect racks, their knob mappings, the Relooper presets and the APC40 layout are unfinished.
+- Set Bb has the most note clashes of the 12.
