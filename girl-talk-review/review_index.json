@@ -1,0 +1,86 @@
+[
+ {
+  "id": "weird-fishes-over-let-it-eat",
+  "url": "https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat",
+  "row_ids": [
+   "I171",
+   "I174"
+  ],
+  "question": "Around 0:04 the vocal holds A2 over Fmaj7 > Gbsus4 for 1.7 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
+  "bpm": 77.2,
+  "key": "F Lydian",
+  "vocal": "Weird Fishes-Arpeggi (Radiohead)",
+  "bed": "Let It Eat (The Life and Times)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-weird-fishes-over-let-it-eat.wav"
+ },
+ {
+  "id": "charlotte-st-over-instant-destiny",
+  "url": "https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny",
+  "row_ids": [
+   "I171",
+   "I174"
+  ],
+  "question": "The judge found no unsupported note, so the open question is the stretch: the vocal is stretched 6.2 percent and shifted +2 semitones. Does the voice still sound natural and written for this bed?",
+  "bpm": 83.0,
+  "key": "D Lydian",
+  "vocal": "Charlotte St. (The Life and Times)",
+  "bed": "Instant Destiny (Tame Impala)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-charlotte-st-over-instant-destiny.wav"
+ },
+ {
+  "id": "today-over-instant-destiny",
+  "url": "https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny",
+  "row_ids": [
+   "I171",
+   "I174"
+  ],
+  "question": "Around 0:14 the vocal holds Eb4 over Bbmaj7 > Ebmaj7 for 0.4 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
+  "bpm": 83.0,
+  "key": "Eb Lydian",
+  "vocal": "Today (Smashing Pumpkins)",
+  "bed": "Instant Destiny (Tame Impala)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-today-over-instant-destiny.wav"
+ },
+ {
+  "id": "the-outsider-over-instant-destiny",
+  "url": "https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny",
+  "row_ids": [
+   "I171",
+   "I174"
+  ],
+  "question": "Around 0:04 the vocal holds Db4 over Ebmaj7 for 0.2 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
+  "bpm": 83.0,
+  "key": "Eb Lydian",
+  "vocal": "The Outsider (A Perfect Circle)",
+  "bed": "Instant Destiny (Tame Impala)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-the-outsider-over-instant-destiny.wav"
+ },
+ {
+  "id": "gravity-over-archie-marry-me",
+  "url": "https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me",
+  "row_ids": [
+   "I171",
+   "I174"
+  ],
+  "question": "Around 0:02 the vocal holds Bb3 over C for 0.3 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
+  "bpm": 117.4,
+  "key": "G Major",
+  "vocal": "Gravity (A Perfect Circle)",
+  "bed": "Archie, Marry Me (Alvvays)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-gravity-over-archie-marry-me.wav"
+ },
+ {
+  "id": "new-romance-over-today",
+  "url": "https://7onething1.github.io/girl-talk-review/#new-romance-over-today",
+  "row_ids": [
+   "I171",
+   "I174"
+  ],
+  "question": "Around 0:20 the vocal holds D4 over Ab > C for 0.4 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
+  "bpm": 82.7,
+  "key": "C Aeolian",
+  "vocal": "New Romance (Beach House)",
+  "bed": "Today (Smashing Pumpkins)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-new-romance-over-today.wav"
+ }
+]
