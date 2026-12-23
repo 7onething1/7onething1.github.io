@@ -1,17 +1,17 @@
 [
  {
-  "id": "weird-fishes-over-let-it-eat",
-  "url": "https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat",
+  "id": "run-d-80bpm",
+  "url": "https://7onething1.github.io/girl-talk-review/#run-d-80bpm",
   "row_ids": [
    "I171",
    "I174"
   ],
-  "question": "Around 0:04 the vocal holds A2 over Fmaj7 > Gbsus4 for 1.7 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
-  "bpm": 77.2,
-  "key": "F Lydian",
-  "vocal": "Weird Fishes-Arpeggi (Radiohead)",
-  "bed": "Let It Eat (The Life and Times)",
-  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-weird-fishes-over-let-it-eat.wav"
+  "question": "Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.",
+  "bpm": 80,
+  "key": "varies by bed",
+  "vocal": "Cathedral Rings (The Appleseed Cast); Once Twice Melody (Beach House); Clearing Life (The Appleseed Cast)",
+  "bed": "Burn The Witch (Radiohead); Ful Stop (Radiohead); dopamine (DIIV)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-d-80bpm.wav"
  },
  {
   "id": "charlotte-st-over-instant-destiny",
@@ -28,46 +28,46 @@
   "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-charlotte-st-over-instant-destiny.wav"
  },
  {
-  "id": "today-over-instant-destiny",
-  "url": "https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny",
+  "id": "run-mm-96bpm",
+  "url": "https://7onething1.github.io/girl-talk-review/#run-mm-96bpm",
   "row_ids": [
    "I171",
    "I174"
   ],
-  "question": "Around 0:14 the vocal holds Eb4 over Bbmaj7 > Ebmaj7 for 0.4 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
-  "bpm": 83.0,
-  "key": "Eb Lydian",
-  "vocal": "Today (Smashing Pumpkins)",
-  "bed": "Instant Destiny (Tame Impala)",
-  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-today-over-instant-destiny.wav"
+  "question": "Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.",
+  "bpm": 96,
+  "key": "varies by bed",
+  "vocal": "DEATH (Melanie Martinez); VOID (Melanie Martinez); High School Sweethearts (Melanie Martinez)",
+  "bed": "Hairy Trees (Goldfrapp); Pass (Hooray For Earth)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-mm-96bpm.wav"
  },
  {
-  "id": "the-outsider-over-instant-destiny",
-  "url": "https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny",
+  "id": "run-sk-100bpm",
+  "url": "https://7onething1.github.io/girl-talk-review/#run-sk-100bpm",
   "row_ids": [
    "I171",
    "I174"
   ],
-  "question": "Around 0:04 the vocal holds Db4 over Ebmaj7 for 0.2 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
-  "bpm": 83.0,
-  "key": "Eb Lydian",
-  "vocal": "The Outsider (A Perfect Circle)",
-  "bed": "Instant Destiny (Tame Impala)",
-  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-the-outsider-over-instant-destiny.wav"
+  "question": "Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.",
+  "bpm": 100,
+  "key": "varies by bed",
+  "vocal": "LALALALA (Stray Kids); Divine (Stray Kids); BLEEP (Stray Kids)",
+  "bed": "We're In This Together (Nine Inch Nails); Say Enough (Hooray For Earth)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-sk-100bpm.wav"
  },
  {
-  "id": "gravity-over-archie-marry-me",
-  "url": "https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me",
+  "id": "run-b-120bpm",
+  "url": "https://7onething1.github.io/girl-talk-review/#run-b-120bpm",
   "row_ids": [
    "I171",
    "I174"
   ],
-  "question": "Around 0:02 the vocal holds Bb3 over C for 0.3 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?",
-  "bpm": 117.4,
-  "key": "G Major",
-  "vocal": "Gravity (A Perfect Circle)",
-  "bed": "Archie, Marry Me (Alvvays)",
-  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-gravity-over-archie-marry-me.wav"
+  "question": "Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.",
+  "bpm": 120,
+  "key": "varies by bed",
+  "vocal": "Everybody Wants to Love You (Japanese Breakfast); Monster Love (Goldfrapp); Little Bird (Goldfrapp)",
+  "bed": "So Far So (Shiner); Broken Satellites (Shiner)",
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-b-120bpm.wav"
  },
  {
   "id": "new-romance-over-today",
@@ -82,5 +82,332 @@
   "vocal": "New Romance (Beach House)",
   "bed": "Today (Smashing Pumpkins)",
   "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-new-romance-over-today.wav"
+ },
+ {
+  "id": "dec-ab-eq",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-eq",
+  "row_ids": [
+   "I072"
+  ],
+  "question": "Which side sounds better, A (original) or B (static EQ)? Notes, timing, stretch, shift and gain are identical.",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-ab-dyn",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-dyn",
+  "row_ids": [
+   "I072"
+  ],
+  "question": "Which side sounds better, A (static EQ) or B (dynamic EQ that follows the vocal)? The vocal stem is bit-identical.",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-ab-match",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-match",
+  "row_ids": [
+   "I072",
+   "I143"
+  ],
+  "question": "Which side sounds better, A (vocal unshifted, old style) or B (vocal shifted +2 semitones to the matched key)? The bed is bit-identical.",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-pitch",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-pitch",
+  "row_ids": [
+   "I017"
+  ],
+  "question": "Which of these renders keeps the Beach House vocal over the Life and Times bed sounding natural? Name the letter you would keep.",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-corr-p3-06",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-06",
+  "row_ids": [
+   "I060",
+   "R06"
+  ],
+  "question": "Is the corrected note on B free of artifacts, and does it sound better than the original on A?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-corr-p3-75",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-75",
+  "row_ids": [
+   "I060",
+   "R06"
+  ],
+  "question": "Is the corrected note on B free of artifacts, and does it sound better than the original on A?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-corr-p3-45",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-45",
+  "row_ids": [
+   "I060",
+   "R06"
+  ],
+  "question": "Is the corrected note on B free of artifacts, and does it sound better than the original on A?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-corr-p3-05",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-05",
+  "row_ids": [
+   "I060",
+   "R06"
+  ],
+  "question": "Is the corrected note on B free of artifacts, and does it sound better than the original on A?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-corr-p3-18",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-18",
+  "row_ids": [
+   "I060",
+   "R06"
+  ],
+  "question": "Is the corrected note on B free of artifacts, and does it sound better than the original on A?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": null
+ },
+ {
+  "id": "dec-set-a",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-a",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-A.wav"
+ },
+ {
+  "id": "dec-set-ab",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-ab",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-Ab.wav"
+ },
+ {
+  "id": "dec-set-b",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-b",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-B.wav"
+ },
+ {
+  "id": "dec-set-bb",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-bb",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-Bb.wav"
+ },
+ {
+  "id": "dec-set-d",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-d",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-D.wav"
+ },
+ {
+  "id": "dec-set-db",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-db",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-Db.wav"
+ },
+ {
+  "id": "dec-set-e",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-e",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-E.wav"
+ },
+ {
+  "id": "dec-set-eb",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-eb",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-Eb.wav"
+ },
+ {
+  "id": "dec-set-f",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-f",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-F.wav"
+ },
+ {
+  "id": "dec-set-g",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-g",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-G.wav"
+ },
+ {
+  "id": "dec-set-gb",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-gb",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-Gb.wav"
+ },
+ {
+  "id": "dec-set-c",
+  "url": "https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c",
+  "row_ids": [
+   "I027",
+   "I158",
+   "I090",
+   "I171",
+   "I106"
+  ],
+  "question": "Does something interesting start right away in this set, and what grade A to F does it earn?",
+  "bpm": null,
+  "key": null,
+  "vocal": null,
+  "bed": null,
+  "wav_url": "https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-decision-set-C.wav"
  }
 ]

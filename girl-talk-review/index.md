@@ -1,27 +1,27 @@
 # Girl Talk review
 
-Six pairings passed the technical and chord checks. Each review has the audio, a music-to-vocal balance slider (both channels to both ears), findings, one question and Approve, Reject and Revise buttons. Page: https://7onething1.github.io/girl-talk-review/
+Six reviews passed the technical and chord checks (Radiohead, Smashing Pumpkins and A Perfect Circle are beds only, never vocals). Each review has the audio, a music-to-vocal balance slider (both channels to both ears), findings, one question and Approve, Reject and Revise buttons. Page: https://7onething1.github.io/girl-talk-review/
 
-## Weird Fishes-Arpeggi over Let It Eat
+## Run D: Appleseed Cast and Beach House vocals over DIIV and Radiohead beds
 
-Judge rank 1, 77.2 BPM, key F Lydian, 0:27 long.
+Judge rank 0, 80 BPM, key varies by bed, 1:35 long.
 
-Vocal: Weird Fishes-Arpeggi (Radiohead). Bed: Let It Eat (The Life and Times).
+Vocal: Cathedral Rings (The Appleseed Cast); Once Twice Melody (Beach House); Clearing Life (The Appleseed Cast). Bed: Burn The Witch (Radiohead); Ful Stop (Radiohead); dopamine (DIIV).
 
-[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-weird-fishes-over-let-it-eat.wav). Listen at https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat.
+[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-d-80bpm.wav). Listen at https://7onething1.github.io/girl-talk-review/#run-d-80bpm.
 
 Findings:
 
-- Format: 48 kHz, 24-bit stereo WAV, 0:27 long. Music (drums, bass, instruments) on the left channel, sung vocal on the right channel.
-- Clipping: none (peak left -6.8 dBFS, right -5.0 dBFS, 0 samples at full scale).
-- Level: left RMS -20.2 dBFS, right RMS -21.6 dBFS.
-- Silence: the music channel has none; the vocal channel is quiet for 24 percent of the clip, where the vocal rests.
-- Sync: vocal enters at 3.05 s against 3.61 s in the plan (-0.56 s); the vocal ends +0.05 s from plan; both inside one beat.
-- Channel separation: left and right are uncorrelated and the right channel is silent between phrases; the compressed copy keeps the split to below -87 dBFS.
-- Judge v2.3 note classes (36 notes): expressive color 6, unsupported chromatic 6, ornament 5, supported structural 14, contrapuntal tension 1, pitch uncertain 4.
-- Judge rubric total 84.5 (harmonic fit 20.5). Bed key at playback: F Lydian. Vocal shift -2 semitones, stretch 1.0 percent.
+- Format: 48 kHz, 24-bit stereo WAV, 1:35 long (resampled from the 44.1 kHz run render with a polyphase filter). Music on the left channel, sung vocal on the right channel.
+- Clipping: none (peak left -1.3 dBFS, right -2.3 dBFS, 0 samples at full scale).
+- Level: left RMS -16.8 dBFS, right RMS -21.5 dBFS.
+- Silence: the music channel has none; the vocal channel is quiet for 64 percent of the run, where vocals rest between entries.
+- Channel separation: left and right are uncorrelated (correlation 0.001) and the right channel is silent between vocals.
+- Judge v2.3 (time-aligned chords) on each of 3 vocal clips: clashes per 100 notes 0.0, 0.0, 0.0; composition totals 75.2, 78.8, 78.3.
+- Vocal shifts in semitones: +0, -1, +0. Stretch ratios: 1.03, 0.95, 1.04. Repitched notes: 0.
+- Radiohead, Smashing Pumpkins and A Perfect Circle are music-only artists; no vocal in this run is by any of them.
 
-Question: Around 0:04 the vocal holds A2 over Fmaj7 > Gbsus4 for 1.7 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?
+Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.
 
 ## Charlotte St. over Instant Destiny
 
@@ -44,68 +44,68 @@ Findings:
 
 Question: The judge found no unsupported note, so the open question is the stretch: the vocal is stretched 6.2 percent and shifted +2 semitones. Does the voice still sound natural and written for this bed?
 
-## Today over Instant Destiny
+## Run MM: Melanie Martinez vocals over Goldfrapp and Hooray For Earth beds
 
-Judge rank 3, 83.0 BPM, key Eb Lydian, 0:31 long.
+Judge rank 0, 96 BPM, key varies by bed, 0:59 long.
 
-Vocal: Today (Smashing Pumpkins). Bed: Instant Destiny (Tame Impala).
+Vocal: DEATH (Melanie Martinez); VOID (Melanie Martinez); High School Sweethearts (Melanie Martinez). Bed: Hairy Trees (Goldfrapp); Pass (Hooray For Earth).
 
-[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-today-over-instant-destiny.wav). Listen at https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny.
-
-Findings:
-
-- Format: 48 kHz, 24-bit stereo WAV, 0:31 long. Music (drums, bass, instruments) on the left channel, sung vocal on the right channel.
-- Clipping: none (peak left -7.3 dBFS, right -4.5 dBFS, 0 samples at full scale).
-- Level: left RMS -19.1 dBFS, right RMS -20.6 dBFS.
-- Silence: the music channel has none; the vocal channel is quiet for 26 percent of the clip, where the vocal rests.
-- Sync: vocal enters at 2.80 s against 2.80 s in the plan (+0.00 s); the vocal ends +0.04 s from plan; both inside one beat.
-- Channel separation: left and right are uncorrelated and the right channel is silent between phrases; the compressed copy keeps the split to below -87 dBFS.
-- Judge v2.3 note classes (41 notes): supported structural 22, expressive color 7, unsupported chromatic 4, ornament 3, pitch uncertain 5.
-- Judge rubric total 83.5 (harmonic fit 22.5). Bed key at playback: Eb Lydian. Vocal shift +0 semitones, stretch 0.7 percent.
-
-Question: Around 0:14 the vocal holds Eb4 over Bbmaj7 > Ebmaj7 for 0.4 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?
-
-## The Outsider over Instant Destiny
-
-Judge rank 5, 83.0 BPM, key Eb Lydian, 0:26 long.
-
-Vocal: The Outsider (A Perfect Circle). Bed: Instant Destiny (Tame Impala).
-
-[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-the-outsider-over-instant-destiny.wav). Listen at https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny.
+[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-mm-96bpm.wav). Listen at https://7onething1.github.io/girl-talk-review/#run-mm-96bpm.
 
 Findings:
 
-- Format: 48 kHz, 24-bit stereo WAV, 0:26 long. Music (drums, bass, instruments) on the left channel, sung vocal on the right channel.
-- Clipping: none (peak left -7.7 dBFS, right -4.1 dBFS, 0 samples at full scale).
-- Level: left RMS -19.3 dBFS, right RMS -21.0 dBFS.
-- Silence: the music channel has none; the vocal channel is quiet for 25 percent of the clip, where the vocal rests.
-- Sync: vocal enters at 2.90 s against 2.89 s in the plan (+0.01 s); the vocal ends +0.05 s from plan; both inside one beat.
-- Channel separation: left and right are uncorrelated and the right channel is silent between phrases; the compressed copy keeps the split to below -87 dBFS.
-- Judge v2.3 note classes (45 notes): supported structural 25, unsupported chromatic 8, expressive color 9, pitch uncertain 3.
-- Judge rubric total 84.6 (harmonic fit 19.8). Bed key at playback: Eb Lydian. Vocal shift -1 semitones, stretch 2.3 percent.
+- Format: 48 kHz, 24-bit stereo WAV, 0:59 long (resampled from the 44.1 kHz run render with a polyphase filter). Music on the left channel, sung vocal on the right channel.
+- Clipping: none (peak left -1.4 dBFS, right -2.7 dBFS, 0 samples at full scale).
+- Level: left RMS -17.7 dBFS, right RMS -21.4 dBFS.
+- Silence: the music channel has none; the vocal channel is quiet for 50 percent of the run, where vocals rest between entries.
+- Channel separation: left and right are uncorrelated (correlation 0.002) and the right channel is silent between vocals.
+- Judge v2.3 (time-aligned chords) on each of 3 vocal clips: clashes per 100 notes 0.0, 0.0, 0.0; composition totals 70.4, 82.0, 74.6.
+- Vocal shifts in semitones: +1, +0, +1. Stretch ratios: 1.05, 0.97, 1.02. Repitched notes: 0.
+- Radiohead, Smashing Pumpkins and A Perfect Circle are music-only artists; no vocal in this run is by any of them.
 
-Question: Around 0:04 the vocal holds Db4 over Ebmaj7 for 0.2 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?
+Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.
 
-## Gravity over Archie, Marry Me
+## Run SK: Stray Kids vocals over Nine Inch Nails and Hooray For Earth beds
 
-Judge rank 9, 117.4 BPM, key G Major, 0:26 long.
+Judge rank 0, 100 BPM, key varies by bed, 0:37 long.
 
-Vocal: Gravity (A Perfect Circle). Bed: Archie, Marry Me (Alvvays).
+Vocal: LALALALA (Stray Kids); Divine (Stray Kids); BLEEP (Stray Kids). Bed: We're In This Together (Nine Inch Nails); Say Enough (Hooray For Earth).
 
-[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-gravity-over-archie-marry-me.wav). Listen at https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me.
+[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-sk-100bpm.wav). Listen at https://7onething1.github.io/girl-talk-review/#run-sk-100bpm.
 
 Findings:
 
-- Format: 48 kHz, 24-bit stereo WAV, 0:26 long. Music (drums, bass, instruments) on the left channel, sung vocal on the right channel.
-- Clipping: none (peak left -6.9 dBFS, right -6.1 dBFS, 0 samples at full scale).
-- Level: left RMS -20.3 dBFS, right RMS -20.3 dBFS.
-- Silence: the music channel has none; the vocal channel is quiet for 23 percent of the clip, where the vocal rests.
-- Sync: vocal enters at 2.10 s against 2.11 s in the plan (-0.01 s); the vocal ends -0.01 s from plan; both inside one beat.
-- Channel separation: left and right are uncorrelated and the right channel is silent between phrases; the compressed copy keeps the split to below -87 dBFS.
-- Judge v2.3 note classes (52 notes): pitch uncertain 2, unsupported chromatic 7, ornament 5, supported structural 29, expressive color 9.
-- Judge rubric total 77.5 (harmonic fit 15.3). Bed key at playback: G Major. Vocal shift +1 semitones, stretch 5.3 percent.
+- Format: 48 kHz, 24-bit stereo WAV, 0:37 long (resampled from the 44.1 kHz run render with a polyphase filter). Music on the left channel, sung vocal on the right channel.
+- Clipping: none (peak left -1.4 dBFS, right -4.0 dBFS, 0 samples at full scale).
+- Level: left RMS -18.2 dBFS, right RMS -20.8 dBFS.
+- Silence: the music channel has none; the vocal channel is quiet for 25 percent of the run, where vocals rest between entries.
+- Channel separation: left and right are uncorrelated (correlation 0.002) and the right channel is silent between vocals.
+- Judge v2.3 (time-aligned chords) on each of 3 vocal clips: clashes per 100 notes 0.0, 0.0, 0.0; composition totals 78.3, 73.5, 73.5.
+- Vocal shifts in semitones: +1, +0, -1. Stretch ratios: 1.00, 0.95, 0.95. Repitched notes: 0.
+- Radiohead, Smashing Pumpkins and A Perfect Circle are music-only artists; no vocal in this run is by any of them.
 
-Question: Around 0:02 the vocal holds Bb3 over C for 0.3 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?
+Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.
+
+## Run B: Japanese Breakfast and Goldfrapp vocals over Shiner beds
+
+Judge rank 0, 120 BPM, key varies by bed, 0:31 long.
+
+Vocal: Everybody Wants to Love You (Japanese Breakfast); Monster Love (Goldfrapp); Little Bird (Goldfrapp). Bed: So Far So (Shiner); Broken Satellites (Shiner).
+
+[WAV download](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-b-120bpm.wav). Listen at https://7onething1.github.io/girl-talk-review/#run-b-120bpm.
+
+Findings:
+
+- Format: 48 kHz, 24-bit stereo WAV, 0:31 long (resampled from the 44.1 kHz run render with a polyphase filter). Music on the left channel, sung vocal on the right channel.
+- Clipping: none (peak left -1.5 dBFS, right -2.6 dBFS, 0 samples at full scale).
+- Level: left RMS -18.0 dBFS, right RMS -20.4 dBFS.
+- Silence: the music channel has none; the vocal channel is quiet for 33 percent of the run, where vocals rest between entries.
+- Channel separation: left and right are uncorrelated (correlation -0.009) and the right channel is silent between vocals.
+- Judge v2.3 (time-aligned chords) on each of 3 vocal clips: clashes per 100 notes 0.0, 0.0, 0.0; composition totals 78.4, 73.5, 68.6.
+- Vocal shifts in semitones: -1, +1, -1. Stretch ratios: 0.92, 1.06, 1.00. Repitched notes: 0.
+- Radiohead, Smashing Pumpkins and A Perfect Circle are music-only artists; no vocal in this run is by any of them.
+
+Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut.
 
 ## New Romance over Today
 
@@ -128,8 +128,19 @@ Findings:
 
 Question: Around 0:20 the vocal holds D4 over Ab > C for 0.4 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed?
 
+## Brandon verdicts
+
+- Charlotte St. over Instant Destiny: approved by ear 2026-12-23 (also: we use the same tame samples all the time).
+- Today over Instant Destiny: rejected, Smashing Pumpkins are music only (2026-12-23).
+- Rule: Radiohead, Smashing Pumpkins and A Perfect Circle are beds only, never vocals.
+- Rule: each bed at most once in the review set; prefer non-Tame Impala beds.
+
 ## Held back
 
+- The Outsider (A Perfect Circle) over Instant Destiny (Tame Impala). Brandon 2026-12-23: no A Perfect Circle vocals (also too many Tame Impala beds).
+- Gravity (A Perfect Circle) over Archie, Marry Me (Alvvays). Brandon 2026-12-23: no A Perfect Circle vocals.
+- Weird Fishes-Arpeggi (Radiohead) over Let It Eat (The Life and Times). Radiohead is used as music, not vocals (Brandon 2026-12-23).
+- Today (Smashing Pumpkins) over Instant Destiny (Tame Impala). Brandon 2026-12-23: Smashing Pumpkins are used as music, not vocals.
 - Instant Destiny (Tame Impala) over Let It Eat (The Life and Times). Harmonic check failed: the v2.3 judge logs 2 objectionable clashes and 20 unsupported chromatic notes (25 weaknesses in all). Vocal stretch is 7.0 percent, half-time reading. Audio is technically sound (no clipping, vocal entry within 0.06 s of plan) and stays on disk for a later pass.
 - Fall of the Angry Clowns (The Life and Times) over Everybody Wants to Love You (Japanese Breakfast). Harmonic check failed: the v2.3 judge logs 1 objectionable clash (F3 over Em, bar 5) plus 7 unsupported chromatic notes. Audio is technically sound (no clipping).
 - ESP (Beach House) over Everybody Wants to Love You (Japanese Breakfast). No judge record exists in its Top 10 json, so it has no chord check to pass. The vocal is stretched 4.2 percent at a double-time reading. Audio is technically sound (no clipping).
