@@ -2,179 +2,743 @@
 
 ## At a glance
 
-42 of 191 asks done (22.0%). 82 in progress, 37 not started, 30 blocked.
+46 of 191 asks done (24.1%). 82 in progress, 37 not started, 26 blocked.
 
-- All 453 rows: 17.4% done
-- brandon lane: 0 of 25 (0.0%)
-- build lane: 18 of 251 (7.2%)
-- governance lane: 1 of 47 (2.1%)
+- All 455 rows: 18.5% done
+- brandon lane: 2 of 26 (7.7%)
+- build lane: 20 of 252 (7.9%)
+- governance lane: 2 of 47 (4.3%)
 - midi lane: 1 of 31 (3.2%)
 - qa lane: 59 of 98 (60.2%)
 - unassigned lane: 0 of 1 (0.0%)
 - Music deliverables: 5 of 5 done
 
-## Asked, not done
+- Open rows: 371, of which 179 are standing rules. Delivered asks are the percent above.
+- Brandon's real decisions: 2 ready now (22 more being prepared as review pages)
 
-### Waiting on you (17)
+## 1. Decisions awaiting Brandon
 
-- 2026-12-06 I174: make all these meet benchmarks, stop the malfeasance Done when: Brandon listens to every set against the benchmarks and confirms each passes, with no claim made before that.
-- 2026-12-06 I173: open GT_Clean_Db.als Done when: GT_Clean_Db.als is opened in Live by Brandon, or the exact path is handed to him.
-- 2026-12-05 I160: all this work and 18 hours ago the sets were better Done when: Brandon compares the restored and clean sets and states which is better.
-- 2026-12-05 I158: something musically interesting immediately on launch Done when: On launching each set, Brandon hears something musically interesting immediately and says so.
-- 2026-12-05 I153: open GirlTalk_LIVE_v4_InstantDestiny.als Done when: GirlTalk_LIVE_v4_InstantDestiny.als is opened in Live by Brandon, or the exact path is handed to him to open.
-- 2026-12-05 I143: its not sounding good anymore like the others Done when: Brandon listens to the sets and states that they sound as good as the earlier ones.
-- 2026-12-05 I132: Complete and validate LIVE, LAB, instruments, v4 Done when: LIVE, LAB, instruments and v4 sets each load and validate in Live in an exclusive window with Brandon's pass recorded.
-- 2026-12-04 I098: improvise a song over a Tame Impala loop from APC40 Done when: Brandon improvises a song over a Tame Impala loop using the APC40 and a working KeyMidi mapping, and judges it playable.
-- 2026-12-04 I092: Key Fit Map rev5 specification Done when: A local Key Fit Map rev5 specification file exists on disk containing Brandon-supplied content and the string rev5.
-- 2026-12-04 I090: focus on getting this perfect, add agents Done when: Brandon fills the verdict column of CB/audition/LISTEN.md after listening and every set he judges meets his bar.
-- 2026-12-03 I065: easy GitHub page: original vs recent sets Done when: An easy page comparing original versus recent sets with clean-build content opens at a host Brandon named or as an accepted local file.
-- 2026-12-02 I060: A/B old vs new before accepting Done when: Brandon's recorded verdict on each P1-P3 old versus new pair precedes any acceptance of the new version.
-- 2026-12-02 I046: focus on instrumentals synced with the made acapellas Done when: Brandon's verdict column in CB/audition/LISTEN.md marks each audition set as instrumental and acapella in sync.
-- 2026-12-02 I044: Are these tempo matched, key matched? Done when: Brandon confirms the chat answer on tempo and key matching was honest and it is recorded.
-- 2026-12-02 I028: No missing media. Verified opening in Live 11.3.30 Done when: Live 11.3.30 logs show each of the 12 finals loaded and 0 missing media.
-- 2026-12-02 I027: Target B or better Done when: Brandon records a listening grade of B or better for each of the 12 sets.
-- 2026-12-02 I017: Audition original, transposed-only, PITCHMAP-only, combined Done when: LISTEN.md verdict column is filled by Brandon for original, transposed, PITCHMAP and combined renders.
+- I171 2026-12-06: Get existing music sounding right, approval before expansion
+  - Question: Do the current sets sound right enough by ear that new sets and songs may be added (yes or no)?
+  - Review: https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat; https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me; https://7onething1.github.io/girl-talk-review/#new-romance-over-today
+- I174 2026-12-06: make all these meet benchmarks, stop the malfeasance
+  - Question: Against the benchmark renders, which of the current sets pass by ear?
+  - Review: https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat; https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me; https://7onething1.github.io/girl-talk-review/#new-romance-over-today
+- I092 2026-12-04: Key Fit Map rev5 specification
+  - Question: Is the Key Fit Map rev3 page the final version, or will you supply rev5 content (pick one)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I094 2026-12-04: Vox A/B/ALT banks per instrumental
+  - Question: Do the Vox A/B/ALT banks come back, or does the VERSE/CHORUS/HOOK layout stay (pick one)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I115 2026-12-05: audible A/B previews, do not scale first
+  - Question: For each of the first family A/B previews, which side do you prefer?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I131 2026-12-05: SAFE, COLOR, ALT banks
+  - Question: Do you want SAFE, COLOR and ALT bank rows in each set (yes or no)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I160 2026-12-05: all this work and 18 hours ago the sets were better
+  - Question: Which sounds better, the restored sets or the clean sets (pick one per key family)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I017 2026-12-02: Audition original, transposed-only, PITCHMAP-only, combined
+  - Question: For each pitch test pair, which sounds best: original, transposed only, PITCHMAP only, or combined?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I046 2026-12-02: focus on instrumentals synced with the made acapellas
+  - Question: For each audition set, do the instrumental and the acapella feel synced (yes or no)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I058 2026-12-02: Prioritize sung verses via vocal activity detection
+  - Question: In this sample of vocal sections, do they start at real sung verses (yes or no per section)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I060 2026-12-02: A/B old vs new before accepting
+  - Question: For each P1 to P3 pair, is the new version better than the old one (yes or no)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I072 2026-12-03: loudness-matched A/B renders
+  - Question: For each loudness-matched A/B pair, which side do you prefer?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I090 2026-12-04: focus on getting this perfect, add agents
+  - Question: For each set in the listening pack, pass or fail by ear?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I106 2026-12-04: three functional instrumental banks first
+  - Question: Do the three instrumental banks sound functional and approved (yes or no per bank)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I116 2026-12-05: Keep eight-track architecture Vox A/B/ALT
+  - Question: Does the VERSE/CHORUS/HOOK layout replace the eight-track Vox A/B/ALT design (yes or no)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I027 2026-12-02: Target B or better
+  - Question: What grade (A to F) do you give each of the 15 current sets, with B or better as the target?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I143 2026-12-05: its not sounding good anymore like the others
+  - Question: After hearing the matched A/B pairs, do the current sets sound as good as the earlier ones (yes or no per pair)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- I158 2026-12-05: something musically interesting immediately on launch
+  - Question: When you launch each current set, does something musically interesting start right away (yes or no per set)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- C10 : Bb-over-A benchmark study
+  - Question: Start the isolated Bb-over-A study now, or keep it deferred (pick one)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- C21 : Bb-over-A as an isolated study
+  - Question: Start the isolated Bb-over-A study now, or keep it deferred (pick one)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- Q08 : Bb-over-A study | refinements: stopped by Brandon; keep findings | current: DEFERRED: phrase reconstruction, 8-class verdict, renders (original / moved / corrected / bass change)
+  - Question: Which sounds better in the Bb-over-A benchmark versus its alternatives?
+  - Review page being built, not counted as waiting on Brandon yet.
+- QT10 : Feed the Animals / strongest earlier mashups (audit items open: 13)
+  - Question: Which of the strongest earlier mashups does the current top 10 beat by ear?
+  - Review page being built, not counted as waiting on Brandon yet.
+- R06 : Whole-phrase pitch fit obscured individual clashing notes :: required check: Note-time ledger, actual chord and launch phase, original and corrected pitch, measured residual cents, preserve neighboring notes, listen for artifacts.
+  - Question: Do the vocals with edited notes sound free of artifacts in the listening pack (yes or no per clip)?
+  - Review page being built, not counted as waiting on Brandon yet.
+- C40 : Measurable improvement over the originals: equivalent passages at matched loudness against the original mashups and Feed the Animals, scored separately on harmonic fit, vocal naturalness, groove, phrasing, compositional interest and artifacts
+  - Question: At matched loudness, does each top-10 passage beat the original mashup and Feed the Animals (yes or no per passage)?
+  - Review page being built, not counted as waiting on Brandon yet.
 
-### Blocked (16)
+## 2. Falsely blocked work that resumes on its own
 
-- 2026-12-06 I166: comparable audible examples vs MashupPilot_APC40 Done when: Each pilot set has an audible example next to MashupPilot_APC40, with both rendered clips listed.
-- 2026-12-05 I148: Combine old harmonic fit with new completeness Done when: Selection ranks vocal and bed pairs by one score that includes both the harmonic-fit measure and the section-completeness measure.
-- 2026-12-05 I113: performer must not consult Key Fit Map Done when: Vocals in each final are grouped by instrumental bed from the compatibility matrix so a performer plays without consulting the Key Fit Map.
-- 2026-12-04 I103: tails by default, kill option Done when: Each vocal rack preserves tails by default and has a mapped Kill Tails macro that, when engaged in Live, cuts the tail audibly.
-- 2026-12-04 I097: Targets: 18 scenes, 12-20 vocals per instrumental, etc. Done when: A per-set count script reports 18 scenes and 12 to 20 vocals per instrumental for every final, or Brandon has recorded a replacement target.
-- 2026-12-04 I093: A vocal that clashes on two notes shouldn't be discarded Done when: A vocal with one or two clashing notes is kept with those notes individually corrected, and the ledger lists it as accepted rather than rejected.
-- 2026-12-03 I078: Every valuable sample gets a rescue attempt Done when: A per-sample rescue log has an entry for every valuable sample, including the 1010 eligible but not placed.
-- 2026-12-03 I068: Rate pitch collection, center, chords separately Done when: The ledger has three separate rating fields for collection, center and chords populated for every clip in the 12 finals.
-- 2026-12-02 I059: Keep intentional modal relationships Done when: At least the intentional modal pairings are admitted in the ledger via chord compatibility rather than rejected by in-scale gates.
-- 2026-12-02 I052: Global key alone insufficient; don't penalize non-diatonic Done when: The ledger has no in-scale rejection reasons and non-diatonic notes are admitted when per-window chord fit passes.
-- 2026-12-02 I010: expand the comparator's evaluation rubric Done when: compare_gt.py DIMENSIONS includes juxtaposition, transitions and vocal intelligibility and a run prints scores for all.
--  Q13: Top-10 renders + QC vs rubric, benchmark, Feed the Animals | refinements: fewer if fewer are good | current: QC report per finalist Done when: per-finalist weaknesses listed
--  Q02: Download individual files | refinements: + ZIP under "finish" | current: all files local Done when: files present
--  C21: Bb-over-A as an isolated study
--  C15: Render-test exports C02/C03/C09
--  C14: APC40 pilot: DJ BUS, purchased plugins pending activation, Live session, macros, hardware (Dec 7)
+- I113 2026-12-05: performer must not consult Key Fit Map
+  - Next: Regroup the VOX scenes per bed in revision copies using clean_build/v1/set_guide/best_vocals.csv, which now holds per-bed compatibility for all 68 beds.
+- I119 2026-12-05: Demonstrate rendered playback before performance-ready
+  - Next: Render full-length offline bounces of each current set (the top10 render engine) and log a replace/layer playback test as the recorded alternative to Live export.
+- I049 2026-12-02: Do not restart or rebuild; execute with what we have
+  - Next: Find Brandon's D-00 / LD-DEC7-04 words (2026-12-07 "stop rebuilding, supersede D001") in DIRECTIVES.md, cite the path, and close the row with that evidence.
+- I078 2026-12-03: Every valuable sample gets a rescue attempt
+  - Next: Extend RESCUE_LOG.csv to every eligible-but-unplaced sample (the 1010) by running the rescue pass on them and logging each outcome or skip reason.
+- I013 2026-12-02: Verify the complete source checksums
+  - Next: T7 is mounted: hash the 51 sources from their T7 copies and fill checksums.csv; mark the 29 with no path with the reason and finish.
+- I044 2026-12-02: Are these tempo matched, key matched?
+  - Next: Write the tempo and key matching answer (Complex Pro warp, measured BPM and chord match) to a hosted page with the per-set numbers, so the honesty check is a read.
+- I045 2026-12-02: answer in one sentence what to click play on
+  - Next: Write the one-sentence "click play on this file" answer onto a hosted page with the exact file; Brandon's confirmation then rides the same review page.
+- I065 2026-12-03: easy GitHub page: original vs recent sets
+  - Next: Refresh the girl-talk-clean-build and girl-talk-plan-vs-clean-build pages with the current 15 sets, copy them to drwu-overflow with getsite.sh, and prove the GitHub Pages URL returns 200.
+- I068 2026-12-03: Rate pitch collection, center, chords separately
+  - Next: Add three rating columns (collection, center, chords) for every clip in the ledger.
+- I093 2026-12-04: A vocal that clashes on two notes shouldn't be discarded
+  - Next: Keep the note-corrected vocals (R1221B, R1222A work) and record each corrected note in the ledger Note Edits tab.
+  - Result (in_progress): Pilot: of the 8 best-ranked vocals with 1 clashing note (of 405 such vocals found), 6 had that single note shifted by Rubber Band (1 or 2 semitones, 20 ms ramps) and re-measured to 0 clashes by the frozen judge chain; 2 stayed unverified; 399 further candidates not yet processed.
+- I148 2026-12-05: Combine old harmonic fit with new completeness
+  - Next: Add chord completeness to the pair score in the selection report as a second column, not a new gate.
+- I161 2026-12-05: plan-vs-clean-build page as reference
+  - Next: Same as I065: build the plan-vs-clean-build page from current data and publish to GitHub Pages (Brandon's 2026-12-23 rule names this host).
+- I166 2026-12-06: comparable audible examples vs MashupPilot_APC40
+  - Next: Render a MashupPilot_APC40 clip and a current-set clip at matched loudness and list both on one hosted page.
+- I103 2026-12-04: tails by default, kill option
+  - Next: Map a Kill Tails macro in revision copies.
+- I121 2026-12-05: in 3 sentences explain like I'm ten
+  - Next: Write the three-sentence ten-year-old explanation onto the dashboard page.
+- Q13 : Top-10 renders + QC vs rubric, benchmark, Feed the Animals | refinements: fewer if fewer are good | current: QC report per finalist
+  - Next: Write the QC report per finalist with weaknesses; fewer finalists if fewer are good.
 
-### Not started (36)
+## 3. Stalled work and its recovery plan
 
-- 2026-12-05 I146: extract recognizable verses and choruses, 50-80% singing Done when: Every verse and chorus clip in the 12 finals has a measured sung fraction between 50% and 80%.
-- 2026-12-05 I131: SAFE, COLOR, ALT banks Done when: Each final has SAFE, COLOR and ALT bank rows once Brandon confirms the layout.
-- 2026-12-05 I125: Every Phrase and Chop MIDI clip triggers its sample Done when: Every Phrase and Chop MidiClip, when played in Live, triggers its assigned sample, verified by a listening or render check.
-- 2026-12-05 I124: 20-30 distinct vocals per loop, no arbitrary limits Done when: Each loop has 20 to 30 distinct vocals selected without the 0.15 floor or 15% stretch cap.
-- 2026-12-05 I117: Populate Phrase Bank and Chops with MIDI clips Done when: The Phrase Bank and Chops tracks in each final contain at least one MidiClip each.
-- 2026-12-04 I105: three distinct vocal instruments Done when: Each of the 12 finals has three distinct vocal instruments (audio PHRASE, MIDI PHRASE with Simpler, MIDI CHOPS with Simpler) each holding clips, and CHOPS has more than 0 clips.
-- 2026-12-04 I102: enhanced rack with plugins, stock fallback Done when: Each vocal track carries an enhanced rack with plugin devices and a stock-device fallback branch, and the rack loads without grey devices in Live 11.3.30.
-- 2026-12-04 I096: standardized eight-macro rack on each vocal track Done when: Each vocal rack has eight macros named Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, each with at least one MacroMapping to a real device parameter.
-- 2026-12-02 I039: Create 12 genre-specific Relooper presets Done when: Twelve Relooper preset files, one per genre, exist and load in Live.
-- 2026-12-02 I020: Complete and verify the harmonic-rescue macro mappings Done when: Each final's racks have macros 9-16 with MacroMapping tags to device parameters, verified in Live.
-- 2026-12-02 I009: new tools should improve the arrangements Done when: After a listening approval, the 12 finals contain new-tool processing and Brandon confirms the arrangements improved.
-- 2026-12-02 I007: performance-ready mashup set, not labeled racks needing manual processing Done when: Every final has MIDI clips, populated racks with MacroMapping tags, filled CHOPS lanes and KeyMidi mappings, then Brandon plays it.
--  QT10: Feed the Animals / strongest earlier mashups (audit items open: 13)
--  QT09: APC40 launchability (audit items open: 9)
--  QT08: Plugin latency / effects (audit items open: 12)
--  QD09: The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
--  GA09: Known false positive: hardened Vercel gate denies a shell variable used as a command word (e.g. $R add ...)
--  GA08: Freeze discretionary gate development; direct computation to the 5 Girl Talk deliverables (stretch repairs, rescued placements, 44 key conflicts, top-10 set and renders, validated v2.3 integration)
--  GA07: Cross-project: apply cumulative obligations, genuine blockers, deliverable integrity and music-first to the bass/drums/synth project with its own ledger and musical rules
--  GA06: Overrides: record reason, scope and outstanding obligations; an override never counts as completion
--  GA04: Scorer integration: an expired window is not integration; preserve v2.3 behaviour and complete and validate the integration
--  GA03: Blocker specificity: name the exact blocked operation, prove the dependency, continue every independent assignment
--  GA02: Deliverable integrity: validate coverage, current data, substantive change and usable music; empty, unchanged, placeholder or partial files do not qualify
--  GA01: Premature stopping: an honest 'work remains' report is not a stop when actionable work and no genuine dependency remain
--  C42.2: Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field)
--  C41: Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
--  C40: Measurable improvement over the originals: equivalent passages at matched loudness against the original mashups and Feed the Animals, scored separately on harmonic fit, vocal naturalness, groove, phrasing, compositional interest and artifacts
--  C39: All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
--  C34: Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
--  C29: Stretch bands as a gate before ranking (f_stretch must not pay above 12%) [CONFLICT with M02 / 0u, recorded in GT_REQUIREMENTS_RECORD C29; proposed resolution: f_stretch must not REWARD stretch above 12% (ranking penalty), and no gate or rejection on percentage]
--  C28: Excellence scored separately from dissonance
--  C26: Real-music controls
--  C25: A convincing and an objectionable example per device
--  C23: No acceptance because a note resolves, fits a related mode or has an extension name
--  C20: Final QC of the top 10 against the rubric, the benchmarks and Feed the Animals
--  C10: Bb-over-A benchmark study
+- I008 2026-12-02: Serato Sample | Sample chopping ... (tool roles)
+  - Recovery: Insert a stock chop rack on VERSE/CHORUS/HOOK/PHRASE tracks in revision copies; load check is Brandon's.
+- I009 2026-12-02: new tools should improve the arrangements
+  - Recovery: Place the GT_FX racks in revision copies with real macro mappings; load check is Brandon's.
+- I020 2026-12-02: Complete and verify the harmonic-rescue macro mappings
+  - Recovery: Populate the racks and macro mappings 9-16 in revision copies; verification in Live is Brandon's.
+- I022 2026-12-02: Incorporate CR8, COSMOS, Vocal Bender ... where they improve
+  - Recovery: Prepare CR8, COSMOS and Vocal Bender placements in revision copies and render A/B previews for the review page.
+- I039 2026-12-02: Create 12 genre-specific Relooper presets
+  - Recovery: Create the 12 Relooper preset files from the existing relooper_render settings.
+- I081 2026-12-03: Song | Role | A Dorian naming
+  - Recovery: Rename scenes to "<nn> | <tempo> BPM | <content>" in revision copies.
+- I096 2026-12-04: standardized eight-macro rack on each vocal track
+  - Recovery: Map the eight named macros to parameters in revision copies.
+- I102 2026-12-04: enhanced rack with plugins, stock fallback
+  - Recovery: Build the enhanced rack with a stock fallback branch in revision copies.
+- I105 2026-12-04: three distinct vocal instruments
+  - Recovery: Add PHRASE and CHOPS MIDI tracks with Simpler to revision copies of the 15 sets.
+- I117 2026-12-05: Populate Phrase Bank and Chops with MIDI clips
+  - Recovery: Add MIDI clips to Phrase Bank and Chops in revision copies.
+- I125 2026-12-05: Every Phrase and Chop MIDI clip triggers its sample
+  - Recovery: Generate MIDI clips that trigger their samples and verify note-to-sample mapping in the XML.
+- I144 2026-12-05: did you read the chat gpt
+  - Recovery: Save the ChatGPT thread text verbatim to a file if the thread is still readable, otherwise record the date it was read.
+- I146 2026-12-05: extract recognizable verses and choruses, 50-80% singing
+  - Recovery: Re-cut vocal sections to a 50 to 80 percent sung fraction in revision copies and log the fraction per clip.
+- I159 2026-12-05: go to chat gpt latest few messages
+  - Recovery: Same as I144.
+- I007 2026-12-02: performance-ready mashup set, not labeled racks needing manual processing
+  - Recovery: Same order: MIDI phrase instruments, CHOPS lanes, 8-macro racks in revision copies; Live validation is Brandon's.
+- I028 2026-12-02: No missing media. Verified opening in Live 11.3.30
+  - Recovery: Autonomous half done (0 missing media across 1434 refs). The remaining step is Live 11.3.30 load, now one click for Brandon with the two paths handed. (blocker is real: Opening in Live is Brandon's.)
+  - Result (in_progress): Parsed all 15 current .als: 1434 SampleRef audio paths (825 unique), 0 missing; 906 non-sample FileRefs are Ableton device preset references, not media. Live 11.3.30 log confirmation still Brandon's.
+- I080 2026-12-03: Relative modes sharing a pitch collection share a color
+  - Recovery: Verify colors by XML across the 15 sets and list exceptions; the on-screen Live check is Brandon's.
+- I126 2026-12-05: Color-code by key and mode, processing in label
+  - Recovery: Add PitchFine and vocals_edited tags to clip names in revision copies.
+- I129 2026-12-05: Consistent pitch-collection colors, processing separate
+  - Recovery: Same as I126.
+- I140 2026-12-05: color coded again by relative mode
+  - Recovery: List unresolved clips per set next to the one-to-one relative-mode colors.
+- I168 2026-12-06: Do not exclude spoken or rap-heavy vocals
+  - Recovery: Admit spoken and rap vocals through rhythmic_vocal_eval and record the admitted list.
+- I175 2026-12-06: explain why they're monocolored
+  - Recovery: Put the monocolor explanation (DIRECTIVES section 9) and color tables on the dashboard.
+- I001 2026-12-02: start phase 1 /goal finish all use serrato and pitchmax
+  - Recovery: Same as I008 for pitch/chop processing; record the offline tool for each final.
+- I002 2026-12-02: they're on the T7 Shield drive
+  - Recovery: Run the T7-additions pass over the 12 families using T7 copies and record a skip reason per path not placed.
+- I005 2026-12-02: do all the scenes /goal finish all requested
+  - Recovery: Rename repeated bed scene names in revision copies so every scene in each set is unique.
+- I006 2026-12-02: The black drive on here too
+  - Recovery: Re-check the ledger Songs paths against the T7 copies (Black is on the other Mac) and record matching SHA256.
+- I012 2026-12-02: Do not restart the planning or inventory phase
+  - Recovery: Record the D001 ruling and close the planning phase.
+- I015 2026-12-02: independent rendered rescue variants for scenes 1 and 2
+  - Recovery: Render the scene 2 relooper variant offline with the script that made scene 1.
+- I019 2026-12-02: Perform PITCHMAP processing offline
+  - Recovery: Record the offline pitch tool choice (Rubber Band) and close.
+- I021 2026-12-02: Read existing skills and manuals first
+  - Recovery: Add the skills and manuals read to each build session log.
+- I023 2026-12-02: Preserve quantization, warp, loops, scene organization, APC40 mappings
+  - Recovery: Add per-lane launch quantization and loop flags in revision copies; the KeyMidi map is APC40 work.
+- I029 2026-12-02: audition completed or labeled unverified
+  - Recovery: Label every audition claim verified or unverified in the dashboard.
+- I030 2026-12-02: Do not claim a gate passed without evidence
+  - Recovery: Update the ledger Sessions row for GT_Clean_Db to match the 2026-12-06 Live load log line.
+- I031 2026-12-02: apply the validated workflow to remaining sets, update skills
+  - Recovery: Re-validate the 15 sets with the approved workflow and render previews for the review page.
+- I034 2026-12-02: put the renders into the set and keep going
+  - Recovery: Superseded by I054; confirm no render clips remain and close.
+- I037 2026-12-02: COSMOS index of Girl Talk library plus full-song index
+  - Recovery: Build the COSMOS-style index file of the Girl Talk library and full songs from the ledger and stem map.
+- I038 2026-12-02: eight purpose-built racks, eight macros each
+  - Recovery: Place GT_FX_01..08 in revision copies with 8 mapped macros each.
+- I047 2026-12-02: match actual BPM and beat grid ... 8-bar A/B
+  - Recovery: Build 8-bar A/B tracks per pair on the measured grid.
+- I048 2026-12-02: Forget mastering, Relooper and grades for now
+  - Recovery: Check CB/FAMILIES.md for grade tokens and strip them.
+- I050 2026-12-02: Do not recreate plugin capabilities in custom code
+  - Recovery: List any retuning produced by custom scripts and replace with plugin or Rubber Band records.
+- I053 2026-12-02: separate versioned audition set, one inst, one acapella
+  - Recovery: Build a versioned series of one-instrumental, one-acapella audition sets with measured alignment.
+- I057 2026-12-02: Write a compact persistent checkpoint
+  - Recovery: Write the compact CHECKPOINT.md dated today.
+- I061 2026-12-03: More songs, color coded by key or mode
+  - Recovery: Place Shiner and Portishead where chords fit using the chord-first pipeline in revision copies.
+- I062 2026-12-03: label each clip by key, color code, sets by compatibility
+  - Recovery: Add key and collection to every clip name in revision copies.
+- I064 2026-12-03: SoundShifter, higher quality repitch
+  - Recovery: Render SoundShifter-style repitch comparisons offline against Complex Pro for the review page.
+- I066 2026-12-03: Do not replace the Nov 14 benchmark
+  - Recovery: Record the Nov 14 benchmark file named by Brandon and its location.
+- I067 2026-12-03: Extend Whisper selection with breath detection etc.
+  - Recovery: Add breath detection to selection and show breath-bounded phrases.
+- I069 2026-12-03: pitch tournament, eight methods
+  - Recovery: Render the pending methods offline and mark remaining Live-only methods explicitly.
+- I071 2026-12-03: Test Relooper on drums, guitars, vocals
+  - Recovery: Run Relooper tests on drums, guitars and vocals offline.
+- I077 2026-12-03: Do not replace a successful original phrase
+  - Recovery: Write the recovery manifest of the Nov 14 phrases.
+- I082 2026-12-03: Align related clips by scene; verify quantization, stops
+  - Recovery: Check quantization and stop buttons in the .als XML for all 15 sets and report; Live check is Brandon's.
+- I083 2026-12-03: Never label an unmapped control as functional
+  - Recovery: Map every macro to a parameter or rename it so no unmapped control carries a functional name.
+- I085 2026-12-03: Version-fit but verify; session report; one session first
+  - Recovery: Run a header-fit check on all 15 current sets and write the session report; the Live load itself is Brandon's.
+- I095 2026-12-04: keep clean vocal, render transformations separately
+  - Recovery: Write a separate transformed-clip file next to each clean vocal clip.
+- I101 2026-12-04: vocal selection instrument rack
+  - Recovery: Same as I105.
+- I104 2026-12-04: Cache source analysis per vocal
+  - Recovery: Scan the build logs for repeated measure.py runs on cached vocals and write the one-line result.
+- I107 2026-12-04: LIVE, LAB, BENCHMARK architecture
+  - Recovery: Create BENCHMARK.als as a copy of the preserved Nov 14 benchmark set (never overwrite the original) and a LAB/LIVE split in revision copies.
+- I109 2026-12-04: i've been out of live, you are avoiding work
+  - Recovery: Schedule the Live-dependent items into one session for Brandon and hand the two set paths (done today).
+- I110 2026-12-05: Investigate why natural rows are empty
+  - Recovery: Verify MATCH_DIAGNOSIS.md states the root cause and that the matcher was formally retired, then close with its path.
+- I111 2026-12-05: Do not exclude material for few Whisper words
+  - Recovery: Query the ledger for rejections citing Whisper word count and report zero.
+- I112 2026-12-05: multiple offsets, alternatives, real chords
+  - Recovery: Add alternate placement offsets per section, each chord-checked, in revision copies.
+- I118 2026-12-05: Simplify clip names
+  - Recovery: Shorten clip names to "Song | Role | collection" under an agreed length in revision copies.
+- I120 2026-12-05: contrast what I asked with what you did in a sub chat
+  - Recovery: Write an ASK_VS_DONE file dated today contrasting the asks and the deliverables (this audit is the base).
+- I128 2026-12-05: separate ALS for each pitch collection
+  - Recovery: Create a separate .als per pitch collection (the 15 family sets cover this) and record it.
+- I130 2026-12-05: original in LAB, corrected in LIVE
+  - Recovery: Build the LAB set from vocals/ originals next to the LIVE set with vocals_edited/, in revision copies.
+- I132 2026-12-05: Complete and validate LIVE, LAB, instruments, v4
+  - Recovery: Prepare the exclusive Live window checklist; validation in Live is Brandon's. (blocker is real: Live GUI session.)
+- I134 2026-12-05: keep going, fill the box
+  - Recovery: Fill the planned slots per the I122 fill definition and print the count per set.
+- I136 2026-12-05: bass too, impala if it fits
+  - Recovery: Confirm Impala bass clips per set and record the compatibility score per placement.
+- I137 2026-12-05: make a skill, alternate rows, end the Gilmore task
+  - Recovery: Interleave bed and VOX scenes in revision copies, keeping the originals untouched.
+- I139 2026-12-05: spreadsheet of each song title bpm length mode/key
+  - Recovery: Produce one songs spreadsheet (title, BPM, length, mode/key, none blank) from the ledger and GirlTalk_Songs_Keys_BPM_v4.
+- I142 2026-12-05: read chat gpt in chrome
+  - Recovery: Same as I144.
+- I145 2026-12-05: provide the new spreadsheet
+  - Recovery: Refresh the REVISED ledger with current data (last saved 2026-12-09) and hand the path.
+- I149 2026-12-05: Keep compatible modes together, state playback key
+  - Recovery: Finish PHRASE, CHOPS, FX tracks as MIDI clips in revision copies; APC40 mapping stays with the hardware rows.
+- I155 2026-12-05: complete recognizable verses and choruses
+  - Recovery: Replace remaining fragments with the complete verse or chorus where one exists and list the replacements.
+- I162 2026-12-06: do all you can and send the spreadsheet
+  - Recovery: Finish the doable work in the ledger, refresh the workbook and hand the path.
+- I163 2026-12-06: consolidate onto Black drive
+  - Recovery: Brandon moved the Black drive to the other Mac and T7 holds copies, so reconcile needed stems against T7 and record the copy manifest. Never write to Black.
+- I164 2026-12-06: Don't start another mass rebuild yet
+  - Recovery: Standing: no mass rebuild; record that none was launched.
+- I165 2026-12-06: Focus on C pilot, A, E, then diagnose Db
+  - Recovery: Record the C pilot, A, E then Db order as complete or not.
+- I167 2026-12-06: Resolve the missing T7 Shield drive
+  - Recovery: T7 is mounted: index its stems with the filemap and record the result.
+- I169 2026-12-06: distribute seven artists across compatible sessions
+  - Recovery: Same as I152: table of where each artist is placed, with a skip reason per absent artist.
+- I170 2026-12-06: return to minimal-stretch benchmark, test layered vocals
+  - Recovery: Re-run the minimal-stretch benchmark and test layered vocals; report stretch per variant.
+- I098 2026-12-04: improvise a song over a Tame Impala loop from APC40
+  - Recovery: Prepare an APC40 improv-ready set with a working KeyMidi map so the session is one sitting. (blocker is real: Physical improvisation on the APC40 is Brandon's.)
+- I016 2026-12-02: Determine whether the drum samples contain pitched material
+  - Recovery: Run the drum pitched-content report over every drum stem and write one verdict per stem.
+- I004 2026-12-02: Ask the other macbook
+  - Recovery: Audit says done (ASK_VS_DONE_v2 row 3). Confirm the file and close with that path.
+- I014 2026-12-02: Relink all 18 clip slots to the 13 verified source clips
+  - Recovery: Audit says done (md5 14/14). Re-run the md5 check on the 18 slots and close with the output.
+- I036 2026-12-02: Test its documented MIDI control over the pitch grid
+  - Recovery: Audit says done (B==C, route failed, skill corrected). Cite the test file and close.
+- I063 2026-12-03: use the guide to identify stems and BPM
+  - Recovery: Audit says done (ledger of 184 rows with BPM and paths). Close with the ledger path.
+- I147 2026-12-05: groove synchronization over exact timing
+  - Recovery: Record each groove versus grid case in one CSV (GROOVE_NE variants) and close.
+- I151 2026-12-05: update the spreadsheet
+  - Recovery: Refresh the ledger workbook from the current record and stamp it, then close.
+- I176 2026-12-06: what other instructions did you ignore?
+  - Recovery: This audit (AUDIT.json) is the list of every unfulfilled instruction with an owner. Close with its path once reviewed.
+- C13 : Record every proposed, applied and rejected repair in the existing workbooks (0s)
+  - Recovery: Append every proposed, applied and rejected repair to the existing workbooks.
+- C14 : APC40 pilot: DJ BUS, purchased plugins pending activation, Live session, macros, hardware (Dec 7)
+  - Recovery: Autonomous prep done as far as it goes; prepare the plugin activation checklist and the APC40 mapping file so the hardware session is one sitting. (blocker is real: Plugin activation and APC40 hardware testing are Brandon's per the music gate.)
+- C15 : Render-test exports C02/C03/C09
+  - Recovery: Offline render exports exist for three sets; export remaining ones offline and keep Live export for the hardware session.
+- C20 : Final QC of the top 10 against the rubric, the benchmarks and Feed the Animals
+  - Recovery: Write the per-finalist QC report for the top 10 against the rubric and the benchmarks; the ear verdict then goes to the review pages.
+- C22 : Classify disputed notes into the 8 classes against time-aligned chords, bass and voicing
+  - Recovery: Classify disputed notes with the judge on the current top 10.
+- C23 : No acceptance because a note resolves, fits a related mode or has an extension name
+  - Recovery: Add a check that rejects a "resolves later" or "extension name" excuse in the scorer notes of the judge report.
+- C25 : A convincing and an objectionable example per device
+  - Recovery: Produce one convincing and one objectionable example per device from existing renders.
+- C26 : Real-music controls
+  - Recovery: Add real-music controls to the composition-excellence fixtures.
+- C28 : Excellence scored separately from dissonance
+  - Recovery: Report excellence and dissonance in separate columns in the candidate bank.
+- Q02 : Download individual files | refinements: + ZIP under "finish" | current: all files local
+  - Recovery: Skill folder already holds the SKILL.md and the recovery docs; copy list to be written. The zip exists only on the Black drive now on the other Mac, so it is parked. (blocker is real: Only copy is on the other Mac; parked per standing drive-move rule.)
+- Q03 : Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives
+  - Recovery: Diff the installed girl-talk-chord-first skill against the cumulative directives and fix the gap.
+- QT08 : Plugin latency / effects (audit items open: 12)
+  - Recovery: Start the work and log evidence.
+- QT09 : APC40 launchability (audit items open: 9)
+  - Recovery: Build the APC40 mapping file and launchability test list; hardware run is Brandon's. (blocker is real: APC40 hardware testing is Brandon's per the gate.)
+- R04 : Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and clip changes separately; confirm no double shift.
+  - Recovery: Finish the 25 vocals with no usable original (Beach House Through Me 15, Only You Know 3, Over and Over 2 and others) by checking the other stems; the rest are proven unshifted.
+- R09 : Activity windows labeled as complete verses; flute/bleed passed :: required check: Compare source sections, repeated lyric/melody structure and actual stem quality; human check uncertain labels. Do not make Whisper mandatory.
+  - Recovery: Compare source sections and repeated lyrics against the activity windows; report per clip.
+- R12 : 17–28% singing in reported example renders :: required check: Compare actual sung duration and audible density, section recognizability, arrangement and deliberate rests. For vocal-led demos, ~50–80% can be an exploratory goal, not a hard clip cutoff.
+  - Recovery: Measure actual sung duration per rendered example.
+- R13 : Re-Pitch compared at zero transpose; winner claimed without test :: required check: Compare same source, target pitch, tempo, gain, render window and launch; document unsupported methods and artifacts. Never name a winner without evidence.
+  - Recovery: Compare same source, target pitch and tool at zero transpose; report winners with evidence.
+- R15 : Beat markers or global tempo match treated as groove proof :: required check: Compare natural, tempo matched, groove adapted and hard quantized using actual transient/syllable alignment, lyric completeness and audio.
+  - Recovery: Compare natural, tempo matched and groove variants per pair.
+- R21 : Phrase and Chop pads existed but no launchable MIDI; several clips did not fire :: required check: Verify MIDI note mapping and real audio output, note/pad coverage, replacement/cutoffs; count launchable clips separately from pads.
+  - Recovery: Static check note-to-sample mapping in the XML; the launch needs Live. (blocker is real: Live launch.)
+- R22 : Db bed failed to launch, unexplained; guessed launch wait :: required check: Reproduce against good C/D with identical settings; distinguish launch quantization, stop slots, track activator, missing file and actual error. Next-bar timing is a testable change, not proof of root cause.
+  - Recovery: Static-check launch settings of the Db bed against C and D in the XML; the actual launch needs Live. (blocker is real: Needs a launch in Live.)
+- R23 : ALT track off in screenshot; other sessions untested :: required check: Check all track activators, clip launch and master output; distinguish muted testing from actual audible testing.
+  - Recovery: Check every track activator and clip launch in the .als XML for all 15 sets (ALT track off) and fix in revision copies.
+- R24 : Plugin activation blocked eight creative racks :: required check: Verify installed/activated plugins by instance; use verified tools or stock/rendered fallback; eight controls actually mapped and tested, not merely named.
+  - Recovery: Build the list of installed versus activated plugins per instance; activation is Brandon's. (blocker is real: Plugin activation is Brandon's per the gate.)
+- R25 : APC40 mapping not completed :: required check: Verify native scene/clip controls separately from custom macro mapping; test continuous bed, quick vocal launch, transitions, and stops.
+  - Recovery: Verify native scene/clip control in XML and prepare the mapping file; hardware verify is Brandon's. (blocker is real: APC40 hardware.)
+- R39 : performance rack 'GT Vocal Performance v3' has no chains in any of the 12 performance sets (finding, deferred per DIRECTIVES 13) :: required check: Live dry vs rack render comparison (C02/C09)
+  - Recovery: Deferred per D-13 until the listening pack is approved.
+- R46 : C07, C08, C10, C11 marked CLOSED in ledger pass 2 :: required check: Brandon review 2026-12-07
+  - Recovery: Re-verify C07, C08, C10, C11 closure evidence in the ledger against Brandon's 2026-12-07 review and reopen any that lack evidence.
+- C42.2 : Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field)
+  - Recovery: Vendored v2.3 judge exists; finish the separate dissonance, composition and stretch fields in the integrated report.
+- C34 : Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
+  - Recovery: Read the composition research session notes and list which discoveries apply, with reasons.
+- C35 : One consolidated checklist of Brandon-only actions
+  - Recovery: Build the single Brandon-only checklist from the genuine_decision rows (this audit supplies the list).
+- C39 : All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
+  - Recovery: List each assignment with its deliverable path in one table (bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog).
+- C41 : Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
+  - Recovery: Document register/prominence limit in FIXTURE_LEDGER.md.
 
-### In progress (80)
+## 4. Conflicts between instructions
 
-- 2026-12-06 I176: what other instructions did you ignore? Done when: A list of every unfulfilled instruction is produced and checked against this audit, with an owner for each item.
-- 2026-12-06 I175: explain why they're monocolored Done when: A chat answer states the cause of the single-color clips and includes the color tables.
-- 2026-12-06 I170: return to minimal-stretch benchmark, test layered vocals Done when: The minimal-stretch benchmark is re-run, and layered-vocal variants are tested and reported with stretch percentages.
-- 2026-12-06 I169: distribute seven artists across compatible sessions Done when: The seven artists are distributed across compatible sessions per I152, with a placement table.
-- 2026-12-06 I167: Resolve the missing T7 Shield drive Done when: The T7 Shield drive is located or mounted and its stems are indexed, or the blocker is recorded with evidence.
-- 2026-12-06 I163: consolidate onto Black drive Done when: Every needed T7 stem exists on the Black drive with matching checksums, and a copy manifest is recorded.
-- 2026-12-06 I162: do all you can and send the spreadsheet Done when: All doable remaining work is finished and the updated spreadsheet is delivered with its path stated.
-- 2026-12-05 I155: complete recognizable verses and choruses Done when: No finals contain a fragment where a complete recognizable verse or chorus is available, and each moved clip is listed.
-- 2026-12-05 I152: seven acapella artists across three sets, skip if no match Done when: All seven acapella artists appear across three sets where compatible, and any skipped artist has a recorded no-match reason.
-- 2026-12-05 I151: update the spreadsheet Done when: The spreadsheet's contents match the latest build state, with a last-updated stamp.
-- 2026-12-05 I149: Keep compatible modes together, state playback key Done when: Each set holds only mutually compatible modes, states its playback key, and has PHRASE, CHOPS, FX and APC40 layers built.
-- 2026-12-05 I145: provide the new spreadsheet Done when: A new spreadsheet file is delivered with its path stated and it opens with current data.
-- 2026-12-05 I144: did you read the chat gpt Done when: The ChatGPT conversation text is saved verbatim to a file whose path is cited and whose content matches the page.
-- 2026-12-05 I140: color coded again by relative mode Done when: Clip colors in each set map one-to-one to relative mode, with unresolved clips listed separately.
-- 2026-12-05 I139: spreadsheet of each song title bpm length mode/key Done when: The spreadsheet has one row per song with title, BPM, length and mode/key columns, none blank.
-- 2026-12-05 I137: make a skill, alternate rows, end the Gilmore task Done when: Scenes alternate bed and VOX rows in each set, and the Gilmore task is recorded as closed.
-- 2026-12-05 I136: bass too, impala if it fits Done when: A bass track exists in every final, and Impala clips are placed only where a measured compatibility score says they fit.
-- 2026-12-05 I134: keep going, fill the box Done when: Every planned slot in each set is filled, per the I122 fill definition, with a count shown.
-- 2026-12-05 I130: original in LAB, corrected in LIVE Done when: A LAB set holds the original vocals and the LIVE set holds the corrected ones, with a comparison available.
-- 2026-12-05 I129: Consistent pitch-collection colors, processing separate Done when: Each pitch collection uses one consistent color across sets, and processing tags in names are separate from the key or collection label.
-- 2026-12-05 I128: separate ALS for each pitch collection Done when: A separate .als exists for each pitch collection, including modal environments if Brandon rules they are wanted.
-- 2026-12-05 I126: Color-code by key and mode, processing in label Done when: Clip colors encode key and mode and clip names carry processing tags including PitchFine and note edits.
-- 2026-12-05 I114: ~20 vocal options per instrumental Done when: Each instrumental bed has a list of about 20 compatible vocal options in its final set.
-- 2026-12-05 I112: multiple offsets, alternatives, real chords Done when: Each section in a final offers multiple placement offsets or alternatives, each checked against the real chords.
-- 2026-12-05 I110: Investigate why natural rows are empty Done when: MATCH_DIAGNOSIS.md states the root cause of empty natural rows and the matcher is either repaired or formally retired with the reason recorded.
-- 2026-12-04 I107: LIVE, LAB, BENCHMARK architecture Done when: Separate LIVE, LAB and BENCHMARK .als files exist for the build, with BENCHMARK.als present on disk.
-- 2026-12-04 I101: vocal selection instrument rack Done when: Each of the 12 finals contains a vocal-selection instrument rack with MidiTracks and MidiClips, matching the structure of the pilot instruments file.
-- 2026-12-04 I095: keep clean vocal, render transformations separately Done when: For each corrected vocal, the untouched clean vocal clip and a separate transformed clip both exist in the set, and the clean file is unmodified (hash equal to source).
-- 2026-12-03 I086: use arsenal of stems for those artists Done when: Shiner and Portishead stems appear in the finals where compatible, with counts above zero in the ledger.
-- 2026-12-03 I085: Version-fit but verify; session report; one session first Done when: Each final opens in Live 11.3.30 without errors and a session report records the result, starting with one set.
-- 2026-12-03 I082: Align related clips by scene; verify quantization, stops Done when: Related clips sit in the same scene, and quantization and stop buttons verified in Live show stops only where intended.
-- 2026-12-03 I081: Song | Role | A Dorian naming Done when: All 258 scenes are named '<nn> | <tempo> BPM | <content>' and clips follow Song | Role | collection.
-- 2026-12-03 I080: Relative modes sharing a pitch collection share a color Done when: Every clip's color index equals its pitch-collection family color, verified on screen in Live for the unverified indexes.
-- 2026-12-03 I071: Test Relooper on drums, guitars, vocals Done when: relooper_render contains tested results for drums, guitars and vocals, beyond scene 1.
-- 2026-12-03 I063: use the guide to identify stems and BPM
-- 2026-12-03 I062: label each clip by key, color code, sets by compatibility Done when: Every clip name carries key and collection, its color matches its collection, and sets group by recorded compatibility.
-- 2026-12-03 I061: More songs, color coded by key or mode Done when: Every final has more songs than the earlier build, each clip colored by its collection, and Shiner appears where compatible.
-- 2026-12-02 I053: separate versioned audition set, one inst, one acapella Done when: CB/audition holds a versioned series of one-instrumental, one-acapella sets whose alignment is verified in Live.
-- 2026-12-02 I047: match actual BPM and beat grid ... 8-bar A/B Done when: Each pair has an 8-bar A/B track with both sides on the measured BPM and beat grid, checked against the grid file.
-- 2026-12-02 I043: tune relooper and stop stopping Done when: Relooper tuning is finished with the 12 presets from I039 produced and no deferral.
-- 2026-12-02 I038: eight purpose-built racks, eight macros each Done when: GT_FX_01..08 are placed in the finals with 8 mapped macros each, verified in Live.
-- 2026-12-02 I037: COSMOS index of Girl Talk library plus full-song index Done when: An index file covering the Girl Talk library and the full songs exists on disk.
-- 2026-12-02 I031: apply the validated workflow to remaining sets, update skills Done when: All 12 sets are rebuilt or re-validated with the approved workflow via Live renders and listening, and the skill is updated.
-- 2026-12-02 I023: Preserve quantization, warp, loops, scene organization, APC40 mappings Done when: Finals have per-lane launch quantization, vocal loops set as intended and non-zero KeyMidi APC40 mappings.
-- 2026-12-02 I016: Determine whether the drum samples contain pitched material Done when: A report covers every drum stem with pitched-content measures and a verdict per stem.
-- 2026-12-02 I015: independent rendered rescue variants for scenes 1 and 2 Done when: Rendered rescue variant files exist for both scene 1 and scene 2 in relooper_render/.
-- 2026-12-02 I014: Relink all 18 clip slots to the 13 verified source clips Done when: The 18 slots point to the 13 verified clips with md5 match and 0 missing media.
-- 2026-12-02 I006: The black drive on here too Done when: All ledger Songs paths on /Volumes/Black resolve with matching SHA256 when Black is mounted at the start of a build.
-- 2026-12-02 I005: do all the scenes /goal finish all requested Done when: All 12 finals have uniquely named scenes and each opens in Live with a load log line.
-- 2026-12-02 I002: they're on the T7 Shield drive Done when: Every ledger Songs path on /Volumes/T7 is either placed in all 12 family sets or has a recorded skip reason.
--  R1222A: CREATE flat 3rds and flat 7ths in the sung vocals of the Girl Talk songs by editing individual notes, audible in the arrangement, and log each one. Counting or bonus-scoring flats that were already sung does not satisfy this.
--  R1221C: Every listening page states per song whether notes and keys were guessed or run against chord progressions, and whether each flat 3rd and flat 7th request was really done and logged, with the log path.
--  QT01: Live 11 compatibility (audit items open: 4)
--  Q14: Keep MIDI synth workstream separate | refinements: none | current: no cross-writes Done when: none
--  Q11: Judge evidence protocol | refinements: fixtures, good+bad, real controls | current: judge follows the protocol Done when: protocol met on real controls
--  Q08: Bb-over-A study | refinements: stopped by Brandon; keep findings | current: DEFERRED: phrase reconstruction, 8-class verdict, renders (original / moved / corrected / bass change) Done when: Brandon listens to benchmark vs alternatives
--  Q03: Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives Done when: Brandon accepts wording
--  M07: Improve mashup quality + Benchmark against Girl Talk: Retain comparative evaluation throughout development Done when: Retain comparative evaluation throughout development
--  M06: Automated harmonic scoring + Listening and A/B comparisons: Both technical and perceptual validation Done when: Both technical and perceptual validation
--  M05: Build performance racks + Incorporate newer plugins: Preserve effective existing mappings while testing new capabilities Done when: Preserve effective existing mappings while testing new capabilities
--  M04: Reject incompatible pairings + Harmonic rescue: Preserve rejected material and evaluate rescue options Done when: Preserve rejected material and evaluate rescue options
--  M03: Preserve vocal sections + Create playable vocal chops: Full phrases preserved; chops supplement them Done when: Full phrases preserved; chops supplement them
--  M02: Stretch thresholds + Audible quality determines suitability: Thresholds trigger review, not automatic relocation; full vocal sections preserved Done when: Thresholds trigger review, not automatic relocation; full vocal sections preserved
--  M01: Accurate keys and modes + Chord-by-chord matching: Both required: key and mode accuracy stays an input to chord-progression matching Done when: Both required: key and mode accuracy stays an input to chord-progression matching
--  C38: Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10
--  C37: QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance
--  C36: Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
--  C35: One consolidated checklist of Brandon-only actions
--  C33: Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel
--  C32: Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function
--  C31: Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers
--  C30: Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware)
--  C22: Classify disputed notes into the 8 classes against time-aligned chords, bass and voicing
--  C13: Record every proposed, applied and rejected repair in the existing workbooks (0s)
--  C12: Top 10 rendered mashups, level-matched, with metadata, weaknesses, playable Ableton set, compared with the benchmarks and Feed the Animals
--  C11: Beat drift: warp corrections by audible impact, keeping groove
--  C09: Composition standard: singer-wrote-it score, books, 8 classes, paired real-music controls, no excusing notes (0r, protocol)
--  C08: Fix the stretches: 5/8/12% bands, relocate rather than stretch, keep the stretched copy as a chop/effect, quality-weighted tempo (0r-0t) [0u: the bands are diagnostic flags that trigger an audible review; no automatic relocation; full vocal sections preserved; chops supplement full phrases]
--  C07: Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q)
--  C03: Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04)
+- I010 2026-12-02: expand the comparator's evaluation rubric
+  - Both: 2026-12-02 "expand the comparator rubric" (add juxtaposition, transitions, vocal intelligibility) versus 2026-12-08 "Stop moving the goalposts with scorer versions" (scorer frozen at v2.3).
+  - Proposed resolution: Put the three new dimensions in the comparator (girl-talk-comparator), which is a separate tool from the frozen mashup judge, and gate any scorer change on an audible-failure ticket. Needs Brandon to confirm the comparator is outside the freeze.
+- I097 2026-12-04: Targets: 18 scenes, 12-20 vocals per instrumental, etc.
+  - Both: 2026-12-04 "Targets: 18 scenes, 12-20 vocals per instrumental" versus 2026-12-12 "one vocal at a time" (35 to 53 rows now; 41 of 70 beds have 12+ clean vocals) and 2026-12-05 I114 "~20 vocal options" and I124 "20-30 distinct vocals per loop, no arbitrary limits".
+  - Proposed resolution: Set the count rule as: keep one vocal per scene (2026-12-12), list 12 to 20 clean vocals per bed in the Set Guide best_vocals list, and treat scene count as whatever the bed count needs. Needs Brandon to say "18 scenes is replaced" in his words before I097 can be superseded.
+- I123 2026-12-05: Stop prioritizing audits and dashboards over playable content
+  - Both: 2026-12-05 "stop prioritizing audits and dashboards over playable content" versus 2026-12-23 request to turn the Set Guide into an accountability dashboard.
+  - Proposed resolution: Build the dashboard once from the record (generated, no hand work) and send every other hour of work to playable results. The 2026-12-23 request is the later and more specific instruction.
+- I124 2026-12-05: 20-30 distinct vocals per loop, no arbitrary limits
+  - Both: 2026-12-05 "20-30 distinct vocals per loop, no arbitrary limits" versus 2026-12-04 I097 "12-20 vocals per instrumental" and 2026-12-12 "one vocal at a time".
+  - Proposed resolution: Same resolution as I097: bed lists carry 12 to 30 clean vocals, a set plays one at a time. No floor or stretch cap is used (2026-12-08 0u).
+- I043 2026-12-02: tune relooper and stop stopping
+  - Both: 2026-12-02 "tune relooper and stop stopping" versus 2026-12-02 "Forget mastering, Relooper and grades for now" (I048).
+  - Proposed resolution: Treat I048 as the pause on Relooper grading and I043 as the later "finish the 12 presets" step, run after the music deliverables. Needs Brandon to say which is current.
+- I152 2026-12-05: seven acapella artists across three sets, skip if no match
+  - Both: 2026-12-05 "seven acapella artists across three sets" (includes Michael Jackson and Brandy) versus the excluded-artist list used by the Set Guide (Brandy, Michael Jackson, Giraffage are filtered out of the page).
+  - Proposed resolution: Place the five non-excluded artists (Beastie Boys, Bilal, Laufey, Stray Kids, Melanie Martinez) where chords fit and record the exclusion reason for the other two. Needs Brandon to say whether the exclusion still stands.
+- C29 : Stretch bands as a gate before ranking (f_stretch must not pay above 12%) [CONFLICT with M02 / 0u, recorded in GT_REQUIREMENTS_RECORD C29; proposed resolution: f_stretch must not REWARD stretch above 12% (ranking penalty), and no gate or rejection on percentage]
+  - Both: 2026-12-08 C29 "stretch bands as a gate before ranking, f_stretch must not pay above 12%" versus later 2026-12-08 0u and M02 "stretch percent is a diagnostic flag that triggers review, never a rejection".
+  - Proposed resolution: The later words win: stretch above 12% triggers audible review only. C29 is already marked in the record as the conflicted row; it needs Brandon verbatim words to be formally superseded.
+- R30 : Scope drift into dashboards, reporting and Obsidian :: required check: Work in musical batches; workbook as sole operational ledger; no separate documentation system.
+  - Both: 2026-12-08 R30 "scope drift into dashboards, reporting and Obsidian: work in musical batches, workbook as sole operational record" versus the shared project record used since 2026-12-08 and the 2026-12-23 request for an accountability dashboard.
+  - Proposed resolution: Keep the shared record as the one operational record, keep the Set Guide as a view of it and not a second record, and spend no further time on dashboards beyond this one. Needs Brandon words to supersede R30.
+
+## 5. Active work
+
+- I114 2026-12-05: ~20 vocal options per instrumental
+  - Next: Per-bed vocal option lists in the 12 finals.
+- I086 2026-12-03: use arsenal of stems for those artists
+  - Next: Update the ledger count for the Shiner placements already made (FILL2_ADDED.csv) and place any further compatible songs.
+- C03 : Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04)
+  - Next: Continue and log evidence.
+- C07 : Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q)
+  - Next: Continue and log evidence.
+- C08 : Fix the stretches: 5/8/12% bands, relocate rather than stretch, keep the stretched copy as a chop/effect, quality-weighted tempo (0r-0t) [0u: the bands are diagnostic flags that trigger an audible review; no automatic relocation; full vocal sections preserved; chops supplement full phrases]
+  - Next: Continue and log evidence.
+- C09 : Composition standard: singer-wrote-it score, books, 8 classes, paired real-music controls, no excusing notes (0r, protocol)
+  - Next: Continue and log evidence.
+- C11 : Beat drift: warp corrections by audible impact, keeping groove
+  - Next: Continue and log evidence.
+- C12 : Top 10 rendered mashups, level-matched, with metadata, weaknesses, playable Ableton set, compared with the benchmarks and Feed the Animals
+  - Next: Continue and log evidence.
+- C30 : Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware)
+  - Next: Continue and log evidence.
+- C31 : Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers
+  - Next: Continue and log evidence.
+- C32 : Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function
+  - Next: Continue and log evidence.
+- Q11 : Judge evidence protocol | refinements: fixtures, good+bad, real controls | current: judge follows the protocol
+  - Next: Continue and log evidence.
+- Q14 : Keep MIDI synth workstream separate | refinements: none | current: no cross-writes
+  - Next: Continue and log evidence.
+- QT01 : Live 11 compatibility (audit items open: 4)
+  - Next: Continue and log evidence.
+- C33 : Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel
+  - Next: Continue and log evidence.
+- C36 : Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
+  - Next: Continue and log evidence.
+- C37 : QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance
+  - Next: Continue and log evidence.
+- C38 : Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10
+  - Next: Continue and log evidence.
+- GA04 : Scorer integration: an expired window is not integration; preserve v2.3 behaviour and complete and validate the integration
+  - Next: Complete and validate the scorer integration (FREEZE.json exists); write the validation note.
+- QD09 : The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
+  - Next: Add the five failing validation cases (0-byte set, empty report, renamed text file, 44 copies of one key row, empty Top 10) to the music gate tests via cas_apply.py.
+- R1221C : Every listening page states per song whether notes and keys were guessed or run against chord progressions, and whether each flat 3rd and flat 7th request was really done and logged, with the log path.
+  - Next: Continue and log evidence.
+- R1222A : CREATE flat 3rds and flat 7ths in the sung vocals of the Girl Talk songs by editing individual notes, audible in the arrangement, and log each one. Counting or bonus-scoring flats that were already sung does not satisfy this.
+  - Next: Continue and log evidence.
+
+### Standing rules (179, kept out of the counts)
+
+- I018: Never discard a sample because of a harmonic clash (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
+- I040: Stop rejecting interesting samples because keys conflict (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
+- I051: No exhaustive parameter sweeps (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
+- I054: Never play a premixed render with its constituent tracks (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
+- I056: Never delete files. Never overwrite an original set (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I075: Stop expanding into disconnected experiments (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I087: keep going and pause (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I088: why have you stopped (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I157: Do not introduce another arbitrary rejection threshold (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
+- I172: Use the existing spreadsheet, no new documentation system (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I084: Do not manipulate Ableton until authorized (standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I091: stop ableton (standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I127: No Firefox/Finder, no interference, report real counts (standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (ban_vercel_firefox_gate.py))
+- I089: We will do apc 40 last (standing rule; the 2026-12-07/08 audit marked it "pending", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
+- I032: screen control for downloading is allowed (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- I033: its on the black drive (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- I035: stop buying plugins (standing rule, verified by governance_regression.py and completion-controller)
+- I042: drive this without computer use, hard gate (standing rule, verified by governance_regression.py and completion-controller)
+- I073: pause on driving ableton (standing rule, verified by governance_regression.py and completion-controller)
+- I074: keep going with what you can do before ableton (standing rule, verified by governance_regression.py and completion-controller)
+- I076: Work on revision copies (standing rule, verified by governance_regression.py and completion-controller)
+- I079: Do not apply effects just to show we own the plugin (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- I099: only open Chrome, never Firefox (standing rule, verified by ban_vercel_firefox_gate.py)
+- I100: keep going (standing rule, verified by governance_regression.py and completion-controller)
+- I108: update (standing rule, verified by governance_regression.py and completion-controller)
+- I138: stop controlling Ableton so I can type (standing rule, verified by governance_regression.py and completion-controller)
+- C04: No serial listening gates; batch, rank, curate (0q) (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- C16: Preserve Brandon's edits, the benchmarks and the checked tuning; never delete (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- C42: Enforce rows 36-41 as a hard gate: judge frozen at v2.3 (hash baseline agrees with row 41); scorer changes only on a ticketed audible failur (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-00: HIGHEST PRIORITY: REBUILD FREEZE AND CUMULATIVE REPAIR (Brandon, 2026-12-07). Supersedes every earlier instruction to start from scratch or  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0: CURRENT FOCUS: key accuracy only :: Brandon, 2026-12-06: "Just focus on key accuracy until all are perfect." Until he says otherwise, the on (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0a: Brandon's additions, 2026-12-06 ~16:00 (pasted ChatGPT review, adopted by Brandon) :: Continue the key-accuracy work. Do not restart the bro (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0b: Brandon's second addition, 2026-12-06 ~16:20 (pasted ChatGPT review, adopted by Brandon) :: Keys only. Build nothing else. "We need to estab (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0c: Key-method results and label tiers (2026-12-06 18:00, set by the overseer from measured results; Brandon can overrule) :: - **Held-out TEST  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0d: Rule K: one shared rule for the disputed note (recorded 2026-12-06 22:21, by the overseer, before the D, Db, E, Bb, Ab, C, Gb and Eb results (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-1: Scope :: Only the C pilot, A and E (fix) and Db (diagnose, then r2). No new families and no expansion until Brandon approves the listening p (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-2: Main test is bed vs vox :: A bed is one song loop's DRUMS + BASS + MUSIC playing together. Test every vocal against every full bed first and (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-3: Timing: synced beats natural :: Brandon asked "is losing natural timing okay for girl talk style, preferring syncing vocals". The answer is  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-4: Four-level timing comparison :: For each focus set, render 2 vocals over the same bed in all four timing levels:
+- natural
+- tempo-matched
+- (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-5: Silence is three separate problems :: - **Before the singing:** lead under 1 s, unless it is a deliberate pickup.
+- **Between lines:** no in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-6: Real sections :: - **Sections come from the song, not from vocal-activity windows.** Use complete verses, choruses, pre-choruses, bridges, r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-7: Selection priority :: These are ChatGPT's suggested weights. Brandon's ear has the final say.
+
+| Factor | Weight |
+|---|---|
+| Rhythmic fit  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-8: Harmony and note correction :: - **Check chord by chord** against the bed. Modal colors are allowed. Sharing a scale is not enough.
+- **Corr (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-9: Colors and names (SETTLED 2026-12-06) :: Brandon: "if you actually get the key and mode right the monocolor is correct, however you didn't." (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-10: Keys :: - **Clip names show the effective key and mode after transposition.**
+- **Song-level keys come from GirlTalk_Songs_Keys_BPM_v4.xlsx. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-11: Priority artists :: The priority artists are:
+- Michael Jackson
+- Beastie Boys
+- Brandy
+- Bilal
+- Laufey
+- Melanie Martinez
+- Stray Kids
+
+Pl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-12: Honesty :: - **Scores:**
+  - In-sample scores are never proof.
+  - Held-out scores are reported only when the verifier reproduces them with  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-13: Deferred until Brandon approves the listening pack :: - MIDI phrase instruments
+- CHOPS lanes
+- 8-macro FX racks
+- Live launch validation
+-  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0e: Brandon's ruling on the key-accuracy report (2026-12-07, pasted review, "use a sonnet sub for this") :: - Passing the classification and con (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0f: Brandon's follow-up ruling (2026-12-07) :: 1. Mixed-mode loops are not necessarily wrong. Evaluate actual chord compatibility; do not force  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0g: Brandon's ruling (2026-12-07): key accuracy overstated; Live playback; large transposes :: - Report the 462 pitched performance-file clips i (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0h: Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: ~/Documents/GirlTa (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0i: Overseer handoff (2026-12-07 ~18:50) :: - Brandon moved the overseer role to a new chat ("take it over"). The old chat "Girl Talk ALS sets p (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0j: Brandon's conditions on the takeover (2026-12-07 ~19:00) :: 1. Sonnet executes; oversight at low or medium effort. No status restating, no r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0k: Brandon's pilot ruling (2026-12-07, pasted review adopted by Brandon) :: - The priority is a genuinely playable Girl Talk set, not another f (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0l: Brandon's ruling: key-label regression (2026-12-07). Supersedes the NAMING parts of 0c, 0d (K12), 0e.1 and 0f; their evidence rules stay. :: (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0n: Brandon (2026-12-07, latest): RESTORE THE ORIGINAL CHORD-MATCHING METHOD. Supersedes the standalone key/mode work as an objective. :: - Musi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0o: External review (ChatGPT, 2026-12-08), accepted :: - Dec 7 structural work is retained; no wholesale rebuild.
+- The 534 key/mode labels coun (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0p: Vocal scoring rule (Brandon, 2026-12-08), overrides any weighting in C04 :: 1. HARD GATE, never bad notes: a pairing fails if any vocal note (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0q: 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in ~/.cl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0r: Composition standard and stretch repair (Brandon, 2026-12-08) :: "Fix the stretches, make a plan to target those to not stretch unreasonably (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0s: Refinements before set edits (Brandon, 2026-12-08) :: - Stretch bands for natural vocals: 0-5% preferred, 5-8% acceptable, 8-12% only with a (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0t: Relocate instead of heavy stretch (Brandon, 2026-12-08) :: "Instead of stretching heavily, choose to find a better placement for it in a dif (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0u: Instructions accumulate; correction to 0t (Brandon, 2026-12-08) :: - All instructions are cumulative unless Brandon explicitly cancels or su (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0v: Deliver music before scorer versions (Brandon, 2026-12-08), HARD GATE :: Verbatim core: "Stop moving the goalposts with scorer versions." "D (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M01: Accurate keys and modes + Chord-by-chord matching: Both required: key and mode accuracy stays an input to chord-progression matching (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M02: Stretch thresholds + Audible quality determines suitability: Thresholds trigger review, not automatic relocation; full vocal sections preser (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M03: Preserve vocal sections + Create playable vocal chops: Full phrases preserved; chops supplement them (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M04: Reject incompatible pairings + Harmonic rescue: Preserve rejected material and evaluate rescue options (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M05: Build performance racks + Incorporate newer plugins: Preserve effective existing mappings while testing new capabilities (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M06: Automated harmonic scoring + Listening and A/B comparisons: Both technical and perceptual validation (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- M07: Improve mashup quality + Benchmark against Girl Talk: Retain comparative evaluation throughout development (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D001: Start from scratch :: rule: Fresh source-based build; old versions only benchmark/evidence (previous assumption: Keep revising previous buil (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D002: Prefer syncing vocals to beat :: rule: Groove-adapt; audition natural and alternative timing (previous assumption: Preserve natural timing / (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D003: Compatible modes together; key/mode and colors restored :: rule: One family session where compatible; effective mode labels; stable palette  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D004: Real verses and choruses; instrumental loops, not vocal loops :: rule: Complete one-shot sections; optional PHRASE/CHOPS (previous assumptio (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D005: Spread specified acapella artists across three sets if they fit; skip if not :: rule: Seek distributed compatible placements; no forced matc (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D006: Stop Obsidian; don't delete or interfere with Live :: rule: No Obsidian; preserve originals; exclusive authorized UI only (previous assumpti (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D007: Pilot task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; Brandon is playing :: rule: Offline onl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D008: (implementation choice, not a user clarification) Master tempo 80 BPM, 4/4; beds measured at 77.2 to 83.0 native; older sets used the double (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D009: (implementation choice) Burn The Witch bed not built: its stems live on /Volumes/T7 Shield, which is not mounted; pilot uses the other 5 bed (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D010: (implementation choice) all vocal lanes share one row set checked against all 5 beds (measure.py all-bed mode), 8-bar launch quantisation on (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D011: (implementation choice) pilot in-scale test uses the C collection that all 5 beds were transposed into; clip labels name the tonic and mode  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01: Family A task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is A (WINDOWS in famcfg); cl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03: (implementation choice) three beds are second loops of Quiet, The Outsider and Crimes from different measured sections (QU2, OU2, CR2) to re (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04: (implementation choice) clip Color = 4, the Live index recorded as live_clip_color_index_used_in_als for A in expansion/palette_v3.json :: r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05: (implementation choice) no GT_Clean_A_90.als in this pass: Cherub Rock (86.9), Catching Crumbs (87.6 half-time of 175) and Quiet (98.9, -9%) (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD06: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families (117 songs, 741 sections) plus 19 ac (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD07: (repair record) an accidental run of the pilot s0_benchmarks.py from the wrong folder appended 3 duplicate Sessions rows and 1 duplicate Tes (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA01: Family Ab task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA02: (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on /Volumes/T7 Shield (Shiner Asleep In T (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA03: (repair record 1, after the first scoring) first draft had Lullaby (APC, 125.0 BPM, -28 c) as a bed: in-sample 33/33 usable but held-out 0.6 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA04: (diagnosis, not repaired) after the repair the weakest bed is Blue (pair usable 0.45, held-out 0.41). Blue kept the inventory G collection ( (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA05: (implementation choice) clip Color = 9, the Live index recorded as live_clip_color_index_used_in_als for Ab in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA06: (implementation choice) no GT_Clean_Ab_<bpm>.als: the only other Ab tempo groups in tempo_plan_v3 (160.5: Not Too Much + Shift Your Gaze, 95 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA07: (implementation choice) acapellas: acapella_placed.json has one Ab-family file, Stray Kids BLEEP (105.0 BPM, C Phrygian, bleed PASS); sets_v (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA08: (implementation choice) vocal block detection (blocks.json): 64 mounted songs (Radiohead, Beach House, Smashing Pumpkins, APC, Life and Time (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DA09: (implementation choice) Faust Arp (Radiohead, 125.5 BPM, G collection +1 st) was measured as a possible 7th bed and dropped: comb / tracker  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@B: Family B task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@B: (implementation choice) T7 Shield is not mounted, so the family B songs on it (Burn the Witch, Present Tense, Ful Stop, Identikit, Pulling B (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@B: (implementation choice) master tempo 120 BPM: beds native 113.2-122.0, Thriller 120.0; sets_v4c B_122 holds Thriller and Finale :: rule: tem (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@B: (implementation choice) clip Color = 6, the Live index recorded as live_clip_color_index_used_in_als for B in expansion/palette_v3.json :: r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@B: (implementation choice) no GT_Clean_B_90.als: sets_v4c assigns Stray Kids (In The Dark, LALALALA, MANIAC, S-Class) to B_90, but the mounted  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD06@B: (implementation choice) candidate vocal pool = cuts already made for the pilot and sibling families (117 songs, 741 sections; cached cuts of (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD07@B: (repair record) first build had 7 beds and held-out bed usable 0.593 < benchmark 0.645; Gravity bed had held-out usable 0.36, so it was drop (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@Bb: Family Bb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@Bb: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Bb (WINDOWS in famcfg); c (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@Bb: (implementation choice) two beds are second loops of Coat of Arms and Instant Destiny from different measured sections (CO2, ID2) to reach 7 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@Bb: (implementation choice) clip Color = 11, the Live index recorded as live_clip_color_index_used_in_als for Bb in expansion/palette_v3.json :: (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@Bb: (implementation choice) no GT_Clean_Bb_102.als: sets_v4c assigns the Stray Kids sections (Divine, BLEEP, In The Dark, LALALALA, about 100-10 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD06@Bb: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem fold (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD07@Bb: (implementation choice) Dull Knives (inventory_v4 Bb Ionian segment) and Little 4Notes were measured and dropped: Dull Knives locks to 75 BP (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@D: Family D task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@D: (implementation choice) beds measured from original stems; all five already sit in the D major collection (E Dorian x2, D Ionian x3), so cli (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@D: (implementation choice) clip Color = 17, the Live index recorded as live_clip_color_index_used_in_als for D in expansion/palette_v3.json; th (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@D: (implementation choice) no GT_Clean_D_<bpm>.als: the other D tempo groups hold 2 beds each (112: Hey missing + Breathe Deeper/It Might Be Ti (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@D: (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys to D_102 (a tempo set), Laufey to F, Michael Ja (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DT01: (implementation choice) no T7 vocal clips, so no base clip was swapped and no base clip was edited; the 28 base vocal clips are re-used byte (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DT02: (implementation choice) T7 section boundaries came from word timestamps because activity gaps gave 60-70 s blocks on continuous HFE vocal st (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DT03: (implementation choice) one added gate for T7 candidates: groove grid error <=0.10 beats and >=4 onsets :: rule: stated in s4_t7.py (previou (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DT04: (implementation choice) HFE beds read half-time (Hey about 67-74, True Loves 70 = half of 140) so they sit at the set tempo 80 with ratio 1. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D_Db_01: (implementation choice) all vocal lanes share one row set checked against all 6 bed loops (measure.py all-bed mode), 8-bar launch quantisati (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D_Db_02: (implementation choice) in-scale test uses the Db major collection (Db Eb F Gb Ab Bb C) that every bed was kept in; clip labels name the ton (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D_Db_03: (implementation choice) The Nurse Who Loved Me not used as a bed: drums stem is silent (RMS about 1e-4 over the whole song, onset grid error (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D_Db_04: (implementation choice) vocal candidates are the same cross-family pool the C pilot used (every cached-transcript song whose stems are mount (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-D_Db_05: (implementation choice) Lullaby and One More Year keep family Db from inventory_v4 although their loops measure the Ab collection with margi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DE01: Family E task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DE02: (implementation choice) master tempo 124 BPM from tempo_plan_v3.json family E rank 1; the pilot used 80. Beds measured from the original ste (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DE03: (implementation choice) clip Color = 5, the Live index recorded as live_clip_color_index_used_in_als for E in expansion/palette_v3.json; the (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DE04: (implementation choice) no GT_Clean_E_107.als: fewer than 3 usable beds in the 107 group (Videotape measures 77.4 BPM so it needs x1.38; One (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DE05: (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys and Brandy to E_90 and Melanie Martinez to E_10 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DE06: (implementation choice) candidates with more than 1.0 s of silence before the first pitched onset (set time) are rejected instead of trimmed (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@Eb: Family Eb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@Eb: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Eb (WINDOWS in famcfg), s (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@Eb: (implementation choice) clip Color = 24, the Live index recorded as live_clip_color_index_used_in_als for Eb in expansion/palette_v3.json; t (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@Eb: (implementation choice) no GT_Clean_Eb_<bpm>.als: the other Eb tempo groups (98: Road to Somewhere, No Love on T7 Shield + Borderline mounte (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@Eb: (implementation choice) priority acapella artists: sets_v4c assigned only Stray Kids to Eb (18 sections from Ceremony, Do It, Lose My Breath (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@F: Family F task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@F: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is F (WINDOWS in famcfg). Lo (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@F: (implementation choice) clip Color = 12, the Live index recorded as live_clip_color_index_used_in_als for F in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@F: (implementation choice) no GT_Clean_F_<bpm>.als: the other F tempo groups (122.5: Shiner So Far So, Lazarus on T7 Shield, Coda only as a voc (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@F: (implementation choice) priority acapella artists: sets_v4c REPORT assigned Laufey (Clockwork 2 verses, Second Best 10 sections) to F and Bi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD06@F: (implementation choice) vocal block cuts (blocks*.json, cand wavs) are family independent and were reused from the pilot work folder (188 bl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD07@F: (repair record) bar check: first build held-out usable 0.629 vs benchmark 0.655; Bodysnatchers was the weakest bed (0.387 pair usable at -2  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@G: Family G task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@G: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is G (native, clip trans (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@G: (repair record, before any scoring) Running Redlights (tempo_plan primary G bed, inventory G Ionian with collection margin 0.0) was measured (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@G: (implementation choice) clip Color = 15, the Live index recorded as live_clip_color_index_used_in_als for G in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@G: (implementation choice) no GT_Clean_G_<bpm>.als: the tempo_plan_v3 alternate groups are 122 (Faust Arp 122.5, Blue 118.3, Shiner The Alligat (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD06@G: (implementation choice) acapellas: sets_v4c REPORT assigns Brandy to A_90, E_90 and G_90 (1 section in G_90) and Bilal to F_90, G_90 and C ( (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD07@G: (implementation choice) vocal block detection (blocks.json) is family independent: the 66 songs whose vocal stems are on mounted drives were (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD08: (implementation choice) first build already met the bar: draft1 in-sample 33/33 usable; note edits found for 19 clips (33 edits, 29 within 1 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD09: (implementation choice) R04 uses the frame-wise check through the warp markers (all 30 clips with coarse != 0 within 0.05 st) :: rule: frame (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD01@Gb: Family Gb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD02@Gb: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is Gb (native, clip tran (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD03@Gb: (repair record, before any scoring) Masquerade was the first bed (tempo_plan_v3 primary Gb group with Happiness at 121). Its drums hit every (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD04@Gb: (implementation choice) clip Color = 7, the Live index recorded as live_clip_color_index_used_in_als for Gb in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD05@Gb: (implementation choice) no GT_Clean_Gb_<bpm>.als: tempo_plan_v3 has one Gb group (121.0: Masquerade + Happiness; Noose 87.7 and Clowns 77.6  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD06@Gb: (implementation choice) acapellas: sets_v4c REPORT assigns Laufey to F, F_122 and Fsharp_90, so the Fsharp (Gb) assignment is Laufey Lover G (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD07@Gb: (implementation choice) vocal block detection (blocks.json) is family independent: 66 songs reused read-only from the D/Db/E/Eb/F family wor (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD08@Gb: (repair record) after the first final build one clip (Last, First: Phrase) scored clash 0.039 and in-scale 0.916 after its single-note edit  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DD09@Gb: (implementation choice) the R04 histogram-rotation test (s12e) is ambiguous for sparse pitch sets (3 of 8 matched); replaced by a frame-wise (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DEC7-01: Brandon's takeover conditions 2026-12-07 :: rule: Sonnet executes with low or medium effort oversight; render coverage proven before export; (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DEC7-02: Render tests consolidated to three exports :: rule: Three exports, split only because one WAV would be 8.4 GB, over the 4 GiB WAV limit; cov (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DEC7-03: LISTEN.md cut from 40 pairs to 13 genuinely uncertain pairs :: rule: 13 genuinely uncertain pairs to hear; 17 evidence-decided matches go to (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DEC7-04: Stop rebuilding; supersede D001. The three revised workbooks are the execution instructions. :: rule: Cumulative repair of the strongest exi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- LD-DEC7-05: Acceptance rules are not naming rules; restore documented key/mode labels :: rule: Names carry the best-supported key/mode with "?" when pro (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- D-0w: Cumulative musical rules and the authoritative record (Brandon, 2026-12-08, recorded by the governance lane) :: Brandon: "All instructions a (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- GA01: Premature stopping: an honest 'work remains' report is not a stop when actionable work and no genuine dependency remain (standing rule, verified by governance_regression.py and completion-controller)
+- GA02: Deliverable integrity: validate coverage, current data, substantive change and usable music; empty, unchanged, placeholder or partial files  (standing rule, verified by governance_regression.py and completion-controller)
+- GA03: Blocker specificity: name the exact blocked operation, prove the dependency, continue every independent assignment (standing rule, verified by governance_regression.py and completion-controller)
+- GA06: Overrides: record reason, scope and outstanding obligations; an override never counts as completion (standing rule, verified by governance_regression.py and completion-controller)
+- GA07: Cross-project: apply cumulative obligations, genuine blockers, deliverable integrity and music-first to the bass/drums/synth project with it (standing rule, verified by governance_regression.py and completion-controller)
+- GA08: Freeze discretionary gate development; direct computation to the 5 Girl Talk deliverables (stretch repairs, rescued placements, 44 key confl (standing rule, verified by governance_regression.py and completion-controller)
+- GA09: Known false positive: hardened Vercel gate denies a shell variable used as a command word (e.g. $R add ...) (standing rule, verified by governance_regression.py and completion-controller)
+- R1221A: Every Girl Talk build uses time-aligned chord progressions and the vocal melodies note by note, never key labels alone. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- R1221B: Vocal repitch: change the pitch of only a few notes per vocal clip; never transpose a whole vocal clip more than 1 half step. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- R1221D: R1221B applies going forward only. Brandon: "don't redo teh 2 half steps ones, just apply gong forward". Vocals already in the sets with who (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+
+## 6. Delivered and verified
+
+- I011 2026-12-13: comparator ... distinguish Feed the Animals from Best10. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+- I150 2026-12-13: report singing duration, section counts, playable combos. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- I024 2026-12-13: Enable comparator and baseline unprocessed first. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+- I025 2026-12-13: Evaluate every scene and the full performance. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+- I026 2026-12-12: Confirm reference includes Feed the Animals. Evidence: /Users/drwu/Music/Girl_Talk_Best10_Reference
+- I052 2026-12-23: Global key alone insufficient; don't penalize non-diatonic. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/SELECTION_LEDGER_RESELECTED.csv
+- I055 2026-12-13: measurements do not replace listening. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- I059 2026-12-23: Keep intentional modal relationships. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/SELECTION_LEDGER_RESELECTED.csv
+- I122 2026-12-14: fill the box with way more vocals. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+- I154 2026-12-12: Audit every vocal clip for padding. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv
+- I141 2026-12-23: pop xlxs out in finder. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+- I003 2026-12-08: Look at your chats. Evidence: CHECKPOINT.md and ASK_VS_DONE_v2.md show chats were mined.
+- I041 2026-12-08: installed, check it. Evidence: PLUGIN_STATUS.md reconciles ownership.
+- I070 2026-12-13: Do not claim PITCHMAP MIDI works until output proves it. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json
+- I133 2026-12-08: make a spreadsheet of what it will look like when done. Evidence: plan/GirlTalk_WhenDone.xlsx exists.
+- I135 2026-12-14: put drums back. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+- I153 2026-12-23: open GirlTalk_LIVE_v4_InstantDestiny.als. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+- I156 2026-12-14: Restore VERSE, CHORUS and HOOK tracks. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+- I173 2026-12-23: open GT_Clean_Db.als. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+- C01 2026-12-08: No "unclear" in any clip; key labels from documented sources, moved by each clip's transpose (Dec 7-8). Evidence: ledger T-DEC8-UNCLEAR-SWEEP, T-DEC8-KEY-RECONCILE
+- C02 2026-12-08: Send updated workbooks to ChatGPT; apply its revisions. Evidence: ledger T-DEC8-KEYS-REVIEW
+- C05 2026-12-08: Calibrated bad-note checker with original, historical and mismatch controls (0p). Evidence: T-DEC8-CAL-0P; 17/120 misses; pair 1 b9 missed
+- C06 2026-12-08: Recover the original selection method; establish causation (0q.1). Evidence: method_recovery/causation/RECOVERY.md
+- C17 2026-12-08: ChatGPT chord-first vs Claude comparison. Evidence: qa_regressions_2026-12-08/chord_first_vs_c04_2026-12-08.md
+- C18 2026-12-08: girl-talk-chord-first skill installed with 0p and the R01-R45 checks; serial gates removed. Evidence: SKILL.md §0p APPROVED
+- C19 2026-12-13: Composition sources digest (read / digest / OCR-failed; a convincing and an objectionable example per device). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- C24 2026-12-08: Fixture expectations set independently and frozen. Evidence: fixtures/FIXTURE_LEDGER.md (records an earlier violation)
+- C27 2026-12-08: Sources split into read / digest / failed OCR. Evidence: SOURCES.md, COMPOSITION_SOURCES.md
+- Q01 2026-12-08: Contrast ChatGPT plan vs Claude work | refinements: keep current with findings | current: comparison reflects latest evidence and gaps. Evidence: ../chord_first_vs_c04_2026-12-08.md
+- Q04 2026-12-08: Close 0p approval blocker | refinements: 7 qualifications, evidence protocol | current: blocker closed, rule recorded. Evidence: q-2026-12-08-918f8e; DIRECTIVES 0q, 0r
+- Q05 2026-12-08: Recover real matching method (causation) | refinements: don't speculate | current: evidence of what made the originals work. Evidence: method_recovery/causation/RECOVERY.md
+- Q06 2026-12-13: Identify every independent task | refinements: QA lane owns verification | current: list mapped to the 176-item audit; run the uncovered ones. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/ASK_LEDGER.md
+- Q07 2026-12-13: Consult composition literature; report files | refinements: coordinate with judge, no duplication | current: cover only gaps the judge did not read (Perricone; S&S pp. 60-71, 82-90; Hindemith Series 1. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md
+- Q09 2026-12-08: Beat drift corrections | refinements: audible priority, keep groove, implement and verify | current: applied fixes validated. Evidence: AUDIBLE_PRIORITY.csv; *_warpfix.als has 14 and 15 markers; median 15->5 and 16->11 ms; max unchanged
+- Q10 2026-12-13: Update workbooks with evidence | refinements: confirm incorporation | current: rows present in the shared record and ledger. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GirlTalk_Clean_Build_Ledger_REVISED.xlsx
+- Q12 2026-12-14: Check Girl Talk/MIDI chats for duplication | refinements: ongoing | current: one owner per area. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+- QT02 2026-12-08: Duplicate samples (audit items open: 2). Evidence: qa_clips.csv
+- QT03 2026-12-13: Vocal entrances and exits (audit items open: 3). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- QT04 2026-12-13: Gain staging across scenes (audit items open: 2). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/r2_peaks.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- QT05 2026-12-08: Stretch / pitch / markers (audit items open: n/a). Evidence: qa_clips.csv, tempo_fit
+- QT06 2026-12-13: Bass vs chord inversions (audit items open: 5). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/judge_retest_2026-12-13/t4_summary.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- QT07 2026-12-13: Competing melodic elements in beds (audit items open: 1). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/melody_competition.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- M08 2026-12-13: Fix individual problems + Prevent recurrence: Convert verified fixes into permanent regression tests. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R01 2026-12-15: Hard 6–8% stretch and category filters rejected candidates; overlapping reject counts :: required check: Log every candidate once with all reasons; try half/double, tempo alternatives, groove edits; c. Evidence: /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/R01_STRETCH_RENDERS.md; /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/results.csv
+- R02 2026-12-14: Whole-song key/mode and family labels disagreed, and confidence remained low :: required check: Check note-set math, section-specific key and chord evidence; keep uncertainty; confirm effective playba. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/key_labels.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+- R03 2026-12-14: A reported 0.93 vs 0.78 harmonic regression :: required check: Reproduce same pairing, timing, metric definition and gain; inspect notes and chords in old/new audio. Do not apply C-family score to unr. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/old_vs_new_C.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+- R05 2026-12-13: Fine tuning omitted; one bed reportedly shifted -33 cents to suit a vocal :: required check: Measure original stem tuning and desired common reference; document exact sign and units; apply per-source . Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_tuning.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R07 2026-12-13: Timing changes alter which chord is under a note :: required check: Recompute after warp, start offsets, transposition, local edits and launch quantization. Test allowed phase offsets or constrain lau. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/vocal_bed_bars.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/LAUNCH_GUIDE.md
+- R08 2026-12-13: Two vocals individually fit a bed but may clash together :: required check: Test approved two-vocal layers and stem substitutions against chord timeline; avoid misleading universal compatibility claim. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_vocal_pairs.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R10 2026-12-13: Eight-bar selected All I Need clip in screenshot had roughly five bars of initial quiet and only about two of visible activity :: required check: Measure from audio, not screenshot alone; make respons. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R11 2026-12-13: Vocal looping unintentionally enabled in key sets; 32-bar sections rejected :: required check: Verify loop off for primary vocals and full section duration; no fixed-length rejection. Optional loops/c. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R14 2026-12-13: Early comparison layered rendered vocal on its own source :: required check: Confirm only intended stems active, no duplicated audio or parallel dry/wet mismatch. Gain-match for comparisons.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R16 2026-12-13: Single-song sessions marketed as main product, stems counted as songs :: required check: Count distinct source song IDs and original beds separately; build multi-bed primary families; label single-bed. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R17 2026-12-13: Eleven of twelve sessions at 144 BPM; repeated beds and missing Tame Impala :: required check: Inventory native and perceived BPM, half/double relationships, include useful tempo alternatives, report . Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo_inventory.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R18 2026-12-13: Odd meters and later analyzed songs silently excluded :: required check: Account for A Perfect Circle and non-4/4 sources; create appropriate LAB/tempo/meter environment if musically warranted.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_meter.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R19 2026-12-13: Colors changed across versions and keys removed :: required check: Check consistent family palette and effective key/mode in clip labels, verify actual index in ALS and screen when authorized.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R20 2026-12-13: SAFE label ambiguous and transposed clips labeled SAFE :: required check: Keep harmonic safety separate from processing route: NATURAL means no pitch shift (document whether fine tuning allowed), corr. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R26 2026-12-13: Manual edits lost; unauthorized Save; broad process kill; competing UI agents; stray clicks :: required check: New copy only, hash originals, exclusive UI authorization, check foreground and modal dia. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R27 2026-12-13: Raw clip counts, planned work, and muted tests passed off as completion :: required check: Count unique source songs, loops, recognizable sections, variants, placements, MIDI triggers and passed combi. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R28 2026-12-13: New metadata versions had unchanged BPM despite claims of remeasurement :: required check: Compare prior/current measured fields and provenance; distinguish source tempo from set tempo; record measure. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo20.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R29 2026-12-13: Acapella backlog high despite usable bleed results; user later said skip nonmatches :: required check: Attempt compatible placements after reasonable musical adaptation, no forced quota or all artists. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R31 2026-12-13: Weak-beds agent removed its own temp JSON (work/bar_feats.json, 116 bytes, partial output of its crashed script) with rm -f, breaking the no-rm rule. Exception, not an input file. :: required check: R. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/weak_beds/SUMMARY.md
+- R32 2026-12-13: vocals_3 agent attempted rm on its files; the block_deletes hook blocked it, and the file was moved into a delete/ folder instead. :: required check: Record process exception with evidence (C08); conf. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/vocals_3/delete/run2.log
+- R33 2026-12-13: A vocal agent ran pkill -f vocal_item.py, which killed another agent's run (reported by vocals_2). Broad pkill is banned. :: required check: Record process exception with evidence (C08); flag in later. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
+- R34 2026-12-13: Compatibility matrix run 1 REJECTED by overseer negative-control test: rule did not discriminate pitch (verdict counts flat across shifts, about 5,200 clean each). Run 2 (calibrated: 10/12 positives c. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
+- R35 2026-12-13: matcher v3 agent ran pkill once on its own tuning job (breaks the no-pkill rule; process exception, C08) :: required check: Record process exception with evidence (C08). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/calibration.md
+- R36 2026-12-13: C08 agent over-claimed I136 as done; overseer set it to partial (harmonic-dependent) :: required check: Overseer re-check of audit rows. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R37 2026-12-12: C05 agent reported the Crimes alt cut as 6.327 s long; the files are 16.157 s cut from 6.327 s (overseer QC) :: required check: Overseer QC of cut length. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/rU/CHANGES.md
+- R38 2026-12-13: render_test v2 lacked the 6 Crimes alt clips added in rU; rebuilt as v2b :: required check: Coverage proof against ledger clips. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json
+- R40 2026-12-13: Crimes alt bed profiled at source pitch only in matrix.csv; scored at the placed transposes in crimes_alt_rows.csv (overseer, 2026-12-07) :: required check: Score at placed transposes A 0, Ab -1, B +2. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/crimes_alt_rows.csv
+- R41 2026-12-12: 109 vocal items reported earlier vs 75 vocals in the matrix :: required check: Account for every item. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/vocal_accounting.csv
+- R42 2026-12-12: 21,375 vs 21,387 matrix rows :: required check: Explain the 12-row difference. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/matrix.csv
+- R43 2026-12-13: 462 vs 468 pitched clips :: required check: Identify the 6 added clips; reconcile the 201 large transposes. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R44 2026-12-13: 176-instruction audit reported with C08 closed :: required check: Status of every row. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- R45 2026-12-13: Corrected vocals 29, 31, 32 vs pairs flagged 29, 30, 33 :: required check: Reconcile the identifiers. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audition/corrected_v2/VERIFY.md
+- GA05 2026-12-13: Independent validation: test the music gate against missing, stale, empty, incomplete and misnamed deliverables. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gate_deliverables_test.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- QD01 2026-12-13: Six scene rows play the same vocal two or three times at once on scene launch (E 21, E 23, Eb 22, F 22, G 16, C 23). The duplicate gate misses near copies.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+- QD02 2026-12-13: 141 of 226 performance rows launch two to four different vocals together; rescue vocals were each approved alone. Decide: alternatives (one per row) or layers.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+- QD03 2026-12-13: 17 co-launched vocal pairs rub by a semitone for 10% or more of their shared singing time.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+- QD04 2026-12-13: All 172 rescue vocals use colour 17 (the colour for D) in every family.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+- QD05 2026-12-13: Late or abrupt starts: G 6 On Track 8.4 beats, D 5 Over and Over 6.2, Gb 15 and B 18 Finale 4.9; E 9 Nude starts abruptly.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+- QD06 2026-12-13: A vocal-only row can pull a running bed to another tempo, past 8% stretch. Straight down the set: Bb row 15 bed 25.1%, G row 13 bed 9.1%. By jumping around: A and F.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+- QD07 2026-12-13: The V4 rule (one unresolved clash rejects) also rejects 34 of 37 real songs. Show rejects as review prompts, not as rejected mashups, until a rule passes the step 4 limits.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+- QD08 2026-12-13: The (empty after EXP move) rows stop the running bed when launched, in every set except Db.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
 
 ### Indie rock open items
 
@@ -267,7 +831,7 @@
 - RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/rescue_pass/RESCUE_LOG.csv
 - KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/KEY_CONFLICTS_44.csv
 - FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
-- Requirement record, 520.7 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
+- Requirement record, 526.1 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
 
 Nobody has opened these versions in Live or listened to them yet. Keys with a question mark are best estimates.
 
