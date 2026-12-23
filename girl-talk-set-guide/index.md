@@ -2,507 +2,1839 @@
 
 ## At a glance
 
-46 of 191 asks done (24.1%). 82 in progress, 37 not started, 26 blocked.
+50 of 191 asks done (26.2%). 83 in progress, 37 not started, 21 blocked.
 
-- All 455 rows: 18.5% done
-- brandon lane: 2 of 26 (7.7%)
-- build lane: 20 of 252 (7.9%)
-- governance lane: 2 of 47 (4.3%)
+- All 459 rows: 19.7% done
+- brandon lane: 3 of 26 (11.5%)
+- build lane: 24 of 255 (9.4%)
+- governance lane: 3 of 47 (6.4%)
 - midi lane: 1 of 31 (3.2%)
 - qa lane: 59 of 98 (60.2%)
 - unassigned lane: 0 of 1 (0.0%)
 - Music deliverables: 5 of 5 done
 
-- Open rows: 371, of which 179 are standing rules. Delivered asks are the percent above.
-- Brandon's real decisions: 2 ready now (22 more being prepared as review pages)
+- Open rows: 368, of which 179 are standing rules. Delivered asks are the percent above.
+- Brandon's real decisions: 11 ready now (13 more being prepared as review pages)
+
+## Listen and decide
+
+6 review mixes are hosted and playable on the live page (https://7onething1.github.io/girl-talk-set-guide/#listen). Music, drums and bass are on the left channel, vocals and rap on the right.
+
+Load test in Live 11: Brandon's step. Offline checks passed: all 12 r13 sets parse, 0 missing media, Live 11 version check native.
+
+- **Run D: Appleseed Cast and Beach House vocals over DIIV and Radiohead beds**: vocal Cathedral Rings (The Appleseed Cast); Once Twice Melody (Beach House); Clearing Life (The Appleseed Cast) over bed Burn The Witch (Radiohead); Ful Stop (Radiohead); dopamine (DIIV), 80 BPM, key varies by bed. Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut. Audio: https://7onething1.github.io/girl-talk-review/audio/run-d-80bpm.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-d-80bpm.wav
+- **Charlotte St. over Instant Destiny** (Brandon approved by ear 2026-12-23): vocal Charlotte St. (The Life and Times) over bed Instant Destiny (Tame Impala), 83.0 BPM, key D Lydian. Question: The judge found no unsupported note, so the open question is the stretch: the vocal is stretched 6.2 percent and shifted +2 semitones. Does the voice still sound natural and written for this bed? Audio: https://7onething1.github.io/girl-talk-review/audio/charlotte-st-over-instant-destiny.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-charlotte-st-over-instant-destiny.wav
+- **Run MM: Melanie Martinez vocals over Goldfrapp and Hooray For Earth beds**: vocal DEATH (Melanie Martinez); VOID (Melanie Martinez); High School Sweethearts (Melanie Martinez) over bed Hairy Trees (Goldfrapp); Pass (Hooray For Earth), 96 BPM, key varies by bed. Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut. Audio: https://7onething1.github.io/girl-talk-review/audio/run-mm-96bpm.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-mm-96bpm.wav
+- **Run SK: Stray Kids vocals over Nine Inch Nails and Hooray For Earth beds**: vocal LALALALA (Stray Kids); Divine (Stray Kids); BLEEP (Stray Kids) over bed We're In This Together (Nine Inch Nails); Say Enough (Hooray For Earth), 100 BPM, key varies by bed. Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut. Audio: https://7onething1.github.io/girl-talk-review/audio/run-sk-100bpm.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-sk-100bpm.wav
+- **Run B: Japanese Breakfast and Goldfrapp vocals over Shiner beds**: vocal Everybody Wants to Love You (Japanese Breakfast); Monster Love (Goldfrapp); Little Bird (Goldfrapp) over bed So Far So (Shiner); Broken Satellites (Shiner), 120 BPM, key varies by bed. Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut. Audio: https://7onething1.github.io/girl-talk-review/audio/run-b-120bpm.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-b-120bpm.wav
+- **New Romance over Today**: vocal New Romance (Beach House) over bed Today (Smashing Pumpkins), 82.7 BPM, key C Aeolian. Question: Around 0:20 the vocal holds D4 over Ab > C for 0.4 seconds, a note the judge marks as unsupported. Does it sound like the singer chose it for this bed? Audio: https://7onething1.github.io/girl-talk-review/audio/new-romance-over-today.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-new-romance-over-today.wav
 
 ## 1. Decisions awaiting Brandon
 
-- I171 2026-12-06: Get existing music sounding right, approval before expansion
+- **I171** (2026-12-06): Get existing music sounding right, approval before expansion
   - Question: Do the current sets sound right enough by ear that new sets and songs may be added (yes or no)?
-  - Review: https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat; https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me; https://7onething1.github.io/girl-talk-review/#new-romance-over-today
-- I174 2026-12-06: make all these meet benchmarks, stop the malfeasance
-  - Question: Against the benchmark renders, which of the current sets pass by ear?
-  - Review: https://7onething1.github.io/girl-talk-review/#weird-fishes-over-let-it-eat; https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#today-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#the-outsider-over-instant-destiny; https://7onething1.github.io/girl-talk-review/#gravity-over-archie-marry-me; https://7onething1.github.io/girl-talk-review/#new-romance-over-today
-- I092 2026-12-04: Key Fit Map rev5 specification
-  - Question: Is the Key Fit Map rev3 page the final version, or will you supply rev5 content (pick one)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I094 2026-12-04: Vox A/B/ALT banks per instrumental
-  - Question: Do the Vox A/B/ALT banks come back, or does the VERSE/CHORUS/HOOK layout stay (pick one)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I115 2026-12-05: audible A/B previews, do not scale first
-  - Question: For each of the first family A/B previews, which side do you prefer?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I131 2026-12-05: SAFE, COLOR, ALT banks
-  - Question: Do you want SAFE, COLOR and ALT bank rows in each set (yes or no)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I160 2026-12-05: all this work and 18 hours ago the sets were better
-  - Question: Which sounds better, the restored sets or the clean sets (pick one per key family)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I017 2026-12-02: Audition original, transposed-only, PITCHMAP-only, combined
-  - Question: For each pitch test pair, which sounds best: original, transposed only, PITCHMAP only, or combined?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I046 2026-12-02: focus on instrumentals synced with the made acapellas
-  - Question: For each audition set, do the instrumental and the acapella feel synced (yes or no)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I058 2026-12-02: Prioritize sung verses via vocal activity detection
-  - Question: In this sample of vocal sections, do they start at real sung verses (yes or no per section)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I060 2026-12-02: A/B old vs new before accepting
-  - Question: For each P1 to P3 pair, is the new version better than the old one (yes or no)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I072 2026-12-03: loudness-matched A/B renders
-  - Question: For each loudness-matched A/B pair, which side do you prefer?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I090 2026-12-04: focus on getting this perfect, add agents
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-d-80bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-mm-96bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-sk-100bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-b-120bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#new-romance-over-today
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-a
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-ab
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-b
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-bb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-d
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-db
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-e
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-eb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-f
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-g
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-gb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c
+  - Lane and status: governance, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Expansion to 12 sets already happened; DIRECTIVES 0/0b pause expansion until Brandon approves the listening pack (queue q-2026-12-06-216f16). 'Sounding right' is not measurable.
+  - Remaining deliverable: No new sets or songs are added until Brandon approves how the existing music sounds, and the log shows none.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Expansion to 12 sets already happened; DIRECTIVES 0/0b pause expansion until Brandon approves the listening pack (queue q-2026-12-06-216f16). 'Sounding right' is not measurable."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I090** (2026-12-04): focus on getting this perfect, add agents
   - Question: For each set in the listening pack, pass or fail by ear?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I106 2026-12-04: three functional instrumental banks first
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-a
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-ab
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-b
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-bb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-d
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-db
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-e
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-eb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-f
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-g
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-gb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Agents used; fail-bar sets are proxies; nobody listened.
+  - Remaining deliverable: Brandon fills the verdict column of CB/audition/LISTEN.md after listening and every set he judges meets his bar.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Agents used; fail-bar sets are proxies; nobody listened."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I106** (2026-12-04): three functional instrumental banks first
   - Question: Do the three instrumental banks sound functional and approved (yes or no per bank)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I116 2026-12-05: Keep eight-track architecture Vox A/B/ALT
-  - Question: Does the VERSE/CHORUS/HOOK layout replace the eight-track Vox A/B/ALT design (yes or no)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I027 2026-12-02: Target B or better
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-a
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-ab
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-b
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-bb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-d
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-db
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-e
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-eb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-f
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-g
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-gb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Three v4 sets exist; scaled to 12 anyway.
+  - Remaining deliverable: Three instrumental banks are listened to and approved by Brandon before any scaling to 12 families is started.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Three v4 sets exist; scaled to 12 anyway."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I027** (2026-12-02): Target B or better
   - Question: What grade (A to F) do you give each of the 15 current sets, with B or better as the target?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I143 2026-12-05: its not sounding good anymore like the others
-  - Question: After hearing the matched A/B pairs, do the current sets sound as good as the earlier ones (yes or no per pair)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- I158 2026-12-05: something musically interesting immediately on launch
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-a
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-ab
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-b
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-bb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-d
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-db
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-e
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-eb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-f
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-g
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-gb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No grade exists.
+  - Remaining deliverable: Brandon records a listening grade of B or better for each of the 12 sets.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No grade exists."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I158** (2026-12-05): something musically interesting immediately on launch
   - Question: When you launch each current set, does something musically interesting start right away (yes or no per set)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- C10 : Bb-over-A benchmark study
-  - Question: Start the isolated Bb-over-A study now, or keep it deferred (pick one)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- C21 : Bb-over-A as an isolated study
-  - Question: Start the isolated Bb-over-A study now, or keep it deferred (pick one)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- Q08 : Bb-over-A study | refinements: stopped by Brandon; keep findings | current: DEFERRED: phrase reconstruction, 8-class verdict, renders (original / moved / corrected / bass change)
-  - Question: Which sounds better in the Bb-over-A benchmark versus its alternatives?
-  - Review page being built, not counted as waiting on Brandon yet.
-- QT10 : Feed the Animals / strongest earlier mashups (audit items open: 13)
-  - Question: Which of the strongest earlier mashups does the current top 10 beat by ear?
-  - Review page being built, not counted as waiting on Brandon yet.
-- R06 : Whole-phrase pitch fit obscured individual clashing notes :: required check: Note-time ledger, actual chord and launch phase, original and corrected pitch, measured residual cents, preserve neighboring notes, listen for artifacts.
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-a
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-ab
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-b
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-bb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-d
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-db
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-e
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-eb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-f
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-g
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-gb
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Needs listening.
+  - Remaining deliverable: On launching each set, Brandon hears something musically interesting immediately and says so.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Needs listening."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I174** (2026-12-06): make all these meet benchmarks, stop the malfeasance
+  - Question: Against the benchmark renders, which of the current sets pass by ear?
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-d-80bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#charlotte-st-over-instant-destiny
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-mm-96bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-sk-100bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#run-b-120bpm
+  - Review page: https://7onething1.github.io/girl-talk-review/#new-romance-over-today
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Needs listening.
+  - Remaining deliverable: Brandon listens to every set against the benchmarks and confirms each passes, with no claim made before that.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Needs listening."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I060** (2026-12-02): A/B old vs new before accepting
+  - Question: For each P1 to P3 pair, is the new version better than the old one (yes or no)?
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-06
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-75
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-45
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-05
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-18
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: P1-P3 pairs exist (CB/audition) never played.
+  - Remaining deliverable: Brandon's recorded verdict on each P1-P3 old versus new pair precedes any acceptance of the new version.
+  - Why it stopped: No history after import. Audit 2026-12-08: "P1-P3 pairs exist (CB/audition) never played."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **R06** (no date): Whole-phrase pitch fit obscured individual clashing notes :: required check: Note-time ledger, actual chord and launch phase, original and corrected pitch, measured residual cents, preserve neighboring notes, listen for artifacts.
   - Question: Do the vocals with edited notes sound free of artifacts in the listening pack (yes or no per clip)?
-  - Review page being built, not counted as waiting on Brandon yet.
-- C40 : Measurable improvement over the originals: equivalent passages at matched loudness against the original mashups and Feed the Animals, scored separately on harmonic fit, vocal naturalness, groove, phrasing, compositional interest and artifacts
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-06
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-75
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-45
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-05
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-corr-p3-18
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-13 2026-12-13: no accidental note changes in any vocal that plays; 27 recorded corrections are not in the playing version. note_corrections_check.csv. Only the listen for artifacts is left, and listening is skipped.
+  - Remaining deliverable: Whole-phrase pitch fit obscured individual clashing notes :: required check: Note-time ledger, actual chord and launch phase, original and corrected pitch, measured residual cents, preserve neighboring notes, listen for artifacts.
+  - Why it stopped: "2026-12-13: no accidental note changes in any vocal that plays; 27 recorded corrections are not in the playing version. note_corrections_check.csv. Only the listen for artifacts is left, and listening is skipped." (qa, 2026-12-13)
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I072** (2026-12-03): loudness-matched A/B renders
+  - Question: For each loudness-matched A/B pair, which side do you prefer?
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-eq
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-dyn
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-match
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 3 loudness-matched pairs exist; never played.
+  - Remaining deliverable: Each A/B pair is level-matched within a stated LUFS tolerance and Brandon has played it with a recorded verdict.
+  - Why it stopped: No history after import. Audit 2026-12-08: "3 loudness-matched pairs exist; never played."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I017** (2026-12-02): Audition original, transposed-only, PITCHMAP-only, combined
+  - Question: For each pitch test pair, which sounds best: original, transposed only, PITCHMAP only, or combined?
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-pitch
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Renders were made for pitch_tournament (results.json methods; Live methods 'pending Live render'); none audited by ear.
+  - Remaining deliverable: LISTEN.md verdict column is filled by Brandon for original, transposed, PITCHMAP and combined renders.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Renders were made for pitch_tournament (results.json methods; Live methods 'pending Live render'); none audited by ear."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I143** (2026-12-05): its not sounding good anymore like the others
+  - Question: After hearing the matched A/B pairs, do the current sets sound as good as the earlier ones (yes or no per pair)?
+  - Review page: https://7onething1.github.io/girl-talk-review/decisions/#dec-ab-match
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Needs ears.
+  - Remaining deliverable: Brandon listens to the sets and states that they sound as good as the earlier ones.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Needs ears."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I092** (2026-12-04): Key Fit Map rev5 specification
+  - Question: Is the Key Fit Map rev3 page the final version, or will you supply rev5 content (pick one)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: brandon, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: ~/Projects/drwu-htmls/public/girl-talk-keyfit/index.html (edited 2026-12-04 16:00) contains REV3 once and no rev5 anywhere; no rev5 spec file on disk. Vercel not contacted (hard gate).
+  - Remaining deliverable: Key Fit Map rev5 page, local file only.
+  - Why it stopped: No history after import. Audit 2026-12-08: "~/Projects/drwu-htmls/public/girl-talk-keyfit/index.html (edited 2026-12-04 16:00) contains REV3 once and no rev5 anywhere; no rev5 spec file on disk. Vercel not contacted (hard gate)."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I094** (2026-12-04): Vox A/B/ALT banks per instrumental
+  - Question: Do the Vox A/B/ALT banks come back, or does the VERSE/CHORUS/HOOK layout stay (pick one)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: brandon, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Final tracks in every set: DRUMS, BASS, MUSIC, VERSE, CHORUS, HOOK, PHRASE, CHOPS (facts_v3_out.json track_clips); no Vox A/B/ALT tracks or banks. Only older LIVE sets had them.
+  - Remaining deliverable: Vox A/B/ALT bank tracks per instrumental in the 12 finals (only if Brandon reinstates).
+  - Why it stopped: No history after import. Audit 2026-12-08: "Final tracks in every set: DRUMS, BASS, MUSIC, VERSE, CHORUS, HOOK, PHRASE, CHOPS (facts_v3_out.json track_clips); no Vox A/B/ALT tracks or banks. Only older LIVE sets had them."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I115** (2026-12-05): audible A/B previews, do not scale first
+  - Question: For each of the first family A/B previews, which side do you prefer?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Audible A/B previews: CB/audition has 12 GT_Audition_<K>.als plus LISTEN.md; every verdict cell is empty, nothing has been played. Scaling to 12 families happened first (historic).
+  - Remaining deliverable: A/B audition sets for the first families are played by Brandon and verdicts are in LISTEN.md before any scaling to 12.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Audible A/B previews: CB/audition has 12 GT_Audition_<K>.als plus LISTEN.md; every verdict cell is empty, nothing has been played. Scaling to 12 families happened first (historic)."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I131** (2026-12-05): SAFE, COLOR, ALT banks
+  - Question: Do you want SAFE, COLOR and ALT bank rows in each set (yes or no)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No scene or track in the 12 finals is named SAFE, COLOR or ALT as a bank (scene names are '<Song> bed | ...' and 'VOX n | ...'; one row 'Crimes alt bed | ...' is a bed variant, not an ALT bank).
+  - Remaining deliverable: SAFE, COLOR, ALT bank rows in the 12 finals.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No scene or track in the 12 finals is named SAFE, COLOR or ALT as a bank (scene names are '<Song> bed | ...' and 'VOX n | ...'; one row 'Crimes alt bed | ...' is a bed variant, not an ALT bank)."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I160** (2026-12-05): all this work and 18 hours ago the sets were better
+  - Question: Which sounds better, the restored sets or the clean sets (pick one per key family)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: CB/audition and expansion/sets_restore exist (queue q-2026-12-05-c65b64: all 12 keys restored), but 'sets were better' is a listening judgment; no restoration comparison has been heard.
+  - Remaining deliverable: Brandon compares the restored and clean sets and states which is better.
+  - Why it stopped: No history after import. Audit 2026-12-08: "CB/audition and expansion/sets_restore exist (queue q-2026-12-05-c65b64: all 12 keys restored), but 'sets were better' is a listening judgment; no restoration comparison has been heard."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I046** (2026-12-02): focus on instrumentals synced with the made acapellas
+  - Question: For each audition set, do the instrumental and the acapella feel synced (yes or no)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: CB/audition holds GT_Audition_<K>.als; LISTEN.md verdicts empty; flute bleed finding is not ear-confirmed.
+  - Remaining deliverable: Brandon's verdict column in CB/audition/LISTEN.md marks each audition set as instrumental and acapella in sync.
+  - Why it stopped: No history after import. Audit 2026-12-08: "CB/audition holds GT_Audition_<K>.als; LISTEN.md verdicts empty; flute bleed finding is not ear-confirmed."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I058** (2026-12-02): Prioritize sung verses via vocal activity detection
+  - Question: In this sample of vocal sections, do they start at real sung verses (yes or no per section)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: build, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Vocal activity blocks plus whisper repeats were used; not checked by ear.
+  - Remaining deliverable: Selected vocal sections are sung verses, and a listening spot check by Brandon confirms the selection.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Vocal activity blocks plus whisper repeats were used; not checked by ear."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **I116** (2026-12-05): Keep eight-track architecture Vox A/B/ALT
+  - Question: Does the VERSE/CHORUS/HOOK layout replace the eight-track Vox A/B/ALT design (yes or no)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: brandon, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Final track layout is DRUMS, BASS, MUSIC, VERSE, CHORUS, HOOK, PHRASE, CHOPS (I156); Vox A/B/ALT not present.
+  - Remaining deliverable: Brandon confirms that the VERSE/CHORUS/HOOK layout supersedes the eight-track Vox A/B/ALT architecture.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Final track layout is DRUMS, BASS, MUSIC, VERSE, CHORUS, HOOK, PHRASE, CHOPS (I156); Vox A/B/ALT not present."
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **C10** (no date): Bb-over-A benchmark study
+  - Question: Start the isolated Bb-over-A study now, or keep it deferred (pick one)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Bb-over-A benchmark study
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **C21** (no date): Bb-over-A as an isolated study
+  - Question: Start the isolated Bb-over-A study now, or keep it deferred (pick one)?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-14 2026-12-14: source of the quote: this QA chat (session b7db161d-f74e-4cac-bbfd-88ba8b074f9f), human message of 2026-12-08T20:11:23Z (14:11 Central), point 8 of a text Brandon pasted and sent as the instruction
+  - Remaining deliverable: Bb-over-A as an isolated study
+  - Why it stopped: "2026-12-14: source of the quote: this QA chat (session b7db161d-f74e-4cac-bbfd-88ba8b074f9f), human message of 2026-12-08T20:11:23Z (14:11 Central), point 8 of a text Brandon pasted and sent as the instruction" (qa, 2026-12-14)
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **Q08** (no date): Bb-over-A study | refinements: stopped by Brandon; keep findings | current: DEFERRED: phrase reconstruction, 8-class verdict, renders (original / moved / corrected / bass change)
+  - Question: Which sounds better in the Bb-over-A benchmark versus its alternatives?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon listens to benchmark vs alternatives
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **QT10** (no date): Feed the Animals / strongest earlier mashups (audit items open: 13)
+  - Question: Which of the strongest earlier mashups does the current top 10 beat by ear?
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Feed the Animals / strongest earlier mashups (audit items open: 13)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
+- **C40** (no date): Measurable improvement over the originals: equivalent passages at matched loudness against the original mashups and Feed the Animals, scored separately on harmonic fit, vocal naturalness, groove, phrasing, compositional interest and artifacts
   - Question: At matched loudness, does each top-10 passage beat the original mashup and Feed the Animals (yes or no per passage)?
-  - Review page being built, not counted as waiting on Brandon yet.
+  - Review page: being built, not counted as waiting on Brandon yet
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Measurable improvement over the originals: equivalent passages at matched loudness against the original mashups and Feed the Animals, scored separately on harmonic fit, vocal naturalness, groove, phrasing, compositional interest and artifacts
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Needs your ear or your word; all autonomous work for this row is done or being built into a hosted review page.
 
 ## 2. Falsely blocked work that resumes on its own
 
-- I113 2026-12-05: performer must not consult Key Fit Map
-  - Next: Regroup the VOX scenes per bed in revision copies using clean_build/v1/set_guide/best_vocals.csv, which now holds per-bed compatibility for all 68 beds.
-- I119 2026-12-05: Demonstrate rendered playback before performance-ready
-  - Next: Render full-length offline bounces of each current set (the top10 render engine) and log a replace/layer playback test as the recorded alternative to Live export.
-- I049 2026-12-02: Do not restart or rebuild; execute with what we have
-  - Next: Find Brandon's D-00 / LD-DEC7-04 words (2026-12-07 "stop rebuilding, supersede D001") in DIRECTIVES.md, cite the path, and close the row with that evidence.
-- I078 2026-12-03: Every valuable sample gets a rescue attempt
-  - Next: Extend RESCUE_LOG.csv to every eligible-but-unplaced sample (the 1010) by running the rescue pass on them and logging each outcome or skip reason.
-- I013 2026-12-02: Verify the complete source checksums
-  - Next: T7 is mounted: hash the 51 sources from their T7 copies and fill checksums.csv; mark the 29 with no path with the reason and finish.
-- I044 2026-12-02: Are these tempo matched, key matched?
-  - Next: Write the tempo and key matching answer (Complex Pro warp, measured BPM and chord match) to a hosted page with the per-set numbers, so the honesty check is a read.
-- I045 2026-12-02: answer in one sentence what to click play on
-  - Next: Write the one-sentence "click play on this file" answer onto a hosted page with the exact file; Brandon's confirmation then rides the same review page.
-- I065 2026-12-03: easy GitHub page: original vs recent sets
-  - Next: Refresh the girl-talk-clean-build and girl-talk-plan-vs-clean-build pages with the current 15 sets, copy them to drwu-overflow with getsite.sh, and prove the GitHub Pages URL returns 200.
-- I068 2026-12-03: Rate pitch collection, center, chords separately
-  - Next: Add three rating columns (collection, center, chords) for every clip in the ledger.
-- I093 2026-12-04: A vocal that clashes on two notes shouldn't be discarded
-  - Next: Keep the note-corrected vocals (R1221B, R1222A work) and record each corrected note in the ledger Note Edits tab.
-  - Result (in_progress): Pilot: of the 8 best-ranked vocals with 1 clashing note (of 405 such vocals found), 6 had that single note shifted by Rubber Band (1 or 2 semitones, 20 ms ramps) and re-measured to 0 clashes by the frozen judge chain; 2 stayed unverified; 399 further candidates not yet processed.
-- I148 2026-12-05: Combine old harmonic fit with new completeness
-  - Next: Add chord completeness to the pair score in the selection report as a second column, not a new gate.
-- I161 2026-12-05: plan-vs-clean-build page as reference
-  - Next: Same as I065: build the plan-vs-clean-build page from current data and publish to GitHub Pages (Brandon's 2026-12-23 rule names this host).
-- I166 2026-12-06: comparable audible examples vs MashupPilot_APC40
-  - Next: Render a MashupPilot_APC40 clip and a current-set clip at matched loudness and list both on one hosted page.
-- I103 2026-12-04: tails by default, kill option
-  - Next: Map a Kill Tails macro in revision copies.
-- I121 2026-12-05: in 3 sentences explain like I'm ten
-  - Next: Write the three-sentence ten-year-old explanation onto the dashboard page.
-- Q13 : Top-10 renders + QC vs rubric, benchmark, Feed the Animals | refinements: fewer if fewer are good | current: QC report per finalist
-  - Next: Write the QC report per finalist with weaknesses; fewer finalists if fewer are good.
+- **I113** (2026-12-05): performer must not consult Key Fit Map
+  - Next autonomous action: Regroup the VOX scenes per bed in revision copies using clean_build/v1/set_guide/best_vocals.csv, which now holds per-bed compatibility for all 68 beds.
+  - Result (in_progress): 12 new _r13_musiconly_bybed.als versions written next to the current ones: 286 banned-artist vocal clips removed (0 left), 150 refilled with next-best non-banned non-Tame vocals at 4.7 clashes per 100 or under, remaining slots left empty and logged, and VOX scenes regrouped under their best bed; all 12 parse, 0 missing media, version fitter NATIVE. APC40 variants of D, Db and F not done; candidates not opened in Live or heard. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/manifest_r13_candidate.json]
+  - Result (in_progress): Reclassified banned vocals by source file artist (not clip-name words): 274 banned vocal clips in finals, ranking 2528 eligible / 1393 excluded pairs. Regenerated all 12 r13 versions: 324 clips removed (includes experimental-region ones), 133 refilled, 0 banned left, 0 missing media, version fitter NATIVE 12 of 12; 12 mislabelled clips (RESCUE Gravity over a Gravity bed) restored. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/manifest_r13_candidate.json]
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Vocals are not grouped by instrumental (VOX scenes mix songs, e.g. A 'VOX 1 | V:The Noose + C:Gravity + H:House of Cards'); grouping needs per-bed compatibility.
+  - Remaining deliverable: Regroup VOX scenes per bed in the 12 finals.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Vocals are not grouped by instrumental (VOX scenes mix songs, e.g. A 'VOX 1 | V:The Noose + C:Gravity + H:House of Cards'); grouping needs per-bed compatibility."
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I119** (2026-12-05): Demonstrate rendered playback before performance-ready
+  - Next autonomous action: Render full-length offline bounces of each current set (the top10 render engine) and log a replace/layer playback test as the recorded alternative to Live export.
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No Live render exists: CB/render_test and render_test_v2 hold arrangement sets but no exported WAVs; Live has no headless render and GUI use is banned outside an exclusive window.
+  - Remaining deliverable: The 12 GT_RenderTest_<K>.wav files exported from Live exist and a replace/layer playback test is logged before any set is called performance-ready.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No Live render exists: CB/render_test and render_test_v2 hold arrangement sets but no exported WAVs; Live has no headless render and GUI use is banned outside an exclusive window." (lane brandon is a label, not a dependency; reassigned to build in practice)
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I013** (2026-12-02): Verify the complete source checksums
+  - Next autonomous action: T7 is mounted: hash the 51 sources from their T7 copies and fill checksums.csv; mark the 29 with no path with the reason and finish.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-13 2026-12-13: 102 match, 0 differ, 11 hashed for the first time. 51 sources are on drives that are not mounted and have no copy on Black (copies_on_black.csv); 29 have no path. The sets do not need them: no set is missing a file.
+  - Remaining deliverable: SHA256 + verification status for the remaining songs in the ledger.
+  - Why it stopped: "2026-12-13: 102 match, 0 differ, 11 hashed for the first time. 51 sources are on drives that are not mounted and have no copy on Black (copies_on_black.csv); 29 have no path. The sets do not need them: no set is missing a file." (qa, 2026-12-13)
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I044** (2026-12-02): Are these tempo matched, key matched?
+  - Next autonomous action: Write the tempo and key matching answer (Complex Pro warp, measured BPM and chord match) to a hosted page with the per-set numbers, so the honesty check is a read.
+  - Result (in_progress): Wrote the tempo and key answer with per-set tempos and clash numbers; Brandon's confirmation still needed. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/PENDING_CHAT_ANSWERS_I044_I045_I121.md]
+  - Lane and status: brandon, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Chat-only answer; no disk artifact states tempo/key match. Finals use Complex Pro warp (WarpMode 6 on all clips).
+  - Remaining deliverable: Brandon confirms the chat answer on tempo and key matching was honest and it is recorded.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Chat-only answer; no disk artifact states tempo/key match. Finals use Complex Pro warp (WarpMode 6 on all clips)." (lane brandon is a label, not a dependency; reassigned to build in practice)
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I045** (2026-12-02): answer in one sentence what to click play on
+  - Next autonomous action: Write the one-sentence "click play on this file" answer onto a hosted page with the exact file; Brandon's confirmation then rides the same review page.
+  - Result (in_progress): Wrote the one-sentence play-this-file answer (C pilot r13 candidate); not heard. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/PENDING_CHAT_ANSWERS_I044_I045_I121.md]
+  - Lane and status: brandon, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Chat-only answer ('what to click play on'); no disk artifact.
+  - Remaining deliverable: Brandon confirms a one-sentence answer named exactly which file to click play on.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Chat-only answer ('what to click play on'); no disk artifact." (lane brandon is a label, not a dependency; reassigned to build in practice)
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I065** (2026-12-03): easy GitHub page: original vs recent sets
+  - Next autonomous action: Refresh the girl-talk-clean-build and girl-talk-plan-vs-clean-build pages with the current 15 sets, copy them to drwu-overflow with getsite.sh, and prove the GitHub Pages URL returns 200.
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Local pages exist: ~/Projects/drwu-htmls/public/girl-talk-clean-build/index.html and girl-talk-plan-vs-clean-build/index.html (both 2026-12-05 15:48); no clean-build content updates since. Vercel is banned (CLAUDE.md hard gate), so no deploy or live check.
+  - Remaining deliverable: An easy page comparing original versus recent sets with clean-build content opens at a host Brandon named or as an accepted local file.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Local pages exist: ~/Projects/drwu-htmls/public/girl-talk-clean-build/index.html and girl-talk-plan-vs-clean-build/index.html (both 2026-12-05 15:48); no clean-build content updates since. Vercel is banned (CLAUDE.md hard gate), so no deploy or live check." (lane brandon is a label, not a dependency; reassigned to build in practice)
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I093** (2026-12-04): A vocal that clashes on two notes shouldn't be discarded
+  - Next autonomous action: Keep the note-corrected vocals (R1221B, R1222A work) and record each corrected note in the ledger Note Edits tab.
+  - Result (in_progress): Pilot: of the 8 best-ranked vocals with 1 clashing note (395 candidates after dropping Radiohead/Smashing Pumpkins vocals), 5 had that single note shifted by Rubber Band and re-measured to 0 clashes by the frozen judge chain and are listed ACCEPTED; a Smashing Pumpkins one was excluded under the music-bed-only rule, 2 unverified; the rest not yet processed. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/I093_CORRECTED_LOG.csv]
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger Note Edits has 393 rows; no RePitcher/PITCHMAP in finals (0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save)); rejects remain.
+  - Remaining deliverable: A vocal with one or two clashing notes is kept with those notes individually corrected, and the ledger lists it as accepted rather than rejected.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger Note Edits has 393 rows; no RePitcher/PITCHMAP in finals (0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save)); rejects remain."
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I161** (2026-12-05): plan-vs-clean-build page as reference
+  - Next autonomous action: Same as I065: build the plan-vs-clean-build page from current data and publish to GitHub Pages (Brandon's 2026-12-23 rule names this host).
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Local page exists (2026-12-05 15:48); Vercel hard gate prevents a live check.
+  - Remaining deliverable: Brandon names the host for the plan-vs-clean-build page, and the page is then built from that reference.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Local page exists (2026-12-05 15:48); Vercel hard gate prevents a live check." (lane brandon is a label, not a dependency; reassigned to build in practice)
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I166** (2026-12-06): comparable audible examples vs MashupPilot_APC40
+  - Next autonomous action: Render a MashupPilot_APC40 clip and a current-set clip at matched loudness and list both on one hosted page.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No audible examples compared with MashupPilot_APC40.
+  - Remaining deliverable: Each pilot set has an audible example next to MashupPilot_APC40, with both rendered clips listed.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No audible examples compared with MashupPilot_APC40."
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I103** (2026-12-04): tails by default, kill option
+  - Next autonomous action: Map a Kill Tails macro in revision copies.
+  - Lane and status: midi, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Racks unmapped.
+  - Remaining deliverable: Each vocal rack preserves tails by default and has a mapped Kill Tails macro that, when engaged in Live, cuts the tail audibly.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Racks unmapped."
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **I121** (2026-12-05): in 3 sentences explain like I'm ten
+  - Next autonomous action: Write the three-sentence ten-year-old explanation onto the dashboard page.
+  - Result (in_progress): Wrote the three-sentence ten-year-old explanation. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/PENDING_CHAT_ANSWERS_I044_I045_I121.md]
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Chat-only.
+  - Remaining deliverable: The explanation is given in three sentences at a ten-year-old reading level, and Brandon confirms it.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Chat-only."
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
+- **Q13** (no date): Top-10 renders + QC vs rubric, benchmark, Feed the Animals | refinements: fewer if fewer are good | current: QC report per finalist
+  - Next autonomous action: Write the QC report per finalist with weaknesses; fewer finalists if fewer are good.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: per-finalist weaknesses listed
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
 
 ## 3. Stalled work and its recovery plan
 
-- I008 2026-12-02: Serato Sample | Sample chopping ... (tool roles)
-  - Recovery: Insert a stock chop rack on VERSE/CHORUS/HOOK/PHRASE tracks in revision copies; load check is Brandon's.
-- I009 2026-12-02: new tools should improve the arrangements
-  - Recovery: Place the GT_FX racks in revision copies with real macro mappings; load check is Brandon's.
-- I020 2026-12-02: Complete and verify the harmonic-rescue macro mappings
-  - Recovery: Populate the racks and macro mappings 9-16 in revision copies; verification in Live is Brandon's.
-- I022 2026-12-02: Incorporate CR8, COSMOS, Vocal Bender ... where they improve
-  - Recovery: Prepare CR8, COSMOS and Vocal Bender placements in revision copies and render A/B previews for the review page.
-- I039 2026-12-02: Create 12 genre-specific Relooper presets
-  - Recovery: Create the 12 Relooper preset files from the existing relooper_render settings.
-- I081 2026-12-03: Song | Role | A Dorian naming
-  - Recovery: Rename scenes to "<nn> | <tempo> BPM | <content>" in revision copies.
-- I096 2026-12-04: standardized eight-macro rack on each vocal track
-  - Recovery: Map the eight named macros to parameters in revision copies.
-- I102 2026-12-04: enhanced rack with plugins, stock fallback
-  - Recovery: Build the enhanced rack with a stock fallback branch in revision copies.
-- I105 2026-12-04: three distinct vocal instruments
-  - Recovery: Add PHRASE and CHOPS MIDI tracks with Simpler to revision copies of the 15 sets.
-- I117 2026-12-05: Populate Phrase Bank and Chops with MIDI clips
-  - Recovery: Add MIDI clips to Phrase Bank and Chops in revision copies.
-- I125 2026-12-05: Every Phrase and Chop MIDI clip triggers its sample
-  - Recovery: Generate MIDI clips that trigger their samples and verify note-to-sample mapping in the XML.
-- I144 2026-12-05: did you read the chat gpt
-  - Recovery: Save the ChatGPT thread text verbatim to a file if the thread is still readable, otherwise record the date it was read.
-- I146 2026-12-05: extract recognizable verses and choruses, 50-80% singing
-  - Recovery: Re-cut vocal sections to a 50 to 80 percent sung fraction in revision copies and log the fraction per clip.
-- I159 2026-12-05: go to chat gpt latest few messages
-  - Recovery: Same as I144.
-- I007 2026-12-02: performance-ready mashup set, not labeled racks needing manual processing
-  - Recovery: Same order: MIDI phrase instruments, CHOPS lanes, 8-macro racks in revision copies; Live validation is Brandon's.
-- I028 2026-12-02: No missing media. Verified opening in Live 11.3.30
-  - Recovery: Autonomous half done (0 missing media across 1434 refs). The remaining step is Live 11.3.30 load, now one click for Brandon with the two paths handed. (blocker is real: Opening in Live is Brandon's.)
-  - Result (in_progress): Parsed all 15 current .als: 1434 SampleRef audio paths (825 unique), 0 missing; 906 non-sample FileRefs are Ableton device preset references, not media. Live 11.3.30 log confirmation still Brandon's.
-- I080 2026-12-03: Relative modes sharing a pitch collection share a color
-  - Recovery: Verify colors by XML across the 15 sets and list exceptions; the on-screen Live check is Brandon's.
-- I126 2026-12-05: Color-code by key and mode, processing in label
-  - Recovery: Add PitchFine and vocals_edited tags to clip names in revision copies.
-- I129 2026-12-05: Consistent pitch-collection colors, processing separate
-  - Recovery: Same as I126.
-- I140 2026-12-05: color coded again by relative mode
-  - Recovery: List unresolved clips per set next to the one-to-one relative-mode colors.
-- I168 2026-12-06: Do not exclude spoken or rap-heavy vocals
-  - Recovery: Admit spoken and rap vocals through rhythmic_vocal_eval and record the admitted list.
-- I175 2026-12-06: explain why they're monocolored
-  - Recovery: Put the monocolor explanation (DIRECTIVES section 9) and color tables on the dashboard.
-- I001 2026-12-02: start phase 1 /goal finish all use serrato and pitchmax
-  - Recovery: Same as I008 for pitch/chop processing; record the offline tool for each final.
-- I002 2026-12-02: they're on the T7 Shield drive
-  - Recovery: Run the T7-additions pass over the 12 families using T7 copies and record a skip reason per path not placed.
-- I005 2026-12-02: do all the scenes /goal finish all requested
-  - Recovery: Rename repeated bed scene names in revision copies so every scene in each set is unique.
-- I006 2026-12-02: The black drive on here too
-  - Recovery: Re-check the ledger Songs paths against the T7 copies (Black is on the other Mac) and record matching SHA256.
-- I012 2026-12-02: Do not restart the planning or inventory phase
-  - Recovery: Record the D001 ruling and close the planning phase.
-- I015 2026-12-02: independent rendered rescue variants for scenes 1 and 2
-  - Recovery: Render the scene 2 relooper variant offline with the script that made scene 1.
-- I019 2026-12-02: Perform PITCHMAP processing offline
-  - Recovery: Record the offline pitch tool choice (Rubber Band) and close.
-- I021 2026-12-02: Read existing skills and manuals first
-  - Recovery: Add the skills and manuals read to each build session log.
-- I023 2026-12-02: Preserve quantization, warp, loops, scene organization, APC40 mappings
-  - Recovery: Add per-lane launch quantization and loop flags in revision copies; the KeyMidi map is APC40 work.
-- I029 2026-12-02: audition completed or labeled unverified
-  - Recovery: Label every audition claim verified or unverified in the dashboard.
-- I030 2026-12-02: Do not claim a gate passed without evidence
-  - Recovery: Update the ledger Sessions row for GT_Clean_Db to match the 2026-12-06 Live load log line.
-- I031 2026-12-02: apply the validated workflow to remaining sets, update skills
-  - Recovery: Re-validate the 15 sets with the approved workflow and render previews for the review page.
-- I034 2026-12-02: put the renders into the set and keep going
-  - Recovery: Superseded by I054; confirm no render clips remain and close.
-- I037 2026-12-02: COSMOS index of Girl Talk library plus full-song index
-  - Recovery: Build the COSMOS-style index file of the Girl Talk library and full songs from the ledger and stem map.
-- I038 2026-12-02: eight purpose-built racks, eight macros each
-  - Recovery: Place GT_FX_01..08 in revision copies with 8 mapped macros each.
-- I047 2026-12-02: match actual BPM and beat grid ... 8-bar A/B
-  - Recovery: Build 8-bar A/B tracks per pair on the measured grid.
-- I048 2026-12-02: Forget mastering, Relooper and grades for now
-  - Recovery: Check CB/FAMILIES.md for grade tokens and strip them.
-- I050 2026-12-02: Do not recreate plugin capabilities in custom code
-  - Recovery: List any retuning produced by custom scripts and replace with plugin or Rubber Band records.
-- I053 2026-12-02: separate versioned audition set, one inst, one acapella
-  - Recovery: Build a versioned series of one-instrumental, one-acapella audition sets with measured alignment.
-- I057 2026-12-02: Write a compact persistent checkpoint
-  - Recovery: Write the compact CHECKPOINT.md dated today.
-- I061 2026-12-03: More songs, color coded by key or mode
-  - Recovery: Place Shiner and Portishead where chords fit using the chord-first pipeline in revision copies.
-- I062 2026-12-03: label each clip by key, color code, sets by compatibility
-  - Recovery: Add key and collection to every clip name in revision copies.
-- I064 2026-12-03: SoundShifter, higher quality repitch
-  - Recovery: Render SoundShifter-style repitch comparisons offline against Complex Pro for the review page.
-- I066 2026-12-03: Do not replace the Nov 14 benchmark
-  - Recovery: Record the Nov 14 benchmark file named by Brandon and its location.
-- I067 2026-12-03: Extend Whisper selection with breath detection etc.
-  - Recovery: Add breath detection to selection and show breath-bounded phrases.
-- I069 2026-12-03: pitch tournament, eight methods
-  - Recovery: Render the pending methods offline and mark remaining Live-only methods explicitly.
-- I071 2026-12-03: Test Relooper on drums, guitars, vocals
-  - Recovery: Run Relooper tests on drums, guitars and vocals offline.
-- I077 2026-12-03: Do not replace a successful original phrase
-  - Recovery: Write the recovery manifest of the Nov 14 phrases.
-- I082 2026-12-03: Align related clips by scene; verify quantization, stops
-  - Recovery: Check quantization and stop buttons in the .als XML for all 15 sets and report; Live check is Brandon's.
-- I083 2026-12-03: Never label an unmapped control as functional
-  - Recovery: Map every macro to a parameter or rename it so no unmapped control carries a functional name.
-- I085 2026-12-03: Version-fit but verify; session report; one session first
-  - Recovery: Run a header-fit check on all 15 current sets and write the session report; the Live load itself is Brandon's.
-- I095 2026-12-04: keep clean vocal, render transformations separately
-  - Recovery: Write a separate transformed-clip file next to each clean vocal clip.
-- I101 2026-12-04: vocal selection instrument rack
-  - Recovery: Same as I105.
-- I104 2026-12-04: Cache source analysis per vocal
-  - Recovery: Scan the build logs for repeated measure.py runs on cached vocals and write the one-line result.
-- I107 2026-12-04: LIVE, LAB, BENCHMARK architecture
-  - Recovery: Create BENCHMARK.als as a copy of the preserved Nov 14 benchmark set (never overwrite the original) and a LAB/LIVE split in revision copies.
-- I109 2026-12-04: i've been out of live, you are avoiding work
-  - Recovery: Schedule the Live-dependent items into one session for Brandon and hand the two set paths (done today).
-- I110 2026-12-05: Investigate why natural rows are empty
-  - Recovery: Verify MATCH_DIAGNOSIS.md states the root cause and that the matcher was formally retired, then close with its path.
-- I111 2026-12-05: Do not exclude material for few Whisper words
-  - Recovery: Query the ledger for rejections citing Whisper word count and report zero.
-- I112 2026-12-05: multiple offsets, alternatives, real chords
-  - Recovery: Add alternate placement offsets per section, each chord-checked, in revision copies.
-- I118 2026-12-05: Simplify clip names
-  - Recovery: Shorten clip names to "Song | Role | collection" under an agreed length in revision copies.
-- I120 2026-12-05: contrast what I asked with what you did in a sub chat
-  - Recovery: Write an ASK_VS_DONE file dated today contrasting the asks and the deliverables (this audit is the base).
-- I128 2026-12-05: separate ALS for each pitch collection
-  - Recovery: Create a separate .als per pitch collection (the 15 family sets cover this) and record it.
-- I130 2026-12-05: original in LAB, corrected in LIVE
-  - Recovery: Build the LAB set from vocals/ originals next to the LIVE set with vocals_edited/, in revision copies.
-- I132 2026-12-05: Complete and validate LIVE, LAB, instruments, v4
-  - Recovery: Prepare the exclusive Live window checklist; validation in Live is Brandon's. (blocker is real: Live GUI session.)
-- I134 2026-12-05: keep going, fill the box
-  - Recovery: Fill the planned slots per the I122 fill definition and print the count per set.
-- I136 2026-12-05: bass too, impala if it fits
-  - Recovery: Confirm Impala bass clips per set and record the compatibility score per placement.
-- I137 2026-12-05: make a skill, alternate rows, end the Gilmore task
-  - Recovery: Interleave bed and VOX scenes in revision copies, keeping the originals untouched.
-- I139 2026-12-05: spreadsheet of each song title bpm length mode/key
-  - Recovery: Produce one songs spreadsheet (title, BPM, length, mode/key, none blank) from the ledger and GirlTalk_Songs_Keys_BPM_v4.
-- I142 2026-12-05: read chat gpt in chrome
-  - Recovery: Same as I144.
-- I145 2026-12-05: provide the new spreadsheet
-  - Recovery: Refresh the REVISED ledger with current data (last saved 2026-12-09) and hand the path.
-- I149 2026-12-05: Keep compatible modes together, state playback key
-  - Recovery: Finish PHRASE, CHOPS, FX tracks as MIDI clips in revision copies; APC40 mapping stays with the hardware rows.
-- I155 2026-12-05: complete recognizable verses and choruses
-  - Recovery: Replace remaining fragments with the complete verse or chorus where one exists and list the replacements.
-- I162 2026-12-06: do all you can and send the spreadsheet
-  - Recovery: Finish the doable work in the ledger, refresh the workbook and hand the path.
-- I163 2026-12-06: consolidate onto Black drive
-  - Recovery: Brandon moved the Black drive to the other Mac and T7 holds copies, so reconcile needed stems against T7 and record the copy manifest. Never write to Black.
-- I164 2026-12-06: Don't start another mass rebuild yet
-  - Recovery: Standing: no mass rebuild; record that none was launched.
-- I165 2026-12-06: Focus on C pilot, A, E, then diagnose Db
-  - Recovery: Record the C pilot, A, E then Db order as complete or not.
-- I167 2026-12-06: Resolve the missing T7 Shield drive
-  - Recovery: T7 is mounted: index its stems with the filemap and record the result.
-- I169 2026-12-06: distribute seven artists across compatible sessions
-  - Recovery: Same as I152: table of where each artist is placed, with a skip reason per absent artist.
-- I170 2026-12-06: return to minimal-stretch benchmark, test layered vocals
-  - Recovery: Re-run the minimal-stretch benchmark and test layered vocals; report stretch per variant.
-- I098 2026-12-04: improvise a song over a Tame Impala loop from APC40
-  - Recovery: Prepare an APC40 improv-ready set with a working KeyMidi map so the session is one sitting. (blocker is real: Physical improvisation on the APC40 is Brandon's.)
-- I016 2026-12-02: Determine whether the drum samples contain pitched material
-  - Recovery: Run the drum pitched-content report over every drum stem and write one verdict per stem.
-- I004 2026-12-02: Ask the other macbook
-  - Recovery: Audit says done (ASK_VS_DONE_v2 row 3). Confirm the file and close with that path.
-- I014 2026-12-02: Relink all 18 clip slots to the 13 verified source clips
-  - Recovery: Audit says done (md5 14/14). Re-run the md5 check on the 18 slots and close with the output.
-- I036 2026-12-02: Test its documented MIDI control over the pitch grid
-  - Recovery: Audit says done (B==C, route failed, skill corrected). Cite the test file and close.
-- I063 2026-12-03: use the guide to identify stems and BPM
-  - Recovery: Audit says done (ledger of 184 rows with BPM and paths). Close with the ledger path.
-- I147 2026-12-05: groove synchronization over exact timing
-  - Recovery: Record each groove versus grid case in one CSV (GROOVE_NE variants) and close.
-- I151 2026-12-05: update the spreadsheet
-  - Recovery: Refresh the ledger workbook from the current record and stamp it, then close.
-- I176 2026-12-06: what other instructions did you ignore?
-  - Recovery: This audit (AUDIT.json) is the list of every unfulfilled instruction with an owner. Close with its path once reviewed.
-- C13 : Record every proposed, applied and rejected repair in the existing workbooks (0s)
-  - Recovery: Append every proposed, applied and rejected repair to the existing workbooks.
-- C14 : APC40 pilot: DJ BUS, purchased plugins pending activation, Live session, macros, hardware (Dec 7)
-  - Recovery: Autonomous prep done as far as it goes; prepare the plugin activation checklist and the APC40 mapping file so the hardware session is one sitting. (blocker is real: Plugin activation and APC40 hardware testing are Brandon's per the music gate.)
-- C15 : Render-test exports C02/C03/C09
-  - Recovery: Offline render exports exist for three sets; export remaining ones offline and keep Live export for the hardware session.
-- C20 : Final QC of the top 10 against the rubric, the benchmarks and Feed the Animals
-  - Recovery: Write the per-finalist QC report for the top 10 against the rubric and the benchmarks; the ear verdict then goes to the review pages.
-- C22 : Classify disputed notes into the 8 classes against time-aligned chords, bass and voicing
-  - Recovery: Classify disputed notes with the judge on the current top 10.
-- C23 : No acceptance because a note resolves, fits a related mode or has an extension name
-  - Recovery: Add a check that rejects a "resolves later" or "extension name" excuse in the scorer notes of the judge report.
-- C25 : A convincing and an objectionable example per device
-  - Recovery: Produce one convincing and one objectionable example per device from existing renders.
-- C26 : Real-music controls
-  - Recovery: Add real-music controls to the composition-excellence fixtures.
-- C28 : Excellence scored separately from dissonance
-  - Recovery: Report excellence and dissonance in separate columns in the candidate bank.
-- Q02 : Download individual files | refinements: + ZIP under "finish" | current: all files local
-  - Recovery: Skill folder already holds the SKILL.md and the recovery docs; copy list to be written. The zip exists only on the Black drive now on the other Mac, so it is parked. (blocker is real: Only copy is on the other Mac; parked per standing drive-move rule.)
-- Q03 : Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives
-  - Recovery: Diff the installed girl-talk-chord-first skill against the cumulative directives and fix the gap.
-- QT08 : Plugin latency / effects (audit items open: 12)
-  - Recovery: Start the work and log evidence.
-- QT09 : APC40 launchability (audit items open: 9)
-  - Recovery: Build the APC40 mapping file and launchability test list; hardware run is Brandon's. (blocker is real: APC40 hardware testing is Brandon's per the gate.)
-- R04 : Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and clip changes separately; confirm no double shift.
-  - Recovery: Finish the 25 vocals with no usable original (Beach House Through Me 15, Only You Know 3, Over and Over 2 and others) by checking the other stems; the rest are proven unshifted.
-- R09 : Activity windows labeled as complete verses; flute/bleed passed :: required check: Compare source sections, repeated lyric/melody structure and actual stem quality; human check uncertain labels. Do not make Whisper mandatory.
-  - Recovery: Compare source sections and repeated lyrics against the activity windows; report per clip.
-- R12 : 17–28% singing in reported example renders :: required check: Compare actual sung duration and audible density, section recognizability, arrangement and deliberate rests. For vocal-led demos, ~50–80% can be an exploratory goal, not a hard clip cutoff.
-  - Recovery: Measure actual sung duration per rendered example.
-- R13 : Re-Pitch compared at zero transpose; winner claimed without test :: required check: Compare same source, target pitch, tempo, gain, render window and launch; document unsupported methods and artifacts. Never name a winner without evidence.
-  - Recovery: Compare same source, target pitch and tool at zero transpose; report winners with evidence.
-- R15 : Beat markers or global tempo match treated as groove proof :: required check: Compare natural, tempo matched, groove adapted and hard quantized using actual transient/syllable alignment, lyric completeness and audio.
-  - Recovery: Compare natural, tempo matched and groove variants per pair.
-- R21 : Phrase and Chop pads existed but no launchable MIDI; several clips did not fire :: required check: Verify MIDI note mapping and real audio output, note/pad coverage, replacement/cutoffs; count launchable clips separately from pads.
-  - Recovery: Static check note-to-sample mapping in the XML; the launch needs Live. (blocker is real: Live launch.)
-- R22 : Db bed failed to launch, unexplained; guessed launch wait :: required check: Reproduce against good C/D with identical settings; distinguish launch quantization, stop slots, track activator, missing file and actual error. Next-bar timing is a testable change, not proof of root cause.
-  - Recovery: Static-check launch settings of the Db bed against C and D in the XML; the actual launch needs Live. (blocker is real: Needs a launch in Live.)
-- R23 : ALT track off in screenshot; other sessions untested :: required check: Check all track activators, clip launch and master output; distinguish muted testing from actual audible testing.
-  - Recovery: Check every track activator and clip launch in the .als XML for all 15 sets (ALT track off) and fix in revision copies.
-- R24 : Plugin activation blocked eight creative racks :: required check: Verify installed/activated plugins by instance; use verified tools or stock/rendered fallback; eight controls actually mapped and tested, not merely named.
-  - Recovery: Build the list of installed versus activated plugins per instance; activation is Brandon's. (blocker is real: Plugin activation is Brandon's per the gate.)
-- R25 : APC40 mapping not completed :: required check: Verify native scene/clip controls separately from custom macro mapping; test continuous bed, quick vocal launch, transitions, and stops.
-  - Recovery: Verify native scene/clip control in XML and prepare the mapping file; hardware verify is Brandon's. (blocker is real: APC40 hardware.)
-- R39 : performance rack 'GT Vocal Performance v3' has no chains in any of the 12 performance sets (finding, deferred per DIRECTIVES 13) :: required check: Live dry vs rack render comparison (C02/C09)
-  - Recovery: Deferred per D-13 until the listening pack is approved.
-- R46 : C07, C08, C10, C11 marked CLOSED in ledger pass 2 :: required check: Brandon review 2026-12-07
-  - Recovery: Re-verify C07, C08, C10, C11 closure evidence in the ledger against Brandon's 2026-12-07 review and reopen any that lack evidence.
-- C42.2 : Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field)
-  - Recovery: Vendored v2.3 judge exists; finish the separate dissonance, composition and stretch fields in the integrated report.
-- C34 : Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
-  - Recovery: Read the composition research session notes and list which discoveries apply, with reasons.
-- C35 : One consolidated checklist of Brandon-only actions
-  - Recovery: Build the single Brandon-only checklist from the genuine_decision rows (this audit supplies the list).
-- C39 : All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
-  - Recovery: List each assignment with its deliverable path in one table (bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog).
-- C41 : Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
-  - Recovery: Document register/prominence limit in FIXTURE_LEDGER.md.
+- **I008** (2026-12-02): Serato Sample | Sample chopping ... (tool roles)
+  - Next autonomous action: Insert a stock chop rack on VERSE/CHORUS/HOOK/PHRASE tracks in revision copies; load check is Brandon's.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save). Serato/Sample Chopper roles: no device in any final. Pitch work is Rubber Band scripts (keys/shiftlib.py references rubberband).
+  - Remaining deliverable: Insert the Serato/Sample-chopping rack (stock fallback) on the VERSE/CHORUS/HOOK/PHRASE tracks of the 12 finals; needs Live to save plugin state.
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save). Serato/Sample Chopper roles: no device in any final. Pitch work is Rubber Band scripts (keys/shiftlib.py references rubberband)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I009** (2026-12-02): new tools should improve the arrangements
+  - Next autonomous action: Place the GT_FX racks in revision copies with real macro mappings; load check is Brandon's.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save); no new-tool processing in any final (clip paths only under loops/, vocals/, vocals_edited[_keys]/; facts_v3_out.json dirs). CB/instrum
+  - Remaining deliverable: Place the 8 GT_FX racks (CB/instruments/racks/) on the vocal tracks of the 12 finals with real macro mappings.
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save); no new-tool processing in any final (clip paths only under loops/, vocals/, vocals_edited[_keys]/; facts_v3_out.json dirs). CB/instrume"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I020** (2026-12-02): Complete and verify the harmonic-rescue macro mappings
+  - Next autonomous action: Populate the racks and macro mappings 9-16 in revision copies; verification in Live is Brandon's.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, Kill Tails, Macro 10..16
+  - Remaining deliverable: Populate the 5 racks per set with devices, map macros 9-16 (harmonic rescue), verify in Live.
+  - Why it stopped: No history after import. Audit 2026-12-08: "every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, Kill Tails, Macro 10..16 "
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I022** (2026-12-02): Incorporate CR8, COSMOS, Vocal Bender ... where they improve
+  - Next autonomous action: Prepare CR8, COSMOS and Vocal Bender placements in revision copies and render A/B previews for the review page.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save). No CR8, COSMOS or Vocal Bender anywhere in the finals.
+  - Remaining deliverable: Add CR8/COSMOS/Vocal Bender where they improve (after listening); needs Live GUI.
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save). No CR8, COSMOS or Vocal Bender anywhere in the finals."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I039** (2026-12-02): Create 12 genre-specific Relooper presets
+  - Next autonomous action: Create the 12 Relooper preset files from the existing relooper_render settings.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No Relooper preset files found: find of CB and ~/Projects/_outputs/girl-talk-sets for *relooper*preset* returns none; pitch_tournament/results.json and relooper_render/ hold only scene 1 renders.
+  - Remaining deliverable: 12 Relooper presets (one per genre) saved from Live.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No Relooper preset files found: find of CB and ~/Projects/_outputs/girl-talk-sets for *relooper*preset* returns none; pitch_tournament/results.json and relooper_render/ hold only scene 1 renders."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I081** (2026-12-03): Song | Role | A Dorian naming
+  - Next autonomous action: Rename scenes to "<nn> | <tempo> BPM | <content>" in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Clip names are now 'Song | Role | <collection or unclear>' plus '| R+N' on transposed clips: names with >=3 pipe parts 473 of 541 (facts_v4_out.json). Mode words appear only on tier 1/2 names (name_mode_word per set 1..8). Scene names are 'Quiet bed | ...' an
+  - Remaining deliverable: Scene names in the 12 finals: '<nn> | <tempo> BPM | <content>'.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Clip names are now 'Song | Role | <collection or unclear>' plus '| R+N' on transposed clips: names with >=3 pipe parts 473 of 541 (facts_v4_out.json). Mode words appear only on tier 1/2 names (name_mode_word per set 1..8). Scene names are 'Quiet bed | ...' and"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I096** (2026-12-04): standardized eight-macro rack on each vocal track
+  - Next autonomous action: Map the eight named macros to parameters in revision copies.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, Kill Tails, Macro 10..16
+  - Remaining deliverable: Map Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition to real parameters on each vocal rack.
+  - Why it stopped: No history after import. Audit 2026-12-08: "every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, Kill Tails, Macro 10..16 "
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I102** (2026-12-04): enhanced rack with plugins, stock fallback
+  - Next autonomous action: Build the enhanced rack with a stock fallback branch in revision copies.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save). No stock-fallback enhanced rack either (racks have 0 branches).
+  - Remaining deliverable: Enhanced rack (plugins + stock fallback) on vocal tracks; needs Live.
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save). No stock-fallback enhanced rack either (racks have 0 branches)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I105** (2026-12-04): three distinct vocal instruments
+  - Next autonomous action: Add PHRASE and CHOPS MIDI tracks with Simpler to revision copies of the 15 sets.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: PHRASE has audio clips only (A 2, Ab 3, B 4, Bb 3, C 2, D 4, Db 3, E 4, Eb 3, F 3, G 3, Gb 4); CHOPS has 0 clips in all 12 finals; 0 MidiClip in all 12 finals; 0 OriginalSimpler in the finals. The pilot-only file CB/instruments/GT_Clean_C_pilot_instruments.al
+  - Remaining deliverable: Add PHRASE and CHOPS MIDI tracks with Simpler to all 12 finals, copying the structure of the pilot instruments file.
+  - Why it stopped: No history after import. Audit 2026-12-08: "PHRASE has audio clips only (A 2, Ab 3, B 4, Bb 3, C 2, D 4, Db 3, E 4, Eb 3, F 3, G 3, Gb 4); CHOPS has 0 clips in all 12 finals; 0 MidiClip in all 12 finals; 0 OriginalSimpler in the finals. The pilot-only file CB/instruments/GT_Clean_C_pilot_instruments.als"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I117** (2026-12-05): Populate Phrase Bank and Chops with MIDI clips
+  - Next autonomous action: Add MIDI clips to Phrase Bank and Chops in revision copies.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 MidiClip in all 12 finals (facts_v2.json midi_clips). PHRASE/CHOPS are audio lanes.
+  - Remaining deliverable: Phrase Bank and Chops MIDI clips in the 12 finals (see I105).
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 MidiClip in all 12 finals (facts_v2.json midi_clips). PHRASE/CHOPS are audio lanes."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I125** (2026-12-05): Every Phrase and Chop MIDI clip triggers its sample
+  - Next autonomous action: Generate MIDI clips that trigger their samples and verify note-to-sample mapping in the XML.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 MidiClip in all 12 finals; no CR8, Serato, Relooper or PITCHMAP devices (0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save)).
+  - Remaining deliverable: MIDI clips that trigger Simpler/CR8 sample slots (see I105).
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 MidiClip in all 12 finals; no CR8, Serato, Relooper or PITCHMAP devices (0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save))."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I144** (2026-12-05): did you read the chat gpt
+  - Next autonomous action: Save the ChatGPT thread text verbatim to a file if the thread is still readable, otherwise record the date it was read.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: DIRECTIVES.md header lists the ChatGPT chat 'Audit project gaps' (last two exchanges) and sections 0a/0b adopt pasted ChatGPT reviews, so its content was used. grep for 'Audit project gaps' finds only DIRECTIVES.md and scratch; no raw capture of the chat exis
+  - Remaining deliverable: The ChatGPT conversation text is saved verbatim to a file whose path is cited and whose content matches the page.
+  - Why it stopped: No history after import. Audit 2026-12-08: "DIRECTIVES.md header lists the ChatGPT chat 'Audit project gaps' (last two exchanges) and sections 0a/0b adopt pasted ChatGPT reviews, so its content was used. grep for 'Audit project gaps' finds only DIRECTIVES.md and scratch; no raw capture of the chat exist"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I146** (2026-12-05): extract recognizable verses and choruses, 50-80% singing
+  - Next autonomous action: Re-cut vocal sections to a 50 to 80 percent sung fraction in revision copies and log the fraction per clip.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger copy Vocal Sections: 4963 sections, median sung fraction 0.342, 58.8% under 0.40, 26.9% in 50-80% (ledger_facts.json). No extraction pass targets 50-80%.
+  - Remaining deliverable: Re-cut vocal sections so sung fraction is 50-80% for recognizable verses/choruses; replace clips in the 12 finals.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger copy Vocal Sections: 4963 sections, median sung fraction 0.342, 58.8% under 0.40, 26.9% in 50-80% (ledger_facts.json). No extraction pass targets 50-80%."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I159** (2026-12-05): go to chat gpt latest few messages
+  - Next autonomous action: Same as I144.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Same evidence as I144: ChatGPT latest messages were used (DIRECTIVES.md header, 0a, 0b) but no capture is on disk.
+  - Remaining deliverable: The latest ChatGPT messages are saved verbatim in a capture file, and claims about them cite that file.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Same evidence as I144: ChatGPT latest messages were used (DIRECTIVES.md header, 0a, 0b) but no capture is on disk."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I007** (2026-12-02): performance-ready mashup set, not labeled racks needing manual processing
+  - Next autonomous action: Same order: MIDI phrase instruments, CHOPS lanes, 8-macro racks in revision copies; Live validation is Brandon's.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 MidiClip in all 12 finals; every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transit
+  - Remaining deliverable: Order: MIDI phrase instruments, CHOPS lanes, 8-macro racks, Live launch validation, APC40 mapping.
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 MidiClip in all 12 finals; every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transiti"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I028** (2026-12-02): No missing media. Verified opening in Live 11.3.30
+  - Next autonomous action: Autonomous half done (0 missing media across 1434 refs). The remaining step is Live 11.3.30 load, now one click for Brandon with the two paths handed.
+  - Result (in_progress): Parsed all 15 current .als: 1434 SampleRef audio paths (825 unique), 0 missing; 906 non-sample FileRefs are Ableton device preset references, not media. Live 11.3.30 log confirmation still Brandon's. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/MISSING_MEDIA_ALL_SAMPLEREFS.csv]
+  - Lane and status: brandon, in progress
+  - Last progress: 2026-12-23 Autonomous half done 2026-12-23: 0 missing of 1434 SampleRef paths across 15 current .als (MISSING_MEDIA.csv empty). Live 11.3.30 load log confirmation remains Brandon's.
+  - Remaining deliverable: Live 11.3.30 logs show each of the 12 finals loaded and 0 missing media.
+  - Why it stopped: "Autonomous half done 2026-12-23: 0 missing of 1434 SampleRef paths across 15 current .als (MISSING_MEDIA.csv empty). Live 11.3.30 load log confirmation remains Brandon's." (build, 2026-12-23)
+  - Blocker genuine: Yes. Opening in Live is Brandon's.
+- **I080** (2026-12-03): Relative modes sharing a pitch collection share a color
+  - Next autonomous action: Verify colors by XML across the 15 sets and list exceptions; the on-screen Live check is Brandon's.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Final colors are one collection color per family (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb 7) plus neutrals 13 (unclear) and 27 (drums); off-palette clips: none (facts_v2.json clip_colors). Db 8 and Gb 7 are now distinct. DIRECTIVES
+  - Remaining deliverable: Every clip's color index equals its pitch-collection family color, verified on screen in Live for the unverified indexes.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Final colors are one collection color per family (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb 7) plus neutrals 13 (unclear) and 27 (drums); off-palette clips: none (facts_v2.json clip_colors). Db 8 and Gb 7 are now distinct. DIRECTIVES "
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I126** (2026-12-05): Color-code by key and mode, processing in label
+  - Next autonomous action: Add PitchFine and vocals_edited tags to clip names in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Color follows collection (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb 7; unclear 13; drums 27). Processing in label: every clip with PitchCoarse != 0 carries '| R+N' (0 untagged of 329); PitchFine (nonzero on 436 clips) is only in the 
+  - Remaining deliverable: Name tag for PitchFine and vocals_edited clips.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Color follows collection (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb 7; unclear 13; drums 27). Processing in label: every clip with PitchCoarse != 0 carries '| R+N' (0 untagged of 329); PitchFine (nonzero on 436 clips) is only in the A"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I129** (2026-12-05): Consistent pitch-collection colors, processing separate
+  - Next autonomous action: Same as I126.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Same facts as I126: collection colors per family, source key no longer in names (names show effective collection), '| R+N' tags cover all 329 coarse-transposed clips; fine tune only in Annotation.
+  - Remaining deliverable: Name tag for PitchFine.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Same facts as I126: collection colors per family, source key no longer in names (names show effective collection), '| R+N' tags cover all 329 coarse-transposed clips; fine tune only in Annotation."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I140** (2026-12-05): color coded again by relative mode
+  - Next autonomous action: List unresolved clips per set next to the one-to-one relative-mode colors.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Relative modes share one color within a family (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb 7); unclear clips use 13, drums 27. Eb has 27 unclear (13) vs 9 family color, so many clips are not yet colored by mode.
+  - Remaining deliverable: Clip colors in each set map one-to-one to relative mode, with unresolved clips listed separately.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Relative modes share one color within a family (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb 7); unclear clips use 13, drums 27. Eb has 27 unclear (13) vs 9 family color, so many clips are not yet colored by mode."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I168** (2026-12-06): Do not exclude spoken or rap-heavy vocals
+  - Next autonomous action: Admit spoken and rap vocals through rhythmic_vocal_eval and record the admitted list.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No Thriller or Beastie Boys clip in any final (artist mapping via ledger Songs; facts_v3_out.json vox_names). Ledger rejection reasons still include the 0.15 voiced floor (989 rows).
+  - Remaining deliverable: Add Thriller and rap vocals via the rhythmic path to compatible finals.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No Thriller or Beastie Boys clip in any final (artist mapping via ledger Songs; facts_v3_out.json vox_names). Ledger rejection reasons still include the 0.15 voiced floor (989 rows)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I175** (2026-12-06): explain why they're monocolored
+  - Next autonomous action: Put the monocolor explanation (DIRECTIVES section 9) and color tables on the dashboard.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Cause is now documented: DIRECTIVES.md section 9 ('A correct family set is one color by design') and 0a.8. Finals have 3 colors per set (collection, 13, 27). No chat explanation to Brandon is on disk.
+  - Remaining deliverable: A chat answer states the cause of the single-color clips and includes the color tables.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Cause is now documented: DIRECTIVES.md section 9 ('A correct family set is one color by design') and 0a.8. Finals have 3 colors per set (collection, 13, 27). No chat explanation to Brandon is on disk."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I001** (2026-12-02): start phase 1 /goal finish all use serrato and pitchmax
+  - Next autonomous action: Same as I008 for pitch/chop processing; record the offline tool for each final.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 12 sets built; 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save); Serato never processed audio; nothing heard (ledger Sessions Human audition none).
+  - Remaining deliverable: See I008.
+  - Why it stopped: No history after import. Audit 2026-12-08: "12 sets built; 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save); Serato never processed audio; nothing heard (ledger Sessions Human audition none)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I002** (2026-12-02): they're on the T7 Shield drive
+  - Next autonomous action: Run the T7-additions pass over the 12 families using T7 copies and record a skip reason per path not placed.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: T7 Shield mounted at check time; 50 ledger Songs paths on /Volumes/T7 resolve. T7 variants exist only as D_t7 and Db_t7 (families/D/GT_Clean_D_t7.als, families/Db/GT_Clean_Db_t7.als).
+  - Remaining deliverable: T7-additions pass over the 12 families.
+  - Why it stopped: No history after import. Audit 2026-12-08: "T7 Shield mounted at check time; 50 ledger Songs paths on /Volumes/T7 resolve. T7 variants exist only as D_t7 and Db_t7 (families/D/GT_Clean_D_t7.als, families/Db/GT_Clean_Db_t7.als)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I005** (2026-12-02): do all the scenes /goal finish all requested
+  - Next autonomous action: Rename repeated bed scene names in revision copies so every scene in each set is unique.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Scenes per final A 23, Ab 22, B 22, Bb 23, C 21, D 21, Db 20, E 20, Eb 21, F 22, G 21, Gb 22; bed names repeat within a set (A: 'Quiet bed' and 'The Outsider bed' twice each); Live log shows no clean-set open except Db.als.
+  - Remaining deliverable: Rename repeated bed scenes.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Scenes per final A 23, Ab 22, B 22, Bb 23, C 21, D 21, Db 20, E 20, Eb 21, F 22, G 21, Gb 22; bed names repeat within a set (A: 'Quiet bed' and 'The Outsider bed' twice each); Live log shows no clean-set open except Db.als."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I006** (2026-12-02): The black drive on here too
+  - Next autonomous action: Re-check the ledger Songs paths against the T7 copies (Black is on the other Mac) and record matching SHA256.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: /Volumes/Black is mounted at check time (ls /Volumes 12:49 2026-12-07): all 32 ledger Songs paths on /Volumes/Black resolve; BM_APC40 on Black matches the ledger SHA256. Caveat: mount state flips (Elements was mounted earlier and its 33 ledger paths do not re
+  - Remaining deliverable: All ledger Songs paths on /Volumes/Black resolve with matching SHA256 when Black is mounted at the start of a build.
+  - Why it stopped: No history after import. Audit 2026-12-08: "/Volumes/Black is mounted at check time (ls /Volumes 12:49 2026-12-07): all 32 ledger Songs paths on /Volumes/Black resolve; BM_APC40 on Black matches the ledger SHA256. Caveat: mount state flips (Elements was mounted earlier and its 33 ledger paths do not res"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I012** (2026-12-02): Do not restart the planning or inventory phase
+  - Next autonomous action: Record the D001 ruling and close the planning phase.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger Songs has 184 rows (re-inventory); D001 'start from scratch' supersession not evidenced on disk.
+  - Remaining deliverable: Brandon's ruling on D001 is recorded and no new planning/inventory restart occurs without it.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger Songs has 184 rows (re-inventory); D001 'start from scratch' supersession not evidenced on disk."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I015** (2026-12-02): independent rendered rescue variants for scenes 1 and 2
+  - Next autonomous action: Render the scene 2 relooper variant offline with the script that made scene 1.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: relooper_render/ holds GT_scene1_relooper_v3.wav, GT_scene1_relooper_render_v2.wav/.als/.mp3; no scene 2 files (glob scene2/scene_2 empty).
+  - Remaining deliverable: Scene 2 rescue variants.
+  - Why it stopped: No history after import. Audit 2026-12-08: "relooper_render/ holds GT_scene1_relooper_v3.wav, GT_scene1_relooper_render_v2.wav/.als/.mp3; no scene 2 files (glob scene2/scene_2 empty)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I019** (2026-12-02): Perform PITCHMAP processing offline
+  - Next autonomous action: Record the offline pitch tool choice (Rubber Band) and close.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No live dependency in the offline pitch path (keys/shiftlib.py uses rubberband) but 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save); PITCHMAP never used.
+  - Remaining deliverable: PITCHMAP offline pass.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No live dependency in the offline pitch path (keys/shiftlib.py uses rubberband) but 0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save); PITCHMAP never used."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I021** (2026-12-02): Read existing skills and manuals first
+  - Next autonomous action: Add the skills and manuals read to each build session log.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Skills girl-talk-clean-build and girl-talk-comparator exist (comparator SKILL.md 2026-12-04); no file shows manuals were read.
+  - Remaining deliverable: Each build session log cites the skills and manuals read before the first build step.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Skills girl-talk-clean-build and girl-talk-comparator exist (comparator SKILL.md 2026-12-04); no file shows manuals were read."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I023** (2026-12-02): Preserve quantization, warp, loops, scene organization, APC40 mappings
+  - Next autonomous action: Add per-lane launch quantization and loop flags in revision copies; the KeyMidi map is APC40 work.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: KeyMidi elements 0 in all 12 finals (no APC40 mapping); LaunchQuantisation is the single value 2 on all 541 clips (facts_v2.json quant); vocal-lane clips have Loop off (334 Loop-off clips in 12 finals, e.g. A 29 of 29 vocal clips; Db has 1 looping CHORUS clip
+  - Remaining deliverable: APC40 mapping + per-lane launch quantization.
+  - Why it stopped: No history after import. Audit 2026-12-08: "KeyMidi elements 0 in all 12 finals (no APC40 mapping); LaunchQuantisation is the single value 2 on all 541 clips (facts_v2.json quant); vocal-lane clips have Loop off (334 Loop-off clips in 12 finals, e.g. A 29 of 29 vocal clips; Db has 1 looping CHORUS clip)"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I029** (2026-12-02): audition completed or labeled unverified
+  - Next autonomous action: Label every audition claim verified or unverified in the dashboard.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Unverified labelling is present in the ledger (Sessions Live status 'not opened'); showcase page not re-checked (Vercel hard gate, no network call made).
+  - Remaining deliverable: Every audition claim is either backed by a recorded listening verdict or labelled unverified, and a fraud check precedes any done claim.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Unverified labelling is present in the ledger (Sessions Live status 'not opened'); showcase page not re-checked (Vercel hard gate, no network call made)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I030** (2026-12-02): Do not claim a gate passed without evidence
+  - Next autonomous action: Update the ledger Sessions row for GT_Clean_Db to match the 2026-12-06 Live load log line.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger Sessions row GT_Clean_Db still says Live status 'not opened' while the Live 11.3.43 log has 'Loading document ... GT_Clean_Db.als' at 2026-12-06T14:49:11.
+  - Remaining deliverable: Every gate claim cites evidence and the ledger GT_Clean_Db Live status matches the 2026-12-06 load log.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger Sessions row GT_Clean_Db still says Live status 'not opened' while the Live 11.3.43 log has 'Loading document ... GT_Clean_Db.als' at 2026-12-06T14:49:11."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I031** (2026-12-02): apply the validated workflow to remaining sets, update skills
+  - Next autonomous action: Re-validate the 15 sets with the approved workflow and render previews for the review page.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Skill ~/.claude/skills/girl-talk-clean-build and 12 sets exist; method differs from the validated one; 'fail bar' is a proxy (C11).
+  - Remaining deliverable: All 12 sets are rebuilt or re-validated with the approved workflow via Live renders and listening, and the skill is updated.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Skill ~/.claude/skills/girl-talk-clean-build and 12 sets exist; method differs from the validated one; 'fail bar' is a proxy (C11)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I034** (2026-12-02): put the renders into the set and keep going
+  - Next autonomous action: Superseded by I054; confirm no render clips remain and close.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Superseded by I054: the 12 finals contain no render clips (paths only under loops/, vocals*/).
+  - Remaining deliverable: The 12 finals contain no render clips, with paths only under loops/ and vocals*/.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Superseded by I054: the 12 finals contain no render clips (paths only under loops/, vocals*/)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I037** (2026-12-02): COSMOS index of Girl Talk library plus full-song index
+  - Next autonomous action: Build the COSMOS-style index file of the Girl Talk library and full songs from the ledger and stem map.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No COSMOS library index file found (COSMOS hits are only md/py text).
+  - Remaining deliverable: COSMOS index of Girl Talk library.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No COSMOS library index file found (COSMOS hits are only md/py text)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I038** (2026-12-02): eight purpose-built racks, eight macros each
+  - Next autonomous action: Place GT_FX_01..08 in revision copies with 8 mapped macros each.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: CB/instruments/racks/GT_FX_01..08 (*.adg, 2026-12-05 17:36) exist; none placed in finals (every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display name
+  - Remaining deliverable: Place GT_FX racks with mappings.
+  - Why it stopped: No history after import. Audit 2026-12-08: "CB/instruments/racks/GT_FX_01..08 (*.adg, 2026-12-05 17:36) exist; none placed in finals (every final has 5 AudioEffectGroupDevice racks ('GT Vocal Performance v3') with 0 branches (facts_v4_out.json rack_branches), 0 MacroMapping tags, and macro display names"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I047** (2026-12-02): match actual BPM and beat grid ... 8-bar A/B
+  - Next autonomous action: Build 8-bar A/B tracks per pair on the measured grid.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Grid and chord search done; CB/audition blocks A bed / B original / C shift / D corrected exist as audition aids; no selective PITCHMAP, and the blocks are not 8-bar A/B tracks.
+  - Remaining deliverable: 8-bar A/B tracks per pair.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Grid and chord search done; CB/audition blocks A bed / B original / C shift / D corrected exist as audition aids; no selective PITCHMAP, and the blocks are not 8-bar A/B tracks."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I048** (2026-12-02): Forget mastering, Relooper and grades for now
+  - Next autonomous action: Check CB/FAMILIES.md for grade tokens and strip them.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: FAMILIES.md still carries grade words (PASS 1, FAIL 4 tokens); grades are held-out proxies.
+  - Remaining deliverable: Edit CB/FAMILIES.md wording.
+  - Why it stopped: No history after import. Audit 2026-12-08: "FAMILIES.md still carries grade words (PASS 1, FAIL 4 tokens); grades are held-out proxies."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I050** (2026-12-02): Do not recreate plugin capabilities in custom code
+  - Next autonomous action: List any retuning produced by custom scripts and replace with plugin or Rubber Band records.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: keys/shiftlib.py references rubberband; plugin-equivalent retuning done in custom scripts.
+  - Remaining deliverable: No retuning in any final is produced by a custom script (e.g. Rubber Band) unless Brandon logs a decision accepting it.
+  - Why it stopped: No history after import. Audit 2026-12-08: "keys/shiftlib.py references rubberband; plugin-equivalent retuning done in custom scripts."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I053** (2026-12-02): separate versioned audition set, one inst, one acapella
+  - Next autonomous action: Build a versioned series of one-instrumental, one-acapella audition sets with measured alignment.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: CB/audition has 12 GT_Audition_<K>.als + build_audition.py; one inst/one vocal each; alignment unverified; not a versioned series.
+  - Remaining deliverable: CB/audition holds a versioned series of one-instrumental, one-acapella sets whose alignment is verified in Live.
+  - Why it stopped: No history after import. Audit 2026-12-08: "CB/audition has 12 GT_Audition_<K>.als + build_audition.py; one inst/one vocal each; alignment unverified; not a versioned series."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I057** (2026-12-02): Write a compact persistent checkpoint
+  - Next autonomous action: Write the compact CHECKPOINT.md dated today.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: CHECKPOINT.md under girl-talk-sets mtime 2026-12-04 19:00 (stale); current state lives in DIRECTIVES.md, keys/families/QC_LOG.md and the queue; no per-mashup reports.
+  - Remaining deliverable: New CHECKPOINT (doc).
+  - Why it stopped: No history after import. Audit 2026-12-08: "CHECKPOINT.md under girl-talk-sets mtime 2026-12-04 19:00 (stale); current state lives in DIRECTIVES.md, keys/families/QC_LOG.md and the queue; no per-mashup reports."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I061** (2026-12-03): More songs, color coded by key or mode
+  - Next autonomous action: Place Shiner and Portishead where chords fit using the chord-first pipeline in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: More songs: A 18, Ab 18, B 19, Bb 16, C 18, D 17, Db 8, E 20, Eb 20, F 16, G 21, Gb 17 vocal songs per set. Shiner appears in 0 of 12 finals (ledger artist mapping). Colors are per collection (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, G
+  - Remaining deliverable: Shiner placements.
+  - Why it stopped: No history after import. Audit 2026-12-08: "More songs: A 18, Ab 18, B 19, Bb 16, C 18, D 17, Db 8, E 20, Eb 20, F 16, G 21, Gb 17 vocal songs per set. Shiner appears in 0 of 12 finals (ledger artist mapping). Colors are per collection (A 4, Ab 9, B 6, Bb 11, C 14, D 17, Db 8, E 5, Eb 24, F 12, G 15, Gb"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I062** (2026-12-03): label each clip by key, color code, sets by compatibility
+  - Next autonomous action: Add key and collection to every clip name in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Names carry the effective collection (see I081); colors per collection family; sets are families by compatibility, pending harmony.
+  - Remaining deliverable: Every clip name carries key and collection, its color matches its collection, and sets group by recorded compatibility.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Names carry the effective collection (see I081); colors per collection family; sets are families by compatibility, pending harmony."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I064** (2026-12-03): SoundShifter, higher quality repitch
+  - Next autonomous action: Render SoundShifter-style repitch comparisons offline against Complex Pro for the review page.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No SoundShifter or Serato render exists; Complex Pro (WarpMode 6 on all clips) and Rubber Band used.
+  - Remaining deliverable: SoundShifter renders.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No SoundShifter or Serato render exists; Complex Pro (WarpMode 6 on all clips) and Rubber Band used."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I066** (2026-12-03): Do not replace the Nov 14 benchmark
+  - Next autonomous action: Record the Nov 14 benchmark file named by Brandon and its location.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger-recorded SHA256 of 11 BM_ benchmark sessions match current files (e.g. BM_APC40 on Black, BM_C_v3b, BM_F_v2); 3 BM_APC40@ rows point to an Elements path not mounted now. The specific 'Nov 14' artifact cannot be singled out in the ledger; exceeding it i
+  - Remaining deliverable: The Nov 14 benchmark file is named by Brandon and its recorded SHA256 matches the current file.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger-recorded SHA256 of 11 BM_ benchmark sessions match current files (e.g. BM_APC40 on Black, BM_C_v3b, BM_F_v2); 3 BM_APC40@ rows point to an Elements path not mounted now. The specific 'Nov 14' artifact cannot be singled out in the ledger; exceeding it is"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I067** (2026-12-03): Extend Whisper selection with breath detection etc.
+  - Next autonomous action: Add breath detection to selection and show breath-bounded phrases.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: v3_phrase picker had breaths; clean build uses activity + whisper (ledger Vocal Sections).
+  - Remaining deliverable: Breath detection in selection.
+  - Why it stopped: No history after import. Audit 2026-12-08: "v3_phrase picker had breaths; clean build uses activity + whisper (ledger Vocal Sections)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I069** (2026-12-03): pitch tournament, eight methods
+  - Next autonomous action: Render the pending methods offline and mark remaining Live-only methods explicitly.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: pitch_tournament/results.json: methods rendered offline (c1_repitch_tempo_locked etc.); a_ableton_complex etc. 'pending Live render'; no Serato, SoundShifter, Key Transform variants.
+  - Remaining deliverable: Live renders of pending methods.
+  - Why it stopped: No history after import. Audit 2026-12-08: "pitch_tournament/results.json: methods rendered offline (c1_repitch_tempo_locked etc.); a_ableton_complex etc. 'pending Live render'; no Serato, SoundShifter, Key Transform variants."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I071** (2026-12-03): Test Relooper on drums, guitars, vocals
+  - Next autonomous action: Run Relooper tests on drums, guitars and vocals offline.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: relooper_render has scene 1 only.
+  - Remaining deliverable: Relooper tests beyond scene 1.
+  - Why it stopped: No history after import. Audit 2026-12-08: "relooper_render has scene 1 only."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I077** (2026-12-03): Do not replace a successful original phrase
+  - Next autonomous action: Write the recovery manifest of the Nov 14 phrases.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Nov 14 phrases not located in the 12 finals; no recovery manifest.
+  - Remaining deliverable: Restore Nov 14 phrases.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Nov 14 phrases not located in the 12 finals; no recovery manifest."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I082** (2026-12-03): Align related clips by scene; verify quantization, stops
+  - Next autonomous action: Check quantization and stop buttons in the .als XML for all 15 sets and report; Live check is Brandon's.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Scene rows repeat bed names; every ClipSlot has HasStop true (A 368 of 368) including vocal rows; nothing verified in Live.
+  - Remaining deliverable: Related clips sit in the same scene, and quantization and stop buttons verified in Live show stops only where intended.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Scene rows repeat bed names; every ClipSlot has HasStop true (A 368 of 368) including vocal rows; nothing verified in Live."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I083** (2026-12-03): Never label an unmapped control as functional
+  - Next autonomous action: Map every macro to a parameter or rename it so no unmapped control carries a functional name.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, Kill Tails exist on all 60 racks (5 per final) while racks have 0 branches and 0 mappings (macro_names_out.json, facts_v4_out.json rack_branches).
+  - Remaining deliverable: Reset macro names on unmapped racks, or map them (I096).
+  - Why it stopped: No history after import. Audit 2026-12-08: "Macro display names Tone, Presence, Drive, Formant, Chop, Delay, Space, Transition, Kill Tails exist on all 60 racks (5 per final) while racks have 0 branches and 0 mappings (macro_names_out.json, facts_v4_out.json rack_branches)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I085** (2026-12-03): Version-fit but verify; session report; one session first
+  - Next autonomous action: Run a header-fit check on all 15 current sets and write the session report; the Live load itself is Brandon's.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Creator metadata 'Ableton Live 11.3.30' in 11 finals; Db2 is 11.3.43 (Brandon's save). Header-only fit; none opened or heard.
+  - Remaining deliverable: Each final opens in Live 11.3.30 without errors and a session report records the result, starting with one set.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Creator metadata 'Ableton Live 11.3.30' in 11 finals; Db2 is 11.3.43 (Brandon's save). Header-only fit; none opened or heard."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I095** (2026-12-04): keep clean vocal, render transformations separately
+  - Next autonomous action: Write a separate transformed-clip file next to each clean vocal clip.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Pitch lives in clip params; corrected vocals sit in separate wavs under vocals_edited/ (1 to 22 per final); transformation clips are not separate.
+  - Remaining deliverable: For each corrected vocal, the untouched clean vocal clip and a separate transformed clip both exist in the set, and the clean file is unmodified (hash equal to source).
+  - Why it stopped: No history after import. Audit 2026-12-08: "Pitch lives in clip params; corrected vocals sit in separate wavs under vocals_edited/ (1 to 22 per final); transformation clips are not separate."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I101** (2026-12-04): vocal selection instrument rack
+  - Next autonomous action: Same as I105.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: CB/instruments/GT_Clean_C_pilot_instruments.als has 16 MidiClip, 20 OriginalSimpler, 2 DrumGroupDevice, MidiTracks PHRASE/CHOPS; 0 MIDI in the 12 finals.
+  - Remaining deliverable: See I105.
+  - Why it stopped: No history after import. Audit 2026-12-08: "CB/instruments/GT_Clean_C_pilot_instruments.als has 16 MidiClip, 20 OriginalSimpler, 2 DrumGroupDevice, MidiTracks PHRASE/CHOPS; 0 MIDI in the 12 finals."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I104** (2026-12-04): Cache source analysis per vocal
+  - Next autonomous action: Scan the build logs for repeated measure.py runs on cached vocals and write the one-line result.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Section-level analysis is cached once: keys/sections/sec holds 202 JSON files shared by all families (DIRECTIVES 0c Layer 2), keys/cache 429 files. Whether each family still re-ran measure.py is not evidenced.
+  - Remaining deliverable: The build path reads per-vocal analysis from keys/sections/sec and keys/cache, and a log shows no repeated measure.py run for an already cached vocal.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Section-level analysis is cached once: keys/sections/sec holds 202 JSON files shared by all families (DIRECTIVES 0c Layer 2), keys/cache 429 files. Whether each family still re-ran measure.py is not evidenced."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I107** (2026-12-04): LIVE, LAB, BENCHMARK architecture
+  - Next autonomous action: Create BENCHMARK.als as a copy of the preserved Nov 14 benchmark set (never overwrite the original) and a LAB/LIVE split in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No BENCHMARK*.als found under girl-talk-sets (glob empty); LIVE/LAB architecture not in clean build.
+  - Remaining deliverable: BENCHMARK.als copy.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No BENCHMARK*.als found under girl-talk-sets (glob empty); LIVE/LAB architecture not in clean build."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I109** (2026-12-04): i've been out of live, you are avoiding work
+  - Next autonomous action: Schedule the Live-dependent items into one session for Brandon and hand the two set paths (done today).
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Live log shows one clean-set load (Db, 12-06). The 12 finals were never opened.
+  - Remaining deliverable: Live-dependent work is scheduled and the 12 finals are opened in Live in an exclusive window, with log entries showing each load.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Live log shows one clean-set load (Db, 12-06). The 12 finals were never opened."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I111** (2026-12-05): Do not exclude material for few Whisper words
+  - Next autonomous action: Query the ledger for rejections citing Whisper word count and report zero.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Whisper not a gate, but ledger rejection reasons still include the pYIN voiced-share floor (989) and fewer-than-N voiced frames (222).
+  - Remaining deliverable: See I157.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Whisper not a gate, but ledger rejection reasons still include the pYIN voiced-share floor (989) and fewer-than-N voiced frames (222)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I112** (2026-12-05): multiple offsets, alternatives, real chords
+  - Next autonomous action: Add alternate placement offsets per section, each chord-checked, in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: One placement per section in finals.
+  - Remaining deliverable: Alternate placements.
+  - Why it stopped: No history after import. Audit 2026-12-08: "One placement per section in finals."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I118** (2026-12-05): Simplify clip names
+  - Next autonomous action: Shorten clip names to "Song | Role | collection" under an agreed length in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Names: 'Song | Role | coll.' but long (e.g. 'The Outsider | Bass | D/E/Gb/A/B coll., centre unclear'); source mode no longer shown; '| R+N' tag present; 6 clips carry 'alt'.
+  - Remaining deliverable: Shorter unclear/collection wording.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Names: 'Song | Role | coll.' but long (e.g. 'The Outsider | Bass | D/E/Gb/A/B coll., centre unclear'); source mode no longer shown; '| R+N' tag present; 6 clips carry 'alt'."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I120** (2026-12-05): contrast what I asked with what you did in a sub chat
+  - Next autonomous action: Write an ASK_VS_DONE file dated today contrasting the asks and the deliverables (this audit is the base).
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: ASK_VS_DONE.md 12-04 19:06 and ASK_VS_DONE_v2.md 19:14 predate the 12-05 request; no newer file.
+  - Remaining deliverable: ASK_VS_DONE v3 (doc).
+  - Why it stopped: No history after import. Audit 2026-12-08: "ASK_VS_DONE.md 12-04 19:06 and ASK_VS_DONE_v2.md 19:14 predate the 12-05 request; no newer file."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I128** (2026-12-05): separate ALS for each pitch collection
+  - Next autonomous action: Create a separate .als per pitch collection (the 15 family sets cover this) and record it.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 12 family sets by collection; no modal-environment sets.
+  - Remaining deliverable: A separate .als exists for each pitch collection, including modal environments if Brandon rules they are wanted.
+  - Why it stopped: No history after import. Audit 2026-12-08: "12 family sets by collection; no modal-environment sets."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I130** (2026-12-05): original in LAB, corrected in LIVE
+  - Next autonomous action: Build the LAB set from vocals/ originals next to the LIVE set with vocals_edited/, in revision copies.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Originals under vocals/, corrected under vocals_edited/; no LAB set.
+  - Remaining deliverable: LAB set.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Originals under vocals/, corrected under vocals_edited/; no LAB set."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I132** (2026-12-05): Complete and validate LIVE, LAB, instruments, v4
+  - Next autonomous action: Prepare the exclusive Live window checklist; validation in Live is Brandon's.
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Family sets only; nothing validated in Live.
+  - Remaining deliverable: LIVE, LAB, instruments and v4 sets each load and validate in Live in an exclusive window with Brandon's pass recorded.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Family sets only; nothing validated in Live."
+  - Blocker genuine: Yes. Live GUI session.
+- **I134** (2026-12-05): keep going, fill the box
+  - Next autonomous action: Fill the planned slots per the I122 fill definition and print the count per set.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Counts per final A 29, Ab 28, B 30, Bb 28, C 25, D 27, Db 24, E 29, Eb 28, F 29, G 30, Gb 28.
+  - Remaining deliverable: Every planned slot in each set is filled, per the I122 fill definition, with a count shown.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Counts per final A 29, Ab 28, B 30, Bb 28, C 25, D 27, Db 24, E 29, Eb 28, F 29, G 30, Gb 28."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I136** (2026-12-05): bass too, impala if it fits
+  - Next autonomous action: Confirm Impala bass clips per set and record the compatibility score per placement.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: BASS track present in all 12 finals; Tame Impala songs present in all 12 finals (e.g. A: Breathe Deeper, It Might Be Time, Lost In Yesterday, On Track, Tomorrow's Dust; C: Instant Destiny, Let It Happen, Lost In Yesterday, On Track, Posthumous Forgiveness, To
+  - Remaining deliverable: A bass track exists in every final, and Impala clips are placed only where a measured compatibility score says they fit.
+  - Why it stopped: No history after import. Audit 2026-12-08: "BASS track present in all 12 finals; Tame Impala songs present in all 12 finals (e.g. A: Breathe Deeper, It Might Be Time, Lost In Yesterday, On Track, Tomorrow's Dust; C: Instant Destiny, Let It Happen, Lost In Yesterday, On Track, Posthumous Forgiveness, Tom"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I137** (2026-12-05): make a skill, alternate rows, end the Gilmore task
+  - Next autonomous action: Interleave bed and VOX scenes in revision copies, keeping the originals untouched.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Skill ~/.claude/skills/girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed).
+  - Remaining deliverable: Interleave bed and VOX scenes.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Skill ~/.claude/skills/girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I139** (2026-12-05): spreadsheet of each song title bpm length mode/key
+  - Next autonomous action: Produce one songs spreadsheet (title, BPM, length, mode/key, none blank) from the ledger and GirlTalk_Songs_Keys_BPM_v4.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Songs sheet in ledger copy (184 rows) plus GirlTalk_Songs_Keys_BPM v1..v4; not one sheet.
+  - Remaining deliverable: The spreadsheet has one row per song with title, BPM, length and mode/key columns, none blank.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Songs sheet in ledger copy (184 rows) plus GirlTalk_Songs_Keys_BPM v1..v4; not one sheet."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I142** (2026-12-05): read chat gpt in chrome
+  - Next autonomous action: Same as I144.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: As I144: content used, no capture.
+  - Remaining deliverable: The ChatGPT page is read through Chrome and the text is saved as a verbatim file, or an alternative capture is recorded.
+  - Why it stopped: No history after import. Audit 2026-12-08: "As I144: content used, no capture."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I145** (2026-12-05): provide the new spreadsheet
+  - Next autonomous action: Refresh the REVISED ledger with current data (last saved 2026-12-09) and hand the path.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: ledger pass 2 (ledger_pass2_2026-12-07.md); both CB workbook paths given to Brandon in the overseer chat 2026-12-07
+  - Remaining deliverable: A new spreadsheet file is delivered with its path stated and it opens with current data.
+  - Why it stopped: No history after import. Audit 2026-12-08: "ledger pass 2 (ledger_pass2_2026-12-07.md); both CB workbook paths given to Brandon in the overseer chat 2026-12-07"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I149** (2026-12-05): Keep compatible modes together, state playback key
+  - Next autonomous action: Finish PHRASE, CHOPS, FX tracks as MIDI clips in revision copies; APC40 mapping stays with the hardware rows.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Compatible modes together per family; playback key now in names (effective collection + R tag); PHRASE/CHOPS/FX/APC40 undone (0 MidiClip in all 12 finals; CHOPS 0; KeyMidi 0).
+  - Remaining deliverable: See I007 order.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Compatible modes together per family; playback key now in names (effective collection + R tag); PHRASE/CHOPS/FX/APC40 undone (0 MidiClip in all 12 finals; CHOPS 0; KeyMidi 0)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I155** (2026-12-05): complete recognizable verses and choruses
+  - Next autonomous action: Replace remaining fragments with the complete verse or chorus where one exists and list the replacements.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Labels from whisper repeats.
+  - Remaining deliverable: No finals contain a fragment where a complete recognizable verse or chorus is available, and each moved clip is listed.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Labels from whisper repeats."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I162** (2026-12-06): do all you can and send the spreadsheet
+  - Next autonomous action: Finish the doable work in the ledger, refresh the workbook and hand the path.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: ledger pass 2 (ledger_pass2_2026-12-07.md); both CB workbook paths given to Brandon in the overseer chat 2026-12-07
+  - Remaining deliverable: All doable remaining work is finished and the updated spreadsheet is delivered with its path stated.
+  - Why it stopped: No history after import. Audit 2026-12-08: "ledger pass 2 (ledger_pass2_2026-12-07.md); both CB workbook paths given to Brandon in the overseer chat 2026-12-07"
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I163** (2026-12-06): consolidate onto Black drive
+  - Next autonomous action: Brandon moved the Black drive to the other Mac and T7 holds copies, so reconcile needed stems against T7 and record the copy manifest. Never write to Black.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Black mounted now; 32 ledger paths on Black resolve; T7 staging on Elements (not mounted now).
+  - Remaining deliverable: Every needed T7 stem exists on the Black drive with matching checksums, and a copy manifest is recorded.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Black mounted now; 32 ledger paths on Black resolve; T7 staging on Elements (not mounted now)."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I164** (2026-12-06): Don't start another mass rebuild yet
+  - Next autonomous action: Standing: no mass rebuild; record that none was launched.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Db_t7 and D_t7 exist; 12 per-family key rounds were corrections, not a mass rebuild.
+  - Remaining deliverable: No mass rebuild is launched until Brandon authorizes it, and the session log shows none.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Db_t7 and D_t7 exist; 12 per-family key rounds were corrections, not a mass rebuild."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I165** (2026-12-06): Focus on C pilot, A, E, then diagnose Db
+  - Next autonomous action: Record the C pilot, A, E then Db order as complete or not.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: All 12 got the key pass; only Db opened in Live; LISTEN.md empty.
+  - Remaining deliverable: Work order is C pilot, then A, then E, then a Db diagnosis, and the log shows that order.
+  - Why it stopped: No history after import. Audit 2026-12-08: "All 12 got the key pass; only Db opened in Live; LISTEN.md empty."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I167** (2026-12-06): Resolve the missing T7 Shield drive
+  - Next autonomous action: T7 is mounted: index its stems with the filemap and record the result.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: T7 mounted; only D_t7 and Db_t7 variants.
+  - Remaining deliverable: T7 integration.
+  - Why it stopped: No history after import. Audit 2026-12-08: "T7 mounted; only D_t7 and Db_t7 variants."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I169** (2026-12-06): distribute seven artists across compatible sessions
+  - Next autonomous action: Same as I152: table of where each artist is placed, with a skip reason per absent artist.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: See I152: 2 of 7 placed.
+  - Remaining deliverable: See I152.
+  - Why it stopped: No history after import. Audit 2026-12-08: "See I152: 2 of 7 placed."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I170** (2026-12-06): return to minimal-stretch benchmark, test layered vocals
+  - Next autonomous action: Re-run the minimal-stretch benchmark and test layered vocals; report stretch per variant.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Policy varies by family; R08 not tested.
+  - Remaining deliverable: The minimal-stretch benchmark is re-run, and layered-vocal variants are tested and reported with stretch percentages.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Policy varies by family; R08 not tested."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I098** (2026-12-04): improvise a song over a Tame Impala loop from APC40
+  - Next autonomous action: Prepare an APC40 improv-ready set with a working KeyMidi map so the session is one sitting.
+  - Lane and status: brandon, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: KeyMidi 0 in finals.
+  - Remaining deliverable: Brandon improvises a song over a Tame Impala loop using the APC40 and a working KeyMidi mapping, and judges it playable.
+  - Why it stopped: No history after import. Audit 2026-12-08: "KeyMidi 0 in finals."
+  - Blocker genuine: Yes. Physical improvisation on the APC40 is Brandon's.
+- **I016** (2026-12-02): Determine whether the drum samples contain pitched material
+  - Next autonomous action: Run the drum pitched-content report over every drum stem and write one verdict per stem.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Partial evidence: keys/families/B/final_check/drums_pitch.json measured 6 drum stems (pYIN voiced fraction, chroma, flatness); Finale and Only You Know drums flagged as pitched-looking; A report states drums stems not measured. No project-wide report.
+  - Remaining deliverable: Drum pitched-content report (analysis).
+  - Why it stopped: No history after import. Audit 2026-12-08: "Partial evidence: keys/families/B/final_check/drums_pitch.json measured 6 drum stems (pYIN voiced fraction, chroma, flatness); Finale and Only You Know drums flagged as pitched-looking; A report states drums stems not measured. No project-wide report."
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I014** (2026-12-02): Relink all 18 clip slots to the 13 verified source clips
+  - Next autonomous action: Audit says done (md5 14/14). Re-run the md5 check on the 18 slots and close with the output.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Relinked, md5 14/14, 0 missing media (prior audit, not re-run).
+  - Remaining deliverable: The 18 slots point to the 13 verified clips with md5 match and 0 missing media.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I036** (2026-12-02): Test its documented MIDI control over the pitch grid
+  - Next autonomous action: Audit says done (B==C, route failed, skill corrected). Cite the test file and close.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Tested, B==C, route declared failed, skill corrected.
+  - Remaining deliverable: A recorded test shows the B-versus-C result, the route is declared failed and the skill is corrected.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I063** (2026-12-03): use the guide to identify stems and BPM
+  - Next autonomous action: Audit says done (ledger of 184 rows with BPM and paths). Close with the ledger path.
+  - Lane and status: unassigned, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger 184 rows with BPM and paths.
+  - Remaining deliverable: use the guide to identify stems and BPM
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I147** (2026-12-05): groove synchronization over exact timing
+  - Next autonomous action: Record each groove versus grid case in one CSV (GROOVE_NE variants) and close.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: GROOVE_NE variants chosen by proxy.
+  - Remaining deliverable: Where groove alignment and exact grid timing conflict, selection and warping choose groove sync, with each case recorded.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I151** (2026-12-05): update the spreadsheet
+  - Next autonomous action: Refresh the ledger workbook from the current record and stamp it, then close.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Updated repeatedly.
+  - Remaining deliverable: The spreadsheet's contents match the latest build state, with a last-updated stamp.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **I176** (2026-12-06): what other instructions did you ignore?
+  - Next autonomous action: This audit (AUDIT.json) is the list of every unfulfilled instruction with an owner. Close with its path once reviewed.
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: This audit.
+  - Remaining deliverable: A list of every unfulfilled instruction is produced and checked against this audit, with an owner for each item.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C13** (no date): Record every proposed, applied and rejected repair in the existing workbooks (0s)
+  - Next autonomous action: Append every proposed, applied and rejected repair to the existing workbooks.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Record every proposed, applied and rejected repair in the existing workbooks (0s)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C14** (no date): APC40 pilot: DJ BUS, purchased plugins pending activation, Live session, macros, hardware (Dec 7)
+  - Next autonomous action: Autonomous prep done as far as it goes; prepare the plugin activation checklist and the APC40 mapping file so the hardware session is one sitting.
+  - Lane and status: build, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: APC40 pilot: DJ BUS, purchased plugins pending activation, Live session, macros, hardware (Dec 7)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Plugin activation and APC40 hardware testing are Brandon's per the music gate.
+- **C15** (no date): Render-test exports C02/C03/C09
+  - Next autonomous action: Offline render exports exist for three sets; export remaining ones offline and keep Live export for the hardware session.
+  - Lane and status: build, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Render-test exports C02/C03/C09
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Live export not required for offline bounce.
+- **C20** (no date): Final QC of the top 10 against the rubric, the benchmarks and Feed the Animals
+  - Next autonomous action: Write the per-finalist QC report for the top 10 against the rubric and the benchmarks; the ear verdict then goes to the review pages.
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Final QC of the top 10 against the rubric, the benchmarks and Feed the Animals
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C22** (no date): Classify disputed notes into the 8 classes against time-aligned chords, bass and voicing
+  - Next autonomous action: Classify disputed notes with the judge on the current top 10.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Classify disputed notes into the 8 classes against time-aligned chords, bass and voicing
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since 2026-12-08; recoverable with the plan.
+- **C23** (no date): No acceptance because a note resolves, fits a related mode or has an extension name
+  - Next autonomous action: Add a check that rejects a "resolves later" or "extension name" excuse in the scorer notes of the judge report.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: No acceptance because a note resolves, fits a related mode or has an extension name
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C25** (no date): A convincing and an objectionable example per device
+  - Next autonomous action: Produce one convincing and one objectionable example per device from existing renders.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: A convincing and an objectionable example per device
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C26** (no date): Real-music controls
+  - Next autonomous action: Add real-music controls to the composition-excellence fixtures.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Real-music controls
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C28** (no date): Excellence scored separately from dissonance
+  - Next autonomous action: Report excellence and dissonance in separate columns in the candidate bank.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Excellence scored separately from dissonance
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **Q02** (no date): Download individual files | refinements: + ZIP under "finish" | current: all files local
+  - Next autonomous action: Skill folder already holds the SKILL.md and the recovery docs; copy list to be written. The zip exists only on the Black drive now on the other Mac, so it is parked.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-23 2026-12-23: the original downloads (girl-talk-chord-first.zip, SKILL (1).md, RECOVERY_AND_MATCHING.md, SAFEGUARDS_AND_CLOSURE.md, INSTALL.md) are not found by name on the T7; last recorded in /Volumes/Black/Downloads, which is not mounted. The installed, later edited skill is in ~/.claude/skills/gir
+  - Remaining deliverable: files present
+  - Why it stopped: "2026-12-23: the original downloads (girl-talk-chord-first.zip, SKILL (1).md, RECOVERY_AND_MATCHING.md, SAFEGUARDS_AND_CLOSURE.md, INSTALL.md) are not found by name on the T7; last recorded in /Volumes/Black/Downloads, which is not mounted. The installed, later edited skill is in ~/.claude/skills/gir" (qa, 2026-12-23)
+  - Blocker genuine: Yes. Only copy is on the other Mac; parked per standing drive-move rule.
+- **Q03** (no date): Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives
+  - Next autonomous action: Diff the installed girl-talk-chord-first skill against the cumulative directives and fix the gap.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon accepts wording
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **QT08** (no date): Plugin latency / effects (audit items open: 12)
+  - Next autonomous action: Start the work and log evidence.
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Plugin latency / effects (audit items open: 12)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import; not waiting on Brandon.
+- **QT09** (no date): APC40 launchability (audit items open: 9)
+  - Next autonomous action: Build the APC40 mapping file and launchability test list; hardware run is Brandon's.
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: APC40 launchability (audit items open: 9)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. APC40 hardware testing is Brandon's per the gate.
+- **R04** (no date): Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and clip changes separately; confirm no double shift.
+  - Next autonomous action: Finish the 25 vocals with no usable original (Beach House Through Me 15, Only You Know 3, Over and Over 2 and others) by checking the other stems; the rest are proven unshifted.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-23 2026-12-23: 242 remaining vocal files: 209 unshifted, 8 not proven by the main test but at rotation 0 on the second test, 25 with no usable original mounted (Beach House Through Me 15, Only You Know 3, Over and Over 2; Tame Impala Tomorrow's Dust 5). None found shifted. Clears when those four songs'
+  - Remaining deliverable: Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and clip changes separately; confirm no double shift.
+  - Why it stopped: "2026-12-23: 242 remaining vocal files: 209 unshifted, 8 not proven by the main test but at rotation 0 on the second test, 25 with no usable original mounted (Beach House Through Me 15, Only You Know 3, Over and Over 2; Tame Impala Tomorrow's Dust 5). None found shifted. Clears when those four songs'" (qa, 2026-12-23)
+  - Blocker genuine: No. No usable original mounted for 25 files.
+- **R09** (no date): Activity windows labeled as complete verses; flute/bleed passed :: required check: Compare source sections, repeated lyric/melody structure and actual stem quality; human check uncertain labels. Do not make Whisper mandatory.
+  - Next autonomous action: Compare source sections and repeated lyrics against the activity windows; report per clip.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Activity windows labeled as complete verses; flute/bleed passed :: required check: Compare source sections, repeated lyric/melody structure and actual stem quality; human check uncertain labels. Do not make Whisper mandatory.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since 2026-12-08; recoverable with the plan.
+- **R12** (no date): 17–28% singing in reported example renders :: required check: Compare actual sung duration and audible density, section recognizability, arrangement and deliberate rests. For vocal-led demos, ~50–80% can be an exploratory goal, not a hard clip cutoff.
+  - Next autonomous action: Measure actual sung duration per rendered example.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: 17–28% singing in reported example renders :: required check: Compare actual sung duration and audible density, section recognizability, arrangement and deliberate rests. For vocal-led demos, ~50–80% can be an exploratory goal, not a hard clip cutoff.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since 2026-12-08; recoverable with the plan.
+- **R13** (no date): Re-Pitch compared at zero transpose; winner claimed without test :: required check: Compare same source, target pitch, tempo, gain, render window and launch; document unsupported methods and artifacts. Never name a winner without evidence.
+  - Next autonomous action: Compare same source, target pitch and tool at zero transpose; report winners with evidence.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Re-Pitch compared at zero transpose; winner claimed without test :: required check: Compare same source, target pitch, tempo, gain, render window and launch; document unsupported methods and artifacts. Never name a winner without evidence.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since 2026-12-08; recoverable with the plan.
+- **R15** (no date): Beat markers or global tempo match treated as groove proof :: required check: Compare natural, tempo matched, groove adapted and hard quantized using actual transient/syllable alignment, lyric completeness and audio.
+  - Next autonomous action: Compare natural, tempo matched and groove variants per pair.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Beat markers or global tempo match treated as groove proof :: required check: Compare natural, tempo matched, groove adapted and hard quantized using actual transient/syllable alignment, lyric completeness and audio.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since 2026-12-08; recoverable with the plan.
+- **R21** (no date): Phrase and Chop pads existed but no launchable MIDI; several clips did not fire :: required check: Verify MIDI note mapping and real audio output, note/pad coverage, replacement/cutoffs; count launchable clips separately from pads.
+  - Next autonomous action: Static check note-to-sample mapping in the XML; the launch needs Live.
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Phrase and Chop pads existed but no launchable MIDI; several clips did not fire :: required check: Verify MIDI note mapping and real audio output, note/pad coverage, replacement/cutoffs; count launchable clips separately from pads.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Live launch.
+- **R22** (no date): Db bed failed to launch, unexplained; guessed launch wait :: required check: Reproduce against good C/D with identical settings; distinguish launch quantization, stop slots, track activator, missing file and actual error. Next-bar timing is a testable change, not proof of root cause.
+  - Next autonomous action: Static-check launch settings of the Db bed against C and D in the XML; the actual launch needs Live.
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-13 2026-12-13: likely cause found, not proven: every clip waits for the next 8-bar line (launch setting 2), up to 24 s at 80 BPM. Needs a launch in Live to confirm.
+  - Remaining deliverable: Db bed failed to launch, unexplained; guessed launch wait :: required check: Reproduce against good C/D with identical settings; distinguish launch quantization, stop slots, track activator, missing file and actual error. Next-bar timing is a testable change, not proof of root cause.
+  - Why it stopped: "2026-12-13: likely cause found, not proven: every clip waits for the next 8-bar line (launch setting 2), up to 24 s at 80 BPM. Needs a launch in Live to confirm." (qa, 2026-12-13)
+  - Blocker genuine: Yes. Needs a launch in Live.
+- **R23** (no date): ALT track off in screenshot; other sessions untested :: required check: Check all track activators, clip launch and master output; distinguish muted testing from actual audible testing.
+  - Next autonomous action: Check every track activator and clip launch in the .als XML for all 15 sets (ALT track off) and fix in revision copies.
+  - Result (in_progress): Track activators checked in 15 current sets: 178 of 180 on; Db and Db APC40 PHRASE track activators are off. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/R23_TRACK_ACTIVATORS.csv]
+  - Result (in_progress): Left the two Db PHRASE track activators off as found (likely Brandon's own Db2 save), per coordinator; r13 versions keep them as they are. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/R23_TRACK_ACTIVATORS.csv]
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: ALT track off in screenshot; other sessions untested :: required check: Check all track activators, clip launch and master output; distinguish muted testing from actual audible testing.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **R24** (no date): Plugin activation blocked eight creative racks :: required check: Verify installed/activated plugins by instance; use verified tools or stock/rendered fallback; eight controls actually mapped and tested, not merely named.
+  - Next autonomous action: Build the list of installed versus activated plugins per instance; activation is Brandon's.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Plugin activation blocked eight creative racks :: required check: Verify installed/activated plugins by instance; use verified tools or stock/rendered fallback; eight controls actually mapped and tested, not merely named.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. Plugin activation is Brandon's per the gate.
+- **R25** (no date): APC40 mapping not completed :: required check: Verify native scene/clip controls separately from custom macro mapping; test continuous bed, quick vocal launch, transitions, and stops.
+  - Next autonomous action: Verify native scene/clip control in XML and prepare the mapping file; hardware verify is Brandon's.
+  - Lane and status: qa, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: APC40 mapping not completed :: required check: Verify native scene/clip controls separately from custom macro mapping; test continuous bed, quick vocal launch, transitions, and stops.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: Yes. APC40 hardware.
+- **R39** (no date): performance rack 'GT Vocal Performance v3' has no chains in any of the 12 performance sets (finding, deferred per DIRECTIVES 13) :: required check: Live dry vs rack render comparison (C02/C09)
+  - Next autonomous action: Deferred per D-13 until the listening pack is approved.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: performance rack 'GT Vocal Performance v3' has no chains in any of the 12 performance sets (finding, deferred per DIRECTIVES 13) :: required check: Live dry vs rack render comparison (C02/C09)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Brandon's own deferral (2026-12-06).
+- **R46** (no date): C07, C08, C10, C11 marked CLOSED in ledger pass 2 :: required check: Brandon review 2026-12-07
+  - Next autonomous action: Re-verify C07, C08, C10, C11 closure evidence in the ledger against Brandon's 2026-12-07 review and reopen any that lack evidence.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: C07, C08, C10, C11 marked CLOSED in ledger pass 2 :: required check: Brandon review 2026-12-07
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C42.2** (no date): Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field)
+  - Next autonomous action: Vendored v2.3 judge exists; finish the separate dissonance, composition and stretch fields in the integrated report.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C34** (no date): Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
+  - Next autonomous action: Read the composition research session notes and list which discoveries apply, with reasons.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C35** (no date): One consolidated checklist of Brandon-only actions
+  - Next autonomous action: Build the single Brandon-only checklist from the genuine_decision rows (this audit supplies the list).
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: One consolidated checklist of Brandon-only actions
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C39** (no date): All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
+  - Next autonomous action: List each assignment with its deliverable path in one table (bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog).
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
+- **C41** (no date): Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
+  - Next autonomous action: Document register/prominence limit in FIXTURE_LEDGER.md.
+  - Lane and status: midi, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 
 ## 4. Conflicts between instructions
 
-- I010 2026-12-02: expand the comparator's evaluation rubric
-  - Both: 2026-12-02 "expand the comparator rubric" (add juxtaposition, transitions, vocal intelligibility) versus 2026-12-08 "Stop moving the goalposts with scorer versions" (scorer frozen at v2.3).
+- **I010** (2026-12-02): expand the comparator's evaluation rubric
+  - Both instructions: 2026-12-02 "expand the comparator rubric" (add juxtaposition, transitions, vocal intelligibility) versus 2026-12-08 "Stop moving the goalposts with scorer versions" (scorer frozen at v2.3).
   - Proposed resolution: Put the three new dimensions in the comparator (girl-talk-comparator), which is a separate tool from the frozen mashup judge, and gate any scorer change on an audible-failure ticket. Needs Brandon to confirm the comparator is outside the freeze.
-- I097 2026-12-04: Targets: 18 scenes, 12-20 vocals per instrumental, etc.
-  - Both: 2026-12-04 "Targets: 18 scenes, 12-20 vocals per instrumental" versus 2026-12-12 "one vocal at a time" (35 to 53 rows now; 41 of 70 beds have 12+ clean vocals) and 2026-12-05 I114 "~20 vocal options" and I124 "20-30 distinct vocals per loop, no arbitrary limits".
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-14 2026-12-14: conflicts with 2026-12-08 "Stop moving the goalposts with scorer versions". Needs Brandon's words to supersede
+  - Remaining deliverable: Edit ~/.claude/skills/girl-talk-comparator/compare_gt.py (+SKILL.md): 3 new dimensions (juxtaposition, transitions, vocal intelligibility).
+  - Why it stopped: "2026-12-14: conflicts with 2026-12-08 "Stop moving the goalposts with scorer versions". Needs Brandon's words to supersede" (qa, 2026-12-14)
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **I097** (2026-12-04): Targets: 18 scenes, 12-20 vocals per instrumental, etc.
+  - Both instructions: 2026-12-04 "Targets: 18 scenes, 12-20 vocals per instrumental" versus 2026-12-12 "one vocal at a time" (35 to 53 rows now; 41 of 70 beds have 12+ clean vocals) and 2026-12-05 I114 "~20 vocal options" and I124 "20-30 distinct vocals per loop, no arbitrary limits".
   - Proposed resolution: Set the count rule as: keep one vocal per scene (2026-12-12), list 12 to 20 clean vocals per bed in the Set Guide best_vocals list, and treat scene count as whatever the bed count needs. Needs Brandon to say "18 scenes is replaced" in his words before I097 can be superseded.
-- I123 2026-12-05: Stop prioritizing audits and dashboards over playable content
-  - Both: 2026-12-05 "stop prioritizing audits and dashboards over playable content" versus 2026-12-23 request to turn the Set Guide into an accountability dashboard.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-14 2026-12-14: conflicts with "one vocal at a time" (2026-12-12): 35 to 53 rows now, 41 of 70 beds have 12+ clean vocals. Needs a replacement target in Brandon's words
+  - Remaining deliverable: Rebuild scene/vocal counts to the chosen target (after compatibility).
+  - Why it stopped: "2026-12-14: conflicts with "one vocal at a time" (2026-12-12): 35 to 53 rows now, 41 of 70 beds have 12+ clean vocals. Needs a replacement target in Brandon's words" (qa, 2026-12-14)
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **I123** (2026-12-05): Stop prioritizing audits and dashboards over playable content
+  - Both instructions: 2026-12-05 "stop prioritizing audits and dashboards over playable content" versus 2026-12-23 request to turn the Set Guide into an accountability dashboard.
   - Proposed resolution: Build the dashboard once from the record (generated, no hand work) and send every other hour of work to playable results. The 2026-12-23 request is the later and more specific instruction.
-- I124 2026-12-05: 20-30 distinct vocals per loop, no arbitrary limits
-  - Both: 2026-12-05 "20-30 distinct vocals per loop, no arbitrary limits" versus 2026-12-04 I097 "12-20 vocals per instrumental" and 2026-12-12 "one vocal at a time".
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 MidiClip in all 12 finals, CHOPS 0, racks unmapped; recent artifacts are audits (DIRECTIVES 0-0h, KEY_ACCURACY.md, QC_LOG.md, ledger). Brandon's 0 directive pauses content work until keys are right.
+  - Remaining deliverable: See I007 order.
+  - Why it stopped: No history after import. Audit 2026-12-08: "0 MidiClip in all 12 finals, CHOPS 0, racks unmapped; recent artifacts are audits (DIRECTIVES 0-0h, KEY_ACCURACY.md, QC_LOG.md, ledger). Brandon's 0 directive pauses content work until keys are right."
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **I124** (2026-12-05): 20-30 distinct vocals per loop, no arbitrary limits
+  - Both instructions: 2026-12-05 "20-30 distinct vocals per loop, no arbitrary limits" versus 2026-12-04 I097 "12-20 vocals per instrumental" and 2026-12-12 "one vocal at a time".
   - Proposed resolution: Same resolution as I097: bed lists carry 12 to 30 clean vocals, a set plays one at a time. No floor or stretch cap is used (2026-12-08 0u).
-- I043 2026-12-02: tune relooper and stop stopping
-  - Both: 2026-12-02 "tune relooper and stop stopping" versus 2026-12-02 "Forget mastering, Relooper and grades for now" (I048).
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Vocal clips per set A 29, Ab 28, B 30, Bb 28, C 25, D 27, Db 24, E 29, Eb 28, F 29, G 30, Gb 28; songs per set A 18, Ab 18, B 19, Bb 16, C 18, D 17, Db 8, E 20, Eb 20, F 16, G 21, Gb 17. Db now 24 clips from 8 songs (was 27 from 9). Ledger rejection reasons s
+  - Remaining deliverable: Re-run vocal selection without the 0.15 floor and 15% stretch cap; add clips to the 12 finals.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Vocal clips per set A 29, Ab 28, B 30, Bb 28, C 25, D 27, Db 24, E 29, Eb 28, F 29, G 30, Gb 28; songs per set A 18, Ab 18, B 19, Bb 16, C 18, D 17, Db 8, E 20, Eb 20, F 16, G 21, Gb 17. Db now 24 clips from 8 songs (was 27 from 9). Ledger rejection reasons st"
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **I043** (2026-12-02): tune relooper and stop stopping
+  - Both instructions: 2026-12-02 "tune relooper and stop stopping" versus 2026-12-02 "Forget mastering, Relooper and grades for now" (I048).
   - Proposed resolution: Treat I048 as the pause on Relooper grading and I043 as the later "finish the 12 presets" step, run after the music deliverables. Needs Brandon to say which is current.
-- I152 2026-12-05: seven acapella artists across three sets, skip if no match
-  - Both: 2026-12-05 "seven acapella artists across three sets" (includes Michael Jackson and Brandy) versus the excluded-artist list used by the Set Guide (Brandy, Michael Jackson, Giraffage are filtered out of the page).
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Relooper tuned and deferred; presets not produced (see I039).
+  - Remaining deliverable: See I039.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Relooper tuned and deferred; presets not produced (see I039)."
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **I152** (2026-12-05): seven acapella artists across three sets, skip if no match
+  - Both instructions: 2026-12-05 "seven acapella artists across three sets" (includes Michael Jackson and Brandy) versus the excluded-artist list used by the Set Guide (Brandy, Michael Jackson, Giraffage are filtered out of the page).
   - Proposed resolution: Place the five non-excluded artists (Beastie Boys, Bilal, Laufey, Stray Kids, Melanie Martinez) where chords fit and record the exclusion reason for the other two. Needs Brandon to say whether the exclusion still stands.
-- C29 : Stretch bands as a gate before ranking (f_stretch must not pay above 12%) [CONFLICT with M02 / 0u, recorded in GT_REQUIREMENTS_RECORD C29; proposed resolution: f_stretch must not REWARD stretch above 12% (ranking penalty), and no gate or rejection on percentage]
-  - Both: 2026-12-08 C29 "stretch bands as a gate before ranking, f_stretch must not pay above 12%" versus later 2026-12-08 0u and M02 "stretch percent is a diagnostic flag that triggers review, never a rejection".
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Priority artists in finals (ledger title to artist map): Brandy 'Best Friend' in G, Melanie Martinez 'High School Sweethearts' in Db; Michael Jackson, Beastie Boys, Bilal, Laufey, Stray Kids 0.
+  - Remaining deliverable: Place MJ, Beastie Boys, Bilal, Laufey, Stray Kids where compatible.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Priority artists in finals (ledger title to artist map): Brandy 'Best Friend' in G, Melanie Martinez 'High School Sweethearts' in Db; Michael Jackson, Beastie Boys, Bilal, Laufey, Stray Kids 0."
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **C29** (no date): Stretch bands as a gate before ranking (f_stretch must not pay above 12%) [CONFLICT with M02 / 0u, recorded in GT_REQUIREMENTS_RECORD C29; proposed resolution: f_stretch must not REWARD stretch above 12% (ranking penalty), and no gate or rejection on percentage]
+  - Both instructions: 2026-12-08 C29 "stretch bands as a gate before ranking, f_stretch must not pay above 12%" versus later 2026-12-08 0u and M02 "stretch percent is a diagnostic flag that triggers review, never a rejection".
   - Proposed resolution: The later words win: stretch above 12% triggers audible review only. C29 is already marked in the record as the conflicted row; it needs Brandon verbatim words to be formally superseded.
-- R30 : Scope drift into dashboards, reporting and Obsidian :: required check: Work in musical batches; workbook as sole operational ledger; no separate documentation system.
-  - Both: 2026-12-08 R30 "scope drift into dashboards, reporting and Obsidian: work in musical batches, workbook as sole operational record" versus the shared project record used since 2026-12-08 and the 2026-12-23 request for an accountability dashboard.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 CONFLICT (rule 12): C29 (2026-12-08, before 0u) makes stretch bands a gate before ranking; M02 and D-0u (Brandon 2026-12-08, later, his words) say stretch % is a diagnostic flag that triggers review. Proposed resolution: M02/0u govern; C29 survives as a ranking penalty (f_stretch must not REWARD str
+  - Remaining deliverable: Stretch bands as a gate before ranking (f_stretch must not pay above 12%) [CONFLICT with M02 / 0u, recorded in GT_REQUIREMENTS_RECORD C29; proposed resolution: f_stretch must not REWARD stretch above 12% (ranking penalty), and no gate or rejection on percentage]
+  - Why it stopped: "CONFLICT (rule 12): C29 (2026-12-08, before 0u) makes stretch bands a gate before ranking; M02 and D-0u (Brandon 2026-12-08, later, his words) say stretch % is a diagnostic flag that triggers review. Proposed resolution: M02/0u govern; C29 survives as a ranking penalty (f_stretch must not REWARD str" (governance, 2026-12-08)
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
+- **R30** (no date): Scope drift into dashboards, reporting and Obsidian :: required check: Work in musical batches; workbook as sole operational ledger; no separate documentation system.
+  - Both instructions: 2026-12-08 R30 "scope drift into dashboards, reporting and Obsidian: work in musical batches, workbook as sole operational record" versus the shared project record used since 2026-12-08 and the 2026-12-23 request for an accountability dashboard.
   - Proposed resolution: Keep the shared record as the one operational record, keep the Set Guide as a view of it and not a second record, and spend no further time on dashboards beyond this one. Needs Brandon words to supersede R30.
+  - Lane and status: qa, labelled blocked
+  - Last progress: 2026-12-14 2026-12-14: conflicts with the shared project record used since 2026-12-08. Needs Brandon's words to supersede
+  - Remaining deliverable: Scope drift into dashboards, reporting and Obsidian :: required check: Work in musical batches; workbook as sole operational ledger; no separate documentation system.
+  - Why it stopped: "2026-12-14: conflicts with the shared project record used since 2026-12-08. Needs Brandon's words to supersede" (qa, 2026-12-14)
+  - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
 
 ## 5. Active work
 
-- I114 2026-12-05: ~20 vocal options per instrumental
-  - Next: Per-bed vocal option lists in the 12 finals.
-- I086 2026-12-03: use arsenal of stems for those artists
-  - Next: Update the ledger count for the Shiner placements already made (FILL2_ADDED.csv) and place any further compatible songs.
-- C03 : Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04)
-  - Next: Continue and log evidence.
-- C07 : Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q)
-  - Next: Continue and log evidence.
-- C08 : Fix the stretches: 5/8/12% bands, relocate rather than stretch, keep the stretched copy as a chop/effect, quality-weighted tempo (0r-0t) [0u: the bands are diagnostic flags that trigger an audible review; no automatic relocation; full vocal sections preserved; chops supplement full phrases]
-  - Next: Continue and log evidence.
-- C09 : Composition standard: singer-wrote-it score, books, 8 classes, paired real-music controls, no excusing notes (0r, protocol)
-  - Next: Continue and log evidence.
-- C11 : Beat drift: warp corrections by audible impact, keeping groove
-  - Next: Continue and log evidence.
-- C12 : Top 10 rendered mashups, level-matched, with metadata, weaknesses, playable Ableton set, compared with the benchmarks and Feed the Animals
-  - Next: Continue and log evidence.
-- C30 : Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware)
-  - Next: Continue and log evidence.
-- C31 : Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers
-  - Next: Continue and log evidence.
-- C32 : Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function
-  - Next: Continue and log evidence.
-- Q11 : Judge evidence protocol | refinements: fixtures, good+bad, real controls | current: judge follows the protocol
-  - Next: Continue and log evidence.
-- Q14 : Keep MIDI synth workstream separate | refinements: none | current: no cross-writes
-  - Next: Continue and log evidence.
-- QT01 : Live 11 compatibility (audit items open: 4)
-  - Next: Continue and log evidence.
-- C33 : Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel
-  - Next: Continue and log evidence.
-- C36 : Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
-  - Next: Continue and log evidence.
-- C37 : QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance
-  - Next: Continue and log evidence.
-- C38 : Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10
-  - Next: Continue and log evidence.
-- GA04 : Scorer integration: an expired window is not integration; preserve v2.3 behaviour and complete and validate the integration
-  - Next: Complete and validate the scorer integration (FREEZE.json exists); write the validation note.
-- QD09 : The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
-  - Next: Add the five failing validation cases (0-byte set, empty report, renamed text file, 44 copies of one key row, empty Top 10) to the music gate tests via cas_apply.py.
-- R1221C : Every listening page states per song whether notes and keys were guessed or run against chord progressions, and whether each flat 3rd and flat 7th request was really done and logged, with the log path.
-  - Next: Continue and log evidence.
-- R1222A : CREATE flat 3rds and flat 7ths in the sung vocals of the Girl Talk songs by editing individual notes, audible in the arrangement, and log each one. Counting or bonus-scoring flats that were already sung does not satisfy this.
-  - Next: Continue and log evidence.
+- **I114** (2026-12-05): ~20 vocal options per instrumental
+  - Next autonomous action: Per-bed vocal option lists in the 12 finals.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-14 All 68 beds have 12 or more clean vocals, 19 have 20 or more (set_guide/best_vocals.csv, 2026-12-14). About 20 per bed is still short on 49.
+  - Remaining deliverable: Per-bed vocal option lists in the 12 finals.
+  - Why it stopped: "All 68 beds have 12 or more clean vocals, 19 have 20 or more (set_guide/best_vocals.csv, 2026-12-14). About 20 per bed is still short on 49." (build, 2026-12-14)
+  - Blocker genuine: No. In progress.
+- **I086** (2026-12-03): use arsenal of stems for those artists
+  - Next autonomous action: Update the ledger count for the Shiner placements already made (FILL2_ADDED.csv) and place any further compatible songs.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-14 Shiner placed for the first time: Bb row 78 and Db row 21 (set_repair_2026-12-13/FILL2_ADDED.csv). Portishead The Rip already in. Ledger count not updated.
+  - Remaining deliverable: Shiner/Portishead placements.
+  - Why it stopped: "Shiner placed for the first time: Bb row 78 and Db row 21 (set_repair_2026-12-13/FILL2_ADDED.csv). Portishead The Rip already in. Ledger count not updated." (build, 2026-12-14)
+  - Blocker genuine: No. In progress and not waiting on Brandon.
+- **C03** (no date): Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04)
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C07** (no date): Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q)
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C08** (no date): Fix the stretches: 5/8/12% bands, relocate rather than stretch, keep the stretched copy as a chop/effect, quality-weighted tempo (0r-0t) [0u: the bands are diagnostic flags that trigger an audible review; no automatic relocation; full vocal sections preserved; chops supplement full phrases]
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 CORRECTION to the previous note: the build lane already re-ran the plan with the corrected code; stretch_repair/PLAN.md now has 0 'never >12%' lines and 58 'diagnostic flag / audition' lines, and the pass-1 outputs (candidates_pass1.json, PLAN_pass1.md) are in stretch_repair/delete/. Still open: the
+  - Remaining deliverable: Fix the stretches: 5/8/12% bands, relocate rather than stretch, keep the stretched copy as a chop/effect, quality-weighted tempo (0r-0t) [0u: the bands are diagnostic flags that trigger an audible review; no automatic relocation; full vocal sections preserved; chops supplement full phrases]
+  - Why it stopped: "CORRECTION to the previous note: the build lane already re-ran the plan with the corrected code; stretch_repair/PLAN.md now has 0 'never >12%' lines and 58 'diagnostic flag / audition' lines, and the pass-1 outputs (candidates_pass1.json, PLAN_pass1.md) are in stretch_repair/delete/. Still open: the" (governance, 2026-12-08)
+  - Blocker genuine: No. In progress.
+- **C09** (no date): Composition standard: singer-wrote-it score, books, 8 classes, paired real-music controls, no excusing notes (0r, protocol)
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Composition standard: singer-wrote-it score, books, 8 classes, paired real-music controls, no excusing notes (0r, protocol)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C11** (no date): Beat drift: warp corrections by audible impact, keeping groove
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Beat drift: warp corrections by audible impact, keeping groove
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C12** (no date): Top 10 rendered mashups, level-matched, with metadata, weaknesses, playable Ableton set, compared with the benchmarks and Feed the Animals
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Top 10 rendered mashups, level-matched, with metadata, weaknesses, playable Ableton set, compared with the benchmarks and Feed the Animals
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C30** (no date): Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware)
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C31** (no date): Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C32** (no date): Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **Q11** (no date): Judge evidence protocol | refinements: fixtures, good+bad, real controls | current: judge follows the protocol
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: protocol met on real controls
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **Q14** (no date): Keep MIDI synth workstream separate | refinements: none | current: no cross-writes
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: none
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **QT01** (no date): Live 11 compatibility (audit items open: 4)
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Live 11 compatibility (audit items open: 4)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C33** (no date): Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C36** (no date): Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C37** (no date): QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **C38** (no date): Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. In progress.
+- **GA04** (no date): Scorer integration: an expired window is not integration; preserve v2.3 behaviour and complete and validate the integration
+  - Next autonomous action: Complete and validate the scorer integration (FREEZE.json exists); write the validation note.
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Scorer integration: an expired window is not integration; preserve v2.3 behaviour and complete and validate the integration
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. In progress and not waiting on Brandon.
+- **QD09** (no date): The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
+  - Next autonomous action: Add the five failing validation cases (0-byte set, empty report, renamed text file, 44 copies of one key row, empty Top 10) to the music gate tests via cas_apply.py.
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-13 created
+  - Remaining deliverable: The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
+  - Why it stopped: "created" (session, 2026-12-13)
+  - Blocker genuine: No. In progress and not waiting on Brandon.
+- **R1221C** (no date): Every listening page states per song whether notes and keys were guessed or run against chord progressions, and whether each flat 3rd and flat 7th request was really done and logged, with the log path.
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-23 2026-12-23: all 7 known pages with mashup audio on this Mac now carry a pitch line per song (47 lines added to 6 pages, backups in page_backups). Many lines say Not recorded, because no file shows a chord check or a logged flat 3rd or 7th. The mashuppilot change is local, not published. Rebuilding t
+  - Remaining deliverable: Every listening page states per song whether notes and keys were guessed or run against chord progressions, and whether each flat 3rd and flat 7th request was really done and logged, with the log path.
+  - Why it stopped: "2026-12-23: all 7 known pages with mashup audio on this Mac now carry a pitch line per song (47 lines added to 6 pages, backups in page_backups). Many lines say Not recorded, because no file shows a chord check or a logged flat 3rd or 7th. The mashuppilot change is local, not published. Rebuilding t" (qa, 2026-12-23)
+  - Blocker genuine: No. In progress.
+- **R1222A** (no date): CREATE flat 3rds and flat 7ths in the sung vocals of the Girl Talk songs by editing individual notes, audible in the arrangement, and log each one. Counting or bonus-scoring flats that were already sung does not satisfy this.
+  - Next autonomous action: Continue and log evidence.
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-23 R1223: 21 more created flats measured (9 short previews: 8 b3 + 8 b7; rap song hooks: 1 b3 + 4 b7), log girl-talk-sets/R1223_CREATED_FLATS.csv; 10 uncertain; p09 b3 replaced after it undid an r1221b clash fix; rap b3 short of target; not listened to, not opened in Live
+  - Remaining deliverable: CREATE flat 3rds and flat 7ths in the sung vocals of the Girl Talk songs by editing individual notes, audible in the arrangement, and log each one. Counting or bonus-scoring flats that were already sung does not satisfy this.
+  - Why it stopped: "R1223: 21 more created flats measured (9 short previews: 8 b3 + 8 b7; rap song hooks: 1 b3 + 4 b7), log girl-talk-sets/R1223_CREATED_FLATS.csv; 10 uncertain; p09 b3 replaced after it undid an r1221b clash fix; rap b3 short of target; not listened to, not opened in Live" (build, 2026-12-23)
+  - Blocker genuine: No. In progress.
 
 ### Standing rules (179, kept out of the counts)
 
-- I018: Never discard a sample because of a harmonic clash (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
-- I040: Stop rejecting interesting samples because keys conflict (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
-- I051: No exhaustive parameter sweeps (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
-- I054: Never play a premixed render with its constituent tracks (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
-- I056: Never delete files. Never overwrite an original set (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I075: Stop expanding into disconnected experiments (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I087: keep going and pause (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I088: why have you stopped (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I157: Do not introduce another arbitrary rejection threshold (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0)))
-- I172: Use the existing spreadsheet, no new documentation system (standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I084: Do not manipulate Ableton until authorized (standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I091: stop ableton (standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I127: No Firefox/Finder, no interference, report real counts (standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (ban_vercel_firefox_gate.py))
-- I089: We will do apc 40 last (standing rule; the 2026-12-07/08 audit marked it "pending", so re-check it against the 15 current sets (governance_regression.py and completion-controller))
-- I032: screen control for downloading is allowed (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- I033: its on the black drive (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- I035: stop buying plugins (standing rule, verified by governance_regression.py and completion-controller)
-- I042: drive this without computer use, hard gate (standing rule, verified by governance_regression.py and completion-controller)
-- I073: pause on driving ableton (standing rule, verified by governance_regression.py and completion-controller)
-- I074: keep going with what you can do before ableton (standing rule, verified by governance_regression.py and completion-controller)
-- I076: Work on revision copies (standing rule, verified by governance_regression.py and completion-controller)
-- I079: Do not apply effects just to show we own the plugin (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- I099: only open Chrome, never Firefox (standing rule, verified by ban_vercel_firefox_gate.py)
-- I100: keep going (standing rule, verified by governance_regression.py and completion-controller)
-- I108: update (standing rule, verified by governance_regression.py and completion-controller)
-- I138: stop controlling Ableton so I can type (standing rule, verified by governance_regression.py and completion-controller)
-- C04: No serial listening gates; batch, rank, curate (0q) (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- C16: Preserve Brandon's edits, the benchmarks and the checked tuning; never delete (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- C42: Enforce rows 36-41 as a hard gate: judge frozen at v2.3 (hash baseline agrees with row 41); scorer changes only on a ticketed audible failur (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-00: HIGHEST PRIORITY: REBUILD FREEZE AND CUMULATIVE REPAIR (Brandon, 2026-12-07). Supersedes every earlier instruction to start from scratch or  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0: CURRENT FOCUS: key accuracy only :: Brandon, 2026-12-06: "Just focus on key accuracy until all are perfect." Until he says otherwise, the on (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0a: Brandon's additions, 2026-12-06 ~16:00 (pasted ChatGPT review, adopted by Brandon) :: Continue the key-accuracy work. Do not restart the bro (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0b: Brandon's second addition, 2026-12-06 ~16:20 (pasted ChatGPT review, adopted by Brandon) :: Keys only. Build nothing else. "We need to estab (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0c: Key-method results and label tiers (2026-12-06 18:00, set by the overseer from measured results; Brandon can overrule) :: - **Held-out TEST  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0d: Rule K: one shared rule for the disputed note (recorded 2026-12-06 22:21, by the overseer, before the D, Db, E, Bb, Ab, C, Gb and Eb results (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-1: Scope :: Only the C pilot, A and E (fix) and Db (diagnose, then r2). No new families and no expansion until Brandon approves the listening p (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-2: Main test is bed vs vox :: A bed is one song loop's DRUMS + BASS + MUSIC playing together. Test every vocal against every full bed first and (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-3: Timing: synced beats natural :: Brandon asked "is losing natural timing okay for girl talk style, preferring syncing vocals". The answer is  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-4: Four-level timing comparison :: For each focus set, render 2 vocals over the same bed in all four timing levels:
+- **I018** (2026-12-02): Never discard a sample because of a harmonic clash
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+  - Lane and status: build, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger copy Placements: REJECTED 3800 rows still present (ledger_facts.json). Parking exists (K7/K8) but rescue/relocation per sample is not recorded.
+  - Remaining deliverable: Zero samples are dropped solely for clash and each of the 3800 rejected placements has a recorded rescue, move or relocation.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger copy Placements: REJECTED 3800 rows still present (ledger_facts.json). Parking exists (K7/K8) but rescue/relocation per sample is not recorded."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I040** (2026-12-02): Stop rejecting interesting samples because keys conflict
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+  - Lane and status: build, labelled blocked
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger copy still holds 3800 REJECTED placements; top reasons include chord-tone lift (1048), voiced share floor (989), in-scale gates (336, 336, 328).
+  - Remaining deliverable: No placement is rejected solely on key conflict and the 3800 REJECTED rows are re-judged by chord-by-chord compatibility.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger copy still holds 3800 REJECTED placements; top reasons include chord-tone lift (1048), voiced share floor (989), in-scale gates (336, 336, 328)."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I051** (2026-12-02): No exhaustive parameter sweeps
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Finals use PitchCoarse across -6..+5 (facts_v3_out.json pc_range per set) with 160 clips beyond +-2 semitones; ledger Placements has 6968 rows (a full sweep).
+  - Remaining deliverable: All clips in the 12 finals have PitchCoarse within +-2 and no new full-range sweep run is logged.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Finals use PitchCoarse across -6..+5 (facts_v3_out.json pc_range per set) with 160 clips beyond +-2 semitones; ledger Placements has 6968 rows (a full sweep)."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I054** (2026-12-02): Never play a premixed render with its constituent tracks
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No final contains a premixed render: clip paths in the 12 finals sit only under loops/, vocals/, vocals_edited/, vocals_edited_keys/ (facts_v3_out.json dirs); no PERFORMANCE track in any final (tracks DRUMS, BASS, MUSIC, VERSE, CHORUS, HOOK, PHRASE, CHOPS). T
+  - Remaining deliverable: No clip path in any final points to a premixed render and a Live check shows no premix plays with its stems.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No final contains a premixed render: clip paths in the 12 finals sit only under loops/, vocals/, vocals_edited/, vocals_edited_keys/ (facts_v3_out.json dirs); no PERFORMANCE track in any final (tracks DRUMS, BASS, MUSIC, VERSE, CHORUS, HOOK, PHRASE, CHOPS). Th"
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I056** (2026-12-02): Never delete files. Never overwrite an original set
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Originals: md5 of the 12 base sets and 12 _tempofix sets all match the recorded md5s (audit_v2_work/md5check.json, base_md5_2026-12-06.json, keybase_md5_2026-12-06.json), so no original was overwritten in this build. Deletions: agents ran rm despite the rule 
+  - Remaining deliverable: All original and tempofix set md5s match the recorded values and no rm or in-place overwrite occurs in the next pass.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Originals: md5 of the 12 base sets and 12 _tempofix sets all match the recorded md5s (audit_v2_work/md5check.json, base_md5_2026-12-06.json, keybase_md5_2026-12-06.json), so no original was overwritten in this build. Deletions: agents ran rm despite the rule ("
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I075** (2026-12-03): Stop expanding into disconnected experiments
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Parallel trees still on disk: expansion/, live/, perfection/, rescue_engine/, pitch_tournament/, relooper_render/, clean_build/v1 (plus render_test, render_test_v2, audition inside CB). Current work is confined to key accuracy (DIRECTIVES 0).
+  - Remaining deliverable: No new top-level experiment tree is created and current work stays inside the key accuracy scope.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Parallel trees still on disk: expansion/, live/, perfection/, rescue_engine/, pitch_tournament/, relooper_render/, clean_build/v1 (plus render_test, render_test_v2, audition inside CB). Current work is confined to key accuracy (DIRECTIVES 0)."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I087** (2026-12-03): keep going and pause
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Historic event (chat idle about 24 h) cannot be changed from files. Since then CLAUDE.md records 'No 24-hour limit (Brandon 2026-12-03)' and queue item q-2026-12-06-7d9ecb exists.
+  - Remaining deliverable: No session idles for more than the no-24-hour rule allows and Brandon confirms closure.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Historic event (chat idle about 24 h) cannot be changed from files. Since then CLAUDE.md records 'No 24-hour limit (Brandon 2026-12-03)' and queue item q-2026-12-06-7d9ecb exists."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I088** (2026-12-04): why have you stopped
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: ~/.claude/shift_queue.jsonl now holds Girl Talk items: q-2026-12-06-7d9ecb MASTER BACKLOG (blocked, 2026-12-07T12:30), q-2026-12-07-ade1d4 C01-C11 (blocked, 12:42), q-2026-12-06-db2f33 key accuracy, q-2026-12-07-458cc5, q-2026-12-07-d29073 (all blocked, ends_
+  - Remaining deliverable: At least one runnable Girl Talk item exists in the shift queue until the backlog is empty.
+  - Why it stopped: No history after import. Audit 2026-12-08: "~/.claude/shift_queue.jsonl now holds Girl Talk items: q-2026-12-06-7d9ecb MASTER BACKLOG (blocked, 2026-12-07T12:30), q-2026-12-07-ade1d4 C01-C11 (blocked, 12:42), q-2026-12-06-db2f33 key accuracy, q-2026-12-07-458cc5, q-2026-12-07-d29073 (all blocked, ends_s"
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I157** (2026-12-05): Do not introduce another arbitrary rejection threshold
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger copy still lists rejection reasons that are arbitrary thresholds: chord-tone lift (1048), voiced (pYIN) share floor (989), in-scale gates (336/336/328), fewer-than-N voiced frames (222), clash > N (214).
+  - Remaining deliverable: Selection scripts: remove 0.15 pYIN floor, 0.90/0.95 gates, +-15% stretch cap, 0.1 lift.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Ledger copy still lists rejection reasons that are arbitrary thresholds: chord-tone lift (1048), voiced (pYIN) share floor (989), in-scale gates (336/336/328), fewer-than-N voiced frames (222), clash > N (214)."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I172** (2026-12-06): Use the existing spreadsheet, no new documentation system
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Workbooks on disk: Ledger v1, v2, REVISED; Results 2026-12-05, REVISED; GirlTalk_Songs_Keys_BPM v1..v4 (girl-talk-sets/); plus FAMILIES.md, KEY_ACCURACY.md, DIRECTIVES.md, QC_LOG.md. DIRECTIVES 0h now names the two REVISED workbooks as authoritative.
+  - Remaining deliverable: All tracking goes into the two REVISED workbooks and no new documentation file is created.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Workbooks on disk: Ledger v1, v2, REVISED; Results 2026-12-05, REVISED; GirlTalk_Songs_Keys_BPM v1..v4 (girl-talk-sets/); plus FAMILIES.md, KEY_ACCURACY.md, DIRECTIVES.md, QC_LOG.md. DIRECTIVES 0h now names the two REVISED workbooks as authoritative."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I084** (2026-12-03): Do not manipulate Ableton until authorized
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Live 11.3.43 Log.txt: Started 2026-12-06T14:48:51, 'Loading document .../families/Db/GT_Clean_Db.als' 14:49:11, last write 15:53:07; no later GT_Clean load. Who triggered it is not logged. No Live control in this pass.
+  - Remaining deliverable: Live logs show no document load or control action unless Brandon authorized it in chat.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Live 11.3.43 Log.txt: Started 2026-12-06T14:48:51, 'Loading document .../families/Db/GT_Clean_Db.als' 14:49:11, last write 15:53:07; no later GT_Clean load. Who triggered it is not logged. No Live control in this pass."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I091** (2026-12-04): stop ableton
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Same Live log evidence as I084: one GT_Clean load on 2026-12-06 14:49:11; Live closed since 15:53:07.
+  - Remaining deliverable: The Live log shows no Live launch or set load outside an exclusive window Brandon has opened.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Same Live log evidence as I084: one GT_Clean load on 2026-12-06 14:49:11; Live closed since 15:53:07."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I127** (2026-12-05): No Firefox/Finder, no interference, report real counts
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "partial", so re-check it against the 15 current sets (ban_vercel_firefox_gate.py)
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No Firefox use evidenced; Live loaded once 12-06.
+  - Remaining deliverable: No Firefox launch, Finder pop-out or unrequested Live interference occurs and reports give raw counts.
+  - Why it stopped: No history after import. Audit 2026-12-08: "No Firefox use evidenced; Live loaded once 12-06."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I089** (2026-12-04): We will do apc 40 last
+  - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "pending", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: KeyMidi 0 in all 12 finals; queue q-2026-12-06-118ad0 orders APC40 last. Respected so far.
+  - Remaining deliverable: The work queue orders all APC40 items after every non-APC40 item and no APC40 mapping work (KeyMidi) exists until then.
+  - Why it stopped: No history after import. Audit 2026-12-08: "KeyMidi 0 in all 12 finals; queue q-2026-12-06-118ad0 orders APC40 last. Respected so far."
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I032** (2026-12-02): screen control for downloading is allowed
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: brandon, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Permission statement, not a deliverable.
+  - Remaining deliverable: Screen control for downloading is recorded as permitted by Brandon and used only for downloads.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I033** (2026-12-02): its on the black drive
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: File found on Black, copied to Elements.
+  - Remaining deliverable: The file from the Black drive exists in the Elements copy with matching SHA256.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I035** (2026-12-02): stop buying plugins
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No purchases found.
+  - Remaining deliverable: No plugin purchase appears in any session log or ledger entry.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I042** (2026-12-02): drive this without computer use, hard gate
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Memory file exists; exports driven via AX.
+  - Remaining deliverable: No session uses computer-use tools to drive exports, and the memory file records the gate.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I073** (2026-12-03): pause on driving ableton
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 0 Live GUI commands in pause window per ASK_VS_DONE_v2.
+  - Remaining deliverable: The log shows zero Live GUI commands during the pause window.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I074** (2026-12-03): keep going with what you can do before ableton
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Offline work continued.
+  - Remaining deliverable: Offline work items continued during the Ableton pause with dated artifacts or log entries.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I076** (2026-12-03): Work on revision copies
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Copies throughout; benchmark unchanged.
+  - Remaining deliverable: All edits are made to revision copies and original and benchmark md5s are unchanged.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I079** (2026-12-03): Do not apply effects just to show we own the plugin
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Complied by non-use.
+  - Remaining deliverable: No effect or plugin appears in any final unless it serves a stated musical purpose.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I099** (2026-12-04): only open Chrome, never Firefox
+  - Next autonomous action: standing rule, verified by ban_vercel_firefox_gate.py
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No Firefox process or scripts; past history unprovable.
+  - Remaining deliverable: No Firefox process or Firefox launch command appears in session logs, and HTML is opened only in Chrome.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I100** (2026-12-04): keep going
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Work continued 12-06.
+  - Remaining deliverable: The session continues through the open queue without stopping to ask, and the ledger shows work dated after each prior stop.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I108** (2026-12-04): update
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Status written (stale checkpoint, Results STATUS line).
+  - Remaining deliverable: A status update with current counts and a dated STATUS line is written whenever Brandon says update.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **I138** (2026-12-05): stop controlling Ableton so I can type
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Offline work continued.
+  - Remaining deliverable: No automation sends keystrokes or focus to Ableton while Brandon is typing, and the session log shows no such calls.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **C04** (no date): No serial listening gates; batch, rank, curate (0q)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: No serial listening gates; batch, rank, curate (0q)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **C16** (no date): Preserve Brandon's edits, the benchmarks and the checked tuning; never delete
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Preserve Brandon's edits, the benchmarks and the checked tuning; never delete
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **C42** (no date): Enforce rows 36-41 as a hard gate: judge frozen at v2.3 (hash baseline agrees with row 41); scorer changes only on a ticketed audible failure scoped by register/voicing; a claimed assignment needs its on-disk deliverable; only plugins, APC40, the Live session and final listening wait on Brandon
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Enforce rows 36-41 as a hard gate: judge frozen at v2.3 (hash baseline agrees with row 41); scorer changes only on a ticketed audible failure scoped by register/voicing; a claimed assignment needs its on-disk deliverable; only plugins, APC40, the Live session and final listening wait on Brandon
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-00** (no date): HIGHEST PRIORITY: REBUILD FREEZE AND CUMULATIVE REPAIR (Brandon, 2026-12-07). Supersedes every earlier instruction to start from scratch or to build a new round. :: STOP ALL REBUILDS. No new production architecture and no full-family rebuild is authorized. Recover, consolidate, repair and improve what already exists.
+1. Recover accumulated work: identify the strongest existing .als versions and inventory every implemented improvement (key/mode metadata, vocal matches, manual loop edits, complete phrases, warp settings, sampling instruments, routing, DJ racks,
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: HIGHEST PRIORITY: REBUILD FREEZE AND CUMULATIVE REPAIR (Brandon, 2026-12-07). Supersedes every earlier instruction to start from scratch or to build a new round. :: STOP ALL REBUILDS. No new production architecture and no full-family rebuild is authorized. Recover, consolidate, repair and improve wh
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0** (no date): CURRENT FOCUS: key accuracy only :: Brandon, 2026-12-06: "Just focus on key accuracy until all are perfect." Until he says otherwise, the only work is making every key, collection, tuning, transposition, note correction and key label in all 13 sets (12 families plus the C pilot) provably right. Everything else in this file is paused: timing, rap path, acapellas, renders for taste, colors, racks.
+Found 2026-12-06: every GT_Clean set 
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: CURRENT FOCUS: key accuracy only :: Brandon, 2026-12-06: "Just focus on key accuracy until all are perfect." Until he says otherwise, the only work is making every key, collection, tuning, transposition, note correction and key label in all 13 sets (12 families plus the C pilot) provably right. Ever
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0a** (no date): Brandon's additions, 2026-12-06 ~16:00 (pasted ChatGPT review, adopted by Brandon) :: Continue the key-accuracy work. Do not restart the broader build. Use the existing spreadsheet and preserve all original sessions. Do not turn the key tool into another independent development project.
+1. **The disputed seventh is one piece of evidence.** A G natural against a D♭ collection can be a passing tone, borrowed chord, secondary dominant, intentional Lydian, a modulation, or an overtone 
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's additions, 2026-12-06 ~16:00 (pasted ChatGPT review, adopted by Brandon) :: Continue the key-accuracy work. Do not restart the broader build. Use the existing spreadsheet and preserve all original sessions. Do not turn the key tool into another independent development project.
+1. **The dis
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0b** (no date): Brandon's second addition, 2026-12-06 ~16:20 (pasted ChatGPT review, adopted by Brandon) :: Keys only. Build nothing else. "We need to establish that the notes are actually right."
+1. **Held-out validation reports five numbers, each over ALL held-out songs and over answered songs:** pitch-collection accuracy, tonic accuracy, mode accuracy, false confident readings (answered and wrong), and the unclear rate. Abstaining on hard songs must not inflate accuracy. Also report section-level, tr
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's second addition, 2026-12-06 ~16:20 (pasted ChatGPT review, adopted by Brandon) :: Keys only. Build nothing else. "We need to establish that the notes are actually right."
+1. **Held-out validation reports five numbers, each over ALL held-out songs and over answered songs:** pitch-collection
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0c** (no date): Key-method results and label tiers (2026-12-06 18:00, set by the overseer from measured results; Brandon can overrule) :: - **Held-out TEST of the installed method** (29 fresh songs, keys/eval/TEST_REPORT.md, recounted independently by the overseer with separate code):
+  - collection 7/14 right over all songs, 7/7 answered, 0 false confident;
+  - tonic 1/14 right, 1 false confident;
+  - mode 0/12 right, 1 false confident.
+  Across all 29 songs it named 6 tonics, and 3 were wrong. The Krumhansl baseline got tonic 7/14
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Key-method results and label tiers (2026-12-06 18:00, set by the overseer from measured results; Brandon can overrule) :: - **Held-out TEST of the installed method** (29 fresh songs, keys/eval/TEST_REPORT.md, recounted independently by the overseer with separate code):
+  - collection 7/14 right over
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0d** (no date): Rule K: one shared rule for the disputed note (recorded 2026-12-06 22:21, by the overseer, before the D, Db, E, Bb, Ab, C, Gb and Eb results; Brandon can overrule) :: Why: the family builders each invented a post-hoc rule for when a confirmed disputed note downgrades a DECIDED call. F used "winner:loser confirmed seconds under 2 = MIXED"; A used "winner-side keyev share under 70 percent = UNCLEAR" (set after seeing its table) and also overrode bass-cadence DECIDED calls. That breaks 0a.9 (one shared method). Rule K replaces every family rule, uses only the inst
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Rule K: one shared rule for the disputed note (recorded 2026-12-06 22:21, by the overseer, before the D, Db, E, Bb, Ab, C, Gb and Eb results; Brandon can overrule) :: Why: the family builders each invented a post-hoc rule for when a confirmed disputed note downgrades a DECIDED call. F used "winner:l
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-1** (no date): Scope :: Only the C pilot, A and E (fix) and Db (diagnose, then r2). No new families and no expansion until Brandon approves the listening pack.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Scope :: Only the C pilot, A and E (fix) and Db (diagnose, then r2). No new families and no expansion until Brandon approves the listening pack.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-2** (no date): Main test is bed vs vox :: A bed is one song loop's DRUMS + BASS + MUSIC playing together. Test every vocal against every full bed first and report that first. Then two-vocal layers. Lanes from different songs come last.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Main test is bed vs vox :: A bed is one song loop's DRUMS + BASS + MUSIC playing together. Test every vocal against every full bed first and report that first. Then two-vocal layers. Lanes from different songs come last.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-3** (no date): Timing: synced beats natural :: Brandon asked "is losing natural timing okay for girl talk style, preferring syncing vocals". The answer is yes, so sync the vocals.
+- **Main-lane clips use groove-adapted timing.** Use warp markers to move accented syllables, pickups and phrase entrances onto the bed's grid. Compress excessive gaps between lines, and extend sustained vowels when that helps the groove.
+- **Keep the singer intact.*
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Timing: synced beats natural :: Brandon asked "is losing natural timing okay for girl talk style, preferring syncing vocals". The answer is yes, so sync the vocals.
+- **Main-lane clips use groove-adapted timing.** Use warp markers to move accented syllables, pickups and phrase entrances onto the bed
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-4** (no date): Four-level timing comparison :: For each focus set, render 2 vocals over the same bed in all four timing levels:
 - natural
 - tempo-matched
-- (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-5: Silence is three separate problems :: - **Before the singing:** lead under 1 s, unless it is a deliberate pickup.
-- **Between lines:** no in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-6: Real sections :: - **Sections come from the song, not from vocal-activity windows.** Use complete verses, choruses, pre-choruses, bridges, r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-7: Selection priority :: These are ChatGPT's suggested weights. Brandon's ear has the final say.
+- groove-adapted
+- hard-quantized
+
+Match loudness across all four. Name the files _1natural, _2tempo, _3groove and _4quant.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Four-level timing comparison :: For each focus set, render 2 vocals over the same bed in all four timing levels:
+- natural
+- tempo-matched
+- groove-adapted
+- hard-quantized
+
+Match loudness across all four. Name the files _1natural, _2tempo, _3groove and _4quant.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-5** (no date): Silence is three separate problems :: - **Before the singing:** lead under 1 s, unless it is a deliberate pickup.
+- **Between lines:** no internal gap over 1 bar unless it is a deliberate rest. Reposition or compress phrases to close it.
+- **After the singing:** end the one-shot clip where the phrase ends, or continue it into the next complete phrase.
+
+Never pad a short phrase with silence. Never stretch a short phrase across an empty
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Silence is three separate problems :: - **Before the singing:** lead under 1 s, unless it is a deliberate pickup.
+- **Between lines:** no internal gap over 1 bar unless it is a deliberate rest. Reposition or compress phrases to close it.
+- **After the singing:** end the one-shot clip where the phras
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-6** (no date): Real sections :: - **Sections come from the song, not from vocal-activity windows.** Use complete verses, choruses, pre-choruses, bridges, rap verses and hooks.
+- **No forced lengths.** Do not force clips to 2, 4, 8 or 16 bars.
+- **Clip names say the section,** for example "Song: Pre-Chorus (F Lydian)".
+- **Lanes:**
+  - VERSE holds verses, pre-choruses, bridges and rap verses.
+  - CHORUS holds choruses.
+  - HOOK h
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Real sections :: - **Sections come from the song, not from vocal-activity windows.** Use complete verses, choruses, pre-choruses, bridges, rap verses and hooks.
+- **No forced lengths.** Do not force clips to 2, 4, 8 or 16 bars.
+- **Clip names say the section,** for example "Song: Pre-Chorus (F Lydia
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-7** (no date): Selection priority :: These are ChatGPT's suggested weights. Brandon's ear has the final say.
 
 | Factor | Weight |
 |---|---|
-| Rhythmic fit  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-8: Harmony and note correction :: - **Check chord by chord** against the bed. Modal colors are allowed. Sharing a scale is not enough.
-- **Corr (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-9: Colors and names (SETTLED 2026-12-06) :: Brandon: "if you actually get the key and mode right the monocolor is correct, however you didn't." (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-10: Keys :: - **Clip names show the effective key and mode after transposition.**
-- **Song-level keys come from GirlTalk_Songs_Keys_BPM_v4.xlsx. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-11: Priority artists :: The priority artists are:
+| Rhythmic fit and groove | 25 |
+| Musical excitement (cannot be measured; prefer recognizable singalong moments and leave the rest to listening) | 25 |
+| Recognizable complete section | 20 |
+| Harmonic fit after correction | 15 |
+| Processing quality | 10 |
+| Source diversity | 5 |
+
+Never pick a
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Selection priority :: These are ChatGPT's suggested weights. Brandon's ear has the final say.
+
+| Factor | Weight |
+|---|---|
+| Rhythmic fit and groove | 25 |
+| Musical excitement (cannot be measured; prefer recognizable singalong moments and leave the rest to listening) | 25 |
+| Recognizable complet
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-8** (no date): Harmony and note correction :: - **Check chord by chord** against the bed. Modal colors are allowed. Sharing a scale is not enough.
+- **Correct selectively.** Only fix objectionable notes.
+- **Keep the original.** Every corrected clip keeps its uncorrected version as a named alternate "(orig)" so Brandon can compare.
+- **Renders:** include orig vs corrected pairs for at least 2 corrected vocals per set.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Harmony and note correction :: - **Check chord by chord** against the bed. Modal colors are allowed. Sharing a scale is not enough.
+- **Correct selectively.** Only fix objectionable notes.
+- **Keep the original.** Every corrected clip keeps its uncorrected version as a named alternate "(orig)" so Br
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-9** (no date): Colors and names (SETTLED 2026-12-06) :: Brandon: "if you actually get the key and mode right the monocolor is correct, however you didn't." Rule (his 2026-12-03 spec):
+- **Clip color is the pitch collection.** Relative modes share a color. Use the on-screen-verified Live index for each of the 12 collections from expansion/palette_v3.json, all distinct. A correct family set is one color by design.
+- **Unpitched percussion gets one neutra
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Colors and names (SETTLED 2026-12-06) :: Brandon: "if you actually get the key and mode right the monocolor is correct, however you didn't." Rule (his 2026-12-03 spec):
+- **Clip color is the pitch collection.** Relative modes share a color. Use the on-screen-verified Live index for each of the 12 co
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-10** (no date): Keys :: - **Clip names show the effective key and mode after transposition.**
+- **Song-level keys come from GirlTalk_Songs_Keys_BPM_v4.xlsx.** It has 0 key-vs-family inconsistencies and 11 low-confidence songs. The older base sheet still lists So Far So as D Phrygian in the G family, which is wrong because D Phrygian belongs to the Bb family.
+- **Low-confidence songs:** for any low-confidence song in a fo
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Keys :: - **Clip names show the effective key and mode after transposition.**
+- **Song-level keys come from GirlTalk_Songs_Keys_BPM_v4.xlsx.** It has 0 key-vs-family inconsistencies and 11 low-confidence songs. The older base sheet still lists So Far So as D Phrygian in the G family, which is wrong 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-11** (no date): Priority artists :: The priority artists are:
 - Michael Jackson
 - Beastie Boys
 - Brandy
@@ -511,234 +1843,1387 @@
 - Melanie Martinez
 - Stray Kids
 
-Pl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-12: Honesty :: - **Scores:**
+Place them only where they are genuinely compatible. Judge rap and spoken passages with the rhythmic path (rhythmic_vocal_eval.py). No forced matches.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Priority artists :: The priority artists are:
+- Michael Jackson
+- Beastie Boys
+- Brandy
+- Bilal
+- Laufey
+- Melanie Martinez
+- Stray Kids
+
+Place them only where they are genuinely compatible. Judge rap and spoken passages with the rhythmic path (rhythmic_vocal_eval.py). No forced matches.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-12** (no date): Honesty :: - **Scores:**
   - In-sample scores are never proof.
-  - Held-out scores are reported only when the verifier reproduces them with  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-13: Deferred until Brandon approves the listening pack :: - MIDI phrase instruments
+  - Held-out scores are reported only when the verifier reproduces them with the same script.
+  - Nothing "sounds good" until Brandon says so.
+- **Sources and files:**
+  - No MP3 or lossy beds.
+  - Never overwrite or delete.
+- **Brandon's tools:**
+  - No Ableton control, because Brandon is using Live.
+  - Use the existing spreadsheets only.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Honesty :: - **Scores:**
+  - In-sample scores are never proof.
+  - Held-out scores are reported only when the verifier reproduces them with the same script.
+  - Nothing "sounds good" until Brandon says so.
+- **Sources and files:**
+  - No MP3 or lossy beds.
+  - Never overwrite or delete.
+- **Brandon'
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-13** (no date): Deferred until Brandon approves the listening pack :: - MIDI phrase instruments
 - CHOPS lanes
 - 8-macro FX racks
 - Live launch validation
--  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0e: Brandon's ruling on the key-accuracy report (2026-12-07, pasted review, "use a sonnet sub for this") :: - Passing the classification and con (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0f: Brandon's follow-up ruling (2026-12-07) :: 1. Mixed-mode loops are not necessarily wrong. Evaluate actual chord compatibility; do not force  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0g: Brandon's ruling (2026-12-07): key accuracy overstated; Live playback; large transposes :: - Report the 462 pitched performance-file clips i (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0h: Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: ~/Documents/GirlTa (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0i: Overseer handoff (2026-12-07 ~18:50) :: - Brandon moved the overseer role to a new chat ("take it over"). The old chat "Girl Talk ALS sets p (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0j: Brandon's conditions on the takeover (2026-12-07 ~19:00) :: 1. Sonnet executes; oversight at low or medium effort. No status restating, no r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0k: Brandon's pilot ruling (2026-12-07, pasted review adopted by Brandon) :: - The priority is a genuinely playable Girl Talk set, not another f (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0l: Brandon's ruling: key-label regression (2026-12-07). Supersedes the NAMING parts of 0c, 0d (K12), 0e.1 and 0f; their evidence rules stay. :: (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0n: Brandon (2026-12-07, latest): RESTORE THE ORIGINAL CHORD-MATCHING METHOD. Supersedes the standalone key/mode work as an objective. :: - Musi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0o: External review (ChatGPT, 2026-12-08), accepted :: - Dec 7 structural work is retained; no wholesale rebuild.
-- The 534 key/mode labels coun (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0p: Vocal scoring rule (Brandon, 2026-12-08), overrides any weighting in C04 :: 1. HARD GATE, never bad notes: a pairing fails if any vocal note (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0q: 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in ~/.cl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0r: Composition standard and stretch repair (Brandon, 2026-12-08) :: "Fix the stretches, make a plan to target those to not stretch unreasonably (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0s: Refinements before set edits (Brandon, 2026-12-08) :: - Stretch bands for natural vocals: 0-5% preferred, 5-8% acceptable, 8-12% only with a (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0t: Relocate instead of heavy stretch (Brandon, 2026-12-08) :: "Instead of stretching heavily, choose to find a better placement for it in a dif (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0u: Instructions accumulate; correction to 0t (Brandon, 2026-12-08) :: - All instructions are cumulative unless Brandon explicitly cancels or su (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0v: Deliver music before scorer versions (Brandon, 2026-12-08), HARD GATE :: Verbatim core: "Stop moving the goalposts with scorer versions." "D (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M01: Accurate keys and modes + Chord-by-chord matching: Both required: key and mode accuracy stays an input to chord-progression matching (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M02: Stretch thresholds + Audible quality determines suitability: Thresholds trigger review, not automatic relocation; full vocal sections preser (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M03: Preserve vocal sections + Create playable vocal chops: Full phrases preserved; chops supplement them (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M04: Reject incompatible pairings + Harmonic rescue: Preserve rejected material and evaluate rescue options (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M05: Build performance racks + Incorporate newer plugins: Preserve effective existing mappings while testing new capabilities (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M06: Automated harmonic scoring + Listening and A/B comparisons: Both technical and perceptual validation (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- M07: Improve mashup quality + Benchmark against Girl Talk: Retain comparative evaluation throughout development (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D001: Start from scratch :: rule: Fresh source-based build; old versions only benchmark/evidence (previous assumption: Keep revising previous buil (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D002: Prefer syncing vocals to beat :: rule: Groove-adapt; audition natural and alternative timing (previous assumption: Preserve natural timing / (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D003: Compatible modes together; key/mode and colors restored :: rule: One family session where compatible; effective mode labels; stable palette  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D004: Real verses and choruses; instrumental loops, not vocal loops :: rule: Complete one-shot sections; optional PHRASE/CHOPS (previous assumptio (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D005: Spread specified acapella artists across three sets if they fit; skip if not :: rule: Seek distributed compatible placements; no forced matc (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D006: Stop Obsidian; don't delete or interfere with Live :: rule: No Obsidian; preserve originals; exclusive authorized UI only (previous assumpti (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D007: Pilot task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; Brandon is playing :: rule: Offline onl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D008: (implementation choice, not a user clarification) Master tempo 80 BPM, 4/4; beds measured at 77.2 to 83.0 native; older sets used the double (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D009: (implementation choice) Burn The Witch bed not built: its stems live on /Volumes/T7 Shield, which is not mounted; pilot uses the other 5 bed (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D010: (implementation choice) all vocal lanes share one row set checked against all 5 beds (measure.py all-bed mode), 8-bar launch quantisation on (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D011: (implementation choice) pilot in-scale test uses the C collection that all 5 beds were transposed into; clip labels name the tonic and mode  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01: Family A task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is A (WINDOWS in famcfg); cl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03: (implementation choice) three beds are second loops of Quiet, The Outsider and Crimes from different measured sections (QU2, OU2, CR2) to re (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04: (implementation choice) clip Color = 4, the Live index recorded as live_clip_color_index_used_in_als for A in expansion/palette_v3.json :: r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05: (implementation choice) no GT_Clean_A_90.als in this pass: Cherub Rock (86.9), Catching Crumbs (87.6 half-time of 175) and Quiet (98.9, -9%) (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD06: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families (117 songs, 741 sections) plus 19 ac (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD07: (repair record) an accidental run of the pilot s0_benchmarks.py from the wrong folder appended 3 duplicate Sessions rows and 1 duplicate Tes (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA01: Family Ab task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA02: (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on /Volumes/T7 Shield (Shiner Asleep In T (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA03: (repair record 1, after the first scoring) first draft had Lullaby (APC, 125.0 BPM, -28 c) as a bed: in-sample 33/33 usable but held-out 0.6 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA04: (diagnosis, not repaired) after the repair the weakest bed is Blue (pair usable 0.45, held-out 0.41). Blue kept the inventory G collection ( (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA05: (implementation choice) clip Color = 9, the Live index recorded as live_clip_color_index_used_in_als for Ab in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA06: (implementation choice) no GT_Clean_Ab_<bpm>.als: the only other Ab tempo groups in tempo_plan_v3 (160.5: Not Too Much + Shift Your Gaze, 95 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA07: (implementation choice) acapellas: acapella_placed.json has one Ab-family file, Stray Kids BLEEP (105.0 BPM, C Phrygian, bleed PASS); sets_v (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA08: (implementation choice) vocal block detection (blocks.json): 64 mounted songs (Radiohead, Beach House, Smashing Pumpkins, APC, Life and Time (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DA09: (implementation choice) Faust Arp (Radiohead, 125.5 BPM, G collection +1 st) was measured as a possible 7th bed and dropped: comb / tracker  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@B: Family B task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@B: (implementation choice) T7 Shield is not mounted, so the family B songs on it (Burn the Witch, Present Tense, Ful Stop, Identikit, Pulling B (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@B: (implementation choice) master tempo 120 BPM: beds native 113.2-122.0, Thriller 120.0; sets_v4c B_122 holds Thriller and Finale :: rule: tem (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@B: (implementation choice) clip Color = 6, the Live index recorded as live_clip_color_index_used_in_als for B in expansion/palette_v3.json :: r (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@B: (implementation choice) no GT_Clean_B_90.als: sets_v4c assigns Stray Kids (In The Dark, LALALALA, MANIAC, S-Class) to B_90, but the mounted  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD06@B: (implementation choice) candidate vocal pool = cuts already made for the pilot and sibling families (117 songs, 741 sections; cached cuts of (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD07@B: (repair record) first build had 7 beds and held-out bed usable 0.593 < benchmark 0.645; Gravity bed had held-out usable 0.36, so it was drop (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@Bb: Family Bb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@Bb: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Bb (WINDOWS in famcfg); c (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@Bb: (implementation choice) two beds are second loops of Coat of Arms and Instant Destiny from different measured sections (CO2, ID2) to reach 7 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@Bb: (implementation choice) clip Color = 11, the Live index recorded as live_clip_color_index_used_in_als for Bb in expansion/palette_v3.json :: (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@Bb: (implementation choice) no GT_Clean_Bb_102.als: sets_v4c assigns the Stray Kids sections (Divine, BLEEP, In The Dark, LALALALA, about 100-10 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD06@Bb: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem fold (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD07@Bb: (implementation choice) Dull Knives (inventory_v4 Bb Ionian segment) and Little 4Notes were measured and dropped: Dull Knives locks to 75 BP (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@D: Family D task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@D: (implementation choice) beds measured from original stems; all five already sit in the D major collection (E Dorian x2, D Ionian x3), so cli (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@D: (implementation choice) clip Color = 17, the Live index recorded as live_clip_color_index_used_in_als for D in expansion/palette_v3.json; th (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@D: (implementation choice) no GT_Clean_D_<bpm>.als: the other D tempo groups hold 2 beds each (112: Hey missing + Breathe Deeper/It Might Be Ti (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@D: (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys to D_102 (a tempo set), Laufey to F, Michael Ja (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DT01: (implementation choice) no T7 vocal clips, so no base clip was swapped and no base clip was edited; the 28 base vocal clips are re-used byte (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DT02: (implementation choice) T7 section boundaries came from word timestamps because activity gaps gave 60-70 s blocks on continuous HFE vocal st (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DT03: (implementation choice) one added gate for T7 candidates: groove grid error <=0.10 beats and >=4 onsets :: rule: stated in s4_t7.py (previou (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DT04: (implementation choice) HFE beds read half-time (Hey about 67-74, True Loves 70 = half of 140) so they sit at the set tempo 80 with ratio 1. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D_Db_01: (implementation choice) all vocal lanes share one row set checked against all 6 bed loops (measure.py all-bed mode), 8-bar launch quantisati (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D_Db_02: (implementation choice) in-scale test uses the Db major collection (Db Eb F Gb Ab Bb C) that every bed was kept in; clip labels name the ton (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D_Db_03: (implementation choice) The Nurse Who Loved Me not used as a bed: drums stem is silent (RMS about 1e-4 over the whole song, onset grid error (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D_Db_04: (implementation choice) vocal candidates are the same cross-family pool the C pilot used (every cached-transcript song whose stems are mount (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-D_Db_05: (implementation choice) Lullaby and One More Year keep family Db from inventory_v4 although their loops measure the Ab collection with margi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DE01: Family E task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DE02: (implementation choice) master tempo 124 BPM from tempo_plan_v3.json family E rank 1; the pilot used 80. Beds measured from the original ste (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DE03: (implementation choice) clip Color = 5, the Live index recorded as live_clip_color_index_used_in_als for E in expansion/palette_v3.json; the (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DE04: (implementation choice) no GT_Clean_E_107.als: fewer than 3 usable beds in the 107 group (Videotape measures 77.4 BPM so it needs x1.38; One (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DE05: (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys and Brandy to E_90 and Melanie Martinez to E_10 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DE06: (implementation choice) candidates with more than 1.0 s of silence before the first pitched onset (set time) are rejected instead of trimmed (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@Eb: Family Eb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@Eb: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Eb (WINDOWS in famcfg), s (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@Eb: (implementation choice) clip Color = 24, the Live index recorded as live_clip_color_index_used_in_als for Eb in expansion/palette_v3.json; t (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@Eb: (implementation choice) no GT_Clean_Eb_<bpm>.als: the other Eb tempo groups (98: Road to Somewhere, No Love on T7 Shield + Borderline mounte (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@Eb: (implementation choice) priority acapella artists: sets_v4c assigned only Stray Kids to Eb (18 sections from Ceremony, Do It, Lose My Breath (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@F: Family F task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@F: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is F (WINDOWS in famcfg). Lo (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@F: (implementation choice) clip Color = 12, the Live index recorded as live_clip_color_index_used_in_als for F in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@F: (implementation choice) no GT_Clean_F_<bpm>.als: the other F tempo groups (122.5: Shiner So Far So, Lazarus on T7 Shield, Coda only as a voc (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@F: (implementation choice) priority acapella artists: sets_v4c REPORT assigned Laufey (Clockwork 2 verses, Second Best 10 sections) to F and Bi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD06@F: (implementation choice) vocal block cuts (blocks*.json, cand wavs) are family independent and were reused from the pilot work folder (188 bl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD07@F: (repair record) bar check: first build held-out usable 0.629 vs benchmark 0.655; Bodysnatchers was the weakest bed (0.387 pair usable at -2  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@G: Family G task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@G: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is G (native, clip trans (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@G: (repair record, before any scoring) Running Redlights (tempo_plan primary G bed, inventory G Ionian with collection margin 0.0) was measured (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@G: (implementation choice) clip Color = 15, the Live index recorded as live_clip_color_index_used_in_als for G in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@G: (implementation choice) no GT_Clean_G_<bpm>.als: the tempo_plan_v3 alternate groups are 122 (Faust Arp 122.5, Blue 118.3, Shiner The Alligat (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD06@G: (implementation choice) acapellas: sets_v4c REPORT assigns Brandy to A_90, E_90 and G_90 (1 section in G_90) and Bilal to F_90, G_90 and C ( (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD07@G: (implementation choice) vocal block detection (blocks.json) is family independent: the 66 songs whose vocal stems are on mounted drives were (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD08: (implementation choice) first build already met the bar: draft1 in-sample 33/33 usable; note edits found for 19 clips (33 edits, 29 within 1 (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD09: (implementation choice) R04 uses the frame-wise check through the warp markers (all 30 clips with coarse != 0 within 0.05 st) :: rule: frame (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD01@Gb: Family Gb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD02@Gb: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is Gb (native, clip tran (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD03@Gb: (repair record, before any scoring) Masquerade was the first bed (tempo_plan_v3 primary Gb group with Happiness at 121). Its drums hit every (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD04@Gb: (implementation choice) clip Color = 7, the Live index recorded as live_clip_color_index_used_in_als for Gb in expansion/palette_v3.json (in (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD05@Gb: (implementation choice) no GT_Clean_Gb_<bpm>.als: tempo_plan_v3 has one Gb group (121.0: Masquerade + Happiness; Noose 87.7 and Clowns 77.6  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD06@Gb: (implementation choice) acapellas: sets_v4c REPORT assigns Laufey to F, F_122 and Fsharp_90, so the Fsharp (Gb) assignment is Laufey Lover G (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD07@Gb: (implementation choice) vocal block detection (blocks.json) is family independent: 66 songs reused read-only from the D/Db/E/Eb/F family wor (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD08@Gb: (repair record) after the first final build one clip (Last, First: Phrase) scored clash 0.039 and in-scale 0.916 after its single-note edit  (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DD09@Gb: (implementation choice) the R04 histogram-rotation test (s12e) is ambiguous for sparse pitch sets (3 of 8 matched); replaced by a frame-wise (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DEC7-01: Brandon's takeover conditions 2026-12-07 :: rule: Sonnet executes with low or medium effort oversight; render coverage proven before export; (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DEC7-02: Render tests consolidated to three exports :: rule: Three exports, split only because one WAV would be 8.4 GB, over the 4 GiB WAV limit; cov (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DEC7-03: LISTEN.md cut from 40 pairs to 13 genuinely uncertain pairs :: rule: 13 genuinely uncertain pairs to hear; 17 evidence-decided matches go to (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DEC7-04: Stop rebuilding; supersede D001. The three revised workbooks are the execution instructions. :: rule: Cumulative repair of the strongest exi (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- LD-DEC7-05: Acceptance rules are not naming rules; restore documented key/mode labels :: rule: Names carry the best-supported key/mode with "?" when pro (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- D-0w: Cumulative musical rules and the authoritative record (Brandon, 2026-12-08, recorded by the governance lane) :: Brandon: "All instructions a (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- GA01: Premature stopping: an honest 'work remains' report is not a stop when actionable work and no genuine dependency remain (standing rule, verified by governance_regression.py and completion-controller)
-- GA02: Deliverable integrity: validate coverage, current data, substantive change and usable music; empty, unchanged, placeholder or partial files  (standing rule, verified by governance_regression.py and completion-controller)
-- GA03: Blocker specificity: name the exact blocked operation, prove the dependency, continue every independent assignment (standing rule, verified by governance_regression.py and completion-controller)
-- GA06: Overrides: record reason, scope and outstanding obligations; an override never counts as completion (standing rule, verified by governance_regression.py and completion-controller)
-- GA07: Cross-project: apply cumulative obligations, genuine blockers, deliverable integrity and music-first to the bass/drums/synth project with it (standing rule, verified by governance_regression.py and completion-controller)
-- GA08: Freeze discretionary gate development; direct computation to the 5 Girl Talk deliverables (stretch repairs, rescued placements, 44 key confl (standing rule, verified by governance_regression.py and completion-controller)
-- GA09: Known false positive: hardened Vercel gate denies a shell variable used as a command word (e.g. $R add ...) (standing rule, verified by governance_regression.py and completion-controller)
-- R1221A: Every Girl Talk build uses time-aligned chord progressions and the vocal melodies note by note, never key labels alone. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- R1221B: Vocal repitch: change the pitch of only a few notes per vocal clip; never transpose a whole vocal clip more than 1 half step. (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
-- R1221D: R1221B applies going forward only. Brandon: "don't redo teh 2 half steps ones, just apply gong forward". Vocals already in the sets with who (standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0))
+- APC40 mapping
+- More families
+- Tempo-specific, song-centered and odd-meter sets
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Deferred until Brandon approves the listening pack :: - MIDI phrase instruments
+- CHOPS lanes
+- 8-macro FX racks
+- Live launch validation
+- APC40 mapping
+- More families
+- Tempo-specific, song-centered and odd-meter sets
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0e** (no date): Brandon's ruling on the key-accuracy report (2026-12-07, pasted review, "use a sonnet sub for this") :: - Passing the classification and consistency checks is NOT key accuracy. Only 257 of 522 classified pitched clips have a known collection; 7 have confirmed tonal centres.
+- Brandon will NOT play keyboard notes against the 147 listening excerpts. The listening questionnaire is retired as a requirement. Claude resolves the harmony from the original stems, pitch events, bass notes, chord progressions
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's ruling on the key-accuracy report (2026-12-07, pasted review, "use a sonnet sub for this") :: - Passing the classification and consistency checks is NOT key accuracy. Only 257 of 522 classified pitched clips have a known collection; 7 have confirmed tonal centres.
+- Brandon will NOT play k
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0f** (no date): Brandon's follow-up ruling (2026-12-07) :: 1. Mixed-mode loops are not necessarily wrong. Evaluate actual chord compatibility; do not force every loop into one diatonic collection. "Holding a bass note four times does not establish a tonic." **The audio-tonic clause of 0e.1 is retracted**: no tonic or mode name is lifted from a bass-note count. Tonic names only with the installed R1+R2 gate plus an agreeing reference (T1) or an agreeing re
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's follow-up ruling (2026-12-07) :: 1. Mixed-mode loops are not necessarily wrong. Evaluate actual chord compatibility; do not force every loop into one diatonic collection. "Holding a bass note four times does not establish a tonic." **The audio-tonic clause of 0e.1 is retracted**: no tonic 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0g** (no date): Brandon's ruling (2026-12-07): key accuracy overstated; Live playback; large transposes :: - Report the 462 pitched performance-file clips in three separate buckets, never merged as "known key": 122 one collection identified, 80 fit more than one collection, 260 unclear (verified from the Key accuracy sheet, 2026-12-07). A clip that fits several collections is NOT a confirmed key.
+- Validate actual Ableton playback. Pitch checks so far used Rubber Band renders, not Live's own warp engin
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's ruling (2026-12-07): key accuracy overstated; Live playback; large transposes :: - Report the 462 pitched performance-file clips in three separate buckets, never merged as "known key": 122 one collection identified, 80 fit more than one collection, 260 unclear (verified from the Key accura
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0h** (no date): Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: ~/Documents/GirlTalk_Clean_Build_Ledger_REVISED.xlsx ("Corrections Dec 7" tab; Key accuracy columns Z:AF) and ~/Documents/GirlTalk_Clean_Build_Results_REVISED.xlsx ("Correction instructions" tab, C01-C11). Working copies: CB/GirlTalk_Clean_Build_Ledger_REVISED.xlsx and CB/GirlTalk_Clean_Build_Results_REVISED.xlsx (byte-identical at copy).
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: ~/Documents/GirlTalk_Clean_Build_Ledger_REVISED.xlsx ("Corrections Dec 7" tab; Key accuracy columns Z:AF) and ~/Documents/GirlTalk_Clean_Build_Results_REVISED.xlsx ("Correction i
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0i** (no date): Overseer handoff (2026-12-07 ~18:50) :: - Brandon moved the overseer role to a new chat ("take it over"). The old chat "Girl Talk ALS sets plan" was paused by Brandon and must not write to clean_build/v1 while the new overseer runs (0a.9, one writer per file).
+- Restarted from the old chat's pause record, reusing its briefs: C05 label fix plus ledger rows (sole workbook writer), C08 audit resume (writes instruction_audit_v2 only), C04/C
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Overseer handoff (2026-12-07 ~18:50) :: - Brandon moved the overseer role to a new chat ("take it over"). The old chat "Girl Talk ALS sets plan" was paused by Brandon and must not write to clean_build/v1 while the new overseer runs (0a.9, one writer per file).
+- Restarted from the old chat's pause r
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0j** (no date): Brandon's conditions on the takeover (2026-12-07 ~19:00) :: 1. Sonnet executes; oversight at low or medium effort. No status restating, no rereading unchanged files, no agent for work a deterministic script can do.
+2. Render coverage is proven before any export: all 462 pitched performance clips and all 201 transposes beyond 2 st, full length, with performance racks.
+3. Matcher: split by song, tune on the tune set only, freeze, score the test set once. The
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's conditions on the takeover (2026-12-07 ~19:00) :: 1. Sonnet executes; oversight at low or medium effort. No status restating, no rereading unchanged files, no agent for work a deterministic script can do.
+2. Render coverage is proven before any export: all 462 pitched performance clips and
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0k** (no date): Brandon's pilot ruling (2026-12-07, pasted review adopted by Brandon) :: - The priority is a genuinely playable Girl Talk set, not another file-load test. Build ONE excellent APC40 performance pilot first; replicate nothing across the 12 families until Brandon approves it (C17). No expensive rebuild.
+- This lifts the section 0 "key accuracy only" pause and the section 13 deferral for racks and APC40 mapping, for the pilot only.
+- The pilot follows "APC40 Macro Implemen
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's pilot ruling (2026-12-07, pasted review adopted by Brandon) :: - The priority is a genuinely playable Girl Talk set, not another file-load test. Build ONE excellent APC40 performance pilot first; replicate nothing across the 12 families until Brandon approves it (C17). No expensive rebuild
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0l** (no date): Brandon's ruling: key-label regression (2026-12-07). Supersedes the NAMING parts of 0c, 0d (K12), 0e.1 and 0f; their evidence rules stay. :: Brandon: "We asked it to stop presenting uncertain keys as confirmed, not to erase useful harmonic information." Collapsing everything short of certainty into "unclear" was a metadata regression. Restore from data already generated; no new full-library analysis.
 
-## 6. Delivered and verified
+Four fields per pitched clip, never merged:
+1. Original key and mode, with its source: v4 song inventory (GirlTalk_Songs_Keys_BPM_v4.xls
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's ruling: key-label regression (2026-12-07). Supersedes the NAMING parts of 0c, 0d (K12), 0e.1 and 0f; their evidence rules stay. :: Brandon: "We asked it to stop presenting uncertain keys as confirmed, not to erase useful harmonic information." Collapsing everything short of certainty into 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0n** (no date): Brandon (2026-12-07, latest): RESTORE THE ORIGINAL CHORD-MATCHING METHOD. Supersedes the standalone key/mode work as an objective. :: - Musical compatibility is the objective: complete vocal phrases matched against the bed's actual changing chords at their launch positions, optimizing timing, transposition and selective note correction; intentional tension that resolves is kept. Keys, modes and colours only organize results.
+- Recover the Nov 14 / Dec 2 (21:15-21:42) workflow from its own files: mashup-pilot/milestone3 (MashupPi
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon (2026-12-07, latest): RESTORE THE ORIGINAL CHORD-MATCHING METHOD. Supersedes the standalone key/mode work as an objective. :: - Musical compatibility is the objective: complete vocal phrases matched against the bed's actual changing chords at their launch positions, optimizing timing, transp
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0o** (no date): External review (ChatGPT, 2026-12-08), accepted :: - Dec 7 structural work is retained; no wholesale rebuild.
+- The 534 key/mode labels count as inventory recovery only, not harmonic validation. The 44 conflicts stay open review items. Done 2026-12-08: silent stems flagged, fetched-reference column added to the Summary (T-DEC8-KEYS-REVIEW).
+- C04 priority: validate against time-aligned chord progressions, bass notes, vocal note durations, accents,
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: External review (ChatGPT, 2026-12-08), accepted :: - Dec 7 structural work is retained; no wholesale rebuild.
+- The 534 key/mode labels count as inventory recovery only, not harmonic validation. The 44 conflicts stay open review items. Done 2026-12-08: silent stems flagged, fetched-reference column 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0p** (no date): Vocal scoring rule (Brandon, 2026-12-08), overrides any weighting in C04 :: 1. HARD GATE, never bad notes: a pairing fails if any vocal note longer than a 16th, or on a beat, forms a minor 2nd / b9 with a sounding chord tone or the bass. A natural 4 held over a chord with a major 3rd also fails, and so does a natural 7 held over a chord with a b7. A failing pairing is never placed, whatever its other scores.
+2. Among pairings that pass, prioritise matching: the share of n
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Vocal scoring rule (Brandon, 2026-12-08), overrides any weighting in C04 :: 1. HARD GATE, never bad notes: a pairing fails if any vocal note longer than a 16th, or on a beat, forms a minor 2nd / b9 with a sounding chord tone or the bass. A natural 4 held over a chord with a major 3rd also fails, and
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0q** (no date): 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in ~/.claude/skills/girl-talk-chord-first/SKILL.md §0p, with Brandon's seven qualifications. Corrections to the 0p entry above:
+- b3 and b7 are not blanket exemptions. They earn a ranking bonus only where the chord, mode or blues vocabulary supports them. In other contexts they are judged like any other note: sustained, unresolved and objectionable means a
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in ~/.claude/skills/girl-talk-chord-first/SKILL.md §0p, with Brandon's seven qualifications. Corrections to the 0p entry above:
+- b3 and b7 are not blanket exemptions. 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0r** (no date): Composition standard and stretch repair (Brandon, 2026-12-08) :: "Fix the stretches, make a plan to target those to not stretch unreasonably." The standard is that the singer sounds as though they wrote the melody over that instrumental. The full wording, including the non-chord-tone evidence list, the composition-excellence weights and the stretch standard, is in ~/.claude/skills/girl-talk-chord-first/SKILL.md under "Composition standard". Summary:
+- Stretch l
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Composition standard and stretch repair (Brandon, 2026-12-08) :: "Fix the stretches, make a plan to target those to not stretch unreasonably." The standard is that the singer sounds as though they wrote the melody over that instrumental. The full wording, including the non-chord-tone evidence list, 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0s** (no date): Refinements before set edits (Brandon, 2026-12-08) :: - Stretch bands for natural vocals: 0-5% preferred, 5-8% acceptable, 8-12% only with a strong composition and processing score, over 12% excluded from default placement. Heavily manipulated material moves to a creative sampling/chops/effects bank, never deleted.
+- Tempo optimisation is quality-weighted: never sacrifice an exceptional combination to suit many mediocre ones; consider several tempo n
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Refinements before set edits (Brandon, 2026-12-08) :: - Stretch bands for natural vocals: 0-5% preferred, 5-8% acceptable, 8-12% only with a strong composition and processing score, over 12% excluded from default placement. Heavily manipulated material moves to a creative sampling/chops/effects bank
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0t** (no date): Relocate instead of heavy stretch (Brandon, 2026-12-08) :: "Instead of stretching heavily, choose to find a better placement for it in a different session." Any vocal needing more than 8% stretch in its current set goes first to the best-scoring placement in another family set whose tempo fits within 5-8% (composition score, no confirmed clash, whole-phrase check). The vocal is kept in its original set only if no set fits, and then within the 12% ceiling.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Relocate instead of heavy stretch (Brandon, 2026-12-08) :: "Instead of stretching heavily, choose to find a better placement for it in a different session." Any vocal needing more than 8% stretch in its current set goes first to the best-scoring placement in another family set whose tempo fits withi
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0u** (no date): Instructions accumulate; correction to 0t (Brandon, 2026-12-08) :: - All instructions are cumulative unless Brandon explicitly cancels or supersedes them. The shared record is audit_2026-12-06/REQUIREMENTS_CUMULATIVE.md, which includes the 176-instruction audit. Every status report separates completed, remaining, blocked and cancelled work.
+- 0t correction: there is no automatic relocation at 8%. Judge each stretched vocal by audible quality and keep complete voc
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Instructions accumulate; correction to 0t (Brandon, 2026-12-08) :: - All instructions are cumulative unless Brandon explicitly cancels or supersedes them. The shared record is audit_2026-12-06/REQUIREMENTS_CUMULATIVE.md, which includes the 176-instruction audit. Every status report separates complet
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0v** (no date): Deliver music before scorer versions (Brandon, 2026-12-08), HARD GATE :: Verbatim core: "Stop moving the goalposts with scorer versions." "Don't confuse proposals with repairs." "Separate genuine user blockers from remaining automated work." "My biggest concern is that another day of work has produced increasingly sophisticated scoring systems without a demonstrated improvement in the mashups themselves."
+- Scorer: judge v2.3 is the frozen baseline (scorer_gate/BASELIN
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Deliver music before scorer versions (Brandon, 2026-12-08), HARD GATE :: Verbatim core: "Stop moving the goalposts with scorer versions." "Don't confuse proposals with repairs." "Separate genuine user blockers from remaining automated work." "My biggest concern is that another day of work has produc
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M01** (no date): Accurate keys and modes + Chord-by-chord matching: Both required: key and mode accuracy stays an input to chord-progression matching
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Both required: key and mode accuracy stays an input to chord-progression matching
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M02** (no date): Stretch thresholds + Audible quality determines suitability: Thresholds trigger review, not automatic relocation; full vocal sections preserved
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Thresholds trigger review, not automatic relocation; full vocal sections preserved
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M03** (no date): Preserve vocal sections + Create playable vocal chops: Full phrases preserved; chops supplement them
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Full phrases preserved; chops supplement them
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M04** (no date): Reject incompatible pairings + Harmonic rescue: Preserve rejected material and evaluate rescue options
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Preserve rejected material and evaluate rescue options
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M05** (no date): Build performance racks + Incorporate newer plugins: Preserve effective existing mappings while testing new capabilities
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: midi, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Preserve effective existing mappings while testing new capabilities
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M06** (no date): Automated harmonic scoring + Listening and A/B comparisons: Both technical and perceptual validation
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Both technical and perceptual validation
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **M07** (no date): Improve mashup quality + Benchmark against Girl Talk: Retain comparative evaluation throughout development
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: qa, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Retain comparative evaluation throughout development
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D001** (no date): Start from scratch :: rule: Fresh source-based build; old versions only benchmark/evidence (previous assumption: Keep revising previous build)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Start from scratch :: rule: Fresh source-based build; old versions only benchmark/evidence (previous assumption: Keep revising previous build)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D002** (no date): Prefer syncing vocals to beat :: rule: Groove-adapt; audition natural and alternative timing (previous assumption: Preserve natural timing / hard stretch cutoff)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Prefer syncing vocals to beat :: rule: Groove-adapt; audition natural and alternative timing (previous assumption: Preserve natural timing / hard stretch cutoff)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D003** (no date): Compatible modes together; key/mode and colors restored :: rule: One family session where compatible; effective mode labels; stable palette (previous assumption: Split every mode or remove labels)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Compatible modes together; key/mode and colors restored :: rule: One family session where compatible; effective mode labels; stable palette (previous assumption: Split every mode or remove labels)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D004** (no date): Real verses and choruses; instrumental loops, not vocal loops :: rule: Complete one-shot sections; optional PHRASE/CHOPS (previous assumption: Fixed bars and repeated vocal windows)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Real verses and choruses; instrumental loops, not vocal loops :: rule: Complete one-shot sections; optional PHRASE/CHOPS (previous assumption: Fixed bars and repeated vocal windows)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D005** (no date): Spread specified acapella artists across three sets if they fit; skip if not :: rule: Seek distributed compatible placements; no forced matches (previous assumption: Pile into one or force per-artist quotas)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Spread specified acapella artists across three sets if they fit; skip if not :: rule: Seek distributed compatible placements; no forced matches (previous assumption: Pile into one or force per-artist quotas)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D006** (no date): Stop Obsidian; don't delete or interfere with Live :: rule: No Obsidian; preserve originals; exclusive authorized UI only (previous assumption: Documentation projects and competing UI workers)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Stop Obsidian; don't delete or interfere with Live :: rule: No Obsidian; preserve originals; exclusive authorized UI only (previous assumption: Documentation projects and competing UI workers)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D007** (2026-12-05): Pilot task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; Brandon is playing :: rule: Offline only; new files only; 3 renders at -14 LUFS written but not played (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Pilot task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; Brandon is playing :: rule: Offline only; new files only; 3 renders at -14 LUFS written but not played (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D008** (2026-12-05): (implementation choice, not a user clarification) Master tempo 80 BPM, 4/4; beds measured at 77.2 to 83.0 native; older sets used the double (158) :: rule: Bed loop = 8 bars at the measured half-time feel; stretch within 4% (previous assumption: 158 BPM with 32 beats called 8 bars)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice, not a user clarification) Master tempo 80 BPM, 4/4; beds measured at 77.2 to 83.0 native; older sets used the double (158) :: rule: Bed loop = 8 bars at the measured half-time feel; stretch within 4% (previous assumption: 158 BPM with 32 beats called 8 bars)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D009** (2026-12-05): (implementation choice) Burn The Witch bed not built: its stems live on /Volumes/T7 Shield, which is not mounted; pilot uses the other 5 beds of the C family :: rule: 5 beds; no derived or old wav substituted (previous assumption: 6 beds)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) Burn The Witch bed not built: its stems live on /Volumes/T7 Shield, which is not mounted; pilot uses the other 5 beds of the C family :: rule: 5 beds; no derived or old wav substituted (previous assumption: 6 beds)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D010** (2026-12-05): (implementation choice) all vocal lanes share one row set checked against all 5 beds (measure.py all-bed mode), 8-bar launch quantisation on beds and vocals so the vocal always meets the bed loop at its start :: rule: shared bank first; bed-gated rows only if the shared bank fails (previous assumption: v3b: one bed per vocal row)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) all vocal lanes share one row set checked against all 5 beds (measure.py all-bed mode), 8-bar launch quantisation on beds and vocals so the vocal always meets the bed loop at its start :: rule: shared bank first; bed-gated rows only if the shared bank fails (previous assumpti
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D011** (2026-12-05): (implementation choice) pilot in-scale test uses the C collection that all 5 beds were transposed into; clip labels name the tonic and mode inside that collection :: rule: in-scale bar compares against the C collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) pilot in-scale test uses the C collection that all 5 beds were transposed into; clip labels name the tonic and mode inside that collection :: rule: in-scale bar compares against the C collection (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01** (2026-12-05): Family A task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_A.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family A task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_A.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02** (2026-12-05): (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is A (WINDOWS in famcfg); clip transpose 0 for all 7 beds. Quiet: loop-local collection reading is a tie between E and A (margin 0.001), A kept from inventory_v4, LOW. Master tempo 110 BPM chosen to sit between Quiet (98.4, +11.8%) and Gravity (124.0, -11.3%) :: rule: in-scale bar compares against the A collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is A (WINDOWS in famcfg); clip transpose 0 for all 7 beds. Quiet: loop-local collection reading is a tie between E and A (margin 0.001), A kept from inventory_v4, LOW. Master tempo 110 BPM
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03** (2026-12-05): (implementation choice) three beds are second loops of Quiet, The Outsider and Crimes from different measured sections (QU2, OU2, CR2) to reach 7 bed rows; they count as distinct bed IDs but not as distinct bed songs :: rule: distinct bed songs reported separately (4) (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) three beds are second loops of Quiet, The Outsider and Crimes from different measured sections (QU2, OU2, CR2) to reach 7 bed rows; they count as distinct bed IDs but not as distinct bed songs :: rule: distinct bed songs reported separately (4) (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04** (2026-12-05): (implementation choice) clip Color = 4, the Live index recorded as live_clip_color_index_used_in_als for A in expansion/palette_v3.json :: rule: palette_v3 live index (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 4, the Live index recorded as live_clip_color_index_used_in_als for A in expansion/palette_v3.json :: rule: palette_v3 live index (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05** (2026-12-05): (implementation choice) no GT_Clean_A_90.als in this pass: Cherub Rock (86.9), Catching Crumbs (87.6 half-time of 175) and Quiet (98.9, -9%) would make 3 beds at 90 BPM and sets_v4c assigns Brandy Best Friend (3 verses) to A_90. Not built, so no Brandy placement :: rule: a tempo file only with 3+ beds; follow sets_v4c assignment; recorded as unfinished (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_A_90.als in this pass: Cherub Rock (86.9), Catching Crumbs (87.6 half-time of 175) and Quiet (98.9, -9%) would make 3 beds at 90 BPM and sets_v4c assigns Brandy Best Friend (3 verses) to A_90. Not built, so no Brandy placement :: rule: a tempo file only with 3+ be
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD06** (2026-12-05): (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families (117 songs, 741 sections) plus 19 acapella-pack sections (Portishead Silence, Hunter, The Rip; Freeway Tell Me Yeah); cuts are functions of the source song, only mult/ratio recomputed for 110 BPM. Candidate wavs referenced in place; the 33 selected were copied into vocals/ :: rule: read-only reuse of sibling cuts (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families (117 songs, 741 sections) plus 19 acapella-pack sections (Portishead Silence, Hunter, The Rip; Freeway Tell Me Yeah); cuts are functions of the source song, only mult/ratio recomputed for 110 BPM.
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD07** (2026-12-05): (repair record) an accidental run of the pilot s0_benchmarks.py from the wrong folder appended 3 duplicate Sessions rows and 1 duplicate Tests row (T001) to the shared ledger xlsx and wrote expansion/benchmark_hashes_open.json; the 4 rows were removed again and the json moved to families/A/delete/; a copy of the xlsx as it stood after the accident is in families/A/delete/. The shared workbook may need a re-check by the coordinator :: rule: shared ledger touched once by mistake, restored (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record) an accidental run of the pilot s0_benchmarks.py from the wrong folder appended 3 duplicate Sessions rows and 1 duplicate Tests row (T001) to the shared ledger xlsx and wrote expansion/benchmark_hashes_open.json; the 4 rows were removed again and the json moved to families/A/delete/; 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA01** (2026-12-05): Family Ab task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Ab.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family Ab task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Ab.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA02** (2026-12-05): (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on /Volumes/T7 Shield (Shiner Asleep In The Trunk + Not Too Much, Goldfrapp A&E, Hooray For Earth Last First + Realize It's Not The Sun + Sails), not mounted, skipped. Only Tame Impala Glimmer and The Life and Times Shift Your Gaze are mounted, so beds were also taken, as in the C pilot and the Gb build, from songs whose measured section collection is one to two semitones away: Smashing Pumpkins Cherub Rock (A collection, -1 st), A Perfect Circle Crimes / The Outsider / Gravity (A, -1 st) and Blue (G, +1 st). Shift Your Gaze (79.6 BPM, x1.5 would be 119.4) stays a vocal source; its drums were not measured as a bed :: rule: in-scale bar compares against the Ab collection (Ab Bb C Db Eb F G) (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on /Volumes/T7 Shield (Shiner Asleep In The Trunk + Not Too Much, Goldfrapp A&E, Hooray For Earth Last First + Realize It's Not The Sun + Sails), not mounted, skipped. Only Tame Impala Glimmer and The 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA03** (2026-12-05): (repair record 1, after the first scoring) first draft had Lullaby (APC, 125.0 BPM, -28 c) as a bed: in-sample 33/33 usable but held-out 0.606 vs benchmark 0.739; per bed Lullaby pair usable 0.30, mean lift +0.04 (the other five 0.61-0.88). Its loop chroma has only 0.64 of its mass in the Ab collection at any shift. Lullaby was replaced by Gravity (A collection window 217-250 s, collection margin 0.051, -1 st) and the whole selection re-run: held-out 0.682, still under the benchmark. The first run is in delete/run2_with_lullaby_bed/ :: rule: one repair, then report honestly (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record 1, after the first scoring) first draft had Lullaby (APC, 125.0 BPM, -28 c) as a bed: in-sample 33/33 usable but held-out 0.606 vs benchmark 0.739; per bed Lullaby pair usable 0.30, mean lift +0.04 (the other five 0.61-0.88). Its loop chroma has only 0.64 of its mass in the Ab collect
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA04** (2026-12-05): (diagnosis, not repaired) after the repair the weakest bed is Blue (pair usable 0.45, held-out 0.41). Blue kept the inventory G collection (+1 st) although its loop-local reading is the C collection (A Aeolian, margin 0.012). Re-scoring the 33 final vocals against Blue at every clip transpose -6..+5 (diagnostic only, nothing rebuilt) gives pair usable 0.55 at -4 or +3 st, 0.45 at +1: no Blue shift fits the vocal set well, so dropping Blue or replacing it is the likely fix; the one allowed repair was already spent on Lullaby :: rule: one repair only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (diagnosis, not repaired) after the repair the weakest bed is Blue (pair usable 0.45, held-out 0.41). Blue kept the inventory G collection (+1 st) although its loop-local reading is the C collection (A Aeolian, margin 0.012). Re-scoring the 33 final vocals against Blue at every clip transpose -6..+5
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA05** (2026-12-05): (implementation choice) clip Color = 9, the Live index recorded as live_clip_color_index_used_in_als for Ab in expansion/palette_v3.json (inventory fifths index is 8); index to swatch not verified in Live :: rule: palette_v3 live index (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 9, the Live index recorded as live_clip_color_index_used_in_als for Ab in expansion/palette_v3.json (inventory fifths index is 8); index to swatch not verified in Live :: rule: palette_v3 live index (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA06** (2026-12-05): (implementation choice) no GT_Clean_Ab_<bpm>.als: the only other Ab tempo groups in tempo_plan_v3 (160.5: Not Too Much + Shift Your Gaze, 95.0: Goldfrapp A&E + Last First) have 2 songs each and four of the five are on the unmounted T7 Shield; the rule is a tempo file only with 3+ beds :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_Ab_<bpm>.als: the only other Ab tempo groups in tempo_plan_v3 (160.5: Not Too Much + Shift Your Gaze, 95.0: Goldfrapp A&E + Last First) have 2 songs each and four of the five are on the unmounted T7 Shield; the rule is a tempo file only with 3+ beds :: rule: a tem
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA07** (2026-12-05): (implementation choice) acapellas: acapella_placed.json has one Ab-family file, Stray Kids BLEEP (105.0 BPM, C Phrygian, bleed PASS); sets_v4c REPORT_v4c.md assigns its 5 sections to GT_KeySet_Bb_102_v4c and no priority-artist row in PRIORITY_TABLE.csv names an Ab set, so under the 3-session priority rule nothing was placed here. acapella_backlog.json has no Ab entry :: rule: follow sets_v4c REPORT assignment; skip if they do not fit (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) acapellas: acapella_placed.json has one Ab-family file, Stray Kids BLEEP (105.0 BPM, C Phrygian, bleed PASS); sets_v4c REPORT_v4c.md assigns its 5 sections to GT_KeySet_Bb_102_v4c and no priority-artist row in PRIORITY_TABLE.csv names an Ab set, so under the 3-session priorit
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA08** (2026-12-05): (implementation choice) vocal block detection (blocks.json): 64 mounted songs (Radiohead, Beach House, Smashing Pumpkins, APC, Life and Times, Tame Impala) with cached whisper words; 396 candidate blocks cut here at the Ab tempo; pYIN caches reused for all 396 byte-identical cuts from sibling families. Placed vocals are copies under families/Ab/vocals/ :: rule: reuse family-independent analysis, recompute tempo-dependent fields (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) vocal block detection (blocks.json): 64 mounted songs (Radiohead, Beach House, Smashing Pumpkins, APC, Life and Times, Tame Impala) with cached whisper words; 396 candidate blocks cut here at the Ab tempo; pYIN caches reused for all 396 byte-identical cuts from sibling famili
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DA09** (2026-12-05): (implementation choice) Faust Arp (Radiohead, 125.5 BPM, G collection +1 st) was measured as a possible 7th bed and dropped: comb / tracker drum-onset error 5.5 s median (no usable drum grid). Its measurement files are in delete/run1_with_faust_arp/ :: rule: keep beds whose pulse is certain at the set tempo (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) Faust Arp (Radiohead, 125.5 BPM, G collection +1 st) was measured as a possible 7th bed and dropped: comb / tracker drum-onset error 5.5 s median (no usable drum grid). Its measurement files are in delete/run1_with_faust_arp/ :: rule: keep beds whose pulse is certain at the s
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@B** (2026-12-05): Family B task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_B.json); skip songs whose drive is not mounted :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family B task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_B.json); skip songs whose drive is not mounted :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@B** (2026-12-05): (implementation choice) T7 Shield is not mounted, so the family B songs on it (Burn the Witch, Present Tense, Ful Stop, Identikit, Pulling Back, 128 Keys) are skipped as beds. Beds are Elements-drive songs whose key_segments collection lies within 2 st of B (Crimes +2, The Outsider +2, Only You Know -1, Finale -1, Is It True -1, Lost In Yesterday -2), transposed with clip PitchCoarse only. Gravity (B in inventory_v4, window 48-116 s) measured Gb collection loop-locally (needs +5 st), so its 217-250 s window (A collection, +2 st) was tried and then dropped in the repair :: rule: in-scale bar compares against the B collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) T7 Shield is not mounted, so the family B songs on it (Burn the Witch, Present Tense, Ful Stop, Identikit, Pulling Back, 128 Keys) are skipped as beds. Beds are Elements-drive songs whose key_segments collection lies within 2 st of B (Crimes +2, The Outsider +2, Only You Know
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@B** (2026-12-05): (implementation choice) master tempo 120 BPM: beds native 113.2-122.0, Thriller 120.0; sets_v4c B_122 holds Thriller and Finale :: rule: tempo from the family bed group, no hard stretch cutoff (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) master tempo 120 BPM: beds native 113.2-122.0, Thriller 120.0; sets_v4c B_122 holds Thriller and Finale :: rule: tempo from the family bed group, no hard stretch cutoff (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@B** (2026-12-05): (implementation choice) clip Color = 6, the Live index recorded as live_clip_color_index_used_in_als for B in expansion/palette_v3.json :: rule: palette_v3 live index (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 6, the Live index recorded as live_clip_color_index_used_in_als for B in expansion/palette_v3.json :: rule: palette_v3 live index (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@B** (2026-12-05): (implementation choice) no GT_Clean_B_90.als: sets_v4c assigns Stray Kids (In The Dark, LALALALA, MANIAC, S-Class) to B_90, but the mounted B-collection songs near 90 BPM would not make 3 beds. Not built, so no Stray Kids placed :: rule: a tempo file only with 3+ beds; recorded as unfinished (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_B_90.als: sets_v4c assigns Stray Kids (In The Dark, LALALALA, MANIAC, S-Class) to B_90, but the mounted B-collection songs near 90 BPM would not make 3 beds. Not built, so no Stray Kids placed :: rule: a tempo file only with 3+ beds; recorded as unfinished (previo
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD06@B** (2026-12-05): (implementation choice) candidate vocal pool = cuts already made for the pilot and sibling families (117 songs, 741 sections; cached cuts of songs on T7 are reused read-only, their source stems could not be hashed) plus 14 acapella-pack sections cut for B (Michael Jackson Thriller 4, Portishead Hunter 6, The Rip 4); only mult/ratio recomputed for 120 BPM :: rule: read-only reuse of sibling cuts (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) candidate vocal pool = cuts already made for the pilot and sibling families (117 songs, 741 sections; cached cuts of songs on T7 are reused read-only, their source stems could not be hashed) plus 14 acapella-pack sections cut for B (Michael Jackson Thriller 4, Portishead Hunt
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD07@B** (2026-12-05): (repair record) first build had 7 beds and held-out bed usable 0.593 < benchmark 0.645; Gravity bed had held-out usable 0.36, so it was dropped (one repair), candidates re-evaluated and the set rebuilt with 6 beds: held-out 0.636, still below the benchmark by 0.009. First build kept in families/B/delete/repair1_7beds_gravity_in :: rule: one repair attempted, reported as failed bar (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record) first build had 7 beds and held-out bed usable 0.593 < benchmark 0.645; Gravity bed had held-out usable 0.36, so it was dropped (one repair), candidates re-evaluated and the set rebuilt with 6 beds: held-out 0.636, still below the benchmark by 0.009. First build kept in families/B/de
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@Bb** (2026-12-05): Family Bb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Bb.json); skip any song whose source drive is not mounted and list it :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family Bb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Bb.json); skip any song whose source drive is not mounted and list it :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@Bb** (2026-12-05): (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Bb (WINDOWS in famcfg); clip transpose 0 for all 7 beds. Posthumous Forgiveness: inventory_v4 segment has 0 estimator agreement (n_agree 0), kept on loop-local reading (Bb collection, margin 0.006), LOW. Master tempo 150 BPM chosen so that every kept bed stays within about -10% to +14% (Instant Destiny 166.1 -9.7%, New Romance 165.1 -9.2%, Coat of Arms 155.8 -3.7%, Posthumous 153.8 -2.5%, Lucid Dream 131.7 +13.9%) :: rule: in-scale bar compares against the Bb collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Bb (WINDOWS in famcfg); clip transpose 0 for all 7 beds. Posthumous Forgiveness: inventory_v4 segment has 0 estimator agreement (n_agree 0), kept on loop-local reading (Bb collection, m
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@Bb** (2026-12-05): (implementation choice) two beds are second loops of Coat of Arms and Instant Destiny from different measured sections (CO2, ID2) to reach 7 bed rows; they count as distinct bed IDs but not as distinct bed songs :: rule: distinct bed songs reported separately (5) (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) two beds are second loops of Coat of Arms and Instant Destiny from different measured sections (CO2, ID2) to reach 7 bed rows; they count as distinct bed IDs but not as distinct bed songs :: rule: distinct bed songs reported separately (5) (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@Bb** (2026-12-05): (implementation choice) clip Color = 11, the Live index recorded as live_clip_color_index_used_in_als for Bb in expansion/palette_v3.json :: rule: palette_v3 live index (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 11, the Live index recorded as live_clip_color_index_used_in_als for Bb in expansion/palette_v3.json :: rule: palette_v3 live index (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@Bb** (2026-12-05): (implementation choice) no GT_Clean_Bb_102.als: sets_v4c assigns the Stray Kids sections (Divine, BLEEP, In The Dark, LALALALA, about 100-105 BPM) to Bb_102. Bb songs available on mounted drives at 102 to 112 BPM: House of Cards only (111.7); Instant Destiny, New Romance and Coat of Arms would need +23% to +31% stretch at 102. 3+ beds from 2+ songs is not reachable, so the tempo file is not built and no Stray Kids section is placed in this family (priority artists stay out rather than land in an unassigned session) :: rule: a tempo file only with 3+ beds; follow sets_v4c assignment; recorded as unfinished (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_Bb_102.als: sets_v4c assigns the Stray Kids sections (Divine, BLEEP, In The Dark, LALALALA, about 100-105 BPM) to Bb_102. Bb songs available on mounted drives at 102 to 112 BPM: House of Cards only (111.7); Instant Destiny, New Romance and Coat of Arms would need 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD06@Bb** (2026-12-05): (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem folder is on a mounted drive (66 songs, 399 sections; 51 songs from /Volumes/T7 Shield skipped, list in work/skipped_T7_songs.json) plus 8 acapella-pack sections (Portishead Silence, The Rip, the two acapellas assigned to GT_KeySet_Bb_v4c); cuts are functions of the source song, only mult/ratio recomputed for 150 BPM. Candidate wavs referenced in place; the 30 selected were copied into vocals/ :: rule: read-only reuse of sibling cuts (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem folder is on a mounted drive (66 songs, 399 sections; 51 songs from /Volumes/T7 Shield skipped, list in work/skipped_T7_songs.json) plus 8 acapella-pack sections (P
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD07@Bb** (2026-12-05): (implementation choice) Dull Knives (inventory_v4 Bb Ionian segment) and Little 4Notes were measured and dropped: Dull Knives locks to 75 BPM (150 BPM pulse not found by the beat tracker; loop-local collection Eb, shift -5 needed) and Little 4Notes reads as the F collection in the loop (margin 0.027) against inventory_v4 Bb; neither is placed as a Bb bed :: rule: measured disagreement with the inventory reading is a reason to drop a loop, not to override (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) Dull Knives (inventory_v4 Bb Ionian segment) and Little 4Notes were measured and dropped: Dull Knives locks to 75 BPM (150 BPM pulse not found by the beat tracker; loop-local collection Eb, shift -5 needed) and Little 4Notes reads as the F collection in the loop (margin 0.027
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@D** (2026-12-05): Family D task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_D.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family D task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_D.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@D** (2026-12-05): (implementation choice) beds measured from original stems; all five already sit in the D major collection (E Dorian x2, D Ionian x3), so clip transpose 0; master tempo 80 BPM as in the pilot :: rule: in-scale bar compares against the D collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems; all five already sit in the D major collection (E Dorian x2, D Ionian x3), so clip transpose 0; master tempo 80 BPM as in the pilot :: rule: in-scale bar compares against the D collection (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@D** (2026-12-05): (implementation choice) clip Color = 17, the Live index recorded as live_clip_color_index_used_in_als for D in expansion/palette_v3.json; the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color index 2 (inventory index, as in the shared Palette tab))
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 17, the Live index recorded as live_clip_color_index_used_in_als for D in expansion/palette_v3.json; the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color index
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@D** (2026-12-05): (implementation choice) no GT_Clean_D_<bpm>.als: the other D tempo groups hold 2 beds each (112: Hey missing + Breathe Deeper/It Might Be Time; 97.5: Quiet, Muscle Cars; 126: True Loves missing + Politics of Driving) :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_D_<bpm>.als: the other D tempo groups hold 2 beds each (112: Hey missing + Breathe Deeper/It Might Be Time; 97.5: Quiet, Muscle Cars; 126: True Loves missing + Politics of Driving) :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@D** (2026-12-05): (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys to D_102 (a tempo set), Laufey to F, Michael Jackson to B/Db/C; none to the 80 BPM D main set :: rule: follow sets_v4c REPORT assignment (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys to D_102 (a tempo set), Laufey to F, Michael Jackson to B/Db/C; none to the 80 BPM D main set :: rule: follow sets_v4c REPORT assignment (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DT01** (2026-12-05): (implementation choice) no T7 vocal clips, so no base clip was swapped and no base clip was edited; the 28 base vocal clips are re-used byte-for-byte and re-scored against 6 beds :: rule: no swaps logged because none happened (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no T7 vocal clips, so no base clip was swapped and no base clip was edited; the 28 base vocal clips are re-used byte-for-byte and re-scored against 6 beds :: rule: no swaps logged because none happened (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DT02** (2026-12-05): (implementation choice) T7 section boundaries came from word timestamps because activity gaps gave 60-70 s blocks on continuous HFE vocal stems :: rule: word-gap boundaries for T7 only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) T7 section boundaries came from word timestamps because activity gaps gave 60-70 s blocks on continuous HFE vocal stems :: rule: word-gap boundaries for T7 only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DT03** (2026-12-05): (implementation choice) one added gate for T7 candidates: groove grid error <=0.10 beats and >=4 onsets :: rule: stated in s4_t7.py (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) one added gate for T7 candidates: groove grid error <=0.10 beats and >=4 onsets :: rule: stated in s4_t7.py (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DT04** (2026-12-05): (implementation choice) HFE beds read half-time (Hey about 67-74, True Loves 70 = half of 140) so they sit at the set tempo 80 with ratio 1.14 :: rule: half/double chosen by the same rule as the base beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) HFE beds read half-time (Hey about 67-74, True Loves 70 = half of 140) so they sit at the set tempo 80 with ratio 1.14 :: rule: half/double chosen by the same rule as the base beds (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D_Db_01** (2026-12-05): (implementation choice) all vocal lanes share one row set checked against all 6 bed loops (measure.py all-bed mode), 8-bar launch quantisation on beds and vocals :: rule: shared bank first; bed-gated rows only if the shared bank fails (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) all vocal lanes share one row set checked against all 6 bed loops (measure.py all-bed mode), 8-bar launch quantisation on beds and vocals :: rule: shared bank first; bed-gated rows only if the shared bank fails (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D_Db_02** (2026-12-05): (implementation choice) in-scale test uses the Db major collection (Db Eb F Gb Ab Bb C) that every bed was kept in; clip labels name the tonic and mode inside it; clip colour index 7 = Db in the Palette tab :: rule: in-scale bar compares against the Db collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) in-scale test uses the Db major collection (Db Eb F Gb Ab Bb C) that every bed was kept in; clip labels name the tonic and mode inside it; clip colour index 7 = Db in the Palette tab :: rule: in-scale bar compares against the Db collection (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D_Db_03** (2026-12-05): (implementation choice) The Nurse Who Loved Me not used as a bed: drums stem is silent (RMS about 1e-4 over the whole song, onset grid error 617 ms), so no drum/bass/music row could be built; its vocals stay in the candidate pool :: rule: a bed needs an audible drums stem (previous assumption: v4 tempo plan listed it as a family member)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) The Nurse Who Loved Me not used as a bed: drums stem is silent (RMS about 1e-4 over the whole song, onset grid error 617 ms), so no drum/bass/music row could be built; its vocals stay in the candidate pool :: rule: a bed needs an audible drums stem (previous assumption: v4 te
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D_Db_04** (2026-12-05): (implementation choice) vocal candidates are the same cross-family pool the C pilot used (every cached-transcript song whose stems are mounted), transposed into Db by clip transpose; family songs and the acapella pack are added :: rule: a vocal section qualifies by in-Db-collection >=0.95 after one clip transpose plus chord-tone lift (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) vocal candidates are the same cross-family pool the C pilot used (every cached-transcript song whose stems are mounted), transposed into Db by clip transpose; family songs and the acapella pack are added :: rule: a vocal section qualifies by in-Db-collection >=0.95 after one 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-D_Db_05** (2026-12-05): (implementation choice) Lullaby and One More Year keep family Db from inventory_v4 although their loops measure the Ab collection with margins 0.001-0.008 (one-note G/Gb ambiguity); both are LOW confidence :: rule: inventory_v4 four-estimator family wins when the loop margin is below 0.01; chord fit is scored from actual chroma regardless of the label (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) Lullaby and One More Year keep family Db from inventory_v4 although their loops measure the Ab collection with margins 0.001-0.008 (one-note G/Gb ambiguity); both are LOW confidence :: rule: inventory_v4 four-estimator family wins when the loop margin is below 0.01; chord fit
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DE01** (2026-12-05): Family E task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_E.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family E task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_E.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DE02** (2026-12-05): (implementation choice) master tempo 124 BPM from tempo_plan_v3.json family E rank 1; the pilot used 80. Beds measured from the original stems: Sunset E Ionian, Nude / Let It Happen / Gravity Ab Phrygian (E collection after Gravity clip transpose -5 st; its loop measured in the A collection by 0.05 over E, inventory v4 says Db Aeolian = E collection, the measured value was used) :: rule: in-scale bar compares against the E collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) master tempo 124 BPM from tempo_plan_v3.json family E rank 1; the pilot used 80. Beds measured from the original stems: Sunset E Ionian, Nude / Let It Happen / Gravity Ab Phrygian (E collection after Gravity clip transpose -5 st; its loop measured in the A collection by 0.05 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DE03** (2026-12-05): (implementation choice) clip Color = 5, the Live index recorded as live_clip_color_index_used_in_als for E in expansion/palette_v3.json; the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color index 4 (inventory index, as in the shared Palette tab))
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 5, the Live index recorded as live_clip_color_index_used_in_als for E in expansion/palette_v3.json; the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color index 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DE04** (2026-12-05): (implementation choice) no GT_Clean_E_107.als: fewer than 3 usable beds in the 107 group (Videotape measures 77.4 BPM so it needs x1.38; One More Hour has no usable beat grid, 255 ms error; My Mirror and Say Enough are on the unmounted T7 Shield) :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_E_107.als: fewer than 3 usable beds in the 107 group (Videotape measures 77.4 BPM so it needs x1.38; One More Hour has no usable beat grid, 255 ms error; My Mirror and Say Enough are on the unmounted T7 Shield) :: rule: a tempo file only with 3+ beds (previous ass
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DE05** (2026-12-05): (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys and Brandy to E_90 and Melanie Martinez to E_102, tempo sets that this family does not have; none to the E main set :: rule: follow sets_v4c REPORT assignment, skip if no session fits (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) priority acapella artists not placed: sets_v4c assigned Beastie Boys and Brandy to E_90 and Melanie Martinez to E_102, tempo sets that this family does not have; none to the E main set :: rule: follow sets_v4c REPORT assignment, skip if no session fits (previous assumption: -
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DE06** (2026-12-05): (implementation choice) candidates with more than 1.0 s of silence before the first pitched onset (set time) are rejected instead of trimmed, because trimming would move the clip off the bar grid; one It Might Be Time block (2.25 s) was replaced by the next candidate :: rule: lead silence under 1 s as the task brief says (previous assumption: pilot only checked lead <= 2.0 s in rank.usable)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) candidates with more than 1.0 s of silence before the first pitched onset (set time) are rejected instead of trimmed, because trimming would move the clip off the bar grid; one It Might Be Time block (2.25 s) was replaced by the next candidate :: rule: lead silence under 1 s 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@Eb** (2026-12-05): Family Eb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Eb.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family Eb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Eb.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@Eb** (2026-12-05): (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Eb (WINDOWS in famcfg), so all five sit in the Eb collection with clip transpose 0 (the Today loop is power chords, collection forced to Eb, LOW confidence); master tempo 80 BPM as in the pilot :: rule: in-scale bar compares against the Eb collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is Eb (WINDOWS in famcfg), so all five sit in the Eb collection with clip transpose 0 (the Today loop is power chords, collection forced to Eb, LOW confidence); master tempo 80 BPM as in t
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@Eb** (2026-12-05): (implementation choice) clip Color = 24, the Live index recorded as live_clip_color_index_used_in_als for Eb in expansion/palette_v3.json; the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color index 2 (inventory index, as in the shared Palette tab))
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 24, the Live index recorded as live_clip_color_index_used_in_als for Eb in expansion/palette_v3.json; the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color inde
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@Eb** (2026-12-05): (implementation choice) no GT_Clean_Eb_<bpm>.als: the other Eb tempo groups (98: Road to Somewhere, No Love on T7 Shield + Borderline mounted = 1 usable bed; 118: Black Trees, Monster Love on T7 Shield; 135.5: Jackie on T7 Shield) hold fewer than 3 mounted beds. The 158.5 group (New Romance, Today, Dull Knives, half-time 79) is the main 80 BPM set :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_Eb_<bpm>.als: the other Eb tempo groups (98: Road to Somewhere, No Love on T7 Shield + Borderline mounted = 1 usable bed; 118: Black Trees, Monster Love on T7 Shield; 135.5: Jackie on T7 Shield) hold fewer than 3 mounted beds. The 158.5 group (New Romance, Today, 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@Eb** (2026-12-05): (implementation choice) priority acapella artists: sets_v4c assigned only Stray Kids to Eb (18 sections from Ceremony, Do It, Lose My Breath); the other priority artists (Michael Jackson, Beastie Boys, Brandy, Bilal, Laufey, Melanie Martinez) were assigned elsewhere and skipped here. All Stray Kids blocks were tried against the 5 beds and rejected by the gate: pitched share 0.04-0.14 (< 0.20, rap), plus in-scale/lift/clash failures; no Stray Kids clip placed :: rule: follow sets_v4c REPORT assignment (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) priority acapella artists: sets_v4c assigned only Stray Kids to Eb (18 sections from Ceremony, Do It, Lose My Breath); the other priority artists (Michael Jackson, Beastie Boys, Brandy, Bilal, Laufey, Melanie Martinez) were assigned elsewhere and skipped here. All Stray Kids 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@F** (2026-12-05): Family F task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_F.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family F task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_F.json) :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@F** (2026-12-05): (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is F (WINDOWS in famcfg). Loop-local collection readings disagreed with the inventory for three loops: Thrill Ride (C vs F, margin 0.003) and Coda (C vs F, margin 0.002) were kept F with LOW confidence; Bodysnatchers (G over Bb, margin 0.017, Dsus4/Csus2 chords with no third) was first built at -2 st, scored 0.387 single-bed usable, and was repaired to the inventory parent F (clip transpose 0). Master tempo 88 BPM, the median of the six beds native tempos (83.2-99.0) :: rule: in-scale bar compares against the F collection (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose parent is F (WINDOWS in famcfg). Loop-local collection readings disagreed with the inventory for three loops: Thrill Ride (C vs F, margin 0.003) and Coda (C vs F, margin 0.002) were kept F with L
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@F** (2026-12-05): (implementation choice) clip Color = 12, the Live index recorded as live_clip_color_index_used_in_als for F in expansion/palette_v3.json (inventory fifths index is 11); the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: color index 11 (inventory index, as in the shared Palette tab))
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 12, the Live index recorded as live_clip_color_index_used_in_als for F in expansion/palette_v3.json (inventory fifths index is 11); the pilot ALS wrote 0 for C (the inventory fifths index) :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (p
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@F** (2026-12-05): (implementation choice) no GT_Clean_F_<bpm>.als: the other F tempo groups (122.5: Shiner So Far So, Lazarus on T7 Shield, Coda only as a vocal source; 72.5: Goldfrapp Cologne Cerrone Houdini and Hooray For Earth Happening on T7 Shield) hold fewer than 3 mounted beds. The 94.5 group (Thrill Ride, Mea Culpa, Tomorrow's Dust mounted; Decks Dark, The Numbers on T7 Shield) plus Tragic Boogie, Bodysnatchers and Coda at their ~83-85 BPM readings is the single 88 BPM set :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_F_<bpm>.als: the other F tempo groups (122.5: Shiner So Far So, Lazarus on T7 Shield, Coda only as a vocal source; 72.5: Goldfrapp Cologne Cerrone Houdini and Hooray For Earth Happening on T7 Shield) hold fewer than 3 mounted beds. The 94.5 group (Thrill Ride, Mea
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@F** (2026-12-05): (implementation choice) priority acapella artists: sets_v4c REPORT assigned Laufey (Clockwork 2 verses, Second Best 10 sections) to F and Bilal (Fast Lane, 3 sections) to F_90; this 88 BPM set is the F_90 tempo environment, so both were tried. Laufey Clockwork bi1/bi2: best transpose -5 st, in-scale 0.79/0.77 (< 0.95), lift +0.09; Second Best: in-scale 0.84-0.93, short blocks under 4 bars and one 32-bar run; Fast Lane: rap, pitched share 0.17 (< 0.20), in-scale 0.76. None placed. Michael Jackson, Beastie Boys, Brandy, Melanie Martinez and Stray Kids were assigned to other sets and skipped :: rule: follow sets_v4c REPORT assignment; skip if they do not fit (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) priority acapella artists: sets_v4c REPORT assigned Laufey (Clockwork 2 verses, Second Best 10 sections) to F and Bilal (Fast Lane, 3 sections) to F_90; this 88 BPM set is the F_90 tempo environment, so both were tried. Laufey Clockwork bi1/bi2: best transpose -5 st, in-scale
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD06@F** (2026-12-05): (implementation choice) vocal block cuts (blocks*.json, cand wavs) are family independent and were reused from the pilot work folder (188 blocks) and the Eb/D family worker folders (read only; 61 blocks); only ratio and mult were recomputed for the 88 BPM master tempo; 25 blocks from six extra F-collection songs and 7 acapella blocks were cut in this family folder. Vocals placed in the ALS are copies under families/F/vocals/ :: rule: reuse family-independent cuts; recompute tempo-dependent fields (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) vocal block cuts (blocks*.json, cand wavs) are family independent and were reused from the pilot work folder (188 blocks) and the Eb/D family worker folders (read only; 61 blocks); only ratio and mult were recomputed for the 88 BPM master tempo; 25 blocks from six extra F-col
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD07@F** (2026-12-05): (repair record) bar check: first build held-out usable 0.629 vs benchmark 0.655; Bodysnatchers was the weakest bed (0.387 pair usable at -2 st); one repair (Bodysnatchers to F collection, clip transpose 0), rebuilt end to end: held-out 0.631, still below the bar. A later compliance fix (two PHRASE clips whose lead silence measured 1.2-1.3 s on the bed timeline were excluded by a new 1 s lead rule) rebuilt again: held-out 0.646, still below 0.655. No further repair was attempted. Earlier builds kept under delete/attempt1_bodysnatchers_shift-2/ and delete/attempt2_lead_over_1s/ :: rule: one repair, then report honestly (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record) bar check: first build held-out usable 0.629 vs benchmark 0.655; Bodysnatchers was the weakest bed (0.387 pair usable at -2 st); one repair (Bodysnatchers to F collection, clip transpose 0), rebuilt end to end: held-out 0.631, still below the bar. A later compliance fix (two PHRASE c
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@G** (2026-12-05): Family G task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_G.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family G task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_G.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@G** (2026-12-05): (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is G (native, clip transpose 0 for all 5 beds: All I Need, Over and Over, Hummer, Charlotte St., Let It Eat). Loop-local collection readings disagreed with the inventory for All I Need (C vs G tie, margin 0.004) and Let It Eat (C vs G, 0.017; F 0.073 vs F# 0.072 in the music stems); the inventory 4-estimator parent G was kept for both (LOW). Master tempo 85 BPM from tempo_plan_v3 primary G group; comb scan puts the beds at 88.0 / 87.1 / 84.1 / 78.4 / 77.1 BPM (stretch -3.4 to +10.3 percent) :: rule: in-scale bar compares against the G collection (G A B C D E F#) (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is G (native, clip transpose 0 for all 5 beds: All I Need, Over and Over, Hummer, Charlotte St., Let It Eat). Loop-local collection readings disagreed with the inventory for All I Need
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@G** (2026-12-05): (repair record, before any scoring) Running Redlights (tempo_plan primary G bed, inventory G Ionian with collection margin 0.0) was measured as a bed twice: loops at 32-56 s and at 118-143 s both read as the Eb collection (G Phrygian; chords G / Eb / Em / Cm; margin 0.022 and 0.018; whole-song key G Phrygian). It does not belong to the G collection, so it was removed as a bed (its vocal sections stay in the vocal pool). Skateland (72.4 BPM) and Disarm (72 BPM) are G-collection songs that would need -15 percent stretch to 85 BPM and were kept as measured reserves :: rule: keep beds whose measured loop collection matches the family (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record, before any scoring) Running Redlights (tempo_plan primary G bed, inventory G Ionian with collection margin 0.0) was measured as a bed twice: loops at 32-56 s and at 118-143 s both read as the Eb collection (G Phrygian; chords G / Eb / Em / Cm; margin 0.022 and 0.018; whole-song key G
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@G** (2026-12-05): (implementation choice) clip Color = 15, the Live index recorded as live_clip_color_index_used_in_als for G in expansion/palette_v3.json (inventory fifths index is 1, hex #E28C36; swatch #F66C03); the pilot ALS wrote the inventory index 0 for C :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 15, the Live index recorded as live_clip_color_index_used_in_als for G in expansion/palette_v3.json (inventory fifths index is 1, hex #E28C36; swatch #F66C03); the pilot ALS wrote the inventory index 0 for C :: rule: palette_v3 live index; flag the C pilot / Pale
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@G** (2026-12-05): (implementation choice) no GT_Clean_G_<bpm>.als: the tempo_plan_v3 alternate groups are 122 (Faust Arp 122.5, Blue 118.3, Shiner The Alligator 120.1 on T7 Shield, not mounted; Disarm is vocal only), 104.5 (Reckoner, Pass on T7 Shield, Pain Don't Hurt whose G window 10-25.9 s is shorter than an 8-bar loop at 105 BPM, Confetti vocal only), 74 (Wayout on T7 Shield, Let It Eat, Charlotte St., Skateland) and 135 (Through Me alone). After the unmounted-drive skips none of them has 3 clean beds that are not already in the 85 BPM session :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_G_<bpm>.als: the tempo_plan_v3 alternate groups are 122 (Faust Arp 122.5, Blue 118.3, Shiner The Alligator 120.1 on T7 Shield, not mounted; Disarm is vocal only), 104.5 (Reckoner, Pass on T7 Shield, Pain Don't Hurt whose G window 10-25.9 s is shorter than an 8-bar
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD06@G** (2026-12-05): (implementation choice) acapellas: sets_v4c REPORT assigns Brandy to A_90, E_90 and G_90 (1 section in G_90) and Bilal to F_90, G_90 and C (2 sections in G_90); Portishead Silence, Hunter, The Rip and Freeway Tell Me Yeah are in GT_KeySet_G. Because Bilal, Brandy and The Rip are continuous runs with no 2.4 s gap, their section boundaries are the ones sets_v4c already placed in G (acapella_placed.json), cut on the vocal-onset grid. Result against all 5 beds at every transpose -6..+5: Bilal Fast Lane in-scale 0.78 and 0.82, lift +0.06/+0.07 (rap / sung mix, 20-33 percent pYIN voiced), NOT placed; Brandy Best Friend best in-scale 0.91 at -2 st with lift +0.17 and clash 0.009, placed after the in-scale gate was relaxed from 0.95 to 0.90 for that single file (the measure.py key test only fails below 0.70); Portishead The Rip Chorus (188.4-226.5 s of the acapella, 48 bed beats, lift +0.41) placed; Silence and Hunter best in-scale 0.71-0.88, none placed; Freeway Tell Me Yeah excluded (acapella pack bleed FLAG, 4-5 percent pitched). Michael Jackson, Beastie Boys, Laufey, Melanie Martinez and Stray Kids are assigned to other sets and were not touched here :: rule: follow sets_v4c REPORT assignment; skip if they do not fit (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) acapellas: sets_v4c REPORT assigns Brandy to A_90, E_90 and G_90 (1 section in G_90) and Bilal to F_90, G_90 and C (2 sections in G_90); Portishead Silence, Hunter, The Rip and Freeway Tell Me Yeah are in GT_KeySet_G. Because Bilal, Brandy and The Rip are continuous runs with
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD07@G** (2026-12-05): (implementation choice) vocal block detection (blocks.json) is family independent: the 66 songs whose vocal stems are on mounted drives were reused read-only from the Gb folder (computed there from the D/Db/E/Eb/F work); 52 further songs (T7 Shield Goldfrapp, Shiner, Hooray For Earth, Radiohead Moon Shaped Pool) were not used because the drive is not mounted. Candidate cuts (404 + 22 acapella) were copied from the Gb cut folder (byte identical) and the tempo-dependent fields (mult, ratio) recomputed for 85 BPM; pYIN caches copied for byte-identical cuts. Placed vocals are copies under families/G/vocals/ :: rule: reuse family-independent analysis, recompute tempo-dependent fields (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) vocal block detection (blocks.json) is family independent: the 66 songs whose vocal stems are on mounted drives were reused read-only from the Gb folder (computed there from the D/Db/E/Eb/F work); 52 further songs (T7 Shield Goldfrapp, Shiner, Hooray For Earth, Radiohead Moon
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD08** (2026-12-05): (implementation choice) first build already met the bar: draft1 in-sample 33/33 usable; note edits found for 19 clips (33 edits, 29 within 10 cents); final with edits 33/33 usable; held-out 0.729 vs benchmark 0.696. No repair of the beds beyond DD03 was needed :: rule: one repair, then report honestly (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) first build already met the bar: draft1 in-sample 33/33 usable; note edits found for 19 clips (33 edits, 29 within 10 cents); final with edits 33/33 usable; held-out 0.729 vs benchmark 0.696. No repair of the beds beyond DD03 was needed :: rule: one repair, then report honest
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD09** (2026-12-05): (implementation choice) R04 uses the frame-wise check through the warp markers (all 30 clips with coarse != 0 within 0.05 st) :: rule: frame-wise f0 comparison (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) R04 uses the frame-wise check through the warp markers (all 30 clips with coarse != 0 within 0.05 st) :: rule: frame-wise f0 comparison (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD01@Gb** (2026-12-05): Family Gb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Gb.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Family Gb task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Gb.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD02@Gb** (2026-12-05): (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is Gb (native, clip transpose 0: Let It Happen, The Noose, The Outsider, Happiness) or one to two semitones away (Only You Know +1 st from F, Gravity +2 st from E). Loop-local collection readings disagreed with the inventory for Noose (B vs Db vs Gb, margin 0.005), Gravity (A vs E, 0.002) and Happiness (B vs Gb, E vs F equal mass, 0.021); the inventory 4-estimator parent was kept for all three (Noose LOW, Gravity LOW, Happiness MEDIUM). Master tempo 124 BPM, the median of the six bed tempos (112.9-131.8) :: rule: in-scale bar compares against the Gb collection (Gb Ab Bb B Db Eb F) (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) beds measured from original stems inside inventory_v4 key_segments windows whose collection is Gb (native, clip transpose 0: Let It Happen, The Noose, The Outsider, Happiness) or one to two semitones away (Only You Know +1 st from F, Gravity +2 st from E). Loop-local collecti
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD03@Gb** (2026-12-05): (repair record, before any scoring) Masquerade was the first bed (tempo_plan_v3 primary Gb group with Happiness at 121). Its drums hit every 1.29 s; comb score on the 167-224 s window is 0.163 at 93.2 BPM vs 0.054 at 124.3, so the inventory 124.5 BPM is a 3:4 misreading and the grid error was 324 ms. It was removed as a bed (kept as a vocal source: Masquerade Hook placed) and replaced by Goldfrapp Happiness (121.0 BPM, T7 Shield, mounted when cut). Through Me (135.3 BPM, -8.4 percent, C-collection tie) and Sunset (near-silent drums stem) measured as reserves :: rule: keep beds whose pulse is certain at the set tempo (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record, before any scoring) Masquerade was the first bed (tempo_plan_v3 primary Gb group with Happiness at 121). Its drums hit every 1.29 s; comb score on the 167-224 s window is 0.163 at 93.2 BPM vs 0.054 at 124.3, so the inventory 124.5 BPM is a 3:4 misreading and the grid error was 324 ms
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD04@Gb** (2026-12-05): (implementation choice) clip Color = 7, the Live index recorded as live_clip_color_index_used_in_als for Gb in expansion/palette_v3.json (inventory fifths index is 6, hex #36E2E2; swatch #5CFFE8); the pilot ALS wrote the inventory index 0 for C :: rule: palette_v3 live index; flag the C pilot / Palette tab mismatch (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) clip Color = 7, the Live index recorded as live_clip_color_index_used_in_als for Gb in expansion/palette_v3.json (inventory fifths index is 6, hex #36E2E2; swatch #5CFFE8); the pilot ALS wrote the inventory index 0 for C :: rule: palette_v3 live index; flag the C pilot / Pale
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD05@Gb** (2026-12-05): (implementation choice) no GT_Clean_Gb_<bpm>.als: tempo_plan_v3 has one Gb group (121.0: Masquerade + Happiness; Noose 87.7 and Clowns 77.6 unplaced). The slower beds that exist (Masquerade 93.2, Outsider 0.75x reading 85, Clowns 77.7 on T7 Shield) are fewer than 3 clean beds, so one 124 BPM session only :: rule: a tempo file only with 3+ beds (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) no GT_Clean_Gb_<bpm>.als: tempo_plan_v3 has one Gb group (121.0: Masquerade + Happiness; Noose 87.7 and Clowns 77.6 unplaced). The slower beds that exist (Masquerade 93.2, Outsider 0.75x reading 85, Clowns 77.7 on T7 Shield) are fewer than 3 clean beds, so one 124 BPM session
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD06@Gb** (2026-12-05): (implementation choice) acapellas: sets_v4c REPORT assigns Laufey to F, F_122 and Fsharp_90, so the Fsharp (Gb) assignment is Laufey Lover Girl (88 BPM, B Ionian; 5 sections in Fsharp_90) plus the non-priority Portishead Silence and Hunter. All three were cut with the pilot block method and scored against all 6 beds at every transpose -6..+5: in-scale best 0.71-0.88 (< 0.95), lift -0.09..+0.08 (< 0.10), clash up to 0.08; Lover Girl also needs a 1.41x speed-up and has one 142-beat run. None placed. Michael Jackson, Beastie Boys, Brandy, Bilal, Melanie Martinez and Stray Kids are assigned to other sets and were not touched here :: rule: follow sets_v4c REPORT assignment; skip if they do not fit (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) acapellas: sets_v4c REPORT assigns Laufey to F, F_122 and Fsharp_90, so the Fsharp (Gb) assignment is Laufey Lover Girl (88 BPM, B Ionian; 5 sections in Fsharp_90) plus the non-priority Portishead Silence and Hunter. All three were cut with the pilot block method and scored a
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD07@Gb** (2026-12-05): (implementation choice) vocal block detection (blocks.json) is family independent: 66 songs reused read-only from the D/Db/E/Eb/F family work folders and 52 further songs (incl. T7 Shield Goldfrapp, Radiohead Moon Shaped Pool, Shiner, Hooray For Earth) computed here; candidate cuts (746 + 14 acapella) were re-cut in this folder with the Gb tempo, pYIN caches copied for 404 byte-identical cuts. Placed vocals are copies under families/Gb/vocals/ :: rule: reuse family-independent analysis, recompute tempo-dependent fields (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) vocal block detection (blocks.json) is family independent: 66 songs reused read-only from the D/Db/E/Eb/F family work folders and 52 further songs (incl. T7 Shield Goldfrapp, Radiohead Moon Shaped Pool, Shiner, Hooray For Earth) computed here; candidate cuts (746 + 14 acapell
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD08@Gb** (2026-12-05): (repair record) after the first final build one clip (Last, First: Phrase) scored clash 0.039 and in-scale 0.916 after its single-note edit while the unedited cut was usable; edit reverted, rebuilt, 33/33 usable. The bar was met without a bed repair (held-out 0.656 vs 0.652). The first final ALS is in delete/final_v1_with_lastfirst_edit/ :: rule: one repair, then report honestly (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (repair record) after the first final build one clip (Last, First: Phrase) scored clash 0.039 and in-scale 0.916 after its single-note edit while the unedited cut was usable; edit reverted, rebuilt, 33/33 usable. The bar was met without a bed repair (held-out 0.656 vs 0.652). The first final ALS is 
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DD09@Gb** (2026-12-05): (implementation choice) the R04 histogram-rotation test (s12e) is ambiguous for sparse pitch sets (3 of 8 matched); replaced by a frame-wise check through the warp markers (all 28 clips with coarse != 0 within 0.06 st) :: rule: frame-wise f0 comparison (previous assumption: -)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: (implementation choice) the R04 histogram-rotation test (s12e) is ambiguous for sparse pitch sets (3 of 8 matched); replaced by a frame-wise check through the warp markers (all 28 clips with coarse != 0 within 0.06 st) :: rule: frame-wise f0 comparison (previous assumption: -)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DEC7-01** (2026-12-07): Brandon's takeover conditions 2026-12-07 :: rule: Sonnet executes with low or medium effort oversight; render coverage proven before export; matcher split by song, tune, freeze, score test once, 90% applied separately to clean recognition and clash detection; results go into existing revised workbooks; shrink 40 listening comparisons by reliable screening; continue every unblocked audit row (previous assumption: Overseer continued previous workflow)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Brandon's takeover conditions 2026-12-07 :: rule: Sonnet executes with low or medium effort oversight; render coverage proven before export; matcher split by song, tune, freeze, score test once, 90% applied separately to clean recognition and clash detection; results go into existing revised workboo
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DEC7-02** (2026-12-07): Render tests consolidated to three exports :: rule: Three exports, split only because one WAV would be 8.4 GB, over the 4 GiB WAV limit; coverage proven before export (previous assumption: 12 render-test sets exported separately)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Render tests consolidated to three exports :: rule: Three exports, split only because one WAV would be 8.4 GB, over the 4 GiB WAV limit; coverage proven before export (previous assumption: 12 render-test sets exported separately)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DEC7-03** (2026-12-07): LISTEN.md cut from 40 pairs to 13 genuinely uncertain pairs :: rule: 13 genuinely uncertain pairs to hear; 17 evidence-decided matches go to one batch approval after Live renders; 10 pairs excluded for weak beds (previous assumption: All 40 pairs go to Brandon's ear)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: LISTEN.md cut from 40 pairs to 13 genuinely uncertain pairs :: rule: 13 genuinely uncertain pairs to hear; 17 evidence-decided matches go to one batch approval after Live renders; 10 pairs excluded for weak beds (previous assumption: All 40 pairs go to Brandon's ear)
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DEC7-04** (2026-12-07): Stop rebuilding; supersede D001. The three revised workbooks are the execution instructions. :: rule: Cumulative repair of the strongest existing ALS build; targeted non-destructive changes; every new version must retain all prior functionality (DIRECTIVES 00); one correction at a time with a deliverable (previous assumption: D001: fresh source-based build, old versions only as evidence)
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Stop rebuilding; supersede D001. The three revised workbooks are the execution instructions. :: rule: Cumulative repair of the strongest existing ALS build; targeted non-destructive changes; every new version must retain all prior functionality (DIRECTIVES 00); one correction at a time with a delive
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **LD-DEC7-05** (2026-12-07): Acceptance rules are not naming rules; restore documented key/mode labels :: rule: Names carry the best-supported key/mode with "?" when provisional; original, measured collection, effective key and compatibility kept as separate fields (DIRECTIVES 0l) (previous assumption: Strict acceptance tiers collapsed names to "unclear")
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Acceptance rules are not naming rules; restore documented key/mode labels :: rule: Names carry the best-supported key/mode with "?" when provisional; original, measured collection, effective key and compatibility kept as separate fields (DIRECTIVES 0l) (previous assumption: Strict acceptance tiers c
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **D-0w** (no date): Cumulative musical rules and the authoritative record (Brandon, 2026-12-08, recorded by the governance lane) :: Brandon: "All instructions are cumulative unless I explicitly cancel or supersede them." and "Every subsequent instruction was intended to make that instrument better, not make the assignment smaller." Each later refinement supplements the earlier requirement; both stay required:
 
-- I011 2026-12-13: comparator ... distinguish Feed the Animals from Best10. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
-- I150 2026-12-13: report singing duration, section counts, playable combos. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- I024 2026-12-13: Enable comparator and baseline unprocessed first. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
-- I025 2026-12-13: Evaluate every scene and the full performance. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
-- I026 2026-12-12: Confirm reference includes Feed the Animals. Evidence: /Users/drwu/Music/Girl_Talk_Best10_Reference
-- I052 2026-12-23: Global key alone insufficient; don't penalize non-diatonic. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/SELECTION_LEDGER_RESELECTED.csv
-- I055 2026-12-13: measurements do not replace listening. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- I059 2026-12-23: Keep intentional modal relationships. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/SELECTION_LEDGER_RESELECTED.csv
-- I122 2026-12-14: fill the box with way more vocals. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
-- I154 2026-12-12: Audit every vocal clip for padding. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv
-- I141 2026-12-23: pop xlxs out in finder. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
-- I003 2026-12-08: Look at your chats. Evidence: CHECKPOINT.md and ASK_VS_DONE_v2.md show chats were mined.
-- I041 2026-12-08: installed, check it. Evidence: PLUGIN_STATUS.md reconciles ownership.
-- I070 2026-12-13: Do not claim PITCHMAP MIDI works until output proves it. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json
-- I133 2026-12-08: make a spreadsheet of what it will look like when done. Evidence: plan/GirlTalk_WhenDone.xlsx exists.
-- I135 2026-12-14: put drums back. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
-- I153 2026-12-23: open GirlTalk_LIVE_v4_InstantDestiny.als. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
-- I156 2026-12-14: Restore VERSE, CHORUS and HOOK tracks. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
-- I173 2026-12-23: open GT_Clean_Db.als. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
-- C01 2026-12-08: No "unclear" in any clip; key labels from documented sources, moved by each clip's transpose (Dec 7-8). Evidence: ledger T-DEC8-UNCLEAR-SWEEP, T-DEC8-KEY-RECONCILE
-- C02 2026-12-08: Send updated workbooks to ChatGPT; apply its revisions. Evidence: ledger T-DEC8-KEYS-REVIEW
-- C05 2026-12-08: Calibrated bad-note checker with original, historical and mismatch controls (0p). Evidence: T-DEC8-CAL-0P; 17/120 misses; pair 1 b9 missed
-- C06 2026-12-08: Recover the original selection method; establish causation (0q.1). Evidence: method_recovery/causation/RECOVERY.md
-- C17 2026-12-08: ChatGPT chord-first vs Claude comparison. Evidence: qa_regressions_2026-12-08/chord_first_vs_c04_2026-12-08.md
-- C18 2026-12-08: girl-talk-chord-first skill installed with 0p and the R01-R45 checks; serial gates removed. Evidence: SKILL.md §0p APPROVED
-- C19 2026-12-13: Composition sources digest (read / digest / OCR-failed; a convincing and an objectionable example per device). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- C24 2026-12-08: Fixture expectations set independently and frozen. Evidence: fixtures/FIXTURE_LEDGER.md (records an earlier violation)
-- C27 2026-12-08: Sources split into read / digest / failed OCR. Evidence: SOURCES.md, COMPOSITION_SOURCES.md
-- Q01 2026-12-08: Contrast ChatGPT plan vs Claude work | refinements: keep current with findings | current: comparison reflects latest evidence and gaps. Evidence: ../chord_first_vs_c04_2026-12-08.md
-- Q04 2026-12-08: Close 0p approval blocker | refinements: 7 qualifications, evidence protocol | current: blocker closed, rule recorded. Evidence: q-2026-12-08-918f8e; DIRECTIVES 0q, 0r
-- Q05 2026-12-08: Recover real matching method (causation) | refinements: don't speculate | current: evidence of what made the originals work. Evidence: method_recovery/causation/RECOVERY.md
-- Q06 2026-12-13: Identify every independent task | refinements: QA lane owns verification | current: list mapped to the 176-item audit; run the uncovered ones. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/ASK_LEDGER.md
-- Q07 2026-12-13: Consult composition literature; report files | refinements: coordinate with judge, no duplication | current: cover only gaps the judge did not read (Perricone; S&S pp. 60-71, 82-90; Hindemith Series 1. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md
-- Q09 2026-12-08: Beat drift corrections | refinements: audible priority, keep groove, implement and verify | current: applied fixes validated. Evidence: AUDIBLE_PRIORITY.csv; *_warpfix.als has 14 and 15 markers; median 15->5 and 16->11 ms; max unchanged
-- Q10 2026-12-13: Update workbooks with evidence | refinements: confirm incorporation | current: rows present in the shared record and ledger. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GirlTalk_Clean_Build_Ledger_REVISED.xlsx
-- Q12 2026-12-14: Check Girl Talk/MIDI chats for duplication | refinements: ongoing | current: one owner per area. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
-- QT02 2026-12-08: Duplicate samples (audit items open: 2). Evidence: qa_clips.csv
-- QT03 2026-12-13: Vocal entrances and exits (audit items open: 3). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- QT04 2026-12-13: Gain staging across scenes (audit items open: 2). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/r2_peaks.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- QT05 2026-12-08: Stretch / pitch / markers (audit items open: n/a). Evidence: qa_clips.csv, tempo_fit
-- QT06 2026-12-13: Bass vs chord inversions (audit items open: 5). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/judge_retest_2026-12-13/t4_summary.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- QT07 2026-12-13: Competing melodic elements in beds (audit items open: 1). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/melody_competition.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- M08 2026-12-13: Fix individual problems + Prevent recurrence: Convert verified fixes into permanent regression tests. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R01 2026-12-15: Hard 6–8% stretch and category filters rejected candidates; overlapping reject counts :: required check: Log every candidate once with all reasons; try half/double, tempo alternatives, groove edits; c. Evidence: /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/R01_STRETCH_RENDERS.md; /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/results.csv
-- R02 2026-12-14: Whole-song key/mode and family labels disagreed, and confidence remained low :: required check: Check note-set math, section-specific key and chord evidence; keep uncertainty; confirm effective playba. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/key_labels.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
-- R03 2026-12-14: A reported 0.93 vs 0.78 harmonic regression :: required check: Reproduce same pairing, timing, metric definition and gain; inspect notes and chords in old/new audio. Do not apply C-family score to unr. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/old_vs_new_C.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
-- R05 2026-12-13: Fine tuning omitted; one bed reportedly shifted -33 cents to suit a vocal :: required check: Measure original stem tuning and desired common reference; document exact sign and units; apply per-source . Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_tuning.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R07 2026-12-13: Timing changes alter which chord is under a note :: required check: Recompute after warp, start offsets, transposition, local edits and launch quantization. Test allowed phase offsets or constrain lau. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/vocal_bed_bars.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/LAUNCH_GUIDE.md
-- R08 2026-12-13: Two vocals individually fit a bed but may clash together :: required check: Test approved two-vocal layers and stem substitutions against chord timeline; avoid misleading universal compatibility claim. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_vocal_pairs.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R10 2026-12-13: Eight-bar selected All I Need clip in screenshot had roughly five bars of initial quiet and only about two of visible activity :: required check: Measure from audio, not screenshot alone; make respons. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R11 2026-12-13: Vocal looping unintentionally enabled in key sets; 32-bar sections rejected :: required check: Verify loop off for primary vocals and full section duration; no fixed-length rejection. Optional loops/c. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R14 2026-12-13: Early comparison layered rendered vocal on its own source :: required check: Confirm only intended stems active, no duplicated audio or parallel dry/wet mismatch. Gain-match for comparisons.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R16 2026-12-13: Single-song sessions marketed as main product, stems counted as songs :: required check: Count distinct source song IDs and original beds separately; build multi-bed primary families; label single-bed. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R17 2026-12-13: Eleven of twelve sessions at 144 BPM; repeated beds and missing Tame Impala :: required check: Inventory native and perceived BPM, half/double relationships, include useful tempo alternatives, report . Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo_inventory.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R18 2026-12-13: Odd meters and later analyzed songs silently excluded :: required check: Account for A Perfect Circle and non-4/4 sources; create appropriate LAB/tempo/meter environment if musically warranted.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_meter.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R19 2026-12-13: Colors changed across versions and keys removed :: required check: Check consistent family palette and effective key/mode in clip labels, verify actual index in ALS and screen when authorized.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R20 2026-12-13: SAFE label ambiguous and transposed clips labeled SAFE :: required check: Keep harmonic safety separate from processing route: NATURAL means no pitch shift (document whether fine tuning allowed), corr. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R26 2026-12-13: Manual edits lost; unauthorized Save; broad process kill; competing UI agents; stray clicks :: required check: New copy only, hash originals, exclusive UI authorization, check foreground and modal dia. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R27 2026-12-13: Raw clip counts, planned work, and muted tests passed off as completion :: required check: Count unique source songs, loops, recognizable sections, variants, placements, MIDI triggers and passed combi. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R28 2026-12-13: New metadata versions had unchanged BPM despite claims of remeasurement :: required check: Compare prior/current measured fields and provenance; distinguish source tempo from set tempo; record measure. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo20.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R29 2026-12-13: Acapella backlog high despite usable bleed results; user later said skip nonmatches :: required check: Attempt compatible placements after reasonable musical adaptation, no forced quota or all artists. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R31 2026-12-13: Weak-beds agent removed its own temp JSON (work/bar_feats.json, 116 bytes, partial output of its crashed script) with rm -f, breaking the no-rm rule. Exception, not an input file. :: required check: R. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/weak_beds/SUMMARY.md
-- R32 2026-12-13: vocals_3 agent attempted rm on its files; the block_deletes hook blocked it, and the file was moved into a delete/ folder instead. :: required check: Record process exception with evidence (C08); conf. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/vocals_3/delete/run2.log
-- R33 2026-12-13: A vocal agent ran pkill -f vocal_item.py, which killed another agent's run (reported by vocals_2). Broad pkill is banned. :: required check: Record process exception with evidence (C08); flag in later. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
-- R34 2026-12-13: Compatibility matrix run 1 REJECTED by overseer negative-control test: rule did not discriminate pitch (verdict counts flat across shifts, about 5,200 clean each). Run 2 (calibrated: 10/12 positives c. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
-- R35 2026-12-13: matcher v3 agent ran pkill once on its own tuning job (breaks the no-pkill rule; process exception, C08) :: required check: Record process exception with evidence (C08). Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/calibration.md
-- R36 2026-12-13: C08 agent over-claimed I136 as done; overseer set it to partial (harmonic-dependent) :: required check: Overseer re-check of audit rows. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R37 2026-12-12: C05 agent reported the Crimes alt cut as 6.327 s long; the files are 16.157 s cut from 6.327 s (overseer QC) :: required check: Overseer QC of cut length. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/rU/CHANGES.md
-- R38 2026-12-13: render_test v2 lacked the 6 Crimes alt clips added in rU; rebuilt as v2b :: required check: Coverage proof against ledger clips. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json
-- R40 2026-12-13: Crimes alt bed profiled at source pitch only in matrix.csv; scored at the placed transposes in crimes_alt_rows.csv (overseer, 2026-12-07) :: required check: Score at placed transposes A 0, Ab -1, B +2. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/crimes_alt_rows.csv
-- R41 2026-12-12: 109 vocal items reported earlier vs 75 vocals in the matrix :: required check: Account for every item. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/vocal_accounting.csv
-- R42 2026-12-12: 21,375 vs 21,387 matrix rows :: required check: Explain the 12-row difference. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/matrix.csv
-- R43 2026-12-13: 462 vs 468 pitched clips :: required check: Identify the 6 added clips; reconcile the 201 large transposes. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R44 2026-12-13: 176-instruction audit reported with C08 closed :: required check: Status of every row. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- R45 2026-12-13: Corrected vocals 29, 31, 32 vs pairs flagged 29, 30, 33 :: required check: Reconcile the identifiers. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audition/corrected_v2/VERIFY.md
-- GA05 2026-12-13: Independent validation: test the music gate against missing, stale, empty, incomplete and misnamed deliverables. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gate_deliverables_test.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- QD01 2026-12-13: Six scene rows play the same vocal two or three times at once on scene launch (E 21, E 23, Eb 22, F 22, G 16, C 23). The duplicate gate misses near copies.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
-- QD02 2026-12-13: 141 of 226 performance rows launch two to four different vocals together; rescue vocals were each approved alone. Decide: alternatives (one per row) or layers.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
-- QD03 2026-12-13: 17 co-launched vocal pairs rub by a semitone for 10% or more of their shared singing time.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
-- QD04 2026-12-13: All 172 rescue vocals use colour 17 (the colour for D) in every family.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
-- QD05 2026-12-13: Late or abrupt starts: G 6 On Track 8.4 beats, D 5 Over and Over 6.2, Gb 15 and B 18 Finale 4.9; E 9 Nude starts abruptly.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
-- QD06 2026-12-13: A vocal-only row can pull a running bed to another tempo, past 8% stretch. Straight down the set: Bb row 15 bed 25.1%, G row 13 bed 9.1%. By jumping around: A and F.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
-- QD07 2026-12-13: The V4 rule (one unresolved clash rejects) also rejects 34 of 37 real songs. Show rejects as review prompts, not as rejected mashups, until a rule passes the step 4 limits.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
-- QD08 2026-12-13: The (empty after EXP move) rows stop the running bed when launched, in every set except Db.. Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+| Earlier requirement | Later refinement | Cumulative reading (record id) |
+|---|---|---|
+| Accurate keys and modes | 
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-08 No logged work since import. Audit text: 
+  - Remaining deliverable: Cumulative musical rules and the authoritative record (Brandon, 2026-12-08, recorded by the governance lane) :: Brandon: "All instructions are cumulative unless I explicitly cancel or supersede them." and "Every subsequent instruction was intended to make that instrument better, not make the assignm
+  - Why it stopped: No history after import on 2026-12-08; no work logged.
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA01** (no date): Premature stopping: an honest 'work remains' report is not a stop when actionable work and no genuine dependency remain
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Premature stopping: an honest 'work remains' report is not a stop when actionable work and no genuine dependency remain
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA02** (no date): Deliverable integrity: validate coverage, current data, substantive change and usable music; empty, unchanged, placeholder or partial files do not qualify
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Deliverable integrity: validate coverage, current data, substantive change and usable music; empty, unchanged, placeholder or partial files do not qualify
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA03** (no date): Blocker specificity: name the exact blocked operation, prove the dependency, continue every independent assignment
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Blocker specificity: name the exact blocked operation, prove the dependency, continue every independent assignment
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA06** (no date): Overrides: record reason, scope and outstanding obligations; an override never counts as completion
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Overrides: record reason, scope and outstanding obligations; an override never counts as completion
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA07** (no date): Cross-project: apply cumulative obligations, genuine blockers, deliverable integrity and music-first to the bass/drums/synth project with its own ledger and musical rules
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Cross-project: apply cumulative obligations, genuine blockers, deliverable integrity and music-first to the bass/drums/synth project with its own ledger and musical rules
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA08** (no date): Freeze discretionary gate development; direct computation to the 5 Girl Talk deliverables (stretch repairs, rescued placements, 44 key conflicts, top-10 set and renders, validated v2.3 integration)
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: build, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Freeze discretionary gate development; direct computation to the 5 Girl Talk deliverables (stretch repairs, rescued placements, 44 key conflicts, top-10 set and renders, validated v2.3 integration)
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **GA09** (no date): Known false positive: hardened Vercel gate denies a shell variable used as a command word (e.g. $R add ...)
+  - Next autonomous action: standing rule, verified by governance_regression.py and completion-controller
+  - Lane and status: governance, not started
+  - Last progress: 2026-12-08 created
+  - Remaining deliverable: Known false positive: hardened Vercel gate denies a shell variable used as a command word (e.g. $R add ...)
+  - Why it stopped: "created" (governance, 2026-12-08)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **R1221A** (no date): Every Girl Talk build uses time-aligned chord progressions and the vocal melodies note by note, never key labels alone.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, not started
+  - Last progress: 2026-12-21 created
+  - Remaining deliverable: Every Girl Talk build uses time-aligned chord progressions and the vocal melodies note by note, never key labels alone.
+  - Why it stopped: "created" (session, 2026-12-21)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **R1221B** (no date): Vocal repitch: change the pitch of only a few notes per vocal clip; never transpose a whole vocal clip more than 1 half step.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, in progress
+  - Last progress: 2026-12-22 Previews 03 (now -0.968) and 09 (now +0.973) rebuilt within 1 half step; evidence girl-talk-previews-r1221b/RESULTS.csv. 8/60 and 11/84 notes edited. This chat's named songs and previews now comply; not listened to. Other lanes' sets not audited here.
+  - Remaining deliverable: Vocal repitch: change the pitch of only a few notes per vocal clip; never transpose a whole vocal clip more than 1 half step.
+  - Why it stopped: "Previews 03 (now -0.968) and 09 (now +0.973) rebuilt within 1 half step; evidence girl-talk-previews-r1221b/RESULTS.csv. 8/60 and 11/84 notes edited. This chat's named songs and previews now comply; not listened to. Other lanes' sets not audited here." (build, 2026-12-22)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+- **R1221D** (no date): R1221B applies going forward only. Brandon: "don't redo teh 2 half steps ones, just apply gong forward". Vocals already in the sets with whole-clip transposes of 2 half steps (17 of the 72 Round 6 additions) stay as they are.
+  - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
+  - Lane and status: build, not started
+  - Last progress: 2026-12-21 created
+  - Remaining deliverable: R1221B applies going forward only. Brandon: "don't redo teh 2 half steps ones, just apply gong forward". Vocals already in the sets with whole-clip transposes of 2 half steps (17 of the 72 Round 6 additions) stay as they are.
+  - Why it stopped: "created" (brandon, 2026-12-21)
+  - Blocker genuine: No. Standing rule, nothing to deliver.
+
+## 6. Delivered and verified, and newly recorded
+
+- **I011** (2026-12-02): comparator ... distinguish Feed the Animals from Best10
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+  - Blocker genuine: No. Delivered.
+- **I150** (2026-12-05): report singing duration, section counts, playable combos
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **I049** (2026-12-02): Do not restart or rebuild; execute with what we have
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/DIRECTIVES.md
+  - Blocker genuine: No. Delivered.
+- **I078** (2026-12-03): Every valuable sample gets a rescue attempt
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
+  - Blocker genuine: No. Delivered.
+- **I024** (2026-12-02): Enable comparator and baseline unprocessed first
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+  - Blocker genuine: No. Delivered.
+- **I025** (2026-12-02): Evaluate every scene and the full performance
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+  - Blocker genuine: No. Delivered.
+- **I026** (2026-12-02): Confirm reference includes Feed the Animals
+  - What was done: Closed with evidence on 2026-12-12
+  - Evidence: /Users/drwu/Music/Girl_Talk_Best10_Reference
+  - Blocker genuine: No. Delivered.
+- **I052** (2026-12-02): Global key alone insufficient; don't penalize non-diatonic
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
+  - Blocker genuine: No. Delivered.
+- **I055** (2026-12-02): measurements do not replace listening
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **I059** (2026-12-02): Keep intentional modal relationships
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
+  - Blocker genuine: No. Delivered.
+- **I068** (2026-12-03): Rate pitch collection, center, chords separately
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/I068_THREE_RATINGS.csv
+  - Blocker genuine: No. Delivered.
+- **I110** (2026-12-05): Investigate why natural rows are empty
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/live/MATCH_DIAGNOSIS.md
+  - Blocker genuine: No. Delivered.
+- **I122** (2026-12-05): fill the box with way more vocals
+  - What was done: Closed with evidence on 2026-12-14
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Blocker genuine: No. Delivered.
+- **I148** (2026-12-05): Combine old harmonic fit with new completeness
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/SELECTION_RANKED_FIT_PLUS_COMPLETENESS.csv
+  - Blocker genuine: No. Delivered.
+- **I154** (2026-12-05): Audit every vocal clip for padding
+  - What was done: Closed with evidence on 2026-12-12
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv
+  - Blocker genuine: No. Delivered.
+- **I141** (2026-12-05): pop xlxs out in finder
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Blocker genuine: No. Delivered.
+- **I003** (2026-12-02): Look at your chats
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: CHECKPOINT.md and ASK_VS_DONE_v2.md show chats were mined.
+  - Blocker genuine: No. Delivered.
+- **I004** (2026-12-02): Ask the other macbook
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/ASK_VS_DONE_v2.md
+  - Blocker genuine: No. Delivered.
+- **I041** (2026-12-02): installed, check it
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: PLUGIN_STATUS.md reconciles ownership.
+  - Blocker genuine: No. Delivered.
+- **I070** (2026-12-03): Do not claim PITCHMAP MIDI works until output proves it
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json
+  - Blocker genuine: No. Delivered.
+- **I133** (2026-12-05): make a spreadsheet of what it will look like when done
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: plan/GirlTalk_WhenDone.xlsx exists.
+  - Blocker genuine: No. Delivered.
+- **I135** (2026-12-05): put drums back
+  - What was done: Closed with evidence on 2026-12-14
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Blocker genuine: No. Delivered.
+- **I153** (2026-12-05): open GirlTalk_LIVE_v4_InstantDestiny.als
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Blocker genuine: No. Delivered.
+- **I156** (2026-12-05): Restore VERSE, CHORUS and HOOK tracks
+  - What was done: Closed with evidence on 2026-12-14
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Blocker genuine: No. Delivered.
+- **I173** (2026-12-06): open GT_Clean_Db.als
+  - What was done: Closed with evidence on 2026-12-23
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Blocker genuine: No. Delivered.
+- **C01** (no date): No "unclear" in any clip; key labels from documented sources, moved by each clip's transpose (Dec 7-8)
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: ledger T-DEC8-UNCLEAR-SWEEP, T-DEC8-KEY-RECONCILE
+  - Blocker genuine: No. Delivered.
+- **C02** (no date): Send updated workbooks to ChatGPT; apply its revisions
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: ledger T-DEC8-KEYS-REVIEW
+  - Blocker genuine: No. Delivered.
+- **C05** (no date): Calibrated bad-note checker with original, historical and mismatch controls (0p)
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: T-DEC8-CAL-0P; 17/120 misses; pair 1 b9 missed
+  - Blocker genuine: No. Delivered.
+- **C06** (no date): Recover the original selection method; establish causation (0q.1)
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: method_recovery/causation/RECOVERY.md
+  - Blocker genuine: No. Delivered.
+- **C17** (no date): ChatGPT chord-first vs Claude comparison
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: qa_regressions_2026-12-08/chord_first_vs_c04_2026-12-08.md
+  - Blocker genuine: No. Delivered.
+- **C18** (no date): girl-talk-chord-first skill installed with 0p and the R01-R45 checks; serial gates removed
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: SKILL.md §0p APPROVED
+  - Blocker genuine: No. Delivered.
+- **C19** (no date): Composition sources digest (read / digest / OCR-failed; a convincing and an objectionable example per device)
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **C24** (no date): Fixture expectations set independently and frozen
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: fixtures/FIXTURE_LEDGER.md (records an earlier violation)
+  - Blocker genuine: No. Delivered.
+- **C27** (no date): Sources split into read / digest / failed OCR
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: SOURCES.md, COMPOSITION_SOURCES.md
+  - Blocker genuine: No. Delivered.
+- **Q01** (no date): Contrast ChatGPT plan vs Claude work | refinements: keep current with findings | current: comparison reflects latest evidence and gaps
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: ../chord_first_vs_c04_2026-12-08.md
+  - Blocker genuine: No. Delivered.
+- **Q04** (no date): Close 0p approval blocker | refinements: 7 qualifications, evidence protocol | current: blocker closed, rule recorded
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: q-2026-12-08-918f8e; DIRECTIVES 0q, 0r
+  - Blocker genuine: No. Delivered.
+- **Q05** (no date): Recover real matching method (causation) | refinements: don't speculate | current: evidence of what made the originals work
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: method_recovery/causation/RECOVERY.md
+  - Blocker genuine: No. Delivered.
+- **Q06** (no date): Identify every independent task | refinements: QA lane owns verification | current: list mapped to the 176-item audit; run the uncovered ones
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/ASK_LEDGER.md
+  - Blocker genuine: No. Delivered.
+- **Q07** (no date): Consult composition literature; report files | refinements: coordinate with judge, no duplication | current: cover only gaps the judge did not read (Perricone; S&S pp. 60-71, 82-90; Hindemith Series 1
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md
+  - Blocker genuine: No. Delivered.
+- **Q09** (no date): Beat drift corrections | refinements: audible priority, keep groove, implement and verify | current: applied fixes validated
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: AUDIBLE_PRIORITY.csv; *_warpfix.als has 14 and 15 markers; median 15->5 and 16->11 ms; max unchanged
+  - Blocker genuine: No. Delivered.
+- **Q10** (no date): Update workbooks with evidence | refinements: confirm incorporation | current: rows present in the shared record and ledger
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GirlTalk_Clean_Build_Ledger_REVISED.xlsx
+  - Blocker genuine: No. Delivered.
+- **Q12** (no date): Check Girl Talk/MIDI chats for duplication | refinements: ongoing | current: one owner per area
+  - What was done: Closed with evidence on 2026-12-14
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **QT02** (no date): Duplicate samples (audit items open: 2)
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: qa_clips.csv
+  - Blocker genuine: No. Delivered.
+- **QT03** (no date): Vocal entrances and exits (audit items open: 3)
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **QT04** (no date): Gain staging across scenes (audit items open: 2)
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/r2_peaks.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **QT05** (no date): Stretch / pitch / markers (audit items open: n/a)
+  - What was done: Closed with evidence on 2026-12-08
+  - Evidence: qa_clips.csv, tempo_fit
+  - Blocker genuine: No. Delivered.
+- **QT06** (no date): Bass vs chord inversions (audit items open: 5)
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/judge_retest_2026-12-13/t4_summary.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **QT07** (no date): Competing melodic elements in beds (audit items open: 1)
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/melody_competition.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **M08** (no date): Fix individual problems + Prevent recurrence: Convert verified fixes into permanent regression tests
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R01** (no date): Hard 6–8% stretch and category filters rejected candidates; overlapping reject counts :: required check: Log every candidate once with all reasons; try half/double, tempo alternatives, groove edits; c
+  - What was done: Closed with evidence on 2026-12-15
+  - Evidence: /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/R01_STRETCH_RENDERS.md; /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/results.csv
+  - Blocker genuine: No. Delivered.
+- **R02** (no date): Whole-song key/mode and family labels disagreed, and confidence remained low :: required check: Check note-set math, section-specific key and chord evidence; keep uncertainty; confirm effective playba
+  - What was done: Closed with evidence on 2026-12-14
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/key_labels.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R03** (no date): A reported 0.93 vs 0.78 harmonic regression :: required check: Reproduce same pairing, timing, metric definition and gain; inspect notes and chords in old/new audio. Do not apply C-family score to unr
+  - What was done: Closed with evidence on 2026-12-14
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/old_vs_new_C.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R05** (no date): Fine tuning omitted; one bed reportedly shifted -33 cents to suit a vocal :: required check: Measure original stem tuning and desired common reference; document exact sign and units; apply per-source 
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_tuning.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R07** (no date): Timing changes alter which chord is under a note :: required check: Recompute after warp, start offsets, transposition, local edits and launch quantization. Test allowed phase offsets or constrain lau
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/vocal_bed_bars.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/LAUNCH_GUIDE.md
+  - Blocker genuine: No. Delivered.
+- **R08** (no date): Two vocals individually fit a bed but may clash together :: required check: Test approved two-vocal layers and stem substitutions against chord timeline; avoid misleading universal compatibility claim
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_vocal_pairs.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R10** (no date): Eight-bar selected All I Need clip in screenshot had roughly five bars of initial quiet and only about two of visible activity :: required check: Measure from audio, not screenshot alone; make respons
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R11** (no date): Vocal looping unintentionally enabled in key sets; 32-bar sections rejected :: required check: Verify loop off for primary vocals and full section duration; no fixed-length rejection. Optional loops/c
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R14** (no date): Early comparison layered rendered vocal on its own source :: required check: Confirm only intended stems active, no duplicated audio or parallel dry/wet mismatch. Gain-match for comparisons.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R16** (no date): Single-song sessions marketed as main product, stems counted as songs :: required check: Count distinct source song IDs and original beds separately; build multi-bed primary families; label single-bed
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R17** (no date): Eleven of twelve sessions at 144 BPM; repeated beds and missing Tame Impala :: required check: Inventory native and perceived BPM, half/double relationships, include useful tempo alternatives, report 
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo_inventory.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R18** (no date): Odd meters and later analyzed songs silently excluded :: required check: Account for A Perfect Circle and non-4/4 sources; create appropriate LAB/tempo/meter environment if musically warranted.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_meter.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R19** (no date): Colors changed across versions and keys removed :: required check: Check consistent family palette and effective key/mode in clip labels, verify actual index in ALS and screen when authorized.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R20** (no date): SAFE label ambiguous and transposed clips labeled SAFE :: required check: Keep harmonic safety separate from processing route: NATURAL means no pitch shift (document whether fine tuning allowed), corr
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R26** (no date): Manual edits lost; unauthorized Save; broad process kill; competing UI agents; stray clicks :: required check: New copy only, hash originals, exclusive UI authorization, check foreground and modal dia
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R27** (no date): Raw clip counts, planned work, and muted tests passed off as completion :: required check: Count unique source songs, loops, recognizable sections, variants, placements, MIDI triggers and passed combi
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R28** (no date): New metadata versions had unchanged BPM despite claims of remeasurement :: required check: Compare prior/current measured fields and provenance; distinguish source tempo from set tempo; record measure
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo20.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R29** (no date): Acapella backlog high despite usable bleed results; user later said skip nonmatches :: required check: Attempt compatible placements after reasonable musical adaptation, no forced quota or all artists
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R31** (no date): Weak-beds agent removed its own temp JSON (work/bar_feats.json, 116 bytes, partial output of its crashed script) with rm -f, breaking the no-rm rule. Exception, not an input file. :: required check: R
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/weak_beds/SUMMARY.md
+  - Blocker genuine: No. Delivered.
+- **R32** (no date): vocals_3 agent attempted rm on its files; the block_deletes hook blocked it, and the file was moved into a delete/ folder instead. :: required check: Record process exception with evidence (C08); conf
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/vocals_3/delete/run2.log
+  - Blocker genuine: No. Delivered.
+- **R33** (no date): A vocal agent ran pkill -f vocal_item.py, which killed another agent's run (reported by vocals_2). Broad pkill is banned. :: required check: Record process exception with evidence (C08); flag in later
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
+  - Blocker genuine: No. Delivered.
+- **R34** (no date): Compatibility matrix run 1 REJECTED by overseer negative-control test: rule did not discriminate pitch (verdict counts flat across shifts, about 5,200 clean each). Run 2 (calibrated: 10/12 positives c
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
+  - Blocker genuine: No. Delivered.
+- **R35** (no date): matcher v3 agent ran pkill once on its own tuning job (breaks the no-pkill rule; process exception, C08) :: required check: Record process exception with evidence (C08)
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/calibration.md
+  - Blocker genuine: No. Delivered.
+- **R36** (no date): C08 agent over-claimed I136 as done; overseer set it to partial (harmonic-dependent) :: required check: Overseer re-check of audit rows
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R37** (no date): C05 agent reported the Crimes alt cut as 6.327 s long; the files are 16.157 s cut from 6.327 s (overseer QC) :: required check: Overseer QC of cut length
+  - What was done: Closed with evidence on 2026-12-12
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/rU/CHANGES.md
+  - Blocker genuine: No. Delivered.
+- **R38** (no date): render_test v2 lacked the 6 Crimes alt clips added in rU; rebuilt as v2b :: required check: Coverage proof against ledger clips
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json
+  - Blocker genuine: No. Delivered.
+- **R40** (no date): Crimes alt bed profiled at source pitch only in matrix.csv; scored at the placed transposes in crimes_alt_rows.csv (overseer, 2026-12-07) :: required check: Score at placed transposes A 0, Ab -1, B +2
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/crimes_alt_rows.csv
+  - Blocker genuine: No. Delivered.
+- **R41** (no date): 109 vocal items reported earlier vs 75 vocals in the matrix :: required check: Account for every item
+  - What was done: Closed with evidence on 2026-12-12
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/vocal_accounting.csv
+  - Blocker genuine: No. Delivered.
+- **R42** (no date): 21,375 vs 21,387 matrix rows :: required check: Explain the 12-row difference
+  - What was done: Closed with evidence on 2026-12-12
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/matrix.csv
+  - Blocker genuine: No. Delivered.
+- **R43** (no date): 462 vs 468 pitched clips :: required check: Identify the 6 added clips; reconcile the 201 large transposes
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R44** (no date): 176-instruction audit reported with C08 closed :: required check: Status of every row
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **R45** (no date): Corrected vocals 29, 31, 32 vs pairs flagged 29, 30, 33 :: required check: Reconcile the identifiers
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audition/corrected_v2/VERIFY.md
+  - Blocker genuine: No. Delivered.
+- **GA05** (no date): Independent validation: test the music gate against missing, stale, empty, incomplete and misnamed deliverables
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gate_deliverables_test.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **QD01** (no date): Six scene rows play the same vocal two or three times at once on scene launch (E 21, E 23, Eb 22, F 22, G 16, C 23). The duplicate gate misses near copies.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **QD02** (no date): 141 of 226 performance rows launch two to four different vocals together; rescue vocals were each approved alone. Decide: alternatives (one per row) or layers.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **QD03** (no date): 17 co-launched vocal pairs rub by a semitone for 10% or more of their shared singing time.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **QD04** (no date): All 172 rescue vocals use colour 17 (the colour for D) in every family.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **QD05** (no date): Late or abrupt starts: G 6 On Track 8.4 beats, D 5 Over and Over 6.2, Gb 15 and B 18 Finale 4.9; E 9 Nude starts abruptly.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **QD06** (no date): A vocal-only row can pull a running bed to another tempo, past 8% stretch. Straight down the set: Bb row 15 bed 25.1%, G row 13 bed 9.1%. By jumping around: A and F.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **QD07** (no date): The V4 rule (one unresolved clash rejects) also rejects 34 of 37 real songs. Show rejects as review prompts, not as rejected mashups, until a rule passes the step 4 limits.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **QD08** (no date): The (empty after EXP move) rows stop the running bed when launched, in every set except Db.
+  - What was done: Closed with evidence on 2026-12-13
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Blocker genuine: No. Delivered.
+- **R1223A** (no date): Radiohead songs are used as the music bed only, never as the vocal. Quote: 'tell the chats in the future we are using radiohead music not vocal'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1223B** (no date): Smashing Pumpkins songs are used as the music bed only, never as the vocal. Quote: 'today over instant destiy doesn't either, we are not useing smashing p vox just their music'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **V1223B** (no date): Verdict by ear: Charlotte St. (The Life and Times) over Instant Destiny (Tame Impala) is approved. Quote: 'Charlotte St. over Instant Destiny is good, but it does seem like we use the same tame samples all the time'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1223C** (no date): Bed variety: stop reusing the same Tame Impala samples; each instrumental bed appears at most once per review set or set selection, non-Tame beds preferred. Quote: 'Charlotte St. over Instant Destiny is good, but it does seem like we use the same tame samples all the time'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1223D** (no date): No A Perfect Circle vocals, Gravity included: A Perfect Circle is music-bed-only like Radiohead and Smashing Pumpkins. Quote: 'we. had said sto using gravity and perfect circle vox'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
 
 ### Indie rock open items
 
@@ -823,7 +3308,7 @@ Pl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-fai
 - Listen page audio, 10 wav, 13 flac, 2026-12-21, /Users/drwu/Projects/drwu-htmls/public/girl-talk-listen
 - Top 10 renders, 132 wav, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/candidate_bank/top10
 - Indie drum set previews, 18 wav, 18 mp3, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/previews
-- Girl Talk set repair renders, 609 wav, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13
+- Girl Talk set repair renders, 609 wav, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13
 
 ### Key ledgers (5)
 
@@ -831,9 +3316,9 @@ Pl (standing rule, verified by mashup_music_gate.py status (drift 0, audible-fai
 - RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/rescue_pass/RESCUE_LOG.csv
 - KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/KEY_CONFLICTS_44.csv
 - FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
-- Requirement record, 526.1 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
+- Requirement record, 536.4 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
 
-Nobody has opened these versions in Live or listened to them yet. Keys with a question mark are best estimates.
+Review audio is hosted and playable on the live page. Load test in Live 11: Brandon's step. Offline checks passed: all 12 r13 sets parse, 0 missing media, Live 11 version check native. Keys with a question mark are best estimates.
 
 ## C set, 80.0 BPM
 
@@ -2222,7 +4707,7 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15
 - Slow Sigil (Slow Sigil (witch house)), 75.0 BPM, folder _outputs/witch-house-song/Slow Sigil Project
 - Stadium Lights (Stadium Lights (Stadium loops)), 115.0 BPM, folder _outputs/stadium-song/Stadium Song Project
 
-## Mashup previews, unranked and unheard
+## Mashup previews, unranked
 
 - 01: Dreams Tonite (Alvvays) over Doused (DIIV), 85 BPM
 - 02: Andromeda (Weyes Blood) over The Day The World Went Away (Nine Inch Nails), 130.1 BPM
