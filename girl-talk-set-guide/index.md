@@ -4717,6 +4717,48 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15
 - 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
 - 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
 
+## New ready sets, Dec 23
+
+Added Dec 24, 2026. 13 sets, all in Ready to Listen/Girl Talk.
+
+### DIIV run, 149 BPM
+
+GT_DIIV_Run_149bpm.als: 32 bars at 149 BPM, eight songs. Checked offline, not opened in Live, not heard.
+
+Placed by chord run: each vocal's notes were checked against the chords under it. Two flat notes were made, one flat 7th in Went To LA (moved 2 half steps) and one flat 3rd in Your Reply (moved 1). The judge calls the Went To LA note ambiguous, so listen to that one first. The two Nine Inch Nails vocals have no made flats, because no change passed the judge.
+
+Folder: _outputs/girl-talk-sets/diiv_run_2026-12-23. Full notes and note edits: GT_DIIV_Run_REPORT.md.
+
+| Bars | Music | Vocal (starts) | Vocal shift | Vocal stretch | Judge v2.3 clashes |
+|---|---|---|---|---|---|
+| 1-8 | DIIV, Follow | Frances Quinlan, Went To LA (bar 5) | down 1 half step | +2.6% | 0 of 12 notes |
+| 9-16 | DIIV, How Long Have You Known | Nine Inch Nails, The Big Come Down (bar 13) | none | -7.9% | 0 of 11 |
+| 17-24 | Land of Talk, Breaxxbaxx | Nine Inch Nails, The Fragile (bar 21) | up 1 half step | +4.3% | 0 of 13 |
+| 25-32 | Land of Talk, Corner Phone | Frances Quinlan, Your Reply (bar 26) | down 1 half step | +7.1% | 0 of 17 |
+
+### 12 key sets with MIDI pads
+
+Copies of the 12 key sets (file names end in pads_midi.als) with two new tracks, PHRASE MIDI and CHOPS MIDI, and a working vocal effect rack. Launch a scene whose name starts with PADS to hear the music with one pad clip. Checked offline, not opened in Live, not heard.
+
+Chord fit was not scored again for these copies; pads keep the pairing and timing of the set they came from. No flat 3rds or 7ths were made in this pass. The pads have no Radiohead, Smashing Pumpkins or A Perfect Circle vocals, but the older audio tracks in these sets still do.
+
+Folder: _outputs/girl-talk-sets/pads_midi_2026-12-23. Full notes: PADS_MIDI_REPORT.md.
+
+| Set | Phrase clips / pads | Chop clips / pads | Notes | Silent notes | Offline check |
+|---|---|---|---|---|---|
+| GT_Clean_A_pads_midi.als | 5 / 5 | 5 / 20 | 56 | 0 | PASS |
+| GT_Clean_Ab_pads_midi.als | 4 / 4 | 5 / 20 | 50 | 0 | PASS |
+| GT_Clean_B_pads_midi.als | 7 / 7 | 5 / 20 | 45 | 0 | PASS |
+| GT_Clean_Bb_pads_midi.als | 8 / 8 | 5 / 18 | 47 | 0 | PASS |
+| GT_Clean_C_pads_midi.als | 4 / 4 | 5 / 18 | 50 | 0 | PASS |
+| GT_Clean_D_pads_midi.als | 5 / 5 | 5 / 19 | 43 | 0 | PASS |
+| GT_Clean_Db2_pads_midi.als | 4 / 4 | 5 / 20 | 52 | 0 | PASS |
+| GT_Clean_E_pads_midi.als | 8 / 8 | 5 / 20 | 56 | 0 | PASS |
+| GT_Clean_Eb_pads_midi.als | 5 / 5 | 5 / 19 | 54 | 0 | PASS |
+| GT_Clean_F_pads_midi.als | 8 / 8 | 5 / 17 | 52 | 0 | PASS |
+| GT_Clean_G_pads_midi.als | 8 / 8 | 5 / 17 | 48 | 0 | PASS |
+| GT_Clean_Gb_pads_midi.als | 8 / 8 | 5 / 20 | 51 | 0 | PASS |
+
 ## Since Dec 17
 
 **Written Dec 19, 2026 and kept as it was. Changed since then: Radiohead, Smashing Pumpkins and A Perfect Circle are now music beds only, and Song 3 below still has a Smashing Pumpkins vocal and a Radiohead vocal. The key-family sets have newer versions, listed higher on this page.**
@@ -5927,7 +5969,7 @@ Download: [NOTE_EDITS_03.csv](NOTE_EDITS_03.csv) (every moved note), [REV03_PROV
 
 ## Bands on this page
 
-27 bands, generated from the set tables, vocal lists, previews, finished songs and the abandoned-work table on this page by bands_lists.py.
+29 bands, generated from the set tables, vocal lists, previews, finished songs and the abandoned-work table on this page by bands_lists.py.
 
 - A Perfect Circle
 - Alvvays
@@ -5938,11 +5980,13 @@ Download: [NOTE_EDITS_03.csv](NOTE_EDITS_03.csv) (every moved note), [REV03_PROV
 - Brandy
 - DIIV
 - The Flaming Lips
+- Frances Quinlan
 - Freeway
 - Goldfrapp
 - HADES
 - Hooray For Earth
 - Japanese Breakfast
+- Land of Talk
 - Laufey
 - The Life and Times
 - Melanie Martinez
