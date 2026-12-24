@@ -4751,7 +4751,7 @@ SAFE (65) are the plainest fits, COLOR (27) lean on more colourful notes, ALT (6
 
 Placed by chord run, not guessed. 148 of 158 slots have 0 clashes, and the highest is 4.5 per 100 notes (limit 4.7).
 
-Flats made: 4 note edits, all flat 3rds, in 3 vocals, all from Lost In Yesterday. Every other vocal has none.
+Flats made: 4 note edits, all flat 3rds, in 3 vocals, all from Lost In Yesterday. Every other vocal has none. 2 of the edits move a note 1 half step and 2 move it 2.
 
 Check these by ear: music and bass are moved 2 half steps on Instant Destiny, Coat of Arms, Lost In Yesterday, and 1 half step on Cherub Rock, Blue, Crimes alt, Only You Know, Finale, Is It True. 2 vocals are much quieter than the rest: Strings over Gravity (-14.4 LU against the music, normal is -5); Strings over Only You Know (-13.4 LU against the music, normal is -5). No drums on: Crimes alt.
 
