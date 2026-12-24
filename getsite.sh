@@ -111,6 +111,20 @@ for a in "$@"; do
   esac
 done
 
+# ---------- one publish at a time --------------------------------------------
+# `git add -A` below commits the whole shelf, so a second publish used to push
+# another route while it was half copied, dropping its files from the live site.
+# The system frees this lock when the script ends, even after a crash.
+GETSITE_LOCK="${GETSITE_LOCK:-$HOME/Projects/.getsite.lock}"
+if [ "$DRY" = "0" ]; then
+  exec 9>>"$GETSITE_LOCK"
+  if ! perl -e 'use Fcntl ":flock"; open(F,">&=9") or exit 2; exit(flock(F,LOCK_EX|LOCK_NB)?0:1)'; then
+    echo "another publish is running, waiting for it..."
+    perl -e 'use Fcntl ":flock"; $SIG{ALRM}=sub{exit 1}; alarm 1800; open(F,">&=9") or exit 2; exit(flock(F,LOCK_EX)?0:1)' \
+      || die "waited 30 minutes for another publish; nothing was sent."
+  fi
+fi
+
 # ---------- check every route before copying anything -----------------------
 if [ "${#ROUTES[@]}" -gt 0 ]; then
   have=$(shelf_bytes)
