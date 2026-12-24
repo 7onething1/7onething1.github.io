@@ -166,3 +166,70 @@ Listen: https://7onething1.github.io/girl-talk-review/decisions/#dec-set-c
 - Q08: The Bb-over-A renders are deferred and none exist on disk.
 - QT10: The strongest earlier mashups are not located on disk, so there is nothing to put beside the top 10.
 - C40: Feed the Animals exists only on the Black drive; no T7 Shield copy, so it is parked.
+<!--HS-->
+
+## Harmony check of every vocal, December 24
+
+### Matched A/B: original mix against static EQ
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Matched A/B: static EQ against dynamic EQ
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Matched A/B: old matching against new matching
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Pitch method tournament
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Edited-note vocal P3-06: original against corrected
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Edited-note vocal P3-75: original against corrected
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Edited-note vocal P3-45: original against corrected
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Edited-note vocal P3-05: original against corrected
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Edited-note vocal P3-18: original against corrected
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set A, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set Ab, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set B, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set Bb, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set D, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set Db, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set E, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set Eb, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set F, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set G, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set Gb, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+
+### Set C, opening scenes
+- Harmony check: NOT EVALUATED. These recordings compare a mix choice or a whole set. Their vocals have not been through the note-by-note check.
+<!--/HS-->
