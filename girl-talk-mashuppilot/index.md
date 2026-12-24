@@ -1,5 +1,7 @@
 # MashupPilot APC40: Girl Talk set, pass 1 (2026-12-02)
 
+**Harmony status, December 24: NOT EVALUATED for every mix on this page** (scenes 1 to 9, the full performance and the before versions). No full note-by-note check of a vocal against the chords has been run on these recordings.
+
 - Set: /Volumes/Black/girl-talk-sets-2026-12-02/mashup-pilot/milestone3/MashupPilot_APC40_performance.als
 - Checksums: 14 of 14 match (set + 13 clips).
 - Live: relinked set and performance set both load (log: "Loaded document was created by Ableton Live 11.3.30").
