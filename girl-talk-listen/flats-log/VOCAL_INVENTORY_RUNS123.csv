@@ -1,0 +1,40 @@
+run,clip,artist,start,end,banned,action,active_s,source
+Run 1 (run2 G 84),Blue,A Perfect Circle,0:00.0,0:19.6,yes,"muted on RIGHT, 20 ms fades (R1223D)",16.33,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/work/cand/a_perfect_circle_blue_03.wav
+Run 1 (run2 G 84),All I Need,Radiohead,0:22.8,0:33.8,yes,"muted on RIGHT, 20 ms fades (R1223A)",10.92,~/Projects/_outputs/girl-talk-sets/clean_build/v1/vocals/VS_radiohead_all_i_need_07.wav
+Run 1 (run2 G 84),Some People,Goldfrapp,0:34.2,0:42.1,no,kept; 1 note(s) edited,7.26,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/work/cand/goldfrapp_some_people_04.wav
+Run 1 (run2 G 84),Death,Melanie Martinez,0:45.7,1:02.6,no,kept; 4 note(s) edited,16.37,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/work/cand/aca_melanie_martinez_death_02.wav
+Run 1 (run2 G 84),Blue,A Perfect Circle,1:08.5,1:23.9,yes,"muted on RIGHT, 20 ms fades (R1223D)",14.30,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/work/cand/a_perfect_circle_blue_04.wav
+Run 1 (run2 G 84),Over And Over,Beach House,1:25.6,1:31.3,no,kept; 2 note(s) edited,3.78,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/work/cand/beach_house_over_and_over_08.wav
+Run 1 (run2 G 84),Cherub Rock,Smashing Pumpkins,1:31.3,1:45.3,yes,"muted on RIGHT, 20 ms fades (R1223B)",8.01,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/G/vocals/VS_smashing_pumpkins_cherub_rock_04.wav
+Run 1 (run2 G 84),Bodysnatchers,Radiohead,1:45.6,1:52.7,yes,"muted on RIGHT, 20 ms fades (R1223A)",6.27,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Db/work/cand/radiohead_bodysnatchers_03.wav
+Run 1 (run2 G 84),Hummer,Smashing Pumpkins,1:54.1,2:04.1,yes,"muted on RIGHT, 20 ms fades (R1223B)",8.65,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Db/work/cand/smashing_pumpkins_hummer_17.wav
+Run 1 (run2 G 84),On Track,Tame Impala,2:05.6,2:14.5,no,kept; 1 note(s) edited,8.41,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/work/cand/tame_impala_on_track_04.wav
+Run 1 (run2 G 84),Over And Over,Beach House,2:17.0,2:36.3,no,kept; 4 note(s) edited,17.34,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/G/vocals_edited/VS_beach_house_over_and_over_04_ne.wav
+Run 2 (run3 B 120),Asleep In The Trunk,Shiner,0:00.0,0:15.9,no,kept; 4 note(s) edited,13.21,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/work/cand/shiner_asleep_in_the_trunk_03.wav
+Run 2 (run3 B 120),Ceremony,Stray Kids,0:16.0,0:24.6,no,kept; 2 note(s) edited,8.56,~/Projects/straykids_stems_2026-05-26/segments/05 - Ceremony - vocals.wav
+Run 2 (run3 B 120),Glimmer,Tame Impala,0:26.0,0:31.1,no,kept; 0 note(s) edited,4.69,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/work/cand/tame_impala_glimmer_00.wav
+Run 2 (run3 B 120),S-Class,Stray Kids,0:32.0,0:37.8,no,kept; 4 note(s) edited,5.77,~/Projects/straykids_stems_2026-05-26/segments/04 - S-Class - vocals.wav
+Run 2 (run3 B 120),Sunset,Beach House,0:38.0,0:47.5,no,kept; 3 note(s) edited,8.72,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Eb/vocals_edited/VS_beach_house_sunset_06_ne_s3.wav
+Run 2 (run3 B 120),Somewhere Else,Hooray For Earth,0:48.0,1:03.6,no,kept; 1 note(s) edited,11.85,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/B/vocals/VS_hooray_for_earth_somewhere_else_10.wav
+Run 2 (run3 B 120),Airs,Hooray For Earth,1:04.0,1:16.0,no,kept; 2 note(s) edited,9.26,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/work/cand/hooray_for_earth_airs_04.wav
+Run 2 (run3 B 120),The Nurse Who Loved Me,A Perfect Circle,1:16.0,1:20.0,yes,"muted on RIGHT, 20 ms fades (R1223D)",2.62,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/work/cand/a_perfect_circle_the_nurse_who_loved_me_01.wav
+Run 2 (run3 B 120),One More Hour,Tame Impala,1:20.0,1:34.7,no,kept; 3 note(s) edited,13.46,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/E/work/cand/tame_impala_one_more_hour_02.wav
+Run 2 (run3 B 120),Sunset,Beach House,1:36.0,1:48.0,no,kept; 2 note(s) edited,11.18,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/work/cand/beach_house_sunset_05.wav
+Run 2 (run3 B 120),Lost In Yesterday,Tame Impala,1:48.0,1:52.0,no,kept; 0 note(s) edited,2.18,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/E/work/cand/tame_impala_lost_in_yesterday_08.wav
+Run 2 (run3 B 120),Sails,Hooray For Earth,1:52.0,2:05.3,no,kept; 4 note(s) edited,10.67,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/work/cand/hooray_for_earth_sails_01.wav
+Run 3 (run4 Bb 165),Hummer,Smashing Pumpkins,0:00.0,0:03.3,yes,"muted on RIGHT, 20 ms fades (R1223B)",2.40,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Ab/work/cand/smashing_pumpkins_hummer_06.wav
+Run 3 (run4 Bb 165),Videotape,Radiohead,0:11.6,0:17.2,yes,"muted on RIGHT, 20 ms fades (R1223A)",4.59,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Ab/work/cand/radiohead_videotape_02.wav
+Run 3 (run4 Bb 165),Bodysnatchers,Radiohead,0:17.5,0:22.8,yes,"muted on RIGHT, 20 ms fades (R1223A)",3.17,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/work/cand/radiohead_bodysnatchers_00.wav
+Run 3 (run4 Bb 165),Over And Over,Beach House,0:23.3,0:28.4,no,kept; 0 note(s) edited,4.74,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Ab/work/cand/beach_house_over_and_over_03.wav
+Run 3 (run4 Bb 165),Hummer,Smashing Pumpkins,0:29.1,0:33.9,yes,"muted on RIGHT, 20 ms fades (R1223B)",3.87,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/F/vocals/VS_smashing_pumpkins_hummer_04.wav
+Run 3 (run4 Bb 165),All I Need,Radiohead,0:34.9,0:45.1,yes,"muted on RIGHT, 20 ms fades (R1223A)",7.69,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Ab/work/cand/radiohead_all_i_need_01.wav
+Run 3 (run4 Bb 165),Some People,Goldfrapp,0:46.5,0:55.3,no,kept; 0 note(s) edited,7.43,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/work/cand/goldfrapp_some_people_12.wav
+Run 3 (run4 Bb 165),A Chorus Of Crickets,The Life and Times,0:58.2,1:08.8,no,kept; 0 note(s) edited,8.76,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Bb/vocals/VS_the_life_and_times_a_chorus_of_crickets_03.wav
+Run 3 (run4 Bb 165),A Chorus Of Crickets,The Life and Times,1:09.8,1:17.1,no,kept; 0 note(s) edited,6.31,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/G/work/cand/the_life_and_times_a_chorus_of_crickets_07.wav
+Run 3 (run4 Bb 165),On Track,Tame Impala,1:17.1,1:20.6,no,kept; 1 note(s) edited,3.23,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/work/cand/tame_impala_on_track_01.wav
+Run 3 (run4 Bb 165),Old Souls,The Life and Times,1:21.5,1:28.7,no,kept; 0 note(s) edited,6.38,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Db/work/cand/the_life_and_times_old_souls_06.wav
+Run 3 (run4 Bb 165),Today,Smashing Pumpkins,1:28.7,1:32.7,yes,"muted on RIGHT, 20 ms fades (R1223B)",3.14,~/Projects/_outputs/girl-talk-sets/clean_build/v1/families/G/work/cand/smashing_pumpkins_today_01.wav
+Run 3 (run4 Bb 165),All I Need,Radiohead,1:33.1,1:43.3,yes,"muted on RIGHT, 20 ms fades (R1223A)",7.69,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Ab/work/cand/radiohead_all_i_need_01.wav
+Run 3 (run4 Bb 165),Charlotte St,The Life and Times,1:44.7,1:56.0,no,kept; 2 note(s) edited,10.21,~/Projects/_outputs/girl-talk-sets/clean_build/v1/vocals/VS_the_life_and_times_charlotte_st_04.wav
+Run 3 (run4 Bb 165),All I Need,Radiohead,1:56.4,2:06.5,yes,"muted on RIGHT, 20 ms fades (R1223A)",7.69,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Ab/work/cand/radiohead_all_i_need_01.wav
+Run 3 (run4 Bb 165),Shift Your Gaze,The Life and Times,2:08.0,2:18.2,no,kept; 1 note(s) edited,8.40,~/Projects/_outputs/girl-talk-sets/clean_build/v1/stems_redo_2026-12-15/families/Db/work/cand/the_life_and_times_shift_your_gaze_02.wav
