@@ -2,15 +2,15 @@
 
 ## What you asked for that is not done
 
-28.4% done, 125 asks still open.
+32.8% done, 117 asks still open.
 
 ### Newest asks (5)
 
 - Every listening page says if the notes were guessed or checked against the chords, and if the flat 3rds and 7ths were made. (started)
 - Create flat 3rds and flat 7ths in the sung vocals by changing single notes, and log every one. (started)
-- Set guide shows what is not done, the percent done, and a list of finished .als files and stems. (not started)
-- Click a set name and the .als pops up in Finder. Filter the table by several bands, rappers and singers at once. (not started)
+- Click a set name and the .als pops up in Finder. Filter the table by several bands, rappers and singers at once. (started)
 - Split the 4 best songs from Broken and Pretty Hate Machine into stems. (not started)
+- Every vocal in every mashup presented for approval shows, beside the mashup on its listening page, one status: VERIFIED — CLEAN, VERIFIED — CORRECTED, UNRESOLVED, NOT EVALUATED or INCONCLUSIVE, plus: evaluated note by note or not, count of dissonant notes, corrected notes with times and semitones, unresolved clashes and why, rechecked or not, measured or inferred. Quote: 'Display this status directly beside each mashup on its listening page.' (not started)
 
 ### More vocal choices for each bed, with full verses and choruses (12)
 
@@ -61,9 +61,8 @@
 - eight purpose-built racks, eight macros each (2026-12-02, started)
 - tune relooper and stop stopping (2026-12-02, started)
 
-### Colors, key names and labels (10)
+### Colors, key names and labels (9)
 
-- explain why they're monocolored (2026-12-06, started)
 - performer must not consult Key Fit Map (2026-12-05, started)
 - Color-code by key and mode, processing in label (2026-12-05, started)
 - Consistent pitch-collection colors, processing separate (2026-12-05, started)
@@ -90,16 +89,11 @@
 - do all the scenes /goal finish all requested (2026-12-02, started)
 - apply the validated workflow to remaining sets, update skills (2026-12-02, started)
 
-### Spreadsheets, indexes and reports (8)
+### Spreadsheets, indexes and reports (3)
 
 - do all you can and send the spreadsheet (2026-12-06, started)
-- what other instructions did you ignore? (2026-12-06, started)
 - did you read the chat gpt (2026-12-05, started)
-- spreadsheet of each song title bpm length mode/key (2026-12-05, started)
-- provide the new spreadsheet (2026-12-05, started)
-- update the spreadsheet (2026-12-05, started)
 - use the guide to identify stems and BPM (2026-12-03, started)
-- COSMOS index of Girl Talk library plus full-song index (2026-12-02, started)
 
 ### Drives and source files (6)
 
@@ -110,7 +104,7 @@
 - The black drive on here too (2026-12-02, started)
 - Relink all 18 clip slots to the 13 verified source clips (2026-12-02, started)
 
-### Technical checks behind the music (43)
+### Technical checks behind the music (41)
 
 - Chord-aware matching against time-aligned chords and bass, vocal vs progression (0n, C04) (started)
 - Full candidate bank: every vocal x bed incl. 9 SD7 songs, top 5 per bed, previews (0q) (started)
@@ -133,7 +127,6 @@
 - Stretch quality and harmonic compatibility are separate measurements; no stretch cutoff in the harmonic score; heavy-stretch matches stay visible as relocation candidates (12% is a relocation preference, texture-aware) (started)
 - Validate the integrated engine after the v2.1 merge: frozen + held-out rerun, real contemporary music, warp timing, changing basslines, extensions, registers (started)
 - Composition-quality score decides the top ranking: interplay, voice leading, rhythmic complementarity, supported blue notes, tension/resolution, memorable phrasing; dissonance detection kept as a distinct function (started)
-- Download individual files | refinements: + ZIP under "finish" | current: all files local (stuck)
 - Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives (started)
 - Bb-over-A study | refinements: stopped by Brandon; keep findings | current: DEFERRED: phrase reconstruction, 8-class verdict, renders (original / moved / corrected / bass change) (started)
 - Judge evidence protocol | refinements: fixtures, good+bad, real controls | current: judge follows the protocol (started)
@@ -146,7 +139,6 @@
 - Integrated composition scorer (v2.3 judge vendored; dissonance and composition as separate functions; stretch as its own field) (not started)
 - Continue the rescue pass, performer sheets, A/B comparisons, 44 key conflicts, stretch repair, candidate bank and scorer integration in parallel (started)
 - Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents (not started)
-- One consolidated checklist of Brandon-only actions (started)
 - Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30 (started)
 - QA-lane principles 1, 3, 10, 11, 12 (tonal-centre relation, position weighting, hypermetric entry, chord-group value, prismatic effect) as composition-score guidance (started)
 - Deliver incrementally: build each strong candidate into the playable set and check it as it lands, without waiting for all 10 (started)
@@ -158,25 +150,160 @@
 
 ## At a glance
 
-55 of 194 asks done (28.4%). 87 in progress, 31 not started, 21 blocked.
+64 of 195 asks done (32.8%). 81 in progress, 30 not started, 20 blocked.
 
-- All 500 rows: 19.0% done
+- All 504 rows: 21.9% done
 - brandon lane: 4 of 26 (15.4%)
-- build lane: 25 of 280 (8.9%)
-- governance lane: 3 of 59 (5.1%)
+- build lane: 34 of 284 (12.0%)
+- governance lane: 7 of 59 (11.9%)
 - midi lane: 4 of 31 (12.9%)
-- qa lane: 59 of 98 (60.2%)
-- unassigned lane: 0 of 5 (0.0%)
+- qa lane: 60 of 98 (61.2%)
+- unassigned lane: 1 of 5 (20.0%)
 - Music deliverables: 5 of 5 done
 
-- Open rows: 404, of which 179 are standing rules. Delivered asks are the percent above.
+- Open rows: 393, of which 179 are standing rules. Delivered asks are the percent above.
 - Brandon's real decisions: 11 ready now (12 more being prepared as review pages)
 
 ## Listen and decide
 
 6 review mixes are hosted and playable on the live page (https://7onething1.github.io/girl-talk-set-guide/#listen). Music, drums and bass are on the left channel, vocals and rap on the right.
 
-Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready sets parse as Live 11 files with 0 missing samples.
+Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready sets parse as Live 11 files with 0 missing samples.
+
+### Run D: Appleseed Cast and Beach House vocals over DIIV and Radiohead beds
+- Harmony check, December 24:
+  - INCONCLUSIVE: Cathedral Rings (The Appleseed Cast), 0:33.0 to 0:45.0, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 23 of 37 notes judged, covering 54% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Passing notes under a quarter second: 2, accepted as passing
+    - Notes the check could not settle: 0:33.5 D3 (0.9 s) over Bmin with B in the bass; 0:34.5 D4 (0.7 s) over Bmin with B in the bass; 0:41.2 Db4 (0.3 s) over Dmaj7 with D in the bass; 0:42.6 Db4 (0.6 s) over Emaj7 with E in the bass
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because only 54% of the singing gave a readable pitch, and the chord is a weak reading under 61% of the notes, and 4 of 23 notes could not be settled.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - INCONCLUSIVE: Once Twice Melody (Beach House), 0:57.0 to 1:09.0, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 12 of 15 notes judged, covering 73% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Notes the check could not settle: 1:00.1 Db4 (1.5 s) over Bmin with B in the bass; 1:03.3 A3 (1.2 s) over Bmin
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because 2 of 12 notes could not be settled.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - UNRESOLVED: Clearing Life (The Appleseed Cast), 1:12.0 to 1:24.0, 2 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 17 of 19 notes judged, covering 94% of the singing.
+    - Dissonant notes: 2 objectionable. 1:12.0 A2 (0.4 s) over Gmaj7 with Ab in the bass; 1:22.7 D4 (0.4 s) over Gbm7 with E in the bass
+    - Notes the check could not settle: 1:12.5 E4 (1.1 s) over Gmaj7 with G in the bass; 1:14.0 Db4 (0.9 s) over A7 with A in the bass; 1:15.1 E4 (1.1 s) over A7; 1:16.2 E4 (0.5 s) over A7 with D in the bass; 1:20.5 A3 (0.6 s) over Bm7; 1:21.5 E4 (1.2 s) over Bm7 with A in the bass
+    - Clash corrections: none
+    - Left unresolved? Yes, 2 clashes. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+### Charlotte St. over Instant Destiny
+- Harmony check, December 24:
+  - INCONCLUSIVE: Charlotte St (The Life and Times), 0:00.0 to 0:26.0, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 20 of 22 notes judged, covering 91% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Notes the check could not settle: 0:03.0 A3 (1.1 s) over Dmaj7 with A in the bass; 0:11.0 Db4 (3.6 s) over Dmaj7 with Db in the bass; 0:15.0 A3 (1.3 s) over Dmaj7 with E in the bass; 0:17.5 Db4 (2.5 s) over Dmaj7 with Bb in the bass; 0:22.6 D4 (1.3 s) over Dmaj7 with Ab in the bass
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because 5 of 20 notes could not be settled.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+### Run MM: Melanie Martinez vocals over Goldfrapp and Hooray For Earth beds
+- Harmony check, December 24:
+  - UNRESOLVED: DEATH (Melanie Martinez), 0:20.0 to 0:30.0, 1 clash
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 22 of 25 notes judged, covering 70% of the singing.
+    - Dissonant notes: 1 objectionable. 0:21.6 D3 (0.3 s) over Gb5 with Gb in the bass
+    - Passing notes under a quarter second: 4, accepted as passing
+    - Notes the check could not settle: 0:20.0 D3 (0.5 s) over B5 with B in the bass; 0:20.9 D3 (0.6 s) over B5; 0:23.4 B2 (0.6 s) over Gb5 with Gb in the bass; 0:24.4 A2 (0.3 s) over Gb5 with Gb in the bass; 0:25.0 Gb2 (0.3 s) over Bmaj with B in the bass; 0:27.0 E3 (0.4 s) over Gb5 with Gb in the bass; 0:27.5 E3 (0.3 s) over Gb5 with Gb in the bass; 0:28.4 E4 (0.3 s) over Gb5 with Gb in the bass
+    - Clash corrections: none
+    - Left unresolved? Yes, 1 clash. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - UNRESOLVED: VOID (Melanie Martinez), 0:30.0 to 0:40.0, 1 clash
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 31 of 32 notes judged, covering 80% of the singing.
+    - Dissonant notes: 1 objectionable. 0:30.6 E4 (0.3 s) over Bmaj with B in the bass
+    - Passing notes under a quarter second: 1, accepted as passing
+    - Notes the check could not settle: 0:32.0 Gb4 (0.7 s) over Gbmin with Gb in the bass; 0:33.1 E4 (0.4 s) over Gbmin with Gb in the bass; 0:34.0 Ab4 (0.8 s) over Gbmin with Gb in the bass
+    - Clash corrections: none
+    - Left unresolved? Yes, 1 clash. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - UNRESOLVED: High School Sweethearts (Melanie Martinez), 0:45.0 to 0:55.0, 2 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 29 of 31 notes judged, covering 85% of the singing.
+    - Dissonant notes: 2 objectionable. 0:45.3 B3 (0.5 s) over Csus2 with C in the bass; 0:46.6 B3 (0.3 s) over Csus2 with C in the bass
+    - Passing notes under a quarter second: 4, accepted as passing
+    - Notes the check could not settle: 0:45.9 E4 (0.3 s) over Csus2 with C in the bass; 0:47.1 E4 (0.5 s) over Csus2 with C in the bass; 0:49.9 Gb4 (0.5 s) over Bmin
+    - Clash corrections: none
+    - Left unresolved? Yes, 2 clashes. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+### Run SK: Stray Kids vocals over Nine Inch Nails and Hooray For Earth beds
+- Harmony check, December 24:
+  - INCONCLUSIVE: LALALALA (Stray Kids), 0:00.0 to 0:09.6, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 33 of 34 notes judged, covering 81% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Notes the check could not settle: 0:01.0 D4 (0.3 s) over Fsus2 with Gb in the bass; 0:01.3 C4 (0.3 s) over Fsus2; 0:07.1 E4 (0.3 s) over Cmaj; 0:07.5 C4 (0.3 s) over Gmaj7; 0:08.4 D4 (1.1 s) over Gmaj7 with G in the bass
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because the chord is a weak reading under 46% of the notes, and 5 of 33 notes could not be settled.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - INCONCLUSIVE: Divine (Stray Kids), 0:09.6 to 0:19.2, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 19 of 20 notes judged, covering 64% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Passing notes under a quarter second: 1, accepted as passing
+    - Notes the check could not settle: 0:11.9 C4 (0.5 s) over D5 with D in the bass; 0:12.4 D4 (0.4 s) over D5 with D in the bass; 0:12.8 Eb4 (0.3 s) over D5 with D in the bass; 0:14.3 C4 (0.5 s) over D5 with D in the bass; 0:14.8 D4 (0.4 s) over D5 with D in the bass; 0:15.3 Eb4 (0.3 s) over D5 with D in the bass; 0:16.7 C4 (0.5 s) over Fmaj7 with F in the bass; 0:18.6 G3 (0.4 s) over Fmaj7 with F in the bass
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because the chord is a weak reading under 42% of the notes, and 8 of 19 notes could not be settled.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - INCONCLUSIVE: BLEEP (Stray Kids), 0:19.2 to 0:28.8, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 32 of 33 notes judged, covering 68% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Passing notes under a quarter second: 6, accepted as passing
+    - Notes the check could not settle: 0:20.7 B3 (0.3 s) over D5 with D in the bass; 0:28.0 B3 (0.3 s) over Cmin with C in the bass; 0:28.4 B4 (0.5 s) over Cmin with C in the bass
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because the chord is a weak reading under 41% of the notes.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+### Run B: Japanese Breakfast and Goldfrapp vocals over Shiner beds
+- Harmony check, December 24:
+  - INCONCLUSIVE: Everybody Wants to Love You (Japanese Breakfast), 0:00.0 to 0:08.0, 0 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 11 of 14 notes judged, covering 83% of the singing.
+    - Dissonant notes: 0 objectionable. 
+    - Passing notes under a quarter second: 2, accepted as passing
+    - Notes the check could not settle: 0:02.1 A4 (1.6 s) over Amaj7; 0:03.7 Gb4 (0.7 s) over Amaj7; 0:05.9 Gb4 (0.4 s) over Amaj7; 0:06.7 Gb4 (0.5 s) over Amaj7
+    - Clash corrections: none
+    - Left unresolved? No known clash. Not verified, because the chord is a weak reading under 46% of the notes, and 4 of 11 notes could not be settled.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - UNRESOLVED: Monster Love (Goldfrapp), 0:08.0 to 0:16.0, 2 clashes
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 30 of 33 notes judged, covering 76% of the singing.
+    - Dissonant notes: 2 objectionable. 0:09.0 Db4 (0.3 s) over Abmaj7 with Ab in the bass; 0:09.6 Db4 (0.3 s) over Abmaj7 with Ab in the bass
+    - Passing notes under a quarter second: 3, accepted as passing
+    - Notes the check could not settle: 0:14.6 Db4 (0.3 s) over Amaj7 with A in the bass; 0:15.1 Db4 (0.3 s) over Amaj7 with A in the bass
+    - Clash corrections: none
+    - Left unresolved? Yes, 2 clashes. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+  - UNRESOLVED: Little Bird (Goldfrapp), 0:20.0 to 0:28.0, 1 clash
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 15 of 20 notes judged, covering 60% of the singing.
+    - Dissonant notes: 1 objectionable. 0:25.7 F3 (0.6 s) over Amaj7 with Db in the bass
+    - Passing notes under a quarter second: 1, accepted as passing
+    - Notes the check could not settle: 0:20.6 Ab3 (0.5 s) over E5 with E in the bass; 0:23.9 A3 (0.3 s) over Amaj7 with A in the bass; 0:24.3 Gb3 (0.3 s) over Amaj7 with A in the bass; 0:24.6 Ab3 (0.6 s) over Amaj7 with A in the bass; 0:26.9 Eb3 (0.3 s) over Dbmaj with Db in the bass
+    - Clash corrections: none
+    - Left unresolved? Yes, 1 clash. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+### New Romance over Today
+- Harmony check, December 24:
+  - UNRESOLVED: New Romance (Beach House), 0:00.0 to 0:29.0, 4 clashes, replace this vocal
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 54 of 57 notes judged, covering 90% of the singing.
+    - Dissonant notes: 4 objectionable. 0:07.6 G3 (0.3 s) over Abmaj with Ab in the bass; 0:13.3 G3 (0.5 s) over Abmaj with Ab in the bass; 0:17.4 E4 (0.7 s) over Fmin with F in the bass; 0:18.5 E4 (0.6 s) over Fmin
+    - Passing notes under a quarter second: 6, accepted as passing
+    - Notes the check could not settle: 0:20.3 D4 (0.3 s) over Cmaj with C in the bass
+    - Clash corrections: none
+    - Left unresolved? Yes, 4 clashes. More than the 1 to 3 note limit, so this vocal should be replaced, not forced.
+    - Rechecked after the edits? No edits were made; the check ran on the finished file.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
 
 - **Run D: Appleseed Cast and Beach House vocals over DIIV and Radiohead beds**: vocal Cathedral Rings (The Appleseed Cast); Once Twice Melody (Beach House); Clearing Life (The Appleseed Cast) over bed Burn The Witch (Radiohead); Ful Stop (Radiohead); dopamine (DIIV), 80 BPM, key varies by bed. Question: Do the vocal entrances in this run sound like the singer wrote them for each bed? Say which vocal, if any, you would cut. Audio: https://7onething1.github.io/girl-talk-review/audio/run-d-80bpm.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-run-d-80bpm.wav
 - **Charlotte St. over Instant Destiny** (Brandon approved by ear 2026-12-23): vocal Charlotte St. (The Life and Times) over bed Instant Destiny (Tame Impala), 83.0 BPM, key D Lydian. Question: The judge found no unsupported note, so the open question is the stretch: the vocal is stretched 6.2 percent and shifted +2 semitones. Does the voice still sound natural and written for this bed? Audio: https://7onething1.github.io/girl-talk-review/audio/charlotte-st-over-instant-destiny.m4a  WAV: https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/gt-review-charlotte-st-over-instant-destiny.wav
@@ -670,13 +797,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: Add Thriller and rap vocals via the rhythmic path to compatible finals.
   - Why it stopped: No history after import. Audit 2026-12-08: "No Thriller or Beastie Boys clip in any final (artist mapping via ledger Songs; facts_v3_out.json vox_names). Ledger rejection reasons still include the 0.15 voiced floor (989 rows)."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I175** (2026-12-06): explain why they're monocolored
-  - Next autonomous action: Put the monocolor explanation (DIRECTIVES section 9) and color tables on the dashboard.
-  - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: Cause is now documented: DIRECTIVES.md section 9 ('A correct family set is one color by design') and 0a.8. Finals have 3 colors per set (collection, 13, 27). No chat explanation to Brandon is on disk.
-  - Remaining deliverable: A chat answer states the cause of the single-color clips and includes the color tables.
-  - Why it stopped: No history after import. Audit 2026-12-08: "Cause is now documented: DIRECTIVES.md section 9 ('A correct family set is one color by design') and 0a.8. Finals have 3 colors per set (collection, 13, 27). No chat explanation to Brandon is on disk."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I001** (2026-12-02): start phase 1 /goal finish all use serrato and pitchmax
   - Next autonomous action: Same as I008 for pitch/chop processing; record the offline tool for each final.
   - Lane and status: build, in progress
@@ -768,13 +888,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: The 12 finals contain no render clips, with paths only under loops/ and vocals*/.
   - Why it stopped: No history after import. Audit 2026-12-08: "Superseded by I054: the 12 finals contain no render clips (paths only under loops/, vocals*/)."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I037** (2026-12-02): COSMOS index of Girl Talk library plus full-song index
-  - Next autonomous action: Build the COSMOS-style index file of the Girl Talk library and full songs from the ledger and stem map.
-  - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: No COSMOS library index file found (COSMOS hits are only md/py text).
-  - Remaining deliverable: COSMOS index of Girl Talk library.
-  - Why it stopped: No history after import. Audit 2026-12-08: "No COSMOS library index file found (COSMOS hits are only md/py text)."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I038** (2026-12-02): eight purpose-built racks, eight macros each
   - Next autonomous action: Place GT_FX_01..08 in revision copies with 8 mapped macros each.
   - Lane and status: midi, in progress
@@ -789,13 +902,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: 8-bar A/B tracks per pair.
   - Why it stopped: No history after import. Audit 2026-12-08: "Grid and chord search done; CB/audition blocks A bed / B original / C shift / D corrected exist as audition aids; no selective PITCHMAP, and the blocks are not 8-bar A/B tracks."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I048** (2026-12-02): Forget mastering, Relooper and grades for now
-  - Next autonomous action: Check CB/FAMILIES.md for grade tokens and strip them.
-  - Lane and status: governance, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: FAMILIES.md still carries grade words (PASS 1, FAIL 4 tokens); grades are held-out proxies.
-  - Remaining deliverable: Edit CB/FAMILIES.md wording.
-  - Why it stopped: No history after import. Audit 2026-12-08: "FAMILIES.md still carries grade words (PASS 1, FAIL 4 tokens); grades are held-out proxies."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I050** (2026-12-02): Do not recreate plugin capabilities in custom code
   - Next autonomous action: List any retuning produced by custom scripts and replace with plugin or Rubber Band records.
   - Lane and status: build, in progress
@@ -809,13 +915,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Last progress: 2026-12-08 No logged work since import. Audit text: CB/audition has 12 GT_Audition_<K>.als + build_audition.py; one inst/one vocal each; alignment unverified; not a versioned series.
   - Remaining deliverable: CB/audition holds a versioned series of one-instrumental, one-acapella sets whose alignment is verified in Live.
   - Why it stopped: No history after import. Audit 2026-12-08: "CB/audition has 12 GT_Audition_<K>.als + build_audition.py; one inst/one vocal each; alignment unverified; not a versioned series."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I057** (2026-12-02): Write a compact persistent checkpoint
-  - Next autonomous action: Write the compact CHECKPOINT.md dated today.
-  - Lane and status: governance, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: CHECKPOINT.md under girl-talk-sets mtime 2026-12-04 19:00 (stale); current state lives in DIRECTIVES.md, keys/families/QC_LOG.md and the queue; no per-mashup reports.
-  - Remaining deliverable: New CHECKPOINT (doc).
-  - Why it stopped: No history after import. Audit 2026-12-08: "CHECKPOINT.md under girl-talk-sets mtime 2026-12-04 19:00 (stale); current state lives in DIRECTIVES.md, keys/families/QC_LOG.md and the queue; no per-mashup reports."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I061** (2026-12-03): More songs, color coded by key or mode
   - Next autonomous action: Place Shiner and Portishead where chords fit using the chord-first pipeline in revision copies.
@@ -950,13 +1049,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: Shorter unclear/collection wording.
   - Why it stopped: No history after import. Audit 2026-12-08: "Names: 'Song | Role | coll.' but long (e.g. 'The Outsider | Bass | D/E/Gb/A/B coll., centre unclear'); source mode no longer shown; '| R+N' tag present; 6 clips carry 'alt'."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I120** (2026-12-05): contrast what I asked with what you did in a sub chat
-  - Next autonomous action: Write an ASK_VS_DONE file dated today contrasting the asks and the deliverables (this audit is the base).
-  - Lane and status: governance, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: ASK_VS_DONE.md 12-04 19:06 and ASK_VS_DONE_v2.md 19:14 predate the 12-05 request; no newer file.
-  - Remaining deliverable: ASK_VS_DONE v3 (doc).
-  - Why it stopped: No history after import. Audit 2026-12-08: "ASK_VS_DONE.md 12-04 19:06 and ASK_VS_DONE_v2.md 19:14 predate the 12-05 request; no newer file."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I128** (2026-12-05): separate ALS for each pitch collection
   - Next autonomous action: Create a separate .als per pitch collection (the 15 family sets cover this) and record it.
   - Lane and status: build, in progress
@@ -999,26 +1091,12 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: Interleave bed and VOX scenes.
   - Why it stopped: No history after import. Audit 2026-12-08: "Skill ~/.claude/skills/girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed)."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I139** (2026-12-05): spreadsheet of each song title bpm length mode/key
-  - Next autonomous action: Produce one songs spreadsheet (title, BPM, length, mode/key, none blank) from the ledger and GirlTalk_Songs_Keys_BPM_v4.
-  - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: Songs sheet in ledger copy (184 rows) plus GirlTalk_Songs_Keys_BPM v1..v4; not one sheet.
-  - Remaining deliverable: The spreadsheet has one row per song with title, BPM, length and mode/key columns, none blank.
-  - Why it stopped: No history after import. Audit 2026-12-08: "Songs sheet in ledger copy (184 rows) plus GirlTalk_Songs_Keys_BPM v1..v4; not one sheet."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I142** (2026-12-05): read chat gpt in chrome
   - Next autonomous action: Same as I144.
   - Lane and status: governance, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: As I144: content used, no capture.
   - Remaining deliverable: The ChatGPT page is read through Chrome and the text is saved as a verbatim file, or an alternative capture is recorded.
   - Why it stopped: No history after import. Audit 2026-12-08: "As I144: content used, no capture."
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I145** (2026-12-05): provide the new spreadsheet
-  - Next autonomous action: Refresh the REVISED ledger with current data (last saved 2026-12-09) and hand the path.
-  - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: ledger pass 2 (ledger_pass2_2026-12-07.md); both CB workbook paths given to Brandon in the overseer chat 2026-12-07
-  - Remaining deliverable: A new spreadsheet file is delivered with its path stated and it opens with current data.
-  - Why it stopped: No history after import. Audit 2026-12-08: "ledger pass 2 (ledger_pass2_2026-12-07.md); both CB workbook paths given to Brandon in the overseer chat 2026-12-07"
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I149** (2026-12-05): Keep compatible modes together, state playback key
   - Next autonomous action: Finish PHRASE, CHOPS, FX tracks as MIDI clips in revision copies; APC40 mapping stays with the hardware rows.
@@ -1118,20 +1196,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: Where groove alignment and exact grid timing conflict, selection and warping choose groove sync, with each case recorded.
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I151** (2026-12-05): update the spreadsheet
-  - Next autonomous action: Refresh the ledger workbook from the current record and stamp it, then close.
-  - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: Updated repeatedly.
-  - Remaining deliverable: The spreadsheet's contents match the latest build state, with a last-updated stamp.
-  - Why it stopped: No history after import on 2026-12-08; no work logged.
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **I176** (2026-12-06): what other instructions did you ignore?
-  - Next autonomous action: This audit (AUDIT.json) is the list of every unfulfilled instruction with an owner. Close with its path once reviewed.
-  - Lane and status: governance, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: This audit.
-  - Remaining deliverable: A list of every unfulfilled instruction is produced and checked against this audit, with an owner for each item.
-  - Why it stopped: No history after import on 2026-12-08; no work logged.
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **C13** (no date): Record every proposed, applied and rejected repair in the existing workbooks (0s)
   - Next autonomous action: Append every proposed, applied and rejected repair to the existing workbooks.
   - Lane and status: build, in progress
@@ -1195,13 +1259,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Remaining deliverable: Excellence scored separately from dissonance
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **Q02** (no date): Download individual files | refinements: + ZIP under "finish" | current: all files local
-  - Next autonomous action: Skill folder already holds the SKILL.md and the recovery docs; copy list to be written. The zip exists only on the Black drive now on the other Mac, so it is parked.
-  - Lane and status: qa, labelled blocked
-  - Last progress: 2026-12-23 2026-12-23: the original downloads (girl-talk-chord-first.zip, SKILL (1).md, RECOVERY_AND_MATCHING.md, SAFEGUARDS_AND_CLOSURE.md, INSTALL.md) are not found by name on the T7; last recorded in /Volumes/Black/Downloads, which is not mounted. The installed, later edited skill is in ~/.claude/skills/gir
-  - Remaining deliverable: files present
-  - Why it stopped: "2026-12-23: the original downloads (girl-talk-chord-first.zip, SKILL (1).md, RECOVERY_AND_MATCHING.md, SAFEGUARDS_AND_CLOSURE.md, INSTALL.md) are not found by name on the T7; last recorded in /Volumes/Black/Downloads, which is not mounted. The installed, later edited skill is in ~/.claude/skills/gir" (qa, 2026-12-23)
-  - Blocker genuine: Yes. Only copy is on the other Mac; parked per standing drive-move rule.
 - **Q03** (no date): Install skill | refinements: + 0p, R01-R45, corrections, no serial gates | current: skill matches cumulative directives
   - Next autonomous action: Diff the installed girl-talk-chord-first skill against the cumulative directives and fix the gap.
   - Lane and status: qa, in progress
@@ -1321,13 +1378,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready 
   - Lane and status: build, not started
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
   - Remaining deliverable: Incorporate useful discoveries from the composition research session (including its Indie Rock Ableton Set Design work) selectively, without restarting work; that project uses none of our agents
-  - Why it stopped: No history after import on 2026-12-08; no work logged.
-  - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
-- **C35** (no date): One consolidated checklist of Brandon-only actions
-  - Next autonomous action: Build the single Brandon-only checklist from the genuine_decision rows (this audit supplies the list).
-  - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: 
-  - Remaining deliverable: One consolidated checklist of Brandon-only actions
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **C39** (no date): All assignments remain deliverables (full bank, performer sheet, A/B renders, 44 conflicts, rescue, stretch repairs, backlog)
@@ -3001,6 +3051,10 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-23
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
   - Blocker genuine: No. Delivered.
+- **I175** (2026-12-06): explain why they're monocolored
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/COLOUR_COUNTS.csv
+  - Blocker genuine: No. Delivered.
 - **I024** (2026-12-02): Enable comparator and baseline unprocessed first
   - What was done: Closed with evidence on 2026-12-13
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
@@ -3013,6 +3067,14 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-12
   - Evidence: /Users/drwu/Music/Girl_Talk_Best10_Reference
   - Blocker genuine: No. Delivered.
+- **I037** (2026-12-02): COSMOS index of Girl Talk library plus full-song index
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Library_Index_2026-12-24.xlsx
+  - Blocker genuine: No. Delivered.
+- **I048** (2026-12-02): Forget mastering, Relooper and grades for now
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md
+  - Blocker genuine: No. Delivered.
 - **I052** (2026-12-02): Global key alone insufficient; don't penalize non-diatonic
   - What was done: Closed with evidence on 2026-12-23
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
@@ -3020,6 +3082,10 @@ Four fields per pitched clip, never merged:
 - **I055** (2026-12-02): measurements do not replace listening
   - What was done: Closed with evidence on 2026-12-13
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Blocker genuine: No. Delivered.
+- **I057** (2026-12-02): Write a compact persistent checkpoint
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/CHECKPOINT.md
   - Blocker genuine: No. Delivered.
 - **I059** (2026-12-02): Keep intentional modal relationships
   - What was done: Closed with evidence on 2026-12-23
@@ -3033,9 +3099,21 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-23
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/live/MATCH_DIAGNOSIS.md
   - Blocker genuine: No. Delivered.
+- **I120** (2026-12-05): contrast what I asked with what you did in a sub chat
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/ASK_VS_DONE_v3.md
+  - Blocker genuine: No. Delivered.
 - **I122** (2026-12-05): fill the box with way more vocals
   - What was done: Closed with evidence on 2026-12-14
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Blocker genuine: No. Delivered.
+- **I139** (2026-12-05): spreadsheet of each song title bpm length mode/key
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Songs_Keys_BPM_v5.xlsx
+  - Blocker genuine: No. Delivered.
+- **I145** (2026-12-05): provide the new spreadsheet
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Songs_Keys_BPM_v5.xlsx
   - Blocker genuine: No. Delivered.
 - **I148** (2026-12-05): Combine old harmonic fit with new completeness
   - What was done: Closed with evidence on 2026-12-23
@@ -3077,6 +3155,10 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-14
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
   - Blocker genuine: No. Delivered.
+- **I151** (2026-12-05): update the spreadsheet
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Songs_Keys_BPM_v5.xlsx
+  - Blocker genuine: No. Delivered.
 - **I153** (2026-12-05): open GirlTalk_LIVE_v4_InstantDestiny.als
   - What was done: Closed with evidence on 2026-12-23
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
@@ -3088,6 +3170,10 @@ Four fields per pitched clip, never merged:
 - **I173** (2026-12-06): open GT_Clean_Db.als
   - What was done: Closed with evidence on 2026-12-23
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Blocker genuine: No. Delivered.
+- **I176** (2026-12-06): what other instructions did you ignore?
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/ASK_VS_DONE_v3.csv
   - Blocker genuine: No. Delivered.
 - **C01** (no date): No "unclear" in any clip; key labels from documented sources, moved by each clip's transpose (Dec 7-8)
   - What was done: Closed with evidence on 2026-12-08
@@ -3128,6 +3214,10 @@ Four fields per pitched clip, never merged:
 - **Q01** (no date): Contrast ChatGPT plan vs Claude work | refinements: keep current with findings | current: comparison reflects latest evidence and gaps
   - What was done: Closed with evidence on 2026-12-08
   - Evidence: ../chord_first_vs_c04_2026-12-08.md
+  - Blocker genuine: No. Delivered.
+- **Q02** (no date): Download individual files | refinements: + ZIP under "finish" | current: all files local
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/from-black-2026-12-24/girl-talk-chord-first.zip; /Users/drwu/Projects/_outputs/from-black-2026-12-24/INSTALL.md
   - Blocker genuine: No. Delivered.
 - **Q04** (no date): Close 0p approval blocker | refinements: 7 qualifications, evidence protocol | current: blocker closed, rule recorded
   - What was done: Closed with evidence on 2026-12-08
@@ -3313,6 +3403,10 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-13
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audition/corrected_v2/VERIFY.md
   - Blocker genuine: No. Delivered.
+- **C35** (no date): One consolidated checklist of Brandon-only actions
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/BRANDON_CHECKLIST_2026-12-24.md
+  - Blocker genuine: No. Delivered.
 - **GA05** (no date): Independent validation: test the music gate against missing, stale, empty, incomplete and misnamed deliverables
   - What was done: Closed with evidence on 2026-12-13
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gate_deliverables_test.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
@@ -3349,6 +3443,22 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-13
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
   - Blocker genuine: No. Delivered.
+- **R1214A** (no date): Lil Wayne and Jay-Z are never used: no verse, hook, guest or sample. Quote: 'never wayne / never jay z'
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/RULE_CHECK.csv
+  - Blocker genuine: No. Delivered.
+- **R1215A** (no date): Brandy, Michael Jackson and Giraffage are removed from all sets and replaced with substitutes. Changes the list in D-11. "michael" was read as Michael Jackson, the only Michael in the set guide. Quote
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/RULE_CHECK.csv
+  - Blocker genuine: No. Delivered.
+- **R1205B** (no date): Cardi B and Mariah Carey stay out of the sets. Quote: 'remove cardi and mariah'
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/RULE_CHECK.csv
+  - Blocker genuine: No. Delivered.
+- **R1223I** (no date): Set guide shows what he asked that is not done at a glance, a visual of percentage done, and a list of work product such as .als files and stems. "tells me what i've asked thats not done, easy to see 
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/drwu-htmls/public/girl-talk-set-guide/index.html
+  - Blocker genuine: No. Delivered.
 - **R1223A** (no date): Radiohead songs are used as the music bed only, never as the vocal. Quote: 'tell the chats in the future we are using radiohead music not vocal'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
@@ -3370,9 +3480,6 @@ Four fields per pitched clip, never merged:
 - **R1213A** (no date): Rap set: at least 10 full 16-bar verses, 5 short chants or hooks, 15 vocals in all, 10 music sources in rock or trip hop style. Verses from OutKast and Atmosphere. Quote: 'truer to girl talk. use outkast clips'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
-- **R1214A** (no date): Lil Wayne and Jay-Z are never used: no verse, hook, guest or sample. Quote: 'never wayne / never jay z'
-  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
-  - Blocker genuine: No.
 - **R1214B** (no date): Look up tempos of released songs online before measuring them. Quote: 'why reinvent the wheel'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
@@ -3380,9 +3487,6 @@ Four fields per pitched clip, never merged:
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 - **R1214D** (no date): Look-alike files may be different cuts of one song: compare the bytes before calling them duplicates. Quote: 'maysure they are not stems'
-  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
-  - Blocker genuine: No.
-- **R1215A** (no date): Brandy, Michael Jackson and Giraffage are removed from all sets and replaced with substitutes. Changes the list in D-11. "michael" was read as Michael Jackson, the only Michael in the set guide. Quote: 'update this for all sets, it seems like its only captures one.  remove brandy michael giraffage, and tell the chats that made those to find substitues'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 - **R1215B** (no date): About 10 to 15 Stray Kids cuts and the same for Melanie Martinez. Quote: 'I only need like 10-15 strays same for mel'
@@ -3451,16 +3555,10 @@ Four fields per pitched clip, never merged:
 - **R1223H** (no date): Never open Ableton Live or an .als from a chat. Offline checks only. Recorded from memory feedback_never_open_ableton; the audit holds no exact quote.
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
-- **R1205B** (no date): Cardi B and Mariah Carey stay out of the sets. Quote: 'remove cardi and mariah'
-  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
-  - Blocker genuine: No.
 - **R1213B** (no date): One vocal at a time: vocals do not play over each other. Quote: 'one vocal at a time, send fixes to build chat'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 - **R1221K** (no date): Show the delete folder in Finder when there is something for him to empty. Exception to the 12-04 Finder rule. Quote: 'pop out the delete fodler never just tell me'
-  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
-  - Blocker genuine: No.
-- **R1223I** (no date): Set guide shows what he asked that is not done at a glance, a visual of percentage done, and a list of work product such as .als files and stems. "tells me what i've asked thats not done, easy to see at a glance" (12-23, project page chat)
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 - **R1214E** (no date): Set guide: clicking a set name shows its .als, and the table can be searched and filtered by several bands, rappers and singers at once (12-14, loop beds chat)
@@ -3485,6 +3583,18 @@ Four fields per pitched clip, never merged:
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 - **R1224F** (no date): Stem the 4 best songs from Broken and Pretty Hate Machine that fit the needs. Quote: 'stem the Broken and Pretty Hate Machine songs, 4 best that fit needs'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1224G** (no date): Every vocal in every mashup presented for approval shows, beside the mashup on its listening page, one status: VERIFIED — CLEAN, VERIFIED — CORRECTED, UNRESOLVED, NOT EVALUATED or INCONCLUSIVE, plus: evaluated note by note or not, count of dissonant notes, corrected notes with times and semitones, unresolved clashes and why, rechecked or not, measured or inferred. Quote: 'Display this status directly beside each mashup on its listening page.'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1224H** (no date): Note check covers ALL objectionable clashes, not just flat 3rds and 7ths, and separates passing tones, suspensions and intentional tension from wrong notes. Original pitch, matching keys, global transposition, missing correction records or absence of flat 3rds and 7ths never count as verified compatibility.
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1224I** (no date): Correction rule. Quote: 'If only 1–3 isolated notes clash, correct those individual notes by no more than one semitone each. If the melody is fundamentally incompatible, replace the vocal rather than forcing it to fit.'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1224J** (no date): Quote: 'Do not spend time manually testing every webpage control. I can handle playback and balance controls myself.'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 
@@ -3651,17 +3761,17 @@ Four fields per pitched clip, never merged:
 ### Stem folders (8)
 
 - Stems from expansion v4 mix, 8 song folders, 32 audio files, 2026-12-05, /Users/drwu/Projects/_outputs/girl-talk-sets/expansion/v4_work/sep_mix/htdemucs
-- Demucs stems folder, 7 song folders, 802 audio files, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems
+- Demucs stems folder, 7 song folders, 811 audio files, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems
 - Stems: diiv, 5 songs, 30 stems, 2026-12-23, /Users/drwu/Projects/_outputs/demucs-stems/diiv
 - Stems: frances-quinlan-likewise, 9 songs, 54 stems, 2026-12-21, /Users/drwu/Projects/_outputs/demucs-stems/frances-quinlan-likewise
 - Stems: land-of-talk-some-are-lakes, 10 songs, 60 stems, 2026-12-22, /Users/drwu/Projects/_outputs/demucs-stems/land-of-talk-some-are-lakes
 - Stems: land-of-talk-t7-flac, 20 songs, 120 stems, 2026-12-22, /Users/drwu/Projects/_outputs/demucs-stems/land-of-talk-t7-flac
-- Stems: nin-phm-broken, 1 songs, 6 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken
+- Stems: nin-phm-broken, 3 songs, 15 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken
 - Stems: nin-the-fragile, 23 songs, 138 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile
 
 ### Renders and previews (4)
 
-- Listen page audio, 1 wav, 16 flac, 2026-12-24, /Users/drwu/Projects/drwu-htmls/public/girl-talk-listen
+- Listen page audio, 17 flac, 2026-12-24, /Users/drwu/Projects/drwu-htmls/public/girl-talk-listen
 - Top 10 renders, 132 wav, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/candidate_bank/top10
 - Indie drum set previews, 18 wav, 18 mp3, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/previews
 - Girl Talk set repair renders, 609 wav, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13
@@ -3672,9 +3782,9 @@ Four fields per pitched clip, never merged:
 - RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/rescue_pass/RESCUE_LOG.csv
 - KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/KEY_CONFLICTS_44.csv
 - FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
-- Requirement record, 575.6 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
+- Requirement record, 590.7 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
 
-Review audio is hosted and playable on the live page. Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 57 ready sets parse as Live 11 files with 0 missing samples. Keys with a question mark are best estimates.
+Review audio is hosted and playable on the live page. Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready sets parse as Live 11 files with 0 missing samples. Keys with a question mark are best estimates.
 
 ## C set, 80.0 BPM
 
@@ -5099,13 +5209,13 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15
 
 ## Mashup previews, unranked
 
-- 01: Dreams Tonite (Alvvays) over Doused (DIIV), 85 BPM
-- 02: Andromeda (Weyes Blood) over The Day The World Went Away (Nine Inch Nails), 130.1 BPM
-- 03: Tomorrow's Dust (Tame Impala) over What Is the Light? (The Flaming Lips), 100 BPM
-- 05: How Long Have You Known (DIIV) over IS THIS A CULT? (Melanie Martinez), 73 BPM
-- 06: The Day The World Went Away (Nine Inch Nails) over Everybody Wants to Love You (live) (Japanese Breakfast), 129.9 BPM
-- 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
-- 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
+- NOT EVALUATED, 01: Dreams Tonite (Alvvays) over Doused (DIIV), 85 BPM
+- NOT EVALUATED, 02: Andromeda (Weyes Blood) over The Day The World Went Away (Nine Inch Nails), 130.1 BPM
+- NOT EVALUATED, 03: Tomorrow's Dust (Tame Impala) over What Is the Light? (The Flaming Lips), 100 BPM
+- NOT EVALUATED, 05: How Long Have You Known (DIIV) over IS THIS A CULT? (Melanie Martinez), 73 BPM
+- NOT EVALUATED, 06: The Day The World Went Away (Nine Inch Nails) over Everybody Wants to Love You (live) (Japanese Breakfast), 129.9 BPM
+- NOT EVALUATED, 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
+- NOT EVALUATED, 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
 
 ## New ready sets, Dec 24
 
