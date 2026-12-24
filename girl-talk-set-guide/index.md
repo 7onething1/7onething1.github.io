@@ -2,7 +2,7 @@
 
 ## What you asked for that is not done
 
-32.8% done, 117 asks still open.
+33.2% done, 117 asks still open.
 
 ### Newest asks (5)
 
@@ -10,7 +10,7 @@
 - Create flat 3rds and flat 7ths in the sung vocals by changing single notes, and log every one. (started)
 - Click a set name and the .als pops up in Finder. Filter the table by several bands, rappers and singers at once. (started)
 - Split the 4 best songs from Broken and Pretty Hate Machine into stems. (not started)
-- Every vocal in every mashup presented for approval shows, beside the mashup on its listening page, one status: VERIFIED — CLEAN, VERIFIED — CORRECTED, UNRESOLVED, NOT EVALUATED or INCONCLUSIVE, plus: evaluated note by note or not, count of dissonant notes, corrected notes with times and semitones, unresolved clashes and why, rechecked or not, measured or inferred. Quote: 'Display this status directly beside each mashup on its listening page.' (not started)
+- Replace the 10 vocals whose melody breaks the 1 to 3 note limit (9 on girl-talk-listen, 1 on girl-talk-review), and settle the vocals with 1 or 2 clashes left. List: harmonic_status_2026-12-24/SUMMARY.txt. Quote: 'If the melody is fundamentally incompatible, replace the vocal rather than forcing it to fit.' (not started)
 
 ### More vocal choices for each bed, with full verses and choruses (12)
 
@@ -150,18 +150,18 @@
 
 ## At a glance
 
-64 of 195 asks done (32.8%). 81 in progress, 30 not started, 20 blocked.
+65 of 196 asks done (33.2%). 81 in progress, 30 not started, 20 blocked.
 
-- All 504 rows: 21.9% done
+- All 505 rows: 22.2% done
 - brandon lane: 4 of 26 (15.4%)
-- build lane: 34 of 284 (12.0%)
+- build lane: 35 of 285 (12.3%)
 - governance lane: 7 of 59 (11.9%)
 - midi lane: 4 of 31 (12.9%)
-- qa lane: 60 of 98 (61.2%)
+- qa lane: 61 of 98 (62.2%)
 - unassigned lane: 1 of 5 (20.0%)
 - Music deliverables: 5 of 5 done
 
-- Open rows: 393, of which 179 are standing rules. Delivered asks are the percent above.
+- Open rows: 392, of which 179 are standing rules. Delivered asks are the percent above.
 - Brandon's real decisions: 11 ready now (12 more being prepared as review pages)
 
 ## Listen and decide
@@ -1280,13 +1280,6 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Remaining deliverable: APC40 launchability (audit items open: 9)
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: Yes. APC40 hardware testing is Brandon's per the gate.
-- **R04** (no date): Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and clip changes separately; confirm no double shift.
-  - Next autonomous action: Finish the 25 vocals with no usable original (Beach House Through Me 15, Only You Know 3, Over and Over 2 and others) by checking the other stems; the rest are proven unshifted.
-  - Lane and status: qa, labelled blocked
-  - Last progress: 2026-12-23 2026-12-23: 242 remaining vocal files: 209 unshifted, 8 not proven by the main test but at rotation 0 on the second test, 25 with no usable original mounted (Beach House Through Me 15, Only You Know 3, Over and Over 2; Tame Impala Tomorrow's Dust 5). None found shifted. Clears when those four songs'
-  - Remaining deliverable: Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and clip changes separately; confirm no double shift.
-  - Why it stopped: "2026-12-23: 242 remaining vocal files: 209 unshifted, 8 not proven by the main test but at rotation 0 on the second test, 25 with no usable original mounted (Beach House Through Me 15, Only You Know 3, Over and Over 2; Tame Impala Tomorrow's Dust 5). None found shifted. Clears when those four songs'" (qa, 2026-12-23)
-  - Blocker genuine: No. No usable original mounted for 25 files.
 - **R09** (no date): Activity windows labeled as complete verses; flute/bleed passed :: required check: Compare source sections, repeated lyric/melody structure and actual stem quality; human check uncertain labels. Do not make Whisper mandatory.
   - Next autonomous action: Compare source sections and repeated lyrics against the activity windows; report per clip.
   - Lane and status: qa, in progress
@@ -3287,6 +3280,10 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-14
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/old_vs_new_C.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
   - Blocker genuine: No. Delivered.
+- **R04** (no date): Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and cli
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/pitch_rules_2026-12-23/pitch_vs_harmony.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/pitch_rules_2026-12-23/PITCH_RULES_QA.md
+  - Blocker genuine: No. Delivered.
 - **R05** (no date): Fine tuning omitted; one bed reportedly shifted -33 cents to suit a vocal :: required check: Measure original stem tuning and desired common reference; document exact sign and units; apply per-source 
   - What was done: Closed with evidence on 2026-12-13
   - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_tuning.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
@@ -3459,6 +3456,10 @@ Four fields per pitched clip, never merged:
   - What was done: Closed with evidence on 2026-12-24
   - Evidence: /Users/drwu/Projects/drwu-htmls/public/girl-talk-set-guide/index.html
   - Blocker genuine: No. Delivered.
+- **R1224G** (no date): Every vocal in every mashup presented for approval shows, beside the mashup on its listening page, one status: VERIFIED — CLEAN, VERIFIED — CORRECTED, UNRESOLVED, NOT EVALUATED or INCONCLUSIVE, plus: 
+  - What was done: Closed with evidence on 2026-12-24
+  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/harmonic_status_2026-12-24/SUMMARY.txt
+  - Blocker genuine: No. Delivered.
 - **R1223A** (no date): Radiohead songs are used as the music bed only, never as the vocal. Quote: 'tell the chats in the future we are using radiohead music not vocal'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
@@ -3585,9 +3586,6 @@ Four fields per pitched clip, never merged:
 - **R1224F** (no date): Stem the 4 best songs from Broken and Pretty Hate Machine that fit the needs. Quote: 'stem the Broken and Pretty Hate Machine songs, 4 best that fit needs'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
-- **R1224G** (no date): Every vocal in every mashup presented for approval shows, beside the mashup on its listening page, one status: VERIFIED — CLEAN, VERIFIED — CORRECTED, UNRESOLVED, NOT EVALUATED or INCONCLUSIVE, plus: evaluated note by note or not, count of dissonant notes, corrected notes with times and semitones, unresolved clashes and why, rechecked or not, measured or inferred. Quote: 'Display this status directly beside each mashup on its listening page.'
-  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
-  - Blocker genuine: No.
 - **R1224H** (no date): Note check covers ALL objectionable clashes, not just flat 3rds and 7ths, and separates passing tones, suspensions and intentional tension from wrong notes. Original pitch, matching keys, global transposition, missing correction records or absence of flat 3rds and 7ths never count as verified compatibility.
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
@@ -3595,6 +3593,9 @@ Four fields per pitched clip, never merged:
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 - **R1224J** (no date): Quote: 'Do not spend time manually testing every webpage control. I can handle playback and balance controls myself.'
+  - Next autonomous action: Add to the audit and the record; carried as a standing rule.
+  - Blocker genuine: No.
+- **R1224K** (no date): Replace the 10 vocals whose melody breaks the 1 to 3 note limit (9 on girl-talk-listen, 1 on girl-talk-review), and settle the vocals with 1 or 2 clashes left. List: harmonic_status_2026-12-24/SUMMARY.txt. Quote: 'If the melody is fundamentally incompatible, replace the vocal rather than forcing it to fit.'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
   - Blocker genuine: No.
 
@@ -3761,12 +3762,12 @@ Four fields per pitched clip, never merged:
 ### Stem folders (8)
 
 - Stems from expansion v4 mix, 8 song folders, 32 audio files, 2026-12-05, /Users/drwu/Projects/_outputs/girl-talk-sets/expansion/v4_work/sep_mix/htdemucs
-- Demucs stems folder, 7 song folders, 811 audio files, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems
+- Demucs stems folder, 7 song folders, 814 audio files, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems
 - Stems: diiv, 5 songs, 30 stems, 2026-12-23, /Users/drwu/Projects/_outputs/demucs-stems/diiv
 - Stems: frances-quinlan-likewise, 9 songs, 54 stems, 2026-12-21, /Users/drwu/Projects/_outputs/demucs-stems/frances-quinlan-likewise
 - Stems: land-of-talk-some-are-lakes, 10 songs, 60 stems, 2026-12-22, /Users/drwu/Projects/_outputs/demucs-stems/land-of-talk-some-are-lakes
 - Stems: land-of-talk-t7-flac, 20 songs, 120 stems, 2026-12-22, /Users/drwu/Projects/_outputs/demucs-stems/land-of-talk-t7-flac
-- Stems: nin-phm-broken, 3 songs, 15 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken
+- Stems: nin-phm-broken, 3 songs, 18 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken
 - Stems: nin-the-fragile, 23 songs, 138 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile
 
 ### Renders and previews (4)
@@ -3782,7 +3783,7 @@ Four fields per pitched clip, never merged:
 - RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/rescue_pass/RESCUE_LOG.csv
 - KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/KEY_CONFLICTS_44.csv
 - FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
-- Requirement record, 590.7 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
+- Requirement record, 595.0 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
 
 Review audio is hosted and playable on the live page. Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready sets parse as Live 11 files with 0 missing samples. Keys with a question mark are best estimates.
 
