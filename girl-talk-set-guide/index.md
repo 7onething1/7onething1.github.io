@@ -4717,6 +4717,207 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15
 - 07: Doused (DIIV) over Dreams Tonite (Alvvays), 83.1 BPM
 - 09: LALALALA (Stray Kids) over What Is the Light? (The Flaming Lips), 100 BPM
 
+## New ready sets, Dec 24
+
+Added Dec 24, 2026. 2 sets, both in Ready to Listen/Girl Talk.
+
+### Nine Inch Nails, The Fragile
+
+GT_NIN_Fragile_01.als: 9 vocals from 7 songs on The Fragile, over 9 beds. Checked offline, not opened in Live, not heard.
+
+Placed by chord run, not guessed. The judge found 0 clashes on every vocal. No vocal moves more than 1 half step.
+
+Flats made: one flat 7th in Even Deeper (F to F# over Ab). The other vocals have none.
+
+Folder: _outputs/girl-talk-sets/clean_build/v1/nin_fragile_2026-12-23. Note log: NOTE_EDITS.csv there.
+
+| Bed | Vocal song | Part | Vocal shift (half steps) | Vocal stretch | Clashes per 100 notes | Flat made |
+|---|---|---|---|---|---|---|
+| Shift Your Gaze | I'm Looking Forward to Joining You, Finally | Verse | none | -3.6% | 0.0 | none |
+| Over and Over | The Way Out Is Through | Phrase | none | 5.3% | 0.0 | none |
+| Thrill Ride | I'm Looking Forward to Joining You, Finally | Verse | -1 | 5.1% | 0.0 | none |
+| Bodysnatchers | The Big Come Down | Chorus | none | 7.7% | 0.0 | none |
+| Lost In Yesterday B | Somewhat Damaged | Verse | none | 6.3% | 0.0 | none |
+| One More Year B | Even Deeper | Verse | +1 | -7.2% | 0.0 | flat 7th |
+| The Outsider | Please | Verse | none | 1.9% | 0.0 | none |
+| Sunset | No, You Don't | Verse | -1 | -1.6% | 0.0 | none |
+| New Romance | I'm Looking Forward to Joining You, Finally | Verse | none | -0.6% | 0.0 | none |
+
+### Vocal banks
+
+GT_VoxBanks_01.als: vocal choices to try over each bed, not a finished song. 38 beds, 158 vocal slots filled by 100 different vocals; 31 of the vocals are offered over more than one bed. Checked offline, not opened in Live, not heard.
+
+SAFE (65) are the plainest fits, COLOR (27) lean on more colourful notes, ALT (66) are moved a half step up or down. Each bed has 1 to 8 vocals; the target was 12 to 20, so this is short.
+
+Placed by chord run, not guessed. 148 of 158 slots have 0 clashes, and the highest is 4.5 per 100 notes (limit 4.7).
+
+Flats made: 4 note edits, all flat 3rds, in 3 vocals, all from Lost In Yesterday. Every other vocal has none.
+
+Check these by ear: music and bass are moved 2 half steps on Instant Destiny, Coat of Arms, Lost In Yesterday, and 1 half step on Cherub Rock, Blue, Crimes alt, Only You Know, Finale, Is It True. 2 vocals are much quieter than the rest: Strings over Gravity (-14.4 LU against the music, normal is -5); Strings over Only You Know (-13.4 LU against the music, normal is -5). No drums on: Crimes alt.
+
+Folder: _outputs/girl-talk-sets/clean_build/v1/vox_banks_2026-12-24. Note log: NOTE_EDITS.csv there.
+
+| Bed | Music shift (half steps) | Bank | Vocal | Vocal shift | Vocal stretch | Clashes per 100 notes | Flats made |
+|---|---|---|---|---|---|---|---|
+| Instant Destiny | +2 | SAFE 1 | A Chorus Of Crickets (The Life and Times) | none | -6.5% | 0.0 | none |
+| Instant Destiny | +2 | SAFE 2 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
+| Instant Destiny | +2 | SAFE 3 | Cathedral Rings (The Appleseed Cast) | none | 3.2% | 0.0 | none |
+| Instant Destiny | +2 | SAFE 4 | Running Redlights (The Life and Times) | none | -1.2% | 3.3 | none |
+| Instant Destiny | +2 | SAFE 5 | Reaction (The Appleseed Cast) | none | 1.1% | 0.0 | none |
+| Instant Destiny | +2 | ALT 1 | Forever Longing The Golden Sunsets (The Appleseed Cast) | +1 | 3.3% | 0.0 | none |
+| Instant Destiny | +2 | ALT 2 | Clowns (Goldfrapp) | -1 | 2.8% | 3.1 | none |
+| Let It Eat | none | SAFE 1 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
+| Let It Eat | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | -3.2% | 0.0 | none |
+| Let It Eat | none | SAFE 3 | Reaction (The Appleseed Cast) | none | 1.1% | 0.0 | none |
+| Let It Eat | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| Coat of Arms | +2 | SAFE 1 | Secret (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| Coat of Arms | +2 | SAFE 2 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
+| Coat of Arms | +2 | SAFE 3 | A Tree For Trials (The Appleseed Cast) | none | -3.2% | 0.0 | none |
+| Coat of Arms | +2 | ALT 1 | 30 Degrees 3 Am (The Appleseed Cast) | -1 | -0.5% | 0.0 | none |
+| Today | none | SAFE 1 | New Romance (Beach House) | none | -3.0% | 0.0 | none |
+| Today | none | SAFE 2 | Cologne Cerrone Houdini (Goldfrapp) | none | 3.9% | 0.0 | none |
+| Today | none | SAFE 3 | Dull Knives (The Life and Times) | none | 6.6% | 0.0 | none |
+| Today | none | ALT 1 | Reaction (The Appleseed Cast) | +1 | 2.2% | 0.0 | none |
+| Today | none | ALT 2 | Dreams Tonite (Alvvays) | -1 | -3.7% | 0.0 | none |
+| Today | none | ALT 3 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| Today | none | ALT 4 | Cathedral Rings (The Appleseed Cast) | +1 | 3.0% | 0.0 | none |
+| Dull Knives | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| Dull Knives | none | ALT 2 | On Track (Tame Impala) | +1 | -0.7% | 0.0 | none |
+| Shift Your Gaze | none | SAFE 1 | Secret (The Appleseed Cast) | none | -6.7% | 0.0 | none |
+| Shift Your Gaze | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | -4.8% | 0.0 | none |
+| Shift Your Gaze | none | COLOR 1 | Cologne Cerrone Houdini (Goldfrapp) | none | 3.9% | 0.0 | none |
+| Shift Your Gaze | none | COLOR 2 | Coda (The Life and Times) | none | -6.8% | 0.0 | none |
+| Shift Your Gaze | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| Shift Your Gaze | none | ALT 2 | Dreams Tonite (Alvvays) | +1 | -3.7% | 0.0 | none |
+| Jigsaw Falling Into Place | none | COLOR 1 | Reaction (The Appleseed Cast) | none | 4.8% | 3.4 | none |
+| Jigsaw Falling Into Place | none | COLOR 2 | Keys (Hooray For Earth) | none | -6.3% | 0.0 | none |
+| Jigsaw Falling Into Place | none | ALT 1 | Instant Destiny (Tame Impala) | -1 | -1.2% | 0.0 | none |
+| Jigsaw Falling Into Place | none | ALT 2 | Cologne Cerrone Houdini (Goldfrapp) | -1 | 6.5% | 0.0 | none |
+| Jigsaw Falling Into Place | none | ALT 3 | A Tree For Trials (The Appleseed Cast) | -1 | -2.4% | 0.0 | none |
+| On Track | none | SAFE 1 | Dreams Tonite (Alvvays) | none | -1.3% | 0.0 | none |
+| On Track | none | SAFE 2 | What D You Let Go Racy Lost (Hooray For Earth) | none | 1.1% | 0.0 | none |
+| On Track | none | COLOR 1 | Cathedral Rings (The Appleseed Cast) | none | 5.9% | 0.0 | none |
+| On Track | none | ALT 1 | A Chorus Of Crickets (The Life and Times) | +1 | -2.5% | 0.0 | none |
+| On Track | none | ALT 2 | Some People (Goldfrapp) | -1 | -5.3% | 0.0 | none |
+| Old Souls | none | COLOR 1 | Tragic Boogie (The Life and Times) | none | -2.5% | 0.0 | none |
+| Old Souls | none | COLOR 2 | Secret (The Appleseed Cast) | none | -7.2% | 0.0 | none |
+| Old Souls | none | COLOR 3 | Dreams Tonite (Alvvays) | none | -1.3% | 0.0 | none |
+| Old Souls | none | ALT 1 | Shift Your Gaze (The Life and Times) | -1 | 2.6% | 0.0 | none |
+| Old Souls | none | ALT 2 | Coda (The Life and Times) | -1 | -3.8% | 0.0 | none |
+| Old Souls | none | ALT 3 | Cologne Cerrone Houdini (Goldfrapp) | -1 | 6.5% | 0.0 | none |
+| All I Need | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
+| All I Need | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| All I Need | none | SAFE 3 | Tragic Boogie (The Life and Times) | none | -0.0% | 0.0 | none |
+| All I Need | none | COLOR 1 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| All I Need | none | COLOR 2 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
+| All I Need | none | ALT 1 | Some People (Goldfrapp) | -1 | -4.5% | 0.0 | none |
+| All I Need | none | ALT 2 | What D You Let Go Racy Lost (Hooray For Earth) | +1 | 3.7% | 0.0 | none |
+| Over and Over | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
+| Over and Over | none | SAFE 2 | Running Redlights (The Life and Times) | none | 3.9% | 3.3 | none |
+| Over and Over | none | SAFE 3 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| Over and Over | none | SAFE 4 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| Over and Over | none | SAFE 5 | Tragic Boogie (The Life and Times) | none | -0.0% | 0.0 | none |
+| Over and Over | none | ALT 1 | Blind Man's Arrow (The Appleseed Cast) | +1 | -6.9% | 0.0 | none |
+| Over and Over | none | ALT 2 | Some People (Goldfrapp) | -1 | -4.5% | 0.0 | none |
+| Over and Over | none | ALT 3 | Dreams Tonite (Alvvays) | +1 | 1.3% | 3.3 | none |
+| Hummer | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
+| Hummer | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| Hummer | none | SAFE 3 | Mile Marker (The Appleseed Cast) | none | -6.6% | 0.0 | none |
+| Hummer | none | SAFE 4 | Keys (Hooray For Earth) | none | -4.0% | 4.5 | none |
+| Hummer | none | SAFE 5 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
+| Hummer | none | COLOR 1 | Over And Over (Beach House) | none | -3.5% | 0.0 | none |
+| Hummer | none | ALT 1 | New Romance (Beach House) | -1 | 1.9% | 0.0 | none |
+| Charlotte St. | none | SAFE 1 | Secret (The Appleseed Cast) | none | -5.0% | 0.0 | none |
+| Charlotte St. | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| Charlotte St. | none | SAFE 3 | Catching Crumbs (The Life and Times) | none | -3.8% | 0.0 | none |
+| Charlotte St. | none | SAFE 4 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| Charlotte St. | none | SAFE 5 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
+| Thrill Ride | none | COLOR 1 | Secret (The Appleseed Cast) | none | 0.6% | 0.0 | none |
+| Thrill Ride | none | COLOR 2 | Mile Marker (The Appleseed Cast) | none | -3.0% | 0.0 | none |
+| Thrill Ride | none | ALT 1 | Some People (Goldfrapp) | -1 | 0.8% | 0.0 | none |
+| Thrill Ride | none | ALT 2 | What D You Let Go Racy Lost (Hooray For Earth) | +1 | 7.5% | 0.0 | none |
+| Mea Culpa | none | SAFE 1 | Mile Marker (The Appleseed Cast) | none | -2.4% | 0.0 | none |
+| Mea Culpa | none | SAFE 2 | Secret (The Appleseed Cast) | none | -1.5% | 0.0 | none |
+| Mea Culpa | none | ALT 1 | Dreams Tonite (Alvvays) | +1 | 4.9% | 0.0 | none |
+| Mea Culpa | none | ALT 2 | Masquerade (Beach House) | -1 | -6.4% | 0.0 | none |
+| Mea Culpa | none | ALT 3 | Keys (Hooray For Earth) | +1 | -0.4% | 0.0 | none |
+| Tragic Boogie | none | SAFE 1 | A Chorus Of Crickets (The Life and Times) | none | 3.6% | 0.0 | none |
+| Tragic Boogie | none | SAFE 2 | Mile Marker (The Appleseed Cast) | none | -3.2% | 0.0 | none |
+| Tragic Boogie | none | SAFE 3 | Runaway (Beach House) | none | -3.1% | 0.0 | none |
+| Tragic Boogie | none | SAFE 4 | Over And Over (Beach House) | none | 0.0% | 0.0 | none |
+| Tragic Boogie | none | SAFE 5 | Keys (Hooray For Earth) | none | -0.4% | 0.0 | none |
+| Tragic Boogie | none | ALT 1 | Blind Man's Arrow (The Appleseed Cast) | +1 | -3.5% | 0.0 | none |
+| Bodysnatchers | none | SAFE 1 | Secret (The Appleseed Cast) | none | 1.0% | 0.0 | none |
+| Bodysnatchers | none | COLOR 1 | Mea Culpa (The Life and Times) | none | -3.5% | 0.0 | none |
+| Coda | none | SAFE 1 | Runaway (Beach House) | none | -3.1% | 0.0 | none |
+| Coda | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | 3.8% | 0.0 | none |
+| Coda | none | SAFE 3 | What D You Let Go Racy Lost (Hooray For Earth) | none | 7.5% | 0.0 | none |
+| Quiet | none | SAFE 1 | Hairy Trees (Goldfrapp) | none | -5.8% | 0.0 | none |
+| Quiet | none | ALT 1 | Borderline (Tame Impala) | -1 | 0.1% | 3.8 | none |
+| Quiet | none | ALT 2 | No Love (Hooray For Earth) | +1 | 3.1% | 0.0 | none |
+| Tomorrow's Dust | none | SAFE 1 | Decline (The Appleseed Cast) | none | -5.8% | 0.0 | none |
+| Tomorrow's Dust | none | ALT 1 | Hairy Trees (Goldfrapp) | +1 | -4.8% | 0.0 | none |
+| One More Year + Lullaby | none | ALT 1 | The Alligator (Shiner) | -1 | -2.4% | 0.0 | none |
+| One More Year + Lullaby | none | ALT 2 | A Place In Line (The Appleseed Cast) | +1 | -7.9% | 0.0 | none |
+| One More Year + Lullaby | none | ALT 3 | Last Minute (Hooray For Earth) | -1 | 1.7% | 0.0 | none |
+| One More Year B | none | ALT 1 | Let It Happen (Tame Impala) | -1 | -6.4% | 2.5 | none |
+| Glimmer | none | SAFE 1 | One More Year (Tame Impala) | none | 4.2% | 0.0 | none |
+| Glimmer | none | ALT 1 | Sunset (Beach House) | -1 | -1.0% | 0.0 | none |
+| Cherub Rock | -1 | ALT 1 | Sunset (Beach House) | -1 | -1.0% | 0.0 | none |
+| Cherub Rock | -1 | ALT 2 | Convict (The Appleseed Cast) | -1 | -1.0% | 0.0 | none |
+| Blue | +1 | COLOR 1 | Lost In Yesterday (Tame Impala) | none | -2.7% | 0.0 | flat 3rd |
+| Blue | +1 | ALT 1 | Bringing Us Closer Together (Hooray For Earth) | -1 | -1.0% | 2.8 | none |
+| Blue | +1 | ALT 2 | Convict (The Appleseed Cast) | -1 | -1.0% | 0.0 | none |
+| Crimes alt | -1 | COLOR 1 | Glimmer (Tame Impala) | none | 0.7% | 0.0 | none |
+| Crimes alt | -1 | COLOR 2 | Lost In Yesterday (Tame Impala) | none | -2.6% | 0.0 | flat 3rd |
+| Crimes alt | -1 | COLOR 3 | Sails (Hooray For Earth) | none | 5.1% | 0.0 | none |
+| Crimes alt | -1 | ALT 1 | A Place In Line (The Appleseed Cast) | +1 | -6.4% | 0.0 | none |
+| Gravity | none | COLOR 1 | Sunset (Beach House) | none | -0.9% | 0.0 | none |
+| Gravity | none | COLOR 2 | Bringing Us Closer Together (Hooray For Earth) | none | -0.9% | 0.0 | none |
+| Gravity | none | COLOR 3 | Let It Happen (Tame Impala) | none | -4.8% | 0.0 | none |
+| Gravity | none | ALT 1 | Strings (The Appleseed Cast) | -1 | -7.8% | 0.0 | none |
+| Gravity | none | ALT 2 | Only You Know (Beach House) | -1 | -1.5% | 0.0 | none |
+| Only You Know | -1 | SAFE 1 | Sunset (Beach House) | none | -0.0% | 0.0 | none |
+| Only You Know | -1 | SAFE 2 | Last Minute (Hooray For Earth) | none | 4.4% | 3.1 | none |
+| Only You Know | -1 | SAFE 3 | Convict (The Appleseed Cast) | none | -0.0% | 0.0 | none |
+| Only You Know | -1 | SAFE 4 | Let It Happen (Tame Impala) | none | -3.9% | 0.0 | none |
+| Only You Know | -1 | ALT 1 | Strings (The Appleseed Cast) | -1 | -7.0% | 0.0 | none |
+| Only You Know | -1 | ALT 2 | So Far So (Shiner) | -1 | -7.5% | 0.0 | none |
+| Finale | -1 | SAFE 1 | One More Hour (Tame Impala) | none | -3.9% | 0.0 | none |
+| Finale | -1 | COLOR 1 | 128 Keys Bside (Hooray For Earth) | none | -6.2% | 0.0 | none |
+| Finale | -1 | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -7.6% | 0.0 | none |
+| Finale | -1 | ALT 2 | Airs (Hooray For Earth) | +1 | -7.7% | 0.0 | none |
+| Is It True | -1 | SAFE 1 | One More Hour (Tame Impala) | none | -3.9% | 0.0 | none |
+| Is It True | -1 | SAFE 2 | Convict (The Appleseed Cast) | none | -0.0% | 0.0 | none |
+| Lost In Yesterday | -2 | SAFE 1 | Sunset (Beach House) | none | 0.0% | 0.0 | none |
+| Lost In Yesterday | -2 | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -7.6% | 0.0 | none |
+| Let It Happen | none | ALT 1 | Finale (Beach House) | -1 | 1.9% | 0.0 | none |
+| Let It Happen | none | ALT 2 | The Alligator (Shiner) | -1 | 2.0% | 0.0 | none |
+| Let It Happen | none | ALT 3 | Rooms And Gardens (The Appleseed Cast) | -1 | -5.8% | 0.0 | none |
+| The Noose | none | COLOR 1 | On Reflection (The Appleseed Cast) | none | -7.9% | 0.0 | none |
+| The Noose | none | COLOR 2 | One More Year (Tame Impala) | none | 7.2% | 0.0 | none |
+| The Outsider | none | SAFE 1 | Airs (Hooray For Earth) | none | -5.9% | 0.0 | none |
+| The Outsider | none | SAFE 2 | Glimmer (Tame Impala) | none | 3.7% | 0.0 | none |
+| The Outsider | none | COLOR 1 | Lost In Yesterday (Tame Impala) | none | 0.2% | 0.0 | flat 3rd and flat 3rd |
+| The Outsider | none | ALT 1 | Finale (Beach House) | +1 | 1.9% | 0.0 | none |
+| Happiness | none | COLOR 1 | Let It Happen (Tame Impala) | none | -2.2% | 0.0 | none |
+| Happiness | none | ALT 1 | Sentence (The Appleseed Cast) | -1 | -3.0% | 0.0 | none |
+| Happiness | none | ALT 2 | Finale (Beach House) | -1 | 1.9% | 0.0 | none |
+| Nude | none | SAFE 1 | One More Hour (Tame Impala) | none | -0.7% | 0.0 | none |
+| Nude | none | COLOR 1 | 128 Keys Bside (Hooray For Earth) | none | -3.2% | 0.0 | none |
+| Nude | none | ALT 1 | The Alligator (Shiner) | -1 | 3.4% | 0.0 | none |
+| Nude | none | ALT 2 | Somewhere Else (Hooray For Earth) | +1 | -3.9% | 0.0 | none |
+| Nude | none | ALT 3 | Rooms And Gardens (The Appleseed Cast) | -1 | -4.5% | 0.0 | none |
+| Sunset | none | SAFE 1 | 128 Keys Bside (Hooray For Earth) | none | -3.1% | 0.0 | none |
+| Sunset | none | SAFE 2 | Convict (The Appleseed Cast) | none | 3.3% | 0.0 | none |
+| Sunset | none | SAFE 3 | Let It Happen (Tame Impala) | none | -0.7% | 0.0 | none |
+| Sunset | none | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -4.5% | 0.0 | none |
+| Sunset | none | ALT 2 | Is It True (Tame Impala) | -1 | 5.1% | 0.0 | none |
+| Sunset | none | ALT 3 | Only You Know (Beach House) | -1 | 2.6% | 0.0 | none |
+| Sunset | none | ALT 4 | Monster Love (Goldfrapp) | -1 | -1.4% | 0.0 | none |
+| Sunset | none | ALT 5 | The Lucid Dream (The Life and Times) | +1 | -5.9% | 0.0 | none |
+| The Lucid Dream | none | SAFE 1 | So Far So (Shiner) | none | 1.7% | 0.0 | none |
+
 ## New ready sets, Dec 23
 
 Added Dec 24, 2026. 13 sets, all in Ready to Listen/Girl Talk.
@@ -4800,7 +5001,7 @@ No set file has changed since the Dec 17 versions. The file names for all 12 key
 
 ## Abandoned and unfinished work
 
-Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external drive was searched. 189 prepped songs were checked, and 90 of them are in no current set or lost clips in the Dec 13 repair; the table lists those. 703 .als files were checked: 643 superseded, 30 variant, 30 ready. Superseded means a newer version of the same set exists. Variant means a kill-rack or music-only copy of a current set. Full data: ABANDONED.csv and ABANDONED_ALS.csv, linked below.
+Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external drive was searched. 208 prepped songs were checked, and 102 of them are in no current set or lost clips in the Dec 13 repair; the table lists those. 703 .als files were checked: 643 superseded, 30 variant, 30 ready. Superseded means a newer version of the same set exists. Variant means a kill-rack or music-only copy of a current set. Full data: ABANDONED.csv and ABANDONED_ALS.csv, linked below.
 
 ### Prepped songs
 
@@ -4896,6 +5097,18 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 | Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
 | Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no | rejected: best 8.9 clashes per 100 notes over Bb row 99 (90 notes, -1 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 5 cuts ranked, 50 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 8.9 per 100 notes (90 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no | rejected: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added; 7 cuts on disk, none ranked (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
+| The Frail (Nine Inch Nails) | yes (6 stems) |  | 1 | no | rejected by judge: best 2.3 clashes per 100 notes over E row 22 (44 notes, +1 st), limit 4.7 |
+| The Fragile (Nine Inch Nails) | yes (6 stems) |  | 9 | no | rejected by the final judge (frozen v2.3): 1 usable cuts, 1 clean placements tried, 0 passed |
+| Just Like You Imagined (Nine Inch Nails) | yes (6 stems) |  | 1 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x1) |
+| Pilgrimage (Nine Inch Nails) | yes (6 stems) |  | 9 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x8) |
+| La Mer (Nine Inch Nails) | yes (6 stems) |  | 2 | no | no usable cuts: every cut that passed the judge failed the usability checks (speech-like x1, words x1) |
+| The Great Below (Nine Inch Nails) | yes (6 stems) |  | 6 | no | rejected by judge: best 7.5 clashes per 100 notes over Bb row 99 (174 notes, -2 st), limit 4.7 |
+| Where Is Everybody (Nine Inch Nails) | yes (6 stems) |  | 3 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| The Mark Has Been Made (Nine Inch Nails) | yes (6 stems) |  | 4 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x2) |
+| Starfuckers, Inc. (Nine Inch Nails) | yes (6 stems) |  | 10 | no | no usable cuts: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut |
+| Complication (Nine Inch Nails) | yes (6 stems) |  | 2 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x1) |
+| Underneath It All (Nine Inch Nails) | yes (6 stems) |  | 3 | no | no usable cuts: every cut that passed the judge failed the usability checks (words x1) |
+| Ripe (With Decay) (Nine Inch Nails) | yes (6 stems) |  | 7 | no | no usable cuts: every cut that passed the judge failed the usability checks (wordless on an instrumental track, singing not confirmed x6) |
 
 ### Rap and song .als files
 
