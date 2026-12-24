@@ -309,3 +309,91 @@ Your rules from December 23: Radiohead, Smashing Pumpkins and A Perfect Circle a
 - Weird Fishes over Let It Eat: Radiohead vocal (R1223A)
 - ESP over Everybody Wants to Love You: same bed as Fall of the Angry Clowns, and your December 23 rule allows each bed once (R1223C). Fall stays because after the flat edits the judge finds 0 objectionable clashes in it and 2 in ESP.
 - Charlotte St. over Instant Destiny: its bed, Instant Destiny (Tame Impala), also plays in Run 3, and your December 23 rule allows each bed once and prefers fewer Tame beds (R1223C). Run 3 keeps it because it is a full song built on that bed.
+
+
+## Clashing or off-chord notes fixed (2026-12-24)
+
+Judge v2.3 against the chord under each note. 27 clashes and 207 off-chord notes found; 48 fixed, one note at a time, one half step each, measured with pyin. Logs: flats-log/LISTEN_CLASH_FIXES.csv, flats-log/LISTEN_CLASH_NOTES_LEFT.csv.
+
+- `runs/GT_D_run_80bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 71 sung notes, 0 clashed with the chord and 5 fit no chord tone. Fixed 2, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 0 clashes and 4 off-chord notes. Left alone: 2 short passing notes under 0.25 s, 1 created flat where undoing it fits no better. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_G_run_85bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 26 sung notes, 0 clashed with the chord and 10 fit no chord tone. Fixed 3, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 0 clashes and 8 off-chord notes. Left alone: 6 short passing notes under 0.25 s, 1 created flat where undoing it fits no better. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_Db_run_117bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 23 sung notes, 1 clashed with the chord and 1 fit no chord tone. Fixed 1, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 0 clashes and 1 off-chord note. Left alone: 1 short passing note under 0.25 s. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 57 sung notes, 2 clashed with the chord and 14 fit no chord tone. Fixed 3, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 1 clash and 12 off-chord notes. Left alone: 8 short passing notes under 0.25 s, 1 quiet note, 2 sliding pitch, 2 with no 1-half-step move onto a chord tone. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_B_run_120bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 64 sung notes, 0 clashed with the chord and 15 fit no chord tone. Fixed 2, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 2 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 0 clashes and 13 off-chord notes. Left alone: 8 short passing notes under 0.25 s, 1 quiet note, 1 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better, 2 in a phrase that already had 2 moved notes. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_C_run_120bpm_musicL_voxR-flats.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 17 sung notes, 0 clashed with the chord and 3 fit no chord tone. Fixed 0. Left alone: 2 short passing notes under 0.25 s, 1 sliding pitch. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_E_run_124bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 49 sung notes, 0 clashed with the chord and 13 fit no chord tone. Fixed 2, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 0 clashes and 10 off-chord notes. Left alone: 8 short passing notes under 0.25 s, 1 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better, 1 in a phrase that already had 2 moved notes. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_Gb_run_124bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 15 sung notes, 0 clashed with the chord and 5 fit no chord tone. Fixed 2, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 0 clashes and 2 off-chord notes. Left alone: 1 created flat where undoing it fits no better, 2 in a phrase that already had 2 moved notes. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_run_SK_100bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 90 sung notes, 0 clashed with the chord and 13 fit no chord tone. Fixed 1, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 0 clashes and 12 off-chord notes. Left alone: 10 short passing notes under 0.25 s, 1 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `runs/GT_run_MM_96bpm_musicL_voxR-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 86 sung notes, 0 clashed with the chord and 17 fit no chord tone. Fixed 4, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 0 clashes and 11 off-chord notes. Left alone: 7 short passing notes under 0.25 s, 2 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better, 2 in a phrase that already had 2 moved notes, 1 where the pitch move did not measure clean. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `run4-bb-165bpm-multi-clip-lr-r6-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 91 sung notes, 2 clashed with the chord and 13 fit no chord tone. Fixed 2, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 2 clashes and 11 off-chord notes. Left alone: 7 short passing notes under 0.25 s, 5 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `run2-g-84bpm-multi-clip-lr-r6-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 122 sung notes, 5 clashed with the chord and 21 fit no chord tone. Fixed 6, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 2 clashes and 19 off-chord notes. Left alone: 8 short passing notes under 0.25 s, 3 quiet notes, 1 sliding pitch, 3 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better, 4 in a phrase that already had 2 moved notes. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 229 sung notes, 10 clashed with the chord and 49 fit no chord tone. Fixed 9, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 2 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 8 clashes and 40 off-chord notes. Left alone: 31 short passing notes under 0.25 s, 4 quiet notes, 11 with no 1-half-step move onto a chord tone, 3 created flats where undoing them fits no better, 1 in a phrase that already had 2 moved notes. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `new-romance-over-today-lr-r6-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 58 sung notes, 0 clashed with the chord and 10 fit no chord tone. Fixed 3, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 0 clashes and 7 off-chord notes. Left alone: 5 short passing notes under 0.25 s, 1 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `instant-destiny-over-let-it-eat-lr-r6-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 105 sung notes, 4 clashed with the chord and 12 fit no chord tone. Fixed 6, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 1 clash and 8 off-chord notes. Left alone: 9 short passing notes under 0.25 s, 1 with no 1-half-step move onto a chord tone. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `fall-of-the-angry-clowns-over-everybody-wants-to-love-you-lr-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 17 sung notes, 0 clashed with the chord and 3 fit no chord tone. Fixed 1, each one sung note moved one half step onto a chord tone and measured with pyin after the edit, 1 of them undoing a December 23 created flat that did not fit. A fresh pitch read of the fixed file finds 0 clashes and 2 off-chord notes. Left alone: 1 with no 1-half-step move onto a chord tone, 1 created flat where undoing it fits no better. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+- `dreams-tonite-over-old-souls-lr-r6-fix.flac`: Clashing or off-chord notes (December 24, judge v2.3 against the chord under each note): out of 90 sung notes, 3 clashed with the chord and 3 fit no chord tone. Fixed 1, each one sung note moved one half step onto a chord tone and measured with pyin after the edit. A fresh pitch read of the fixed file finds 2 clashes and 3 off-chord notes. Left alone: 2 short passing notes under 0.25 s, 1 quiet note, 2 with no 1-half-step move onto a chord tone. Logs: LISTEN_CLASH_FIXES.csv, LISTEN_CLASH_NOTES_LEFT.csv. Nobody has heard these yet.
+<!--HS-->
+
+## Harmony check of every vocal, December 24
+
+### Run D, 80 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run G, 85 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run Db, 117 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run Ab, 118 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run B, 120 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run C, 120 BPM
+- Harmony check, December 24:
+  - UNRESOLVED: Rare Thing (Frances Quinlan), 0:20.0 to 0:28.0, 1 clash
+    - Whole melody checked note by note against the chords? Yes, as far as pitch could be read: 12 of 16 notes judged, covering 75% of the singing.
+    - Dissonant notes: 1 objectionable. 0:27.4 F4 (0.4 s) over D7
+    - Passing notes under a quarter second: 2, accepted as passing
+    - Notes the check could not settle: 0:20.9 A4 (0.3 s) over Amin with A in the bass; 0:21.7 A4 (1.0 s) over Amin with A in the bass; 0:23.7 G4 (0.9 s) over Gsus4; 0:25.4 G4 (0.7 s) over Gsus4 with B in the bass; 0:26.2 Bb4 (0.7 s) over Gsus4
+    - Clash corrections: none
+    - Flat 3rds and 7ths made on December 23: 0:26.2 A4 to Bb4, up 1 semitone
+    - Left unresolved? Yes, 1 clash. Few enough to fix one by one, not done yet.
+    - Rechecked after the edits? Yes. This check ran on the finished file, after every edit.
+    - Measured or guessed? Measured from the audio you hear, music side against vocal side. Not taken from key labels.
+
+### Run E, 124 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run Gb, 124 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run SK, Stray Kids vocals only, 100 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run MM, Melanie Martinez vocals only, 96 BPM
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run 3, 165 BPM, a full song shape
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run 1, 84 BPM, with Melanie Martinez
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Run 2, 120 BPM, with Stray Kids
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### New Romance over Today
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Instant Destiny over Let It Eat
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Fall of the Angry Clowns over Everybody Wants to Love You
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+
+### Dreams Tonite over Old Souls
+- Harmony check: NOT EVALUATED. No note-by-note check has been run on this exact audio file.
+<!--/HS-->
