@@ -9,19 +9,23 @@ runs/GT_G_run_85bpm_musicL_voxR-fix.flac,GT_G_run_85bpm,0:06.4,0.16,unsupported_
 runs/GT_G_run_85bpm_musicL_voxR-fix.flac,GT_G_run_85bpm,0:07.3,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
 runs/GT_G_run_85bpm_musicL_voxR-fix.flac,GT_G_run_85bpm,0:10.1,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
 runs/GT_Db_run_117bpm_musicL_voxR-fix.flac,GT_Db_run_117bpm,0:09.0,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:01.6,1.03,unsupported_chromatic,sliding or unstable pitch
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:03.2,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:03.4,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:03.6,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:03.7,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:04.6,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:04.6,1.43,unsupported_chromatic,sliding or unstable pitch
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:09.3,1.15,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:11.1,0.28,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:13.3,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:14.7,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:14.8,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_Ab_run_118bpm_musicL_voxR-fix.flac,GT_Ab_run_118bpm,0:20.4,0.27,objectionable_clash,quiet (under half the median level)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:08.3,0.28,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:10.6,0.39,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:01.6,1.03,unsupported_chromatic,sliding or unstable pitch
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:03.2,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:03.4,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:03.6,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:03.7,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:04.6,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:04.6,1.43,unsupported_chromatic,sliding or unstable pitch
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:08.3,0.28,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:09.3,1.15,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:10.6,0.39,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:11.1,0.28,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:13.3,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:14.7,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:14.8,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,GT_Ab_run_118bpm,0:20.4,0.27,objectionable_clash,quiet (under half the median level)
 runs/GT_B_run_120bpm_musicL_voxR-fix.flac,GT_B_run_120bpm,0:05.2,0.22,unsupported_chromatic,shorter than 0.25 s (passing note)
 runs/GT_B_run_120bpm_musicL_voxR-fix.flac,GT_B_run_120bpm,0:08.0,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
 runs/GT_B_run_120bpm_musicL_voxR-fix.flac,GT_B_run_120bpm,0:09.0,0.35,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
@@ -62,17 +66,21 @@ runs/GT_run_SK_100bpm_musicL_voxR-fix.flac,GT_run_SK_100bpm,0:24.9,0.24,unsuppor
 runs/GT_run_SK_100bpm_musicL_voxR-fix.flac,GT_run_SK_100bpm,0:26.3,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
 runs/GT_run_SK_100bpm_musicL_voxR-fix.flac,GT_run_SK_100bpm,0:27.0,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
 runs/GT_run_SK_100bpm_musicL_voxR-fix.flac,GT_run_SK_100bpm,0:27.3,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:25.3,0.23,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:27.8,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:28.0,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:28.4,0.3,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:45.0,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:45.1,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:45.9,0.31,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:46.8,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:47.1,0.48,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:47.6,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-runs/GT_run_MM_96bpm_musicL_voxR-fix.flac,GT_run_MM_96bpm,0:49.9,0.46,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:46.6,0.27,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:49.3,0.58,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:25.3,0.23,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:27.8,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:28.0,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:28.4,0.3,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:45.0,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:45.1,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:45.9,0.31,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:46.6,0.27,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:46.8,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:47.1,0.48,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:47.6,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:49.3,0.58,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,GT_run_MM_96bpm,0:49.9,0.46,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
 run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,0:23.9,1.32,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
 run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,0:25.2,0.35,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
 run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,0:47.9,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
@@ -85,94 +93,136 @@ run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,1:50.9,
 run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,1:53.2,2.67,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
 run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,2:14.5,0.08,objectionable_clash,shorter than 0.25 s (passing note)
 run4-bb-165bpm-multi-clip-lr-r6-fix.flac,run4-bb-165bpm-multi-clip-lr-r6,2:14.8,0.22,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,0:36.7,0.66,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,0:47.2,0.57,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,0:48.0,0.75,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,0:48.8,0.34,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,1:01.5,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,1:26.3,1.06,unsupported_chromatic,sliding or unstable pitch
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,1:28.4,1.63,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:09.1,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:09.7,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:09.9,0.12,objectionable_clash,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:12.0,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:25.4,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:28.2,0.34,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:28.5,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:31.5,1.15,unsupported_chromatic,quiet (under half the median level)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:32.8,0.41,unsupported_chromatic,quiet (under half the median level)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:33.8,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,1:01.5,,created flat judged bad,created flat kept: overlaps a clash fix
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:10.1,,created flat judged bad,created flat kept: overlaps a clash fix
-run2-g-84bpm-multi-clip-lr-r6-fix.flac,run2-g-84bpm-multi-clip-lr-r6,2:32.8,,created flat judged bad,created flat kept: overlaps a clash fix
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:08.6,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:08.8,0.24,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:09.1,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:09.5,0.17,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:09.7,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:16.9,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:17.6,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:18.4,0.27,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:18.7,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:28.4,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:28.8,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:29.0,0.17,objectionable_clash,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:29.3,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:29.5,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:30.4,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:30.5,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:34.1,0.16,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:41.0,0.33,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:49.5,0.64,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:50.3,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:50.5,0.73,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:52.5,0.73,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:55.8,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:57.0,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:57.7,0.29,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:59.9,0.26,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:00.7,0.91,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:01.6,0.72,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:02.4,0.34,unsupported_chromatic,quiet (under half the median level)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:02.8,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:04.7,0.33,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:12.9,0.16,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:13.2,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:13.5,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:14.9,0.45,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:15.4,0.26,unsupported_chromatic,quiet (under half the median level)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:15.7,0.31,unsupported_chromatic,quiet (under half the median level)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:26.7,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:31.4,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:31.6,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:43.4,4.54,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:48.8,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:49.6,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:54.0,0.09,objectionable_clash,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:57.7,1.3,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:59.0,0.08,objectionable_clash,shorter than 0.25 s (passing note)
-run3-b-120bpm-multi-clip-stray-kids-lr-r6-fix.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:60.0,0.16,unsupported_chromatic,shorter than 0.25 s (passing note)
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:04.3,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:05.8,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:08.5,0.17,unsupported_chromatic,shorter than 0.25 s (passing note)
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:08.7,0.17,unsupported_chromatic,shorter than 0.25 s (passing note)
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:10.1,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:13.3,0.49,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:20.3,0.35,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-new-romance-over-today-lr-r6-fix.flac,Beach House: New Romance,0:13.3,,created flat judged bad,created flat kept: the sung original was a clash
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:04.2,0.74,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:06.4,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:07.8,0.13,objectionable_clash,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:15.4,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:15.8,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:26.4,0.22,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:28.2,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:29.5,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:30.5,0.24,unsupported_chromatic,shorter than 0.25 s (passing note)
-instant-destiny-over-let-it-eat-lr-r6-fix.flac,Tame Impala: Instant Destiny,0:38.5,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:24.0,1.34,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:30.4,0.52,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:33.3,0.35,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,0:36.7,0.66,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,0:47.2,0.57,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,0:48.0,0.75,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,0:48.8,0.34,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,1:01.5,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,1:26.3,1.06,unsupported_chromatic,sliding or unstable pitch
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,1:28.4,1.63,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:09.1,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:09.7,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:09.9,0.12,objectionable_clash,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:12.0,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:24.0,1.34,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:25.4,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:28.2,0.34,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:28.5,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:30.4,0.52,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:31.5,1.15,unsupported_chromatic,quiet (under half the median level)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:32.8,0.41,unsupported_chromatic,quiet (under half the median level)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:33.3,0.35,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:33.8,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,1:01.5,,created flat judged bad,created flat kept: overlaps a clash fix
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:10.1,,created flat judged bad,created flat kept: overlaps a clash fix
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,run2-g-84bpm-multi-clip-lr-r6,2:32.8,,created flat judged bad,created flat kept: overlaps a clash fix
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:16.6,0.29,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:17.9,0.27,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:23.4,0.33,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:56.5,0.49,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:05.0,0.99,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:12.4,0.34,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:52.5,0.49,objectionable_clash,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,2:00.5,0.45,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:08.6,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:08.8,0.24,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:09.1,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:09.5,0.17,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:09.7,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:16.6,0.29,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:16.9,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:17.6,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:17.9,0.27,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:18.4,0.27,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:18.7,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:23.4,0.33,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:28.4,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:28.8,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:29.0,0.17,objectionable_clash,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:29.3,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:29.5,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:30.4,0.08,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:30.5,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:34.1,0.16,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:41.0,0.33,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:49.5,0.64,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:50.3,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:50.5,0.73,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:52.5,0.73,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:55.8,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:56.5,0.49,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:57.0,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:57.7,0.29,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,0:59.9,0.26,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:00.7,0.91,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:01.6,0.72,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:02.4,0.34,unsupported_chromatic,quiet (under half the median level)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:02.8,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:04.7,0.33,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:05.0,0.99,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:12.4,0.34,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:12.9,0.16,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:13.2,0.12,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:13.5,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:14.9,0.45,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:15.4,0.26,unsupported_chromatic,quiet (under half the median level)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:15.7,0.31,unsupported_chromatic,quiet (under half the median level)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:26.7,0.09,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:31.4,0.13,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:31.6,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:43.4,4.54,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:48.8,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:49.6,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:52.5,0.49,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:54.0,0.09,objectionable_clash,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:57.7,1.3,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:59.0,0.08,objectionable_clash,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,1:60.0,0.16,unsupported_chromatic,shorter than 0.25 s (passing note)
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,run3-b-120bpm-multi-clip-stray-kids-lr-r6,2:00.5,0.45,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:07.6,0.33,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:18.5,0.56,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:23.1,0.92,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:04.3,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:05.8,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:07.6,0.33,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:08.5,0.17,unsupported_chromatic,shorter than 0.25 s (passing note)
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:08.7,0.17,unsupported_chromatic,shorter than 0.25 s (passing note)
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:10.1,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:13.3,0.49,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:18.5,0.56,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:20.3,0.35,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:23.1,0.92,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+new-romance-over-today-lr-r6-cap3.flac,Beach House: New Romance,0:13.3,,created flat judged bad,created flat kept: the sung original was a clash
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:03.6,0.27,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:17.0,0.26,objectionable_clash,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:21.8,0.58,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:24.2,0.27,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:31.2,1.17,objectionable_clash,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:36.8,0.43,unsupported_chromatic,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:03.6,0.27,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:04.2,0.74,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:06.4,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:07.8,0.13,objectionable_clash,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:15.4,0.21,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:15.8,0.15,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:17.0,0.26,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:21.8,0.58,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:24.2,0.27,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:26.4,0.22,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:28.2,0.19,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:29.5,0.14,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:30.5,0.24,unsupported_chromatic,shorter than 0.25 s (passing note)
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:31.2,1.17,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:36.8,0.43,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Tame Impala: Instant Destiny,0:38.5,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
 fall-of-the-angry-clowns-over-everybody-wants-to-love-you-lr-fix.flac,The Life and Times: Fall of the Angry Clowns,0:08.7,1.82,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-dreams-tonite-over-old-souls-lr-r6-fix.flac,Alvvays: Dreams Tonite,0:07.5,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
-dreams-tonite-over-old-souls-lr-r6-fix.flac,Alvvays: Dreams Tonite,0:10.3,0.55,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-dreams-tonite-over-old-souls-lr-r6-fix.flac,Alvvays: Dreams Tonite,0:11.0,0.38,objectionable_clash,quiet (under half the median level)
-dreams-tonite-over-old-souls-lr-r6-fix.flac,Alvvays: Dreams Tonite,0:22.3,0.57,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
-dreams-tonite-over-old-souls-lr-r6-fix.flac,Alvvays: Dreams Tonite,0:25.3,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:44.7,0.34,objectionable_clash,"fix taken back: this vocal needed more than 3 corrected notes, so it is back to how it was sung and marked for a new vocal (Brandon 2026-12-24)"
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:07.5,0.1,unsupported_chromatic,shorter than 0.25 s (passing note)
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:10.3,0.55,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:11.0,0.38,objectionable_clash,quiet (under half the median level)
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:22.3,0.57,unsupported_chromatic,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:25.3,0.2,unsupported_chromatic,shorter than 0.25 s (passing note)
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Alvvays: Dreams Tonite,0:44.7,0.34,objectionable_clash,"no 1-half-step move landed on a chord tone without a new clash nearby, or the phrase already had 2 moved notes"

@@ -1,0 +1,14 @@
+file,song,artist,start,end,moves,clash_fixes,created_flats,clashes_left,clashing_notes,action,notes_put_back
+runs/GT_Ab_run_118bpm_musicL_voxR-cap3.flac,Clockwork,Laufey,8.14,16.27,5,2,3,2,4,replace vocal,5
+runs/GT_run_MM_96bpm_musicL_voxR-cap3.flac,High School Sweethearts,Melanie Martinez,45.0,55.0,1,1,0,3,4,replace vocal,1
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,Death,Melanie Martinez,45.66,62.59,4,2,2,1,3,created flats taken back to stay within 3,1
+run2-g-84bpm-multi-clip-lr-r6-cap3.flac,Over And Over,Beach House,136.98,156.31,4,2,2,2,4,replace vocal,4
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,Asleep In The Trunk,Shiner,0.0,15.94,4,0,4,0,0,created flats taken back to stay within 3,1
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,Ceremony,Stray Kids,16.0,24.57,5,3,2,1,4,replace vocal,5
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,S-Class,Stray Kids,32.0,37.78,4,0,4,0,0,created flats taken back to stay within 3,1
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,Somewhere Else,Hooray For Earth,48.0,63.62,2,1,1,8,9,replace vocal,2
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,Airs,Hooray For Earth,64.0,76.0,4,2,2,3,5,replace vocal,4
+run3-b-120bpm-multi-clip-stray-kids-lr-r6-cap3.flac,Sails,Hooray For Earth,112.0,125.32,3,1,2,4,5,replace vocal,3
+new-romance-over-today-lr-r6-cap3.flac,New Romance,Beach House,0.0,29.02,6,3,3,1,4,replace vocal,6
+instant-destiny-over-let-it-eat-lr-r6-cap3.flac,Instant Destiny,Tame Impala,0.0,43.55,9,6,3,2,8,replace vocal,9
+dreams-tonite-over-old-souls-lr-r6-cap3.flac,Dreams Tonite,Alvvays,0.0,50.96,5,1,4,3,4,replace vocal,5
