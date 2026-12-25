@@ -1,25 +1,25 @@
 # Girl Talk Top 10 QC report
 
-Seven of these ten break your no-MP3 rule: mashups 1, 2, 3, 4, 6, 7 and 8 use at least one recording that came from an MP3. In 5, 9 and 10 at least one recording cannot be traced to its original. None of the ten is proven lossless on both sides. FLAC originals for Finale, Archie, Marry Me, Be Sweet, Hairy Trees, Dreams Tonite, Andromeda and IS THIS A CULT? turned up on December 24, so 4, 5, 9 and 10 can be remade from them.
+Every recording in this version comes from a lossless original. No MP3 is used anywhere, vocals included. The earlier version of this page broke that rule and is replaced.
 
 ## Result
 
-18 of 18 checks pass. 10 mashups, 367 sung notes checked against the chord playing under each one, 0 clashing notes left, and 14 held notes the chord does not clearly back, listed below. The ranking was set before the last repairs and the lighter EQ. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
+19 of 19 checks pass. 10 mashups, 456 sung notes checked against the chord playing under each one, 0 clashing notes left, and 13 held notes the chord does not clearly back, listed below. The ranking was set before the last repairs and the lighter EQ. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
 
 ## Each mashup and its weak spots
 
 | # | Mashup | Notes checked | Harmony status | Clashes before | Clashes left | Notes changed | Vocal moved | Stretch | Weak spots |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Charlotte St. (The Life and Times) over Today (Smashing Pumpkins) | 21 | VERIFIED — CORRECTED | 2 | 0 | 2 | +0.16 half steps | 5.8% | None found by measurement. |
-| 2 | Tragic Boogie (The Life and Times) over Old Souls (The Life and Times) | 36 | INCONCLUSIVE | 2 | 0 | 2 | +0.05 half steps | 5.1% | The harmony check could not finish: the chord is a weak reading under 36% of the notes, and 13 of 36 notes could not be settled. |
-| 3 | Running Redlights (The Life and Times) over Let It Eat (The Life and Times) | 28 | VERIFIED — CORRECTED | 4 | 0 | 2 | -0.03 half steps | 4.7% | 4 of 28 notes could not be settled either way. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: G3 over Fmaj7 at 0:07.6, 1.2 seconds. One vocal phrase, 18.2 to 21.7 seconds, is left out because two notes in it clashed. The music plays alone there. It had 4 clashing notes before the repairs, over your limit of 3. 2 were moved a half step and the rest left with the cut phrase. Every other pair that passed repeats a vocal or a music track already in this list, so nothing could replace it. |
-| 4 | Finale (Beach House) over Archie, Marry Me L1 (Alvvays) | 47 | INCONCLUSIVE | 1 | 0 | 2 | -0.04 half steps | 2.4% | The harmony check could not finish: the chord is a weak reading under 38% of the notes, and 14 of 47 notes could not be settled. The harmony score is low, 5.6 of 30. It is short, 24 seconds. |
-| 5 | Be Sweet (Japanese Breakfast) over Hairy Trees L1 (Goldfrapp) | 42 | INCONCLUSIVE | 1 | 0 | 1 | -0.98 half steps | 5.3% | The harmony check could not finish: the chord is a weak reading under 36% of the notes, and 14 of 42 notes could not be settled. 2 held notes are not clearly backed by the chord, though not a half step rub. Longest: E4 over Bsus2 at 0:07.4, 0.3 seconds. The harmony score is low, 7.9 of 30. It is short, 20 seconds. |
-| 6 | Old Souls (The Life and Times) over Dreams Tonite L2 (Alvvays) | 47 | INCONCLUSIVE | 3 | 0 | 3 | +0.05 half steps | 4.0% | The harmony check could not finish: the chord is a weak reading under 34% of the notes, and 25 of 47 notes could not be settled. 8 held notes are not clearly backed by the chord, though not a half step rub. Longest: Ab4 over Db5 at 0:41.7, 2.5 seconds. The harmony score is low, 7.6 of 30. |
-| 7 | Fall of the Angry Clowns (The Life and Times) over Everybody Wants to Love You (Audiotree Live) L1 (Japanese Breakfast) | 22 | INCONCLUSIVE | 3 | 0 | 3 | +0.03 half steps | 0.3% | The harmony check could not finish: 9 of 22 notes could not be settled. It is short, 20 seconds. |
-| 8 | Let It Happen (Tame Impala) over Andromeda L1 (Weyes Blood) | 52 | INCONCLUSIVE | 1 | 0 | 1 | +0.03 half steps | 5.0% | The harmony check could not finish: only 49% of the singing gave a readable pitch. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: Eb4 over Abmin at 0:29.0, 0.3 seconds. The harmony score is low, 2.7 of 30. |
-| 9 | Shift Your Gaze (The Life and Times) over IS THIS A CULT? L2 (Melanie Martinez) | 40 | INCONCLUSIVE | 4 | 0 | 3 | +0.05 half steps | 7.9% | The harmony check could not finish: the chord is a weak reading under 72% of the notes, and 15 of 40 notes could not be settled. One vocal phrase, 15.9 to 22.4 seconds, is left out because a held note in it clashed. The music plays alone there. It had 4 clashing notes before the repairs, over your limit of 3. 3 were moved a half step and the rest left with the cut phrase. Every other pair that passed repeats a vocal or a music track already in this list, so nothing could replace it. The vocal is time stretched 7.9%, so listen for smearing. The harmony score is low, 8.1 of 30. |
-| 10 | Hairy Trees (Goldfrapp) over Be Sweet L1 (Japanese Breakfast) | 32 | INCONCLUSIVE | 1 | 0 | 1 | +0.91 half steps | 6.5% | The harmony check could not finish: 5 of 32 notes could not be settled. 2 held notes are not clearly backed by the chord, though not a half step rub. Longest: Bb4 over Bbsus2 at 0:11.7, 2.9 seconds. The vocal is time stretched 6.5%, so listen for smearing. The harmony score is low, 4.0 of 30. It is short, 24 seconds. |
+| 1 | Finale (Beach House) over Archie, Marry Me L1 (Alvvays) | 47 | VERIFIED — CLEAN | 0 | 0 | 1 | +0.01 half steps | 1.5% | 6 of 47 notes could not be settled either way. It is short, 28 seconds. |
+| 2 | Hairy Trees (Goldfrapp) over Muscle Cars L2 (The Life and Times) | 31 | INCONCLUSIVE | 0 | 0 | 1 | +0.04 half steps | 4.8% | The harmony check could not finish: the chord is a weak reading under 48% of the notes, and 9 of 31 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: E4 over Bsus2 at 0:16.9, 1.2 seconds. The harmony score is low, 6.9 of 30. It is short, 26 seconds. |
+| 3 | Charlotte St. (The Life and Times) over IS THIS A CULT? L1 (Melanie Martinez) | 26 | INCONCLUSIVE | 3 | 0 | 3 | +0.27 half steps | 7.3% | The harmony check could not finish: the chord is a weak reading under 35% of the notes, and 11 of 26 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: G3 over Ebmaj7 at 0:05.0, 4.0 seconds. The vocal is time stretched 7.3%, so listen for smearing. |
+| 4 | Coat of Arms (The Life and Times) over Videotape L1 (Radiohead) | 38 | INCONCLUSIVE | 2 | 0 | 3 | -0.99 half steps | 1.2% | The harmony check could not finish: 12 of 38 notes could not be settled. 4 held notes are not clearly backed by the chord, though not a half step rub. Longest: Ab4 over E5 at 0:03.1, 3.7 seconds. |
+| 5 | Mea Culpa (The Life and Times) over The Outsider L1 (A Perfect Circle) | 43 | INCONCLUSIVE | 3 | 0 | 3 | +0.89 half steps | 5.1% | The harmony check could not finish: 9 of 43 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: F4 over Absus4 at 0:24.9, 0.3 seconds. The harmony score is low, -3.2 of 30. |
+| 6 | Everybody Wants to Love You (Audiotree Live) (Japanese Breakfast) over The Noose L1 (A Perfect Circle) | 57 | INCONCLUSIVE | 2 | 0 | 2 | -0.94 half steps | 1.5% | The harmony check could not finish: the chord is a weak reading under 39% of the notes, and 19 of 57 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: B3 over Dbsus4 at 0:23.9, 0.5 seconds. It is short, 25 seconds. |
+| 7 | Sunset (Beach House) over Finale L1 (Beach House) | 70 | INCONCLUSIVE | 2 | 0 | 3 | +0.93 half steps | 0.3% | The harmony check could not finish: 37 of 70 notes could not be settled. 5 held notes are not clearly backed by the chord, though not a half step rub. Longest: Ab3 over F5 at 0:04.5, 0.9 seconds. |
+| 8 | Dreams Tonite (Alvvays) over Faust Arp L1 (Radiohead) | 34 | INCONCLUSIVE | 0 | 0 | 0 | +1.00 half steps | 8.0% | The harmony check could not finish: the chord is a weak reading under 74% of the notes, and 19 of 34 notes could not be settled. The vocal is time stretched 8.0%, so listen for smearing. |
+| 9 | New Romance (Beach House) over Coda L2 (The Life and Times) | 54 | INCONCLUSIVE | 3 | 0 | 3 | +0.16 half steps | 3.6% | The harmony check could not finish: the chord is a weak reading under 56% of the notes, and 14 of 54 notes could not be settled. The harmony score is low, 6.1 of 30. It is short, 28 seconds. |
+| 10 | Andromeda (Weyes Blood) over Gravity L1 (A Perfect Circle) | 56 | INCONCLUSIVE | 1 | 0 | 2 | +0.01 half steps | 5.6% | The harmony check could not finish: 11 of 56 notes could not be settled. The harmony score is low, 6.4 of 30. |
 
 ## Every note changed
 
@@ -27,26 +27,27 @@ A second pitch tracker measured each changed note in the finished vocal. No othe
 
 | # | Time | Chord | Before | After | Why | Measured move |
 |---|---|---|---|---|---|---|
-| 1 | 0:05.5 | Fmin | B3 | C4 | clash fix | +1.00 half steps |
-| 1 | 0:19.1 | Abmaj | B2 | C3 | clash fix | +1.10 half steps |
-| 2 | 0:08.9 | Gmaj7 | E4 | F4 | clash fix to flat 7th | +1.00 half steps |
-| 2 | 0:20.9 | Gmaj7 | E4 | Eb4 | clash fix | -1.00 half steps |
-| 3 | 0:21.9 | Em7 | F3 | E3 | clash fix | -0.80 half steps |
-| 3 | 0:30.6 | Fmaj7 | Gb3 | F3 | clash fix | -1.30 half steps |
-| 4 | 0:09.5 | Amin | B3 | C4 | created flat 3rd | +1.00 half steps |
-| 4 | 0:21.1 | Cmaj7 | F4 | E4 | clash fix | -1.00 half steps |
-| 5 | 0:02.8 | Bmaj | E4 | Eb4 | clash fix | -1.00 half steps |
-| 6 | 0:12.2 | Amaj | F3 | E3 | clash fix | -1.00 half steps |
-| 6 | 0:24.3 | Amaj | F3 | E3 | clash fix | -1.10 half steps |
-| 6 | 0:41.8 | Db5 | A4 | Ab4 | clash fix | -1.00 half steps |
-| 7 | 0:13.4 | Bm7 | G3 | Gb3 | clash fix | -1.00 half steps |
-| 7 | 0:14.0 | Emaj7 | A3 | Ab3 | clash fix | -1.10 half steps |
-| 7 | 0:14.4 | Emaj7 | D3 | Eb3 | clash fix | +1.00 half steps |
-| 8 | 0:30.5 | Amaj7 | Eb4 | E4 | clash fix | +1.00 half steps |
-| 9 | 0:05.3 | Abmaj | E4 | Eb4 | clash fix | -1.10 half steps |
-| 9 | 0:23.5 | Bmaj | E4 | Eb4 | clash fix | -1.00 half steps |
-| 9 | 0:28.5 | Abmaj | E4 | Eb4 | clash fix | -0.90 half steps |
-| 10 | 0:09.9 | Fmaj7 | Bb4 | A4 | clash fix | -1.00 half steps |
+| 1 | 0:16.5 | Amin | B3 | C4 | created flat 3rd | +1.10 half steps |
+| 2 | 0:09.1 | Bmin | Ab4 | A4 | created flat 7th | +1.00 half steps |
+| 3 | 0:09.8 | Abmaj | Bb3 | B3 | clash fix to flat 3rd | +1.10 half steps |
+| 3 | 0:11.3 | Abmaj | B3 | C4 | clash fix | +1.00 half steps |
+| 3 | 0:17.0 | Ebm7 | C4 | Db4 | clash fix to flat 7th | +1.00 half steps |
+| 4 | 0:11.9 | Db5 | A3 | Ab3 | clash fix | -1.00 half steps |
+| 4 | 0:13.4 | Db5 | D4 | Db4 | clash fix | -0.90 half steps |
+| 4 | 0:33.0 | Gbmin | Ab3 | A3 | created flat 3rd | +0.90 half steps |
+| 5 | 0:37.8 | Absus4 | G4 | Ab4 | clash fix | +1.00 half steps |
+| 5 | 0:38.2 | Absus4 | G3 | Ab3 | clash fix | +1.00 half steps by its overtones (the tracker named another octave) |
+| 5 | 0:39.7 | Absus4 | G4 | Ab4 | clash fix | +1.00 half steps |
+| 6 | 0:12.7 | Bbmin | Gb4 | F4 | clash fix | -1.10 half steps |
+| 6 | 0:13.6 | Bbmin | Gb4 | F4 | clash fix | -1.00 half steps |
+| 7 | 0:03.5 | Csus2 | Ab3 | A3 | clash fix | +1.10 half steps |
+| 7 | 0:38.1 | Dmin | Gb3 | F3 | clash fix to flat 3rd | -1.20 half steps |
+| 7 | 0:43.7 | Csus2 | A4 | Bb4 | created flat 7th | +1.00 half steps |
+| 9 | 0:14.4 | Gmin | Eb4 | D4 | clash fix | -1.00 half steps |
+| 9 | 0:15.8 | Gmin | Eb4 | D4 | clash fix | -1.10 half steps |
+| 9 | 0:17.2 | Am7 | Eb4 | D4 | clash fix | -1.00 half steps |
+| 10 | 0:08.5 | Dbmin | Eb3 | E3 | clash fix to flat 3rd | +1.05 half steps |
+| 10 | 0:24.6 | Dbmin | Eb4 | E4 | created flat 3rd | +1.00 half steps |
 
 ## Checks on the finished files
 
@@ -61,15 +62,16 @@ A second pitch tracker measured each changed note in the finished vocal. No othe
 | Pass | no duplicate ids | 694 |
 | Pass | no Slow Rush recording, vocal or music |  |
 | Pass | no banned singer |  |
-| Pass | same loudness on all | -16.5 LUFS |
-| Pass | music plus vocal in Ableton never passes -1 dB | highest -1.29 dB |
+| Pass | same loudness on all | -17.8 LUFS |
+| Pass | music plus vocal in Ableton never passes -1 dB | highest -1.08 dB |
 | Pass | vocal 5 dB under the music (Music +5) |  |
-| Pass | left channel holds only the music, right only the vocal | worst difference -120 dB |
+| Pass | left channel holds only the music, right only the vocal | worst difference -118 dB |
 | Pass | clip tempo equals row tempo |  |
-| Pass | every edited note measured at its new pitch by a second pitch tracker | 20 edits, 20 confirmed |
+| Pass | every edited note measured at its new pitch, by a second pitch tracker or by its overtones | 21 edits: tracker confirmed 20, overtones confirmed 21, both 20. A tracker miss of about 12 half steps is it naming the wrong octave |
 | Pass | no clashing note left, checked again on the finished files with the shared harmony check | 0 |
 | Pass | no vocal song or music song repeated |  |
-| Pass | at least four different singers | 5 different singers |
+| Pass | every recording comes from a proven lossless original, vocals and music | 20 recordings |
+| Pass | at least four different singers | 6 different singers |
 
 ## Scores by part
 
@@ -77,12 +79,12 @@ Averages on the same scoring sheet. Naturalness and interest are computed stand-
 
 | Part | This Top 10 | Last Top 10 | Three original mashups |
 |---|---|---|---|
-| Harmony, of 30 | 8.3 | 17.9 | 4.3 |
-| Vocal naturalness, of 15 (stand-in) | 14.7 | 14.9 | 15.0 |
-| Groove, of 17 | 9.9 | 10.7 | not scored apart |
+| Harmony, of 30 | 9.6 | 17.9 | 4.3 |
+| Vocal naturalness, of 15 (stand-in) | 15.0 | 14.9 | 15.0 |
+| Groove, of 17 | 11.2 | 10.7 | not scored apart |
 | Phrasing, of 3 | 3.0 | 3.0 | not scored apart |
-| Groove and phrasing together, of 20 | 12.9 | 13.7 | 15.2 |
-| Interest, of 15 (stand-in) | 12.2 | 14.7 | 8.8 |
+| Groove and phrasing together, of 20 | 14.2 | 13.7 | 15.2 |
+| Interest, of 15 (stand-in) | 13.9 | 14.7 | 8.8 |
 | Artifacts, of 10 | 9.7 | 9.8 | 10.0 |
 
 ## Loudness and tone
@@ -91,43 +93,43 @@ Every mashup plays at the same loudness with no limiter. EQ is gentle: at most 2
 
 | # | Loudness | Highest peak | Tone gap to Feed the Animals, before EQ | After EQ |
 |---|---|---|---|---|
-| 1 | -16.5 LUFS | -5.2 dB | 1.9 dB | 1.8 dB |
-| 2 | -16.5 LUFS | -6.2 dB | 3.1 dB | 3.0 dB |
-| 3 | -16.5 LUFS | -6.5 dB | 1.9 dB | 1.9 dB |
-| 4 | -16.5 LUFS | -4.5 dB | 3.5 dB | 3.3 dB |
-| 5 | -16.5 LUFS | -1.3 dB | 3.1 dB | 2.9 dB |
-| 6 | -16.5 LUFS | -3.7 dB | 2.8 dB | 2.8 dB |
-| 7 | -16.5 LUFS | -1.9 dB | 1.3 dB | 1.0 dB |
-| 8 | -16.5 LUFS | -2.6 dB | 3.7 dB | 3.3 dB |
-| 9 | -16.5 LUFS | -3.7 dB | 3.0 dB | 2.6 dB |
-| 10 | -16.5 LUFS | -2.5 dB | 1.1 dB | 0.8 dB |
+| 1 | -17.8 LUFS | -5.7 dB | 1.9 dB | 1.9 dB |
+| 2 | -17.8 LUFS | -4.6 dB | 1.9 dB | 1.8 dB |
+| 3 | -17.8 LUFS | -6.2 dB | 2.4 dB | 2.1 dB |
+| 4 | -17.8 LUFS | -4.9 dB | 3.4 dB | 3.2 dB |
+| 5 | -17.8 LUFS | -2.2 dB | 2.3 dB | 2.4 dB |
+| 6 | -17.8 LUFS | -1.1 dB | 1.4 dB | 1.4 dB |
+| 7 | -17.8 LUFS | -5.5 dB | 3.4 dB | 3.1 dB |
+| 8 | -17.8 LUFS | -5.5 dB | 2.6 dB | 2.4 dB |
+| 9 | -17.8 LUFS | -5.0 dB | 1.7 dB | 1.6 dB |
+| 10 | -17.8 LUFS | -5.6 dB | 3.3 dB | 3.0 dB |
 
 ## Where the stems came from
 
-This is what files on this Mac show. MP3 loss cannot be undone by separating again.
+The table says how each original was proven. Where the file is on this Mac it was compared with an MP3 made from the same song: an MP3 loses everything above 20 kHz, and these recordings still have it. AAC was not tested.
 
 | Song | Used as | Stem source |
 |---|---|---|
-| Andromeda L1 | music | origin not recorded; older stem |
-| Archie, Marry Me L1 | music | origin not recorded; older stem |
-| Be Sweet | vocal | origin not recorded; older stem |
-| Be Sweet L1 | music | origin not recorded; older stem |
-| Charlotte St. | vocal | separated again on December 15 from a lossless FLAC original |
-| Dreams Tonite L2 | music | origin not recorded; older stem |
-| Everybody Wants to Love You (Audiotree Live) L1 | music | origin not recorded; older stem |
-| Fall of the Angry Clowns | vocal | separated again on December 21 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Finale | vocal | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Hairy Trees | vocal | origin not recorded; older stem |
-| Hairy Trees L1 | music | origin not recorded; older stem |
-| IS THIS A CULT? L2 | music | origin not recorded; older stem |
-| Let It Eat | music | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Let It Happen | vocal | origin not recorded; older stem |
-| Old Souls | music | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Old Souls | vocal | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Running Redlights | vocal | separated again on December 15 from a lossless FLAC original |
-| Shift Your Gaze | vocal | separated again on December 15 from a lossless FLAC original |
-| Today | music | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Tragic Boogie | vocal | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
+| Andromeda | vocal | Lossless FLAC, 44100 Hz, 24 bit. Sound above 20 kHz is still there (-90 dB). The same song saved as a 320 MP3 drops to -124 dB. |
+| Archie, Marry Me L1 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-100 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Charlotte St. | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-70 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Coat of Arms | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-85 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Coda L2 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-79 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Dreams Tonite | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-92 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Everybody Wants to Love You (Audiotree Live) | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-81 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Faust Arp L1 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-101 dB). The same song saved as a 320 MP3 drops to -124 dB. |
+| Finale | vocal | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
+| Finale L1 | music | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
+| Gravity L1 | music | Lossless WAV, 44100 Hz. Sound above 20 kHz is still there (-74 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Hairy Trees | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-86 dB). The same song saved as a 320 MP3 drops to -124 dB. |
+| IS THIS A CULT? L1 | music | Lossless FLAC, 48000 Hz, 24 bit. Sound above 20 kHz is still there (-101 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Mea Culpa | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-78 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Muscle Cars L2 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-79 dB). The same song saved as a 320 MP3 drops to -124 dB. |
+| New Romance | vocal | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
+| Sunset | vocal | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
+| The Noose L1 | music | Lossless WAV, 44100 Hz. Sound above 20 kHz is still there (-101 dB). The same song saved as a 320 MP3 drops to -124 dB. |
+| The Outsider L1 | music | Lossless WAV, 44100 Hz. Sound above 20 kHz is still there (-67 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Videotape L1 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-100 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 
 ## Left out
 
@@ -135,61 +137,79 @@ These pairs were rendered and checked too. The reason is beside each one. A voca
 
 | Vocal over music | Why it was left out |
 |---|---|
-| Dreams Tonite over Let It Eat | 8 wrong notes plus 2 already fixed, more than 3 to repair |
-| Running Redlights over Let It Eat | 1 wrong notes left after repair |
-| A Chorus of Crickets over Let It Eat | 8 wrong notes plus 0 already fixed, more than 3 to repair |
-| On Track over Today | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Instant Destiny over Today | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Borderline over Hairy Trees L2 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Tomorrow's Dust over Hairy Trees L2 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Lost In Yesterday over Archie, Marry Me L1 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Is It True over Archie, Marry Me L1 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Shift Your Gaze over IS THIS A CULT? L1 | 6 wrong notes plus 1 already fixed, more than 3 to repair |
-| Posthumous Forgiveness over IS THIS A CULT? L2 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| THE PLAGUE over IS THIS A CULT? L1 | 5 wrong notes plus 2 already fixed, more than 3 to repair |
-| ESP over THE PLAGUE L2 | 6 wrong notes plus 0 already fixed, more than 3 to repair |
-| On Track over Dreams Tonite L1 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Instant Destiny over Dreams Tonite L1 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Running Redlights over Dreams Tonite L2 | 2 wrong notes left after repair |
-| A Chorus of Crickets over Dreams Tonite L2 | 5 wrong notes plus 0 already fixed, more than 3 to repair |
-| Is It True over Be Sweet L2 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Hairy Trees over Be Sweet L2 | 10 wrong notes plus 0 already fixed, more than 3 to repair |
-| New Romance over Coat of Arms | 5 wrong notes plus 0 already fixed, more than 3 to repair |
-| On Track over Coat of Arms | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Instant Destiny over Coat of Arms | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Instant Destiny over Old Souls | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| New Romance over Old Souls | 5 wrong notes plus 1 already fixed, more than 3 to repair |
-| Let It Eat over Old Souls | 5 wrong notes plus 1 already fixed, more than 3 to repair |
-| Fall of the Angry Clowns over Everybody Wants to Love You (Audiotree Live) L1 | 1 wrong notes left after repair |
-| Lost In Yesterday over Everybody Wants to Love You (Audiotree Live) L1 | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Dreams Tonite over Let It Eat | 5 wrong notes plus 3 already fixed, more than 3 to repair |
-| A Chorus of Crickets over Let It Eat | 6 wrong notes plus 0 already fixed, more than 3 to repair |
-| A Chorus of Crickets over Today | 2 wrong notes left after repair |
-| Shift Your Gaze over IS THIS A CULT? L1 | 4 wrong notes plus 2 already fixed, more than 3 to repair |
-| THE PLAGUE over IS THIS A CULT? L2 | 15 wrong notes plus 0 already fixed, more than 3 to repair |
-| Hairy Trees over Be Sweet L2 | 5 wrong notes plus 2 already fixed, more than 3 to repair |
-| Running Redlights over Dreams Tonite L1 | 8 wrong notes plus 1 already fixed, more than 3 to repair |
-| A Chorus of Crickets over Dreams Tonite L1 | 2 wrong notes plus 3 already fixed, more than 3 to repair |
-| Be Sweet over Hairy Trees L1 | 4 wrong notes plus 0 already fixed, more than 3 to repair |
-| Be Sweet over Archie, Marry Me L1 | 7 wrong notes plus 1 already fixed, more than 3 to repair |
-| Old Souls over Coat of Arms | 4 wrong notes plus 1 already fixed, more than 3 to repair |
-| Old Souls over Let It Eat | 14 wrong notes plus 0 already fixed, more than 3 to repair |
-| Charlotte St. over Instant Destiny | uses a Slow Rush recording, which you called a problem on December 24 because of the MP3 source |
-| Charlotte St. over Let It Eat | 6 wrong notes plus 0 already fixed, more than 3 to repair |
-| Charlotte St. over Let It Eat | 1 wrong notes left after repair |
-| A Chorus of Crickets over Dreams Tonite L1 | 2 wrong notes plus 2 already fixed, more than 3 to repair |
-| Charlotte St. over Old Souls | 4 wrong notes plus 3 already fixed, more than 3 to repair |
-| Running Redlights over Dreams Tonite L2 | 4 wrong notes plus 0 already fixed, more than 3 to repair |
-| Charlotte St. over IS THIS A CULT? L1 | only 19 notes; 2 wrong notes plus 1 already fixed, more than 3 to repair |
-| Hairy Trees over Be Sweet L1 | 6 wrong notes plus 0 already fixed, more than 3 to repair |
-| THE PLAGUE over IS THIS A CULT? L2 | 10 wrong notes plus 0 already fixed, more than 3 to repair |
-| Charlotte St. over Coat of Arms | 10 wrong notes plus 0 already fixed, more than 3 to repair |
-| A Chorus of Crickets over Coat of Arms | 4 wrong notes plus 0 already fixed, more than 3 to repair |
-| Old Souls over Let It Eat | 9 wrong notes plus 0 already fixed, more than 3 to repair |
-| Old Souls over Coat of Arms | 6 wrong notes plus 0 already fixed, more than 3 to repair |
-| ESP over THE PLAGUE L1 | 1 wrong notes left after repair |
-| ESP over THE PLAGUE L2 | 2 wrong notes left after repair |
-| Charlotte St. over Let It Eat | 6 wrong notes plus 0 already fixed, more than 3 to repair |
-| Charlotte St. over Let It Eat | 3 wrong notes plus 1 already fixed, more than 3 to repair |
-| Charlotte St. over Coat of Arms | 2 wrong notes plus 2 already fixed, more than 3 to repair |
+| Muscle Cars over Dreams Tonite L1 | 5 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Hairy Trees over Dreams Tonite L2 | 1 clashing notes left after repair |
+| Running Redlights over A Chorus of Crickets L2 | 5 clashing notes plus 1 already fixed, more than 3 to repair |
+| Over and Over over A Chorus of Crickets L2 | 9 clashing notes plus 0 already fixed, more than 3 to repair; Over and Over is not proven lossless |
+| Running Redlights over Coat of Arms L2 | 5 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Skateland over Coat of Arms L2 | 1 clashing notes left after repair |
+| Over and Over over Thrill Ride L2 | 4 clashing notes plus 0 already fixed, more than 3 to repair; Over and Over is not proven lossless |
+| Little 4notes over Thrill Ride L1 | 4 clashing notes plus 2 already fixed, more than 3 to repair |
+| Andromeda over Thrill Ride L1 | 8 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over Thrill Ride L1 | 1 clashing notes left after repair |
+| Charlotte St. over Skateland L1 | 6 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| THE PLAGUE over Skateland L2 | 6 clashing notes plus 0 already fixed, more than 3 to repair |
+| Coat of Arms over Videotape L2 | 3 clashing notes plus 2 already fixed, more than 3 to repair |
+| Sunset over Crimes L1 | 18 clashing notes plus 0 already fixed, more than 3 to repair; 11 clashing notes in the first check, more than 3 to repair |
+| Only You Know over Crimes L2 | 5 clashing notes plus 0 already fixed, more than 3 to repair |
+| Finale over Crimes L1 | 12 clashing notes plus 0 already fixed, more than 3 to repair; 8 clashing notes in the first check, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over Lullaby L1 | 6 clashing notes plus 3 already fixed, more than 3 to repair |
+| Only You Know over Lullaby L2 | 9 clashing notes plus 0 already fixed, more than 3 to repair; 7 clashing notes in the first check, more than 3 to repair |
+| Sunset over Lullaby L2 | 24 clashing notes plus 2 already fixed, more than 3 to repair |
+| New Romance over Running Redlights L2 | 4 clashing notes plus 1 already fixed, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over Little 4notes L1 | 9 clashing notes plus 0 already fixed, more than 3 to repair |
+| Dreams Tonite over Faust Arp L2 | 6 clashing notes plus 0 already fixed, more than 3 to repair |
+| Over and Over over Faust Arp L1 | Over and Over is not proven lossless |
+| Andromeda over The Noose L1 | 5 clashing notes plus 1 already fixed, more than 3 to repair |
+| Over and Over over The Outsider L2 | 10 clashing notes plus 0 already fixed, more than 3 to repair; 8 clashing notes in the first check, more than 3 to repair; Over and Over is not proven lossless |
+| Little 4notes over Andromeda L1 | 4 clashing notes plus 1 already fixed, more than 3 to repair |
+| THE PLAGUE over Andromeda L1 | 5 clashing notes plus 1 already fixed, more than 3 to repair |
+| Little 4notes over Everybody Wants to Love You (Audiotree Live) L2 | 15 clashing notes plus 0 already fixed, more than 3 to repair; 7 clashing notes in the first check, more than 3 to repair |
+| Over and Over over Charlotte St. L1 | Over and Over is not proven lossless |
+| Running Redlights over Charlotte St. L1 | 4 clashing notes plus 3 already fixed, more than 3 to repair |
+| Charlotte St. over Shift Your Gaze L1 | 2 clashing notes left after repair; 4 clashing notes in the first check, more than 3 to repair |
+| New Romance over Shift Your Gaze L2 | 4 clashing notes plus 2 already fixed, more than 3 to repair |
+| Over and Over over All I Need L2 | 1 clashing notes left after repair; Over and Over is not proven lossless |
+| New Romance over All I Need L1 | 1 clashing notes left after repair |
+| Sunset over Gravity L1 | 1 clashing notes left after repair |
+| Over and Over over New Romance L2 | 6 clashing notes plus 0 already fixed, more than 3 to repair; Over and Over is not proven lossless |
+| New Romance over Over and Over L2 | 4 clashing notes plus 0 already fixed, more than 3 to repair; Over and Over is not proven lossless |
+| Only You Know over House of Cards L1 | 8 clashing notes plus 0 already fixed, more than 3 to repair |
+| Sunset over House of Cards L2 | 4 clashing notes plus 0 already fixed, more than 3 to repair |
+| Finale over House of Cards L1 | 10 clashing notes plus 0 already fixed, more than 3 to repair |
+| Over and Over over Blue L1 | Over and Over is not proven lossless |
+| Archie, Marry Me over The Nurse Who Loved Me L2 | 3 clashing notes plus 1 already fixed, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over The Nurse Who Loved Me L2 | 9 clashing notes plus 0 already fixed, more than 3 to repair |
+| Finale over The Nurse Who Loved Me L2 | 9 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Dreams Tonite over Muscle Cars L2 | 5 clashing notes plus 2 already fixed, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over Lullaby L1 | 10 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Little 4notes over Andromeda L1 | 5 clashing notes plus 0 already fixed, more than 3 to repair |
+| Sunset over Crimes L1 | 22 clashing notes plus 0 already fixed, more than 3 to repair; 10 clashing notes in the first check, more than 3 to repair |
+| Only You Know over Gravity L1 | 3 clashing notes plus 1 already fixed, more than 3 to repair |
+| Dreams Tonite over Hairy Trees L2 | 9 clashing notes plus 0 already fixed, more than 3 to repair |
+| New Romance over Bodysnatchers L1 | 1 clashing notes left after repair |
+| Only You Know over Crimes L1 | 12 clashing notes plus 0 already fixed, more than 3 to repair; 5 clashing notes in the first check, more than 3 to repair |
+| Charlotte St. over New Romance L2 | 4 clashing notes plus 1 already fixed, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over Gravity L1 | 4 clashing notes plus 1 already fixed, more than 3 to repair |
+| THE PLAGUE over Andromeda L1 | 6 clashing notes plus 0 already fixed, more than 3 to repair |
+| Shift Your Gaze over Bodysnatchers L2 | 7 clashing notes plus 0 already fixed, more than 3 to repair |
+| Mea Culpa over All I Need L1 | 4 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Shift Your Gaze over Weird Fishes L1 | 1 clashing notes left after repair |
+| Finale over House of Cards L1 | 6 clashing notes plus 0 already fixed, more than 3 to repair |
+| Charlotte St. over Skateland L1 | 5 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Little 4notes over Thrill Ride L1 | 5 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| New Romance over All I Need L2 | 4 clashing notes plus 0 already fixed, more than 3 to repair |
+| New Romance over Shift Your Gaze L2 | 7 clashing notes plus 1 already fixed, more than 3 to repair |
+| Charlotte St. over Bodysnatchers L2 | 4 clashing notes plus 0 already fixed, more than 3 to repair |
+| Running Redlights over The Outsider L2 | 8 clashing notes plus 0 already fixed, more than 3 to repair; 7 clashing notes in the first check, more than 3 to repair |
+| Finale over Crimes L2 | 5 clashing notes plus 1 already fixed, more than 3 to repair |
+| Finale over The Nurse Who Loved Me L1 | 14 clashing notes plus 0 already fixed, more than 3 to repair; 5 clashing notes in the first check, more than 3 to repair |
+| Andromeda over The Noose L1 | 2 clashing notes plus 2 already fixed, more than 3 to repair |
+| Mea Culpa over Thrill Ride L2 | 5 clashing notes plus 0 already fixed, more than 3 to repair |
+| Thrill Ride over Lullaby L2 | 10 clashing notes plus 0 already fixed, more than 3 to repair |
+| Andromeda over Only You Know L1 | 9 clashing notes plus 0 already fixed, more than 3 to repair |
+| Charlotte St. over Coat of Arms L2 | 4 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
+| Everybody Wants to Love You (Audiotree Live) over Little 4notes L1 | 11 clashing notes plus 0 already fixed, more than 3 to repair |
+| New Romance over Charlotte St. L2 | 5 clashing notes plus 1 already fixed, more than 3 to repair |
+| Thrill Ride over Little 4notes L2 | 1 clashing notes left after repair |
 
