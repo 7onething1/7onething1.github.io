@@ -5205,7 +5205,7 @@ File: GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15
 
 ## New ready sets, Dec 24
 
-Harmony check: each vocal gets its own note-by-note status against the music and bass under it. NOT EVALUATED means that check has not run on that row yet. The older clash number comes from the check used to place the clips, and it is not a verified status. Nothing here has been checked by ear. Added Dec 24, 2026. 2 sets, both in Ready to Listen/Girl Talk. Every row has its own player: press play to hear that vocal over its bed. The previews are mixed from the clips in the set, not recorded from Ableton, so set effects are not in them. NOT EVALUATED beside a player means the note-by-note harmony check has not been run on that preview. The clash numbers in the tables come from choosing vocals for the set and do not count as that check.
+Harmony check: each vocal gets its own note-by-note status against the music and bass under it. NOT EVALUATED means that check has not run on that row yet. The older clash number comes from the check used to place the clips, and it is not a verified status. Nothing here has been checked by ear. Added Dec 24, 2026. 2 sets, both in Ready to Listen/Girl Talk. Every row has its own player: press play to hear that vocal over its bed. The previews are mixed from the clips in the set, not recorded from Ableton, so set effects are not in them.
 
 ### Nine Inch Nails, The Fragile
 
@@ -5217,17 +5217,17 @@ Flats made: one flat 7th in Even Deeper (F to F# over Ab). The other vocals have
 
 Folder: _outputs/girl-talk-sets/clean_build/v1/nin_fragile_2026-12-23. Note log: NOTE_EDITS.csv there.
 
-| Listen | Harmony check | Harmony check | Bed | Vocal song | Part | Vocal shift (half steps) | Vocal stretch | Older clash number, per 100 notes | Flat made |
-|---|---|---|---|---|---|---|---|---|---|
-| [Play](audio/nin-002.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | I'm Looking Forward to Joining You, Finally | Verse | none | -3.6% | 0.0 | none |
-| [Play](audio/nin-004.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | The Way Out Is Through | Phrase | none | 5.3% | 0.0 | none |
-| [Play](audio/nin-006.m4a) | NOT EVALUATED | NOT EVALUATED | Thrill Ride | I'm Looking Forward to Joining You, Finally | Verse | -1 | 5.1% | 0.0 | none |
-| [Play](audio/nin-008.m4a) | NOT EVALUATED | NOT EVALUATED | Bodysnatchers | The Big Come Down | Chorus | none | 7.7% | 0.0 | none |
-| [Play](audio/nin-010.m4a) | NOT EVALUATED | NOT EVALUATED | Lost In Yesterday B | Somewhat Damaged | Verse | none | 6.3% | 0.0 | none |
-| [Play](audio/nin-012.m4a) | NOT EVALUATED | NOT EVALUATED | One More Year B | Even Deeper | Verse | +1 | -7.2% | 0.0 | flat 7th |
-| [Play](audio/nin-014.m4a) | NOT EVALUATED | NOT EVALUATED | The Outsider | Please | Verse | none | 1.9% | 0.0 | none |
-| [Play](audio/nin-016.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | No, You Don't | Verse | -1 | -1.6% | 0.0 | none |
-| [Play](audio/nin-018.m4a) | NOT EVALUATED | NOT EVALUATED | New Romance | I'm Looking Forward to Joining You, Finally | Verse | none | -0.6% | 0.0 | none |
+| Listen | Harmony check | Bed | Vocal song | Part | Vocal shift (half steps) | Vocal stretch | Older clash number, per 100 notes | Flat made |
+|---|---|---|---|---|---|---|---|---|
+| [Play](audio/nin-002.m4a) | NOT EVALUATED | Shift Your Gaze | I'm Looking Forward to Joining You, Finally | Verse | none | -3.6% | 0.0 | none |
+| [Play](audio/nin-004.m4a) | NOT EVALUATED | Over and Over | The Way Out Is Through | Phrase | none | 5.3% | 0.0 | none |
+| [Play](audio/nin-006.m4a) | UNRESOLVED: 10 of 15 notes judged, 2 clashes left (0:04.5 Gb3 over G5; 0:05.3 Gb3 over G5), 4 not settled. Why not verified: the chord is a weak reading under 50% of the notes, and 4 of 10 notes could not be settled. | Thrill Ride | I'm Looking Forward to Joining You, Finally | Verse | -1 | 5.1% | 0.0 | none |
+| [Play](audio/nin-008.m4a) | NOT EVALUATED | Bodysnatchers | The Big Come Down | Chorus | none | 7.7% | 0.0 | none |
+| [Play](audio/nin-010.m4a) | NOT EVALUATED | Lost In Yesterday B | Somewhat Damaged | Verse | none | 6.3% | 0.0 | none |
+| [Play](audio/nin-012.m4a) | NOT EVALUATED | One More Year B | Even Deeper | Verse | +1 | -7.2% | 0.0 | flat 7th |
+| [Play](audio/nin-014.m4a) | NOT EVALUATED | The Outsider | Please | Verse | none | 1.9% | 0.0 | none |
+| [Play](audio/nin-016.m4a) | NOT EVALUATED | Sunset | No, You Don't | Verse | -1 | -1.6% | 0.0 | none |
+| [Play](audio/nin-018.m4a) | NOT EVALUATED | New Romance | I'm Looking Forward to Joining You, Finally | Verse | none | -0.6% | 0.0 | none |
 
 ### Vocal banks
 
@@ -5243,166 +5243,166 @@ Check these by ear: music and bass are moved 2 half steps on Instant Destiny, Co
 
 Folder: _outputs/girl-talk-sets/clean_build/v1/vox_banks_2026-12-24. Note log: NOTE_EDITS.csv there.
 
-| Listen | Harmony check | Harmony check | Bed | Music shift (half steps) | Bank | Vocal | Vocal shift | Vocal stretch | Older clash number, per 100 notes | Flats made |
-|---|---|---|---|---|---|---|---|---|---|---|
-| [Play](audio/vb-002.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | SAFE 1 | A Chorus Of Crickets (The Life and Times) | none | -6.5% | 0.0 | none |
-| [Play](audio/vb-003.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | SAFE 2 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
-| [Play](audio/vb-004.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | SAFE 3 | Cathedral Rings (The Appleseed Cast) | none | 3.2% | 0.0 | none |
-| [Play](audio/vb-005.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | SAFE 4 | Running Redlights (The Life and Times) | none | -1.2% | 3.3 | none |
-| [Play](audio/vb-006.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | SAFE 5 | Reaction (The Appleseed Cast) | none | 1.1% | 0.0 | none |
-| [Play](audio/vb-007.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | ALT 1 | Forever Longing The Golden Sunsets (The Appleseed Cast) | +1 | 3.3% | 0.0 | none |
-| [Play](audio/vb-008.m4a) | NOT EVALUATED | NOT EVALUATED | Instant Destiny | +2 | ALT 2 | Clowns (Goldfrapp) | -1 | 2.8% | 3.1 | none |
-| [Play](audio/vb-010.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Eat | none | SAFE 1 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
-| [Play](audio/vb-011.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Eat | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | -3.2% | 0.0 | none |
-| [Play](audio/vb-012.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Eat | none | SAFE 3 | Reaction (The Appleseed Cast) | none | 1.1% | 0.0 | none |
-| [Play](audio/vb-013.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Eat | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
-| [Play](audio/vb-015.m4a) | NOT EVALUATED | NOT EVALUATED | Coat of Arms | +2 | SAFE 1 | Secret (The Appleseed Cast) | none | -6.5% | 0.0 | none |
-| [Play](audio/vb-016.m4a) | NOT EVALUATED | NOT EVALUATED | Coat of Arms | +2 | SAFE 2 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
-| [Play](audio/vb-017.m4a) | NOT EVALUATED | NOT EVALUATED | Coat of Arms | +2 | SAFE 3 | A Tree For Trials (The Appleseed Cast) | none | -3.2% | 0.0 | none |
-| [Play](audio/vb-018.m4a) | NOT EVALUATED | NOT EVALUATED | Coat of Arms | +2 | ALT 1 | 30 Degrees 3 Am (The Appleseed Cast) | -1 | -0.5% | 0.0 | none |
-| [Play](audio/vb-020.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | SAFE 1 | New Romance (Beach House) | none | -3.0% | 0.0 | none |
-| [Play](audio/vb-021.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | SAFE 2 | Cologne Cerrone Houdini (Goldfrapp) | none | 3.9% | 0.0 | none |
-| [Play](audio/vb-022.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | SAFE 3 | Dull Knives (The Life and Times) | none | 6.6% | 0.0 | none |
-| [Play](audio/vb-023.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | ALT 1 | Reaction (The Appleseed Cast) | +1 | 2.2% | 0.0 | none |
-| [Play](audio/vb-024.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | ALT 2 | Dreams Tonite (Alvvays) | -1 | -3.7% | 0.0 | none |
-| [Play](audio/vb-025.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | ALT 3 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
-| [Play](audio/vb-026.m4a) | NOT EVALUATED | NOT EVALUATED | Today | none | ALT 4 | Cathedral Rings (The Appleseed Cast) | +1 | 3.0% | 0.0 | none |
-| [Play](audio/vb-028.m4a) | NOT EVALUATED | NOT EVALUATED | Dull Knives | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
-| [Play](audio/vb-029.m4a) | NOT EVALUATED | NOT EVALUATED | Dull Knives | none | ALT 2 | On Track (Tame Impala) | +1 | -0.7% | 0.0 | none |
-| [Play](audio/vb-031.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | none | SAFE 1 | Secret (The Appleseed Cast) | none | -6.7% | 0.0 | none |
-| [Play](audio/vb-032.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | -4.8% | 0.0 | none |
-| [Play](audio/vb-033.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | none | COLOR 1 | Cologne Cerrone Houdini (Goldfrapp) | none | 3.9% | 0.0 | none |
-| [Play](audio/vb-034.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | none | COLOR 2 | Coda (The Life and Times) | none | -6.8% | 0.0 | none |
-| [Play](audio/vb-035.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
-| [Play](audio/vb-036.m4a) | NOT EVALUATED | NOT EVALUATED | Shift Your Gaze | none | ALT 2 | Dreams Tonite (Alvvays) | +1 | -3.7% | 0.0 | none |
-| [Play](audio/vb-038.m4a) | NOT EVALUATED | NOT EVALUATED | Jigsaw Falling Into Place | none | COLOR 1 | Reaction (The Appleseed Cast) | none | 4.8% | 3.4 | none |
-| [Play](audio/vb-039.m4a) | NOT EVALUATED | NOT EVALUATED | Jigsaw Falling Into Place | none | COLOR 2 | Keys (Hooray For Earth) | none | -6.3% | 0.0 | none |
-| [Play](audio/vb-040.m4a) | NOT EVALUATED | NOT EVALUATED | Jigsaw Falling Into Place | none | ALT 1 | Instant Destiny (Tame Impala) | -1 | -1.2% | 0.0 | none |
-| [Play](audio/vb-041.m4a) | NOT EVALUATED | NOT EVALUATED | Jigsaw Falling Into Place | none | ALT 2 | Cologne Cerrone Houdini (Goldfrapp) | -1 | 6.5% | 0.0 | none |
-| [Play](audio/vb-042.m4a) | NOT EVALUATED | NOT EVALUATED | Jigsaw Falling Into Place | none | ALT 3 | A Tree For Trials (The Appleseed Cast) | -1 | -2.4% | 0.0 | none |
-| [Play](audio/vb-044.m4a) | NOT EVALUATED | NOT EVALUATED | On Track | none | SAFE 1 | Dreams Tonite (Alvvays) | none | -1.3% | 0.0 | none |
-| [Play](audio/vb-045.m4a) | NOT EVALUATED | NOT EVALUATED | On Track | none | SAFE 2 | What D You Let Go Racy Lost (Hooray For Earth) | none | 1.1% | 0.0 | none |
-| [Play](audio/vb-046.m4a) | NOT EVALUATED | NOT EVALUATED | On Track | none | COLOR 1 | Cathedral Rings (The Appleseed Cast) | none | 5.9% | 0.0 | none |
-| [Play](audio/vb-047.m4a) | NOT EVALUATED | NOT EVALUATED | On Track | none | ALT 1 | A Chorus Of Crickets (The Life and Times) | +1 | -2.5% | 0.0 | none |
-| [Play](audio/vb-048.m4a) | NOT EVALUATED | NOT EVALUATED | On Track | none | ALT 2 | Some People (Goldfrapp) | -1 | -5.3% | 0.0 | none |
-| [Play](audio/vb-050.m4a) | NOT EVALUATED | NOT EVALUATED | Old Souls | none | COLOR 1 | Tragic Boogie (The Life and Times) | none | -2.5% | 0.0 | none |
-| [Play](audio/vb-051.m4a) | NOT EVALUATED | NOT EVALUATED | Old Souls | none | COLOR 2 | Secret (The Appleseed Cast) | none | -7.2% | 0.0 | none |
-| [Play](audio/vb-052.m4a) | NOT EVALUATED | NOT EVALUATED | Old Souls | none | COLOR 3 | Dreams Tonite (Alvvays) | none | -1.3% | 0.0 | none |
-| [Play](audio/vb-053.m4a) | NOT EVALUATED | NOT EVALUATED | Old Souls | none | ALT 1 | Shift Your Gaze (The Life and Times) | -1 | 2.6% | 0.0 | none |
-| [Play](audio/vb-054.m4a) | NOT EVALUATED | NOT EVALUATED | Old Souls | none | ALT 2 | Coda (The Life and Times) | -1 | -3.8% | 0.0 | none |
-| [Play](audio/vb-055.m4a) | NOT EVALUATED | NOT EVALUATED | Old Souls | none | ALT 3 | Cologne Cerrone Houdini (Goldfrapp) | -1 | 6.5% | 0.0 | none |
-| [Play](audio/vb-057.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
-| [Play](audio/vb-058.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
-| [Play](audio/vb-059.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | SAFE 3 | Tragic Boogie (The Life and Times) | none | -0.0% | 0.0 | none |
-| [Play](audio/vb-060.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | COLOR 1 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
-| [Play](audio/vb-061.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | COLOR 2 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
-| [Play](audio/vb-062.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | ALT 1 | Some People (Goldfrapp) | -1 | -4.5% | 0.0 | none |
-| [Play](audio/vb-063.m4a) | NOT EVALUATED | NOT EVALUATED | All I Need | none | ALT 2 | What D You Let Go Racy Lost (Hooray For Earth) | +1 | 3.7% | 0.0 | none |
-| [Play](audio/vb-065.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
-| [Play](audio/vb-066.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | SAFE 2 | Running Redlights (The Life and Times) | none | 3.9% | 3.3 | none |
-| [Play](audio/vb-067.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | SAFE 3 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
-| [Play](audio/vb-068.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | SAFE 4 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
-| [Play](audio/vb-069.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | SAFE 5 | Tragic Boogie (The Life and Times) | none | -0.0% | 0.0 | none |
-| [Play](audio/vb-070.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | ALT 1 | Blind Man's Arrow (The Appleseed Cast) | +1 | -6.9% | 0.0 | none |
-| [Play](audio/vb-071.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | ALT 2 | Some People (Goldfrapp) | -1 | -4.5% | 0.0 | none |
-| [Play](audio/vb-072.m4a) | NOT EVALUATED | NOT EVALUATED | Over and Over | none | ALT 3 | Dreams Tonite (Alvvays) | +1 | 1.3% | 3.3 | none |
-| [Play](audio/vb-074.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
-| [Play](audio/vb-075.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
-| [Play](audio/vb-076.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | SAFE 3 | Mile Marker (The Appleseed Cast) | none | -6.6% | 0.0 | none |
-| [Play](audio/vb-077.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | SAFE 4 | Keys (Hooray For Earth) | none | -4.0% | 4.5 | none |
-| [Play](audio/vb-078.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | SAFE 5 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
-| [Play](audio/vb-079.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | COLOR 1 | Over And Over (Beach House) | none | -3.5% | 0.0 | none |
-| [Play](audio/vb-080.m4a) | NOT EVALUATED | NOT EVALUATED | Hummer | none | ALT 1 | New Romance (Beach House) | -1 | 1.9% | 0.0 | none |
-| [Play](audio/vb-082.m4a) | NOT EVALUATED | NOT EVALUATED | Charlotte St. | none | SAFE 1 | Secret (The Appleseed Cast) | none | -5.0% | 0.0 | none |
-| [Play](audio/vb-083.m4a) | NOT EVALUATED | NOT EVALUATED | Charlotte St. | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
-| [Play](audio/vb-084.m4a) | NOT EVALUATED | NOT EVALUATED | Charlotte St. | none | SAFE 3 | Catching Crumbs (The Life and Times) | none | -3.8% | 0.0 | none |
-| [Play](audio/vb-085.m4a) | NOT EVALUATED | NOT EVALUATED | Charlotte St. | none | SAFE 4 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
-| [Play](audio/vb-086.m4a) | NOT EVALUATED | NOT EVALUATED | Charlotte St. | none | SAFE 5 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
-| [Play](audio/vb-088.m4a) | NOT EVALUATED | NOT EVALUATED | Thrill Ride | none | COLOR 1 | Secret (The Appleseed Cast) | none | 0.6% | 0.0 | none |
-| [Play](audio/vb-089.m4a) | NOT EVALUATED | NOT EVALUATED | Thrill Ride | none | COLOR 2 | Mile Marker (The Appleseed Cast) | none | -3.0% | 0.0 | none |
-| [Play](audio/vb-090.m4a) | NOT EVALUATED | NOT EVALUATED | Thrill Ride | none | ALT 1 | Some People (Goldfrapp) | -1 | 0.8% | 0.0 | none |
-| [Play](audio/vb-091.m4a) | NOT EVALUATED | NOT EVALUATED | Thrill Ride | none | ALT 2 | What D You Let Go Racy Lost (Hooray For Earth) | +1 | 7.5% | 0.0 | none |
-| [Play](audio/vb-093.m4a) | NOT EVALUATED | NOT EVALUATED | Mea Culpa | none | SAFE 1 | Mile Marker (The Appleseed Cast) | none | -2.4% | 0.0 | none |
-| [Play](audio/vb-094.m4a) | NOT EVALUATED | NOT EVALUATED | Mea Culpa | none | SAFE 2 | Secret (The Appleseed Cast) | none | -1.5% | 0.0 | none |
-| [Play](audio/vb-095.m4a) | NOT EVALUATED | NOT EVALUATED | Mea Culpa | none | ALT 1 | Dreams Tonite (Alvvays) | +1 | 4.9% | 0.0 | none |
-| [Play](audio/vb-096.m4a) | NOT EVALUATED | NOT EVALUATED | Mea Culpa | none | ALT 2 | Masquerade (Beach House) | -1 | -6.4% | 0.0 | none |
-| [Play](audio/vb-097.m4a) | NOT EVALUATED | NOT EVALUATED | Mea Culpa | none | ALT 3 | Keys (Hooray For Earth) | +1 | -0.4% | 0.0 | none |
-| [Play](audio/vb-099.m4a) | NOT EVALUATED | NOT EVALUATED | Tragic Boogie | none | SAFE 1 | A Chorus Of Crickets (The Life and Times) | none | 3.6% | 0.0 | none |
-| [Play](audio/vb-100.m4a) | NOT EVALUATED | NOT EVALUATED | Tragic Boogie | none | SAFE 2 | Mile Marker (The Appleseed Cast) | none | -3.2% | 0.0 | none |
-| [Play](audio/vb-101.m4a) | NOT EVALUATED | NOT EVALUATED | Tragic Boogie | none | SAFE 3 | Runaway (Beach House) | none | -3.1% | 0.0 | none |
-| [Play](audio/vb-102.m4a) | NOT EVALUATED | NOT EVALUATED | Tragic Boogie | none | SAFE 4 | Over And Over (Beach House) | none | 0.0% | 0.0 | none |
-| [Play](audio/vb-103.m4a) | NOT EVALUATED | NOT EVALUATED | Tragic Boogie | none | SAFE 5 | Keys (Hooray For Earth) | none | -0.4% | 0.0 | none |
-| [Play](audio/vb-104.m4a) | NOT EVALUATED | NOT EVALUATED | Tragic Boogie | none | ALT 1 | Blind Man's Arrow (The Appleseed Cast) | +1 | -3.5% | 0.0 | none |
-| [Play](audio/vb-106.m4a) | NOT EVALUATED | NOT EVALUATED | Bodysnatchers | none | SAFE 1 | Secret (The Appleseed Cast) | none | 1.0% | 0.0 | none |
-| [Play](audio/vb-107.m4a) | NOT EVALUATED | NOT EVALUATED | Bodysnatchers | none | COLOR 1 | Mea Culpa (The Life and Times) | none | -3.5% | 0.0 | none |
-| [Play](audio/vb-109.m4a) | NOT EVALUATED | NOT EVALUATED | Coda | none | SAFE 1 | Runaway (Beach House) | none | -3.1% | 0.0 | none |
-| [Play](audio/vb-110.m4a) | NOT EVALUATED | NOT EVALUATED | Coda | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | 3.8% | 0.0 | none |
-| [Play](audio/vb-111.m4a) | NOT EVALUATED | NOT EVALUATED | Coda | none | SAFE 3 | What D You Let Go Racy Lost (Hooray For Earth) | none | 7.5% | 0.0 | none |
-| [Play](audio/vb-113.m4a) | NOT EVALUATED | NOT EVALUATED | Quiet | none | SAFE 1 | Hairy Trees (Goldfrapp) | none | -5.8% | 0.0 | none |
-| [Play](audio/vb-114.m4a) | NOT EVALUATED | NOT EVALUATED | Quiet | none | ALT 1 | Borderline (Tame Impala) | -1 | 0.1% | 3.8 | none |
-| [Play](audio/vb-115.m4a) | NOT EVALUATED | NOT EVALUATED | Quiet | none | ALT 2 | No Love (Hooray For Earth) | +1 | 3.1% | 0.0 | none |
-| [Play](audio/vb-117.m4a) | NOT EVALUATED | NOT EVALUATED | Tomorrow's Dust | none | SAFE 1 | Decline (The Appleseed Cast) | none | -5.8% | 0.0 | none |
-| [Play](audio/vb-118.m4a) | NOT EVALUATED | NOT EVALUATED | Tomorrow's Dust | none | ALT 1 | Hairy Trees (Goldfrapp) | +1 | -4.8% | 0.0 | none |
-| [Play](audio/vb-120.m4a) | NOT EVALUATED | NOT EVALUATED | One More Year + Lullaby | none | ALT 1 | The Alligator (Shiner) | -1 | -2.4% | 0.0 | none |
-| [Play](audio/vb-121.m4a) | NOT EVALUATED | NOT EVALUATED | One More Year + Lullaby | none | ALT 2 | A Place In Line (The Appleseed Cast) | +1 | -7.9% | 0.0 | none |
-| [Play](audio/vb-122.m4a) | NOT EVALUATED | NOT EVALUATED | One More Year + Lullaby | none | ALT 3 | Last Minute (Hooray For Earth) | -1 | 1.7% | 0.0 | none |
-| [Play](audio/vb-124.m4a) | NOT EVALUATED | NOT EVALUATED | One More Year B | none | ALT 1 | Let It Happen (Tame Impala) | -1 | -6.4% | 2.5 | none |
-| [Play](audio/vb-126.m4a) | NOT EVALUATED | NOT EVALUATED | Glimmer | none | SAFE 1 | One More Year (Tame Impala) | none | 4.2% | 0.0 | none |
-| [Play](audio/vb-127.m4a) | NOT EVALUATED | NOT EVALUATED | Glimmer | none | ALT 1 | Sunset (Beach House) | -1 | -1.0% | 0.0 | none |
-| [Play](audio/vb-129.m4a) | NOT EVALUATED | NOT EVALUATED | Cherub Rock | -1 | ALT 1 | Sunset (Beach House) | -1 | -1.0% | 0.0 | none |
-| [Play](audio/vb-130.m4a) | NOT EVALUATED | NOT EVALUATED | Cherub Rock | -1 | ALT 2 | Convict (The Appleseed Cast) | -1 | -1.0% | 0.0 | none |
-| [Play](audio/vb-132.m4a) | NOT EVALUATED | NOT EVALUATED | Blue | +1 | COLOR 1 | Lost In Yesterday (Tame Impala) | none | -2.7% | 0.0 | flat 3rd |
-| [Play](audio/vb-133.m4a) | NOT EVALUATED | NOT EVALUATED | Blue | +1 | ALT 1 | Bringing Us Closer Together (Hooray For Earth) | -1 | -1.0% | 2.8 | none |
-| [Play](audio/vb-134.m4a) | NOT EVALUATED | NOT EVALUATED | Blue | +1 | ALT 2 | Convict (The Appleseed Cast) | -1 | -1.0% | 0.0 | none |
-| [Play](audio/vb-136.m4a) | NOT EVALUATED | NOT EVALUATED | Crimes alt | -1 | COLOR 1 | Glimmer (Tame Impala) | none | 0.7% | 0.0 | none |
-| [Play](audio/vb-137.m4a) | NOT EVALUATED | NOT EVALUATED | Crimes alt | -1 | COLOR 2 | Lost In Yesterday (Tame Impala) | none | -2.6% | 0.0 | flat 3rd |
-| [Play](audio/vb-138.m4a) | NOT EVALUATED | NOT EVALUATED | Crimes alt | -1 | COLOR 3 | Sails (Hooray For Earth) | none | 5.1% | 0.0 | none |
-| [Play](audio/vb-139.m4a) | NOT EVALUATED | NOT EVALUATED | Crimes alt | -1 | ALT 1 | A Place In Line (The Appleseed Cast) | +1 | -6.4% | 0.0 | none |
-| [Play](audio/vb-141.m4a) | NOT EVALUATED | NOT EVALUATED | Gravity | none | COLOR 1 | Sunset (Beach House) | none | -0.9% | 0.0 | none |
-| [Play](audio/vb-142.m4a) | NOT EVALUATED | NOT EVALUATED | Gravity | none | COLOR 2 | Bringing Us Closer Together (Hooray For Earth) | none | -0.9% | 0.0 | none |
-| [Play](audio/vb-143.m4a) | NOT EVALUATED | NOT EVALUATED | Gravity | none | COLOR 3 | Let It Happen (Tame Impala) | none | -4.8% | 0.0 | none |
-| [Play](audio/vb-144.m4a) | NOT EVALUATED | NOT EVALUATED | Gravity | none | ALT 1 | Strings (The Appleseed Cast) | -1 | -7.8% | 0.0 | none |
-| [Play](audio/vb-145.m4a) | NOT EVALUATED | NOT EVALUATED | Gravity | none | ALT 2 | Only You Know (Beach House) | -1 | -1.5% | 0.0 | none |
-| [Play](audio/vb-147.m4a) | NOT EVALUATED | NOT EVALUATED | Only You Know | -1 | SAFE 1 | Sunset (Beach House) | none | -0.0% | 0.0 | none |
-| [Play](audio/vb-148.m4a) | NOT EVALUATED | NOT EVALUATED | Only You Know | -1 | SAFE 2 | Last Minute (Hooray For Earth) | none | 4.4% | 3.1 | none |
-| [Play](audio/vb-149.m4a) | NOT EVALUATED | NOT EVALUATED | Only You Know | -1 | SAFE 3 | Convict (The Appleseed Cast) | none | -0.0% | 0.0 | none |
-| [Play](audio/vb-150.m4a) | NOT EVALUATED | NOT EVALUATED | Only You Know | -1 | SAFE 4 | Let It Happen (Tame Impala) | none | -3.9% | 0.0 | none |
-| [Play](audio/vb-151.m4a) | NOT EVALUATED | NOT EVALUATED | Only You Know | -1 | ALT 1 | Strings (The Appleseed Cast) | -1 | -7.0% | 0.0 | none |
-| [Play](audio/vb-152.m4a) | NOT EVALUATED | NOT EVALUATED | Only You Know | -1 | ALT 2 | So Far So (Shiner) | -1 | -7.5% | 0.0 | none |
-| [Play](audio/vb-154.m4a) | NOT EVALUATED | NOT EVALUATED | Finale | -1 | SAFE 1 | One More Hour (Tame Impala) | none | -3.9% | 0.0 | none |
-| [Play](audio/vb-155.m4a) | NOT EVALUATED | NOT EVALUATED | Finale | -1 | COLOR 1 | 128 Keys Bside (Hooray For Earth) | none | -6.2% | 0.0 | none |
-| [Play](audio/vb-156.m4a) | NOT EVALUATED | NOT EVALUATED | Finale | -1 | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -7.6% | 0.0 | none |
-| [Play](audio/vb-157.m4a) | NOT EVALUATED | NOT EVALUATED | Finale | -1 | ALT 2 | Airs (Hooray For Earth) | +1 | -7.7% | 0.0 | none |
-| [Play](audio/vb-159.m4a) | NOT EVALUATED | NOT EVALUATED | Is It True | -1 | SAFE 1 | One More Hour (Tame Impala) | none | -3.9% | 0.0 | none |
-| [Play](audio/vb-160.m4a) | NOT EVALUATED | NOT EVALUATED | Is It True | -1 | SAFE 2 | Convict (The Appleseed Cast) | none | -0.0% | 0.0 | none |
-| [Play](audio/vb-162.m4a) | NOT EVALUATED | NOT EVALUATED | Lost In Yesterday | -2 | SAFE 1 | Sunset (Beach House) | none | 0.0% | 0.0 | none |
-| [Play](audio/vb-163.m4a) | NOT EVALUATED | NOT EVALUATED | Lost In Yesterday | -2 | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -7.6% | 0.0 | none |
-| [Play](audio/vb-165.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Happen | none | ALT 1 | Finale (Beach House) | -1 | 1.9% | 0.0 | none |
-| [Play](audio/vb-166.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Happen | none | ALT 2 | The Alligator (Shiner) | -1 | 2.0% | 0.0 | none |
-| [Play](audio/vb-167.m4a) | NOT EVALUATED | NOT EVALUATED | Let It Happen | none | ALT 3 | Rooms And Gardens (The Appleseed Cast) | -1 | -5.8% | 0.0 | none |
-| [Play](audio/vb-169.m4a) | NOT EVALUATED | NOT EVALUATED | The Noose | none | COLOR 1 | On Reflection (The Appleseed Cast) | none | -7.9% | 0.0 | none |
-| [Play](audio/vb-170.m4a) | NOT EVALUATED | NOT EVALUATED | The Noose | none | COLOR 2 | One More Year (Tame Impala) | none | 7.2% | 0.0 | none |
-| [Play](audio/vb-172.m4a) | NOT EVALUATED | NOT EVALUATED | The Outsider | none | SAFE 1 | Airs (Hooray For Earth) | none | -5.9% | 0.0 | none |
-| [Play](audio/vb-173.m4a) | NOT EVALUATED | NOT EVALUATED | The Outsider | none | SAFE 2 | Glimmer (Tame Impala) | none | 3.7% | 0.0 | none |
-| [Play](audio/vb-174.m4a) | NOT EVALUATED | NOT EVALUATED | The Outsider | none | COLOR 1 | Lost In Yesterday (Tame Impala) | none | 0.2% | 0.0 | flat 3rd and flat 3rd |
-| [Play](audio/vb-175.m4a) | NOT EVALUATED | NOT EVALUATED | The Outsider | none | ALT 1 | Finale (Beach House) | +1 | 1.9% | 0.0 | none |
-| [Play](audio/vb-177.m4a) | NOT EVALUATED | NOT EVALUATED | Happiness | none | COLOR 1 | Let It Happen (Tame Impala) | none | -2.2% | 0.0 | none |
-| [Play](audio/vb-178.m4a) | NOT EVALUATED | NOT EVALUATED | Happiness | none | ALT 1 | Sentence (The Appleseed Cast) | -1 | -3.0% | 0.0 | none |
-| [Play](audio/vb-179.m4a) | NOT EVALUATED | NOT EVALUATED | Happiness | none | ALT 2 | Finale (Beach House) | -1 | 1.9% | 0.0 | none |
-| [Play](audio/vb-181.m4a) | NOT EVALUATED | NOT EVALUATED | Nude | none | SAFE 1 | One More Hour (Tame Impala) | none | -0.7% | 0.0 | none |
-| [Play](audio/vb-182.m4a) | NOT EVALUATED | NOT EVALUATED | Nude | none | COLOR 1 | 128 Keys Bside (Hooray For Earth) | none | -3.2% | 0.0 | none |
-| [Play](audio/vb-183.m4a) | NOT EVALUATED | NOT EVALUATED | Nude | none | ALT 1 | The Alligator (Shiner) | -1 | 3.4% | 0.0 | none |
-| [Play](audio/vb-184.m4a) | NOT EVALUATED | NOT EVALUATED | Nude | none | ALT 2 | Somewhere Else (Hooray For Earth) | +1 | -3.9% | 0.0 | none |
-| [Play](audio/vb-185.m4a) | NOT EVALUATED | NOT EVALUATED | Nude | none | ALT 3 | Rooms And Gardens (The Appleseed Cast) | -1 | -4.5% | 0.0 | none |
-| [Play](audio/vb-187.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | SAFE 1 | 128 Keys Bside (Hooray For Earth) | none | -3.1% | 0.0 | none |
-| [Play](audio/vb-188.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | SAFE 2 | Convict (The Appleseed Cast) | none | 3.3% | 0.0 | none |
-| [Play](audio/vb-189.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | SAFE 3 | Let It Happen (Tame Impala) | none | -0.7% | 0.0 | none |
-| [Play](audio/vb-190.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -4.5% | 0.0 | none |
-| [Play](audio/vb-191.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | ALT 2 | Is It True (Tame Impala) | -1 | 5.1% | 0.0 | none |
-| [Play](audio/vb-192.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | ALT 3 | Only You Know (Beach House) | -1 | 2.6% | 0.0 | none |
-| [Play](audio/vb-193.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | ALT 4 | Monster Love (Goldfrapp) | -1 | -1.4% | 0.0 | none |
-| [Play](audio/vb-194.m4a) | NOT EVALUATED | NOT EVALUATED | Sunset | none | ALT 5 | The Lucid Dream (The Life and Times) | +1 | -5.9% | 0.0 | none |
-| [Play](audio/vb-196.m4a) | NOT EVALUATED | NOT EVALUATED | The Lucid Dream | none | SAFE 1 | So Far So (Shiner) | none | 1.7% | 0.0 | none |
+| Listen | Harmony check | Bed | Music shift (half steps) | Bank | Vocal | Vocal shift | Vocal stretch | Older clash number, per 100 notes | Flats made |
+|---|---|---|---|---|---|---|---|---|---|
+| [Play](audio/vb-002.m4a) | INCONCLUSIVE: 17 of 21 notes judged, no clash found, 6 not settled. Why not verified: the chord is a weak reading under 53% of the notes, and 6 of 17 notes could not be settled. | Instant Destiny | +2 | SAFE 1 | A Chorus Of Crickets (The Life and Times) | none | -6.5% | 0.0 | none |
+| [Play](audio/vb-003.m4a) | INCONCLUSIVE: 10 of 15 notes judged, no clash found, 1 not settled. Why not verified: only 27% of the singing gave a readable pitch, and the chord is a weak reading under 70% of the notes. | Instant Destiny | +2 | SAFE 2 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
+| [Play](audio/vb-004.m4a) | NOT EVALUATED | Instant Destiny | +2 | SAFE 3 | Cathedral Rings (The Appleseed Cast) | none | 3.2% | 0.0 | none |
+| [Play](audio/vb-005.m4a) | NOT EVALUATED | Instant Destiny | +2 | SAFE 4 | Running Redlights (The Life and Times) | none | -1.2% | 3.3 | none |
+| [Play](audio/vb-006.m4a) | NOT EVALUATED | Instant Destiny | +2 | SAFE 5 | Reaction (The Appleseed Cast) | none | 1.1% | 0.0 | none |
+| [Play](audio/vb-007.m4a) | NOT EVALUATED | Instant Destiny | +2 | ALT 1 | Forever Longing The Golden Sunsets (The Appleseed Cast) | +1 | 3.3% | 0.0 | none |
+| [Play](audio/vb-008.m4a) | NOT EVALUATED | Instant Destiny | +2 | ALT 2 | Clowns (Goldfrapp) | -1 | 2.8% | 3.1 | none |
+| [Play](audio/vb-010.m4a) | NOT EVALUATED | Let It Eat | none | SAFE 1 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
+| [Play](audio/vb-011.m4a) | NOT EVALUATED | Let It Eat | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | -3.2% | 0.0 | none |
+| [Play](audio/vb-012.m4a) | NOT EVALUATED | Let It Eat | none | SAFE 3 | Reaction (The Appleseed Cast) | none | 1.1% | 0.0 | none |
+| [Play](audio/vb-013.m4a) | NOT EVALUATED | Let It Eat | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| [Play](audio/vb-015.m4a) | NOT EVALUATED | Coat of Arms | +2 | SAFE 1 | Secret (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| [Play](audio/vb-016.m4a) | NOT EVALUATED | Coat of Arms | +2 | SAFE 2 | Tell Me Yeah (Freeway) | none | 2.2% | 0.0 | none |
+| [Play](audio/vb-017.m4a) | NOT EVALUATED | Coat of Arms | +2 | SAFE 3 | A Tree For Trials (The Appleseed Cast) | none | -3.2% | 0.0 | none |
+| [Play](audio/vb-018.m4a) | NOT EVALUATED | Coat of Arms | +2 | ALT 1 | 30 Degrees 3 Am (The Appleseed Cast) | -1 | -0.5% | 0.0 | none |
+| [Play](audio/vb-020.m4a) | NOT EVALUATED | Today | none | SAFE 1 | New Romance (Beach House) | none | -3.0% | 0.0 | none |
+| [Play](audio/vb-021.m4a) | NOT EVALUATED | Today | none | SAFE 2 | Cologne Cerrone Houdini (Goldfrapp) | none | 3.9% | 0.0 | none |
+| [Play](audio/vb-022.m4a) | NOT EVALUATED | Today | none | SAFE 3 | Dull Knives (The Life and Times) | none | 6.6% | 0.0 | none |
+| [Play](audio/vb-023.m4a) | NOT EVALUATED | Today | none | ALT 1 | Reaction (The Appleseed Cast) | +1 | 2.2% | 0.0 | none |
+| [Play](audio/vb-024.m4a) | NOT EVALUATED | Today | none | ALT 2 | Dreams Tonite (Alvvays) | -1 | -3.7% | 0.0 | none |
+| [Play](audio/vb-025.m4a) | NOT EVALUATED | Today | none | ALT 3 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| [Play](audio/vb-026.m4a) | NOT EVALUATED | Today | none | ALT 4 | Cathedral Rings (The Appleseed Cast) | +1 | 3.0% | 0.0 | none |
+| [Play](audio/vb-028.m4a) | NOT EVALUATED | Dull Knives | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| [Play](audio/vb-029.m4a) | NOT EVALUATED | Dull Knives | none | ALT 2 | On Track (Tame Impala) | +1 | -0.7% | 0.0 | none |
+| [Play](audio/vb-031.m4a) | NOT EVALUATED | Shift Your Gaze | none | SAFE 1 | Secret (The Appleseed Cast) | none | -6.7% | 0.0 | none |
+| [Play](audio/vb-032.m4a) | NOT EVALUATED | Shift Your Gaze | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | -4.8% | 0.0 | none |
+| [Play](audio/vb-033.m4a) | NOT EVALUATED | Shift Your Gaze | none | COLOR 1 | Cologne Cerrone Houdini (Goldfrapp) | none | 3.9% | 0.0 | none |
+| [Play](audio/vb-034.m4a) | NOT EVALUATED | Shift Your Gaze | none | COLOR 2 | Coda (The Life and Times) | none | -6.8% | 0.0 | none |
+| [Play](audio/vb-035.m4a) | NOT EVALUATED | Shift Your Gaze | none | ALT 1 | Some People (Goldfrapp) | -1 | -7.6% | 0.0 | none |
+| [Play](audio/vb-036.m4a) | NOT EVALUATED | Shift Your Gaze | none | ALT 2 | Dreams Tonite (Alvvays) | +1 | -3.7% | 0.0 | none |
+| [Play](audio/vb-038.m4a) | NOT EVALUATED | Jigsaw Falling Into Place | none | COLOR 1 | Reaction (The Appleseed Cast) | none | 4.8% | 3.4 | none |
+| [Play](audio/vb-039.m4a) | NOT EVALUATED | Jigsaw Falling Into Place | none | COLOR 2 | Keys (Hooray For Earth) | none | -6.3% | 0.0 | none |
+| [Play](audio/vb-040.m4a) | NOT EVALUATED | Jigsaw Falling Into Place | none | ALT 1 | Instant Destiny (Tame Impala) | -1 | -1.2% | 0.0 | none |
+| [Play](audio/vb-041.m4a) | NOT EVALUATED | Jigsaw Falling Into Place | none | ALT 2 | Cologne Cerrone Houdini (Goldfrapp) | -1 | 6.5% | 0.0 | none |
+| [Play](audio/vb-042.m4a) | NOT EVALUATED | Jigsaw Falling Into Place | none | ALT 3 | A Tree For Trials (The Appleseed Cast) | -1 | -2.4% | 0.0 | none |
+| [Play](audio/vb-044.m4a) | NOT EVALUATED | On Track | none | SAFE 1 | Dreams Tonite (Alvvays) | none | -1.3% | 0.0 | none |
+| [Play](audio/vb-045.m4a) | NOT EVALUATED | On Track | none | SAFE 2 | What D You Let Go Racy Lost (Hooray For Earth) | none | 1.1% | 0.0 | none |
+| [Play](audio/vb-046.m4a) | NOT EVALUATED | On Track | none | COLOR 1 | Cathedral Rings (The Appleseed Cast) | none | 5.9% | 0.0 | none |
+| [Play](audio/vb-047.m4a) | NOT EVALUATED | On Track | none | ALT 1 | A Chorus Of Crickets (The Life and Times) | +1 | -2.5% | 0.0 | none |
+| [Play](audio/vb-048.m4a) | NOT EVALUATED | On Track | none | ALT 2 | Some People (Goldfrapp) | -1 | -5.3% | 0.0 | none |
+| [Play](audio/vb-050.m4a) | NOT EVALUATED | Old Souls | none | COLOR 1 | Tragic Boogie (The Life and Times) | none | -2.5% | 0.0 | none |
+| [Play](audio/vb-051.m4a) | NOT EVALUATED | Old Souls | none | COLOR 2 | Secret (The Appleseed Cast) | none | -7.2% | 0.0 | none |
+| [Play](audio/vb-052.m4a) | NOT EVALUATED | Old Souls | none | COLOR 3 | Dreams Tonite (Alvvays) | none | -1.3% | 0.0 | none |
+| [Play](audio/vb-053.m4a) | NOT EVALUATED | Old Souls | none | ALT 1 | Shift Your Gaze (The Life and Times) | -1 | 2.6% | 0.0 | none |
+| [Play](audio/vb-054.m4a) | NOT EVALUATED | Old Souls | none | ALT 2 | Coda (The Life and Times) | -1 | -3.8% | 0.0 | none |
+| [Play](audio/vb-055.m4a) | NOT EVALUATED | Old Souls | none | ALT 3 | Cologne Cerrone Houdini (Goldfrapp) | -1 | 6.5% | 0.0 | none |
+| [Play](audio/vb-057.m4a) | NOT EVALUATED | All I Need | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
+| [Play](audio/vb-058.m4a) | NOT EVALUATED | All I Need | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| [Play](audio/vb-059.m4a) | NOT EVALUATED | All I Need | none | SAFE 3 | Tragic Boogie (The Life and Times) | none | -0.0% | 0.0 | none |
+| [Play](audio/vb-060.m4a) | NOT EVALUATED | All I Need | none | COLOR 1 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| [Play](audio/vb-061.m4a) | NOT EVALUATED | All I Need | none | COLOR 2 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
+| [Play](audio/vb-062.m4a) | NOT EVALUATED | All I Need | none | ALT 1 | Some People (Goldfrapp) | -1 | -4.5% | 0.0 | none |
+| [Play](audio/vb-063.m4a) | NOT EVALUATED | All I Need | none | ALT 2 | What D You Let Go Racy Lost (Hooray For Earth) | +1 | 3.7% | 0.0 | none |
+| [Play](audio/vb-065.m4a) | NOT EVALUATED | Over and Over | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
+| [Play](audio/vb-066.m4a) | NOT EVALUATED | Over and Over | none | SAFE 2 | Running Redlights (The Life and Times) | none | 3.9% | 3.3 | none |
+| [Play](audio/vb-067.m4a) | NOT EVALUATED | Over and Over | none | SAFE 3 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| [Play](audio/vb-068.m4a) | NOT EVALUATED | Over and Over | none | SAFE 4 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| [Play](audio/vb-069.m4a) | NOT EVALUATED | Over and Over | none | SAFE 5 | Tragic Boogie (The Life and Times) | none | -0.0% | 0.0 | none |
+| [Play](audio/vb-070.m4a) | NOT EVALUATED | Over and Over | none | ALT 1 | Blind Man's Arrow (The Appleseed Cast) | +1 | -6.9% | 0.0 | none |
+| [Play](audio/vb-071.m4a) | NOT EVALUATED | Over and Over | none | ALT 2 | Some People (Goldfrapp) | -1 | -4.5% | 0.0 | none |
+| [Play](audio/vb-072.m4a) | NOT EVALUATED | Over and Over | none | ALT 3 | Dreams Tonite (Alvvays) | +1 | 1.3% | 3.3 | none |
+| [Play](audio/vb-074.m4a) | NOT EVALUATED | Hummer | none | SAFE 1 | Reaction (The Appleseed Cast) | none | 6.3% | 0.0 | none |
+| [Play](audio/vb-075.m4a) | NOT EVALUATED | Hummer | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| [Play](audio/vb-076.m4a) | NOT EVALUATED | Hummer | none | SAFE 3 | Mile Marker (The Appleseed Cast) | none | -6.6% | 0.0 | none |
+| [Play](audio/vb-077.m4a) | NOT EVALUATED | Hummer | none | SAFE 4 | Keys (Hooray For Earth) | none | -4.0% | 4.5 | none |
+| [Play](audio/vb-078.m4a) | NOT EVALUATED | Hummer | none | SAFE 5 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
+| [Play](audio/vb-079.m4a) | NOT EVALUATED | Hummer | none | COLOR 1 | Over And Over (Beach House) | none | -3.5% | 0.0 | none |
+| [Play](audio/vb-080.m4a) | NOT EVALUATED | Hummer | none | ALT 1 | New Romance (Beach House) | -1 | 1.9% | 0.0 | none |
+| [Play](audio/vb-082.m4a) | NOT EVALUATED | Charlotte St. | none | SAFE 1 | Secret (The Appleseed Cast) | none | -5.0% | 0.0 | none |
+| [Play](audio/vb-083.m4a) | NOT EVALUATED | Charlotte St. | none | SAFE 2 | Tell Me Yeah (Freeway) | none | 7.5% | 0.0 | none |
+| [Play](audio/vb-084.m4a) | NOT EVALUATED | Charlotte St. | none | SAFE 3 | Catching Crumbs (The Life and Times) | none | -3.8% | 0.0 | none |
+| [Play](audio/vb-085.m4a) | NOT EVALUATED | Charlotte St. | none | SAFE 4 | Mile Marker (The Appleseed Cast) | none | -6.5% | 0.0 | none |
+| [Play](audio/vb-086.m4a) | NOT EVALUATED | Charlotte St. | none | SAFE 5 | A Tree For Trials (The Appleseed Cast) | none | 1.7% | 0.0 | none |
+| [Play](audio/vb-088.m4a) | NOT EVALUATED | Thrill Ride | none | COLOR 1 | Secret (The Appleseed Cast) | none | 0.6% | 0.0 | none |
+| [Play](audio/vb-089.m4a) | NOT EVALUATED | Thrill Ride | none | COLOR 2 | Mile Marker (The Appleseed Cast) | none | -3.0% | 0.0 | none |
+| [Play](audio/vb-090.m4a) | NOT EVALUATED | Thrill Ride | none | ALT 1 | Some People (Goldfrapp) | -1 | 0.8% | 0.0 | none |
+| [Play](audio/vb-091.m4a) | NOT EVALUATED | Thrill Ride | none | ALT 2 | What D You Let Go Racy Lost (Hooray For Earth) | +1 | 7.5% | 0.0 | none |
+| [Play](audio/vb-093.m4a) | NOT EVALUATED | Mea Culpa | none | SAFE 1 | Mile Marker (The Appleseed Cast) | none | -2.4% | 0.0 | none |
+| [Play](audio/vb-094.m4a) | NOT EVALUATED | Mea Culpa | none | SAFE 2 | Secret (The Appleseed Cast) | none | -1.5% | 0.0 | none |
+| [Play](audio/vb-095.m4a) | NOT EVALUATED | Mea Culpa | none | ALT 1 | Dreams Tonite (Alvvays) | +1 | 4.9% | 0.0 | none |
+| [Play](audio/vb-096.m4a) | NOT EVALUATED | Mea Culpa | none | ALT 2 | Masquerade (Beach House) | -1 | -6.4% | 0.0 | none |
+| [Play](audio/vb-097.m4a) | NOT EVALUATED | Mea Culpa | none | ALT 3 | Keys (Hooray For Earth) | +1 | -0.4% | 0.0 | none |
+| [Play](audio/vb-099.m4a) | NOT EVALUATED | Tragic Boogie | none | SAFE 1 | A Chorus Of Crickets (The Life and Times) | none | 3.6% | 0.0 | none |
+| [Play](audio/vb-100.m4a) | NOT EVALUATED | Tragic Boogie | none | SAFE 2 | Mile Marker (The Appleseed Cast) | none | -3.2% | 0.0 | none |
+| [Play](audio/vb-101.m4a) | NOT EVALUATED | Tragic Boogie | none | SAFE 3 | Runaway (Beach House) | none | -3.1% | 0.0 | none |
+| [Play](audio/vb-102.m4a) | NOT EVALUATED | Tragic Boogie | none | SAFE 4 | Over And Over (Beach House) | none | 0.0% | 0.0 | none |
+| [Play](audio/vb-103.m4a) | NOT EVALUATED | Tragic Boogie | none | SAFE 5 | Keys (Hooray For Earth) | none | -0.4% | 0.0 | none |
+| [Play](audio/vb-104.m4a) | NOT EVALUATED | Tragic Boogie | none | ALT 1 | Blind Man's Arrow (The Appleseed Cast) | +1 | -3.5% | 0.0 | none |
+| [Play](audio/vb-106.m4a) | NOT EVALUATED | Bodysnatchers | none | SAFE 1 | Secret (The Appleseed Cast) | none | 1.0% | 0.0 | none |
+| [Play](audio/vb-107.m4a) | NOT EVALUATED | Bodysnatchers | none | COLOR 1 | Mea Culpa (The Life and Times) | none | -3.5% | 0.0 | none |
+| [Play](audio/vb-109.m4a) | NOT EVALUATED | Coda | none | SAFE 1 | Runaway (Beach House) | none | -3.1% | 0.0 | none |
+| [Play](audio/vb-110.m4a) | NOT EVALUATED | Coda | none | SAFE 2 | A Tree For Trials (The Appleseed Cast) | none | 3.8% | 0.0 | none |
+| [Play](audio/vb-111.m4a) | NOT EVALUATED | Coda | none | SAFE 3 | What D You Let Go Racy Lost (Hooray For Earth) | none | 7.5% | 0.0 | none |
+| [Play](audio/vb-113.m4a) | NOT EVALUATED | Quiet | none | SAFE 1 | Hairy Trees (Goldfrapp) | none | -5.8% | 0.0 | none |
+| [Play](audio/vb-114.m4a) | NOT EVALUATED | Quiet | none | ALT 1 | Borderline (Tame Impala) | -1 | 0.1% | 3.8 | none |
+| [Play](audio/vb-115.m4a) | NOT EVALUATED | Quiet | none | ALT 2 | No Love (Hooray For Earth) | +1 | 3.1% | 0.0 | none |
+| [Play](audio/vb-117.m4a) | NOT EVALUATED | Tomorrow's Dust | none | SAFE 1 | Decline (The Appleseed Cast) | none | -5.8% | 0.0 | none |
+| [Play](audio/vb-118.m4a) | NOT EVALUATED | Tomorrow's Dust | none | ALT 1 | Hairy Trees (Goldfrapp) | +1 | -4.8% | 0.0 | none |
+| [Play](audio/vb-120.m4a) | NOT EVALUATED | One More Year + Lullaby | none | ALT 1 | The Alligator (Shiner) | -1 | -2.4% | 0.0 | none |
+| [Play](audio/vb-121.m4a) | NOT EVALUATED | One More Year + Lullaby | none | ALT 2 | A Place In Line (The Appleseed Cast) | +1 | -7.9% | 0.0 | none |
+| [Play](audio/vb-122.m4a) | NOT EVALUATED | One More Year + Lullaby | none | ALT 3 | Last Minute (Hooray For Earth) | -1 | 1.7% | 0.0 | none |
+| [Play](audio/vb-124.m4a) | NOT EVALUATED | One More Year B | none | ALT 1 | Let It Happen (Tame Impala) | -1 | -6.4% | 2.5 | none |
+| [Play](audio/vb-126.m4a) | NOT EVALUATED | Glimmer | none | SAFE 1 | One More Year (Tame Impala) | none | 4.2% | 0.0 | none |
+| [Play](audio/vb-127.m4a) | NOT EVALUATED | Glimmer | none | ALT 1 | Sunset (Beach House) | -1 | -1.0% | 0.0 | none |
+| [Play](audio/vb-129.m4a) | NOT EVALUATED | Cherub Rock | -1 | ALT 1 | Sunset (Beach House) | -1 | -1.0% | 0.0 | none |
+| [Play](audio/vb-130.m4a) | NOT EVALUATED | Cherub Rock | -1 | ALT 2 | Convict (The Appleseed Cast) | -1 | -1.0% | 0.0 | none |
+| [Play](audio/vb-132.m4a) | NOT EVALUATED | Blue | +1 | COLOR 1 | Lost In Yesterday (Tame Impala) | none | -2.7% | 0.0 | flat 3rd |
+| [Play](audio/vb-133.m4a) | NOT EVALUATED | Blue | +1 | ALT 1 | Bringing Us Closer Together (Hooray For Earth) | -1 | -1.0% | 2.8 | none |
+| [Play](audio/vb-134.m4a) | NOT EVALUATED | Blue | +1 | ALT 2 | Convict (The Appleseed Cast) | -1 | -1.0% | 0.0 | none |
+| [Play](audio/vb-136.m4a) | NOT EVALUATED | Crimes alt | -1 | COLOR 1 | Glimmer (Tame Impala) | none | 0.7% | 0.0 | none |
+| [Play](audio/vb-137.m4a) | NOT EVALUATED | Crimes alt | -1 | COLOR 2 | Lost In Yesterday (Tame Impala) | none | -2.6% | 0.0 | flat 3rd |
+| [Play](audio/vb-138.m4a) | NOT EVALUATED | Crimes alt | -1 | COLOR 3 | Sails (Hooray For Earth) | none | 5.1% | 0.0 | none |
+| [Play](audio/vb-139.m4a) | NOT EVALUATED | Crimes alt | -1 | ALT 1 | A Place In Line (The Appleseed Cast) | +1 | -6.4% | 0.0 | none |
+| [Play](audio/vb-141.m4a) | NOT EVALUATED | Gravity | none | COLOR 1 | Sunset (Beach House) | none | -0.9% | 0.0 | none |
+| [Play](audio/vb-142.m4a) | NOT EVALUATED | Gravity | none | COLOR 2 | Bringing Us Closer Together (Hooray For Earth) | none | -0.9% | 0.0 | none |
+| [Play](audio/vb-143.m4a) | NOT EVALUATED | Gravity | none | COLOR 3 | Let It Happen (Tame Impala) | none | -4.8% | 0.0 | none |
+| [Play](audio/vb-144.m4a) | NOT EVALUATED | Gravity | none | ALT 1 | Strings (The Appleseed Cast) | -1 | -7.8% | 0.0 | none |
+| [Play](audio/vb-145.m4a) | NOT EVALUATED | Gravity | none | ALT 2 | Only You Know (Beach House) | -1 | -1.5% | 0.0 | none |
+| [Play](audio/vb-147.m4a) | NOT EVALUATED | Only You Know | -1 | SAFE 1 | Sunset (Beach House) | none | -0.0% | 0.0 | none |
+| [Play](audio/vb-148.m4a) | NOT EVALUATED | Only You Know | -1 | SAFE 2 | Last Minute (Hooray For Earth) | none | 4.4% | 3.1 | none |
+| [Play](audio/vb-149.m4a) | NOT EVALUATED | Only You Know | -1 | SAFE 3 | Convict (The Appleseed Cast) | none | -0.0% | 0.0 | none |
+| [Play](audio/vb-150.m4a) | NOT EVALUATED | Only You Know | -1 | SAFE 4 | Let It Happen (Tame Impala) | none | -3.9% | 0.0 | none |
+| [Play](audio/vb-151.m4a) | NOT EVALUATED | Only You Know | -1 | ALT 1 | Strings (The Appleseed Cast) | -1 | -7.0% | 0.0 | none |
+| [Play](audio/vb-152.m4a) | NOT EVALUATED | Only You Know | -1 | ALT 2 | So Far So (Shiner) | -1 | -7.5% | 0.0 | none |
+| [Play](audio/vb-154.m4a) | NOT EVALUATED | Finale | -1 | SAFE 1 | One More Hour (Tame Impala) | none | -3.9% | 0.0 | none |
+| [Play](audio/vb-155.m4a) | NOT EVALUATED | Finale | -1 | COLOR 1 | 128 Keys Bside (Hooray For Earth) | none | -6.2% | 0.0 | none |
+| [Play](audio/vb-156.m4a) | NOT EVALUATED | Finale | -1 | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -7.6% | 0.0 | none |
+| [Play](audio/vb-157.m4a) | NOT EVALUATED | Finale | -1 | ALT 2 | Airs (Hooray For Earth) | +1 | -7.7% | 0.0 | none |
+| [Play](audio/vb-159.m4a) | NOT EVALUATED | Is It True | -1 | SAFE 1 | One More Hour (Tame Impala) | none | -3.9% | 0.0 | none |
+| [Play](audio/vb-160.m4a) | NOT EVALUATED | Is It True | -1 | SAFE 2 | Convict (The Appleseed Cast) | none | -0.0% | 0.0 | none |
+| [Play](audio/vb-162.m4a) | NOT EVALUATED | Lost In Yesterday | -2 | SAFE 1 | Sunset (Beach House) | none | 0.0% | 0.0 | none |
+| [Play](audio/vb-163.m4a) | NOT EVALUATED | Lost In Yesterday | -2 | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -7.6% | 0.0 | none |
+| [Play](audio/vb-165.m4a) | NOT EVALUATED | Let It Happen | none | ALT 1 | Finale (Beach House) | -1 | 1.9% | 0.0 | none |
+| [Play](audio/vb-166.m4a) | NOT EVALUATED | Let It Happen | none | ALT 2 | The Alligator (Shiner) | -1 | 2.0% | 0.0 | none |
+| [Play](audio/vb-167.m4a) | NOT EVALUATED | Let It Happen | none | ALT 3 | Rooms And Gardens (The Appleseed Cast) | -1 | -5.8% | 0.0 | none |
+| [Play](audio/vb-169.m4a) | NOT EVALUATED | The Noose | none | COLOR 1 | On Reflection (The Appleseed Cast) | none | -7.9% | 0.0 | none |
+| [Play](audio/vb-170.m4a) | NOT EVALUATED | The Noose | none | COLOR 2 | One More Year (Tame Impala) | none | 7.2% | 0.0 | none |
+| [Play](audio/vb-172.m4a) | NOT EVALUATED | The Outsider | none | SAFE 1 | Airs (Hooray For Earth) | none | -5.9% | 0.0 | none |
+| [Play](audio/vb-173.m4a) | NOT EVALUATED | The Outsider | none | SAFE 2 | Glimmer (Tame Impala) | none | 3.7% | 0.0 | none |
+| [Play](audio/vb-174.m4a) | NOT EVALUATED | The Outsider | none | COLOR 1 | Lost In Yesterday (Tame Impala) | none | 0.2% | 0.0 | flat 3rd and flat 3rd |
+| [Play](audio/vb-175.m4a) | NOT EVALUATED | The Outsider | none | ALT 1 | Finale (Beach House) | +1 | 1.9% | 0.0 | none |
+| [Play](audio/vb-177.m4a) | NOT EVALUATED | Happiness | none | COLOR 1 | Let It Happen (Tame Impala) | none | -2.2% | 0.0 | none |
+| [Play](audio/vb-178.m4a) | NOT EVALUATED | Happiness | none | ALT 1 | Sentence (The Appleseed Cast) | -1 | -3.0% | 0.0 | none |
+| [Play](audio/vb-179.m4a) | NOT EVALUATED | Happiness | none | ALT 2 | Finale (Beach House) | -1 | 1.9% | 0.0 | none |
+| [Play](audio/vb-181.m4a) | NOT EVALUATED | Nude | none | SAFE 1 | One More Hour (Tame Impala) | none | -0.7% | 0.0 | none |
+| [Play](audio/vb-182.m4a) | NOT EVALUATED | Nude | none | COLOR 1 | 128 Keys Bside (Hooray For Earth) | none | -3.2% | 0.0 | none |
+| [Play](audio/vb-183.m4a) | NOT EVALUATED | Nude | none | ALT 1 | The Alligator (Shiner) | -1 | 3.4% | 0.0 | none |
+| [Play](audio/vb-184.m4a) | NOT EVALUATED | Nude | none | ALT 2 | Somewhere Else (Hooray For Earth) | +1 | -3.9% | 0.0 | none |
+| [Play](audio/vb-185.m4a) | NOT EVALUATED | Nude | none | ALT 3 | Rooms And Gardens (The Appleseed Cast) | -1 | -4.5% | 0.0 | none |
+| [Play](audio/vb-187.m4a) | NOT EVALUATED | Sunset | none | SAFE 1 | 128 Keys Bside (Hooray For Earth) | none | -3.1% | 0.0 | none |
+| [Play](audio/vb-188.m4a) | NOT EVALUATED | Sunset | none | SAFE 2 | Convict (The Appleseed Cast) | none | 3.3% | 0.0 | none |
+| [Play](audio/vb-189.m4a) | NOT EVALUATED | Sunset | none | SAFE 3 | Let It Happen (Tame Impala) | none | -0.7% | 0.0 | none |
+| [Play](audio/vb-190.m4a) | NOT EVALUATED | Sunset | none | ALT 1 | Rooms And Gardens (The Appleseed Cast) | -1 | -4.5% | 0.0 | none |
+| [Play](audio/vb-191.m4a) | NOT EVALUATED | Sunset | none | ALT 2 | Is It True (Tame Impala) | -1 | 5.1% | 0.0 | none |
+| [Play](audio/vb-192.m4a) | NOT EVALUATED | Sunset | none | ALT 3 | Only You Know (Beach House) | -1 | 2.6% | 0.0 | none |
+| [Play](audio/vb-193.m4a) | NOT EVALUATED | Sunset | none | ALT 4 | Monster Love (Goldfrapp) | -1 | -1.4% | 0.0 | none |
+| [Play](audio/vb-194.m4a) | NOT EVALUATED | Sunset | none | ALT 5 | The Lucid Dream (The Life and Times) | +1 | -5.9% | 0.0 | none |
+| [Play](audio/vb-196.m4a) | NOT EVALUATED | The Lucid Dream | none | SAFE 1 | So Far So (Shiner) | none | 1.7% | 0.0 | none |
 
 ## New ready sets, Dec 23
 
