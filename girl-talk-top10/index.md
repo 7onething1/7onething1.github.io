@@ -1,12 +1,14 @@
 # Girl Talk Top 10, December 24
 
+Seven of these ten break your no-MP3 rule: mashups 1, 2, 3, 4, 6, 7 and 8 use at least one recording that came from an MP3. In 5, 9 and 10 at least one recording cannot be traced to its original. None of the ten is proven lossless on both sides. FLAC originals for Finale, Archie, Marry Me, Be Sweet, Hairy Trees, Dreams Tonite, Andromeda and IS THIS A CULT? turned up on December 24, so 4, 5, 9 and 10 can be remade from them.
+
 [Ableton set with samples](https://raw.githubusercontent.com/7onething1/7onething1.github.io/downloads/GT_Top10_v5.zip), [all ten bounces, 24 bit](https://raw.githubusercontent.com/7onething1/7onething1.github.io/downloads/GT_Top10_v5_bounces.zip) and [QC report](qc/)
 
 Music plays on the left channel and the vocal on the right. The page starts at Music +5, the balance you picked on December 16.
 
 ## 1. Charlotte St. over Today
 
-The Life and Times vocal, Smashing Pumpkins music. C Aeolian, 82.7 BPM.
+The Life and Times vocal, Smashing Pumpkins music. C Aeolian, 82.7 BPM. Sources: vocal, lossless original; music, MP3 original.
 
 - The whole vocal is moved +0.16 half steps. The music is at its original pitch.
 - 0:05.5: B3 to C4 over Fmin, clash fix (clashed with the chord)
@@ -17,7 +19,7 @@ The Life and Times vocal, Smashing Pumpkins music. C Aeolian, 82.7 BPM.
 
 ## 2. Tragic Boogie over Old Souls
 
-The Life and Times vocal, The Life and Times music. D Ionian, 80.1 BPM.
+The Life and Times vocal, The Life and Times music. D Ionian, 80.1 BPM. Sources: vocal, MP3 original; music, MP3 original.
 
 - The whole vocal is moved +0.05 half steps. The music is at its original pitch.
 - 0:08.9: E4 to F4 over Gmaj7, clash fix to flat 7th (clashed with the chord)
@@ -28,7 +30,7 @@ The Life and Times vocal, The Life and Times music. D Ionian, 80.1 BPM.
 
 ## 3. Running Redlights over Let It Eat
 
-The Life and Times vocal, The Life and Times music. F Lydian, 77.2 BPM.
+The Life and Times vocal, The Life and Times music. F Lydian, 77.2 BPM. Sources: vocal, lossless original; music, MP3 original.
 
 - The whole vocal is at its original pitch. The music is at its original pitch.
 - 0:21.9: F3 to E3 over Em7, clash fix (clashed with the chord)
@@ -42,7 +44,7 @@ The Life and Times vocal, The Life and Times music. F Lydian, 77.2 BPM.
 
 ## 4. Finale over Archie, Marry Me L1
 
-Beach House vocal, Alvvays music. G Major, 117.1 BPM.
+Beach House vocal, Alvvays music. G Major, 117.1 BPM. Sources: vocal, MP3 original; music, original not traced.
 
 - The whole vocal is at its original pitch. The music is at its original pitch.
 - 0:09.5: B3 to C4 over Amin, created flat 3rd
@@ -55,7 +57,7 @@ Beach House vocal, Alvvays music. G Major, 117.1 BPM.
 
 ## 5. Be Sweet over Hairy Trees L1
 
-Japanese Breakfast vocal, Goldfrapp music. F# Major, 104.1 BPM.
+Japanese Breakfast vocal, Goldfrapp music. F# Major, 104.1 BPM. Sources: vocal, original not traced; music, original not traced.
 
 - The whole vocal is moved -0.98 half steps. The music is at its original pitch.
 - 0:02.8: E4 to Eb4 over Bmaj, clash fix (clashed with the chord)
@@ -68,7 +70,7 @@ Japanese Breakfast vocal, Goldfrapp music. F# Major, 104.1 BPM.
 
 ## 6. Old Souls over Dreams Tonite L2
 
-The Life and Times vocal, Alvvays music. Db Minor, 83.1 BPM.
+The Life and Times vocal, Alvvays music. Db Minor, 83.1 BPM. Sources: vocal, MP3 original; music, original not traced.
 
 - The whole vocal is moved +0.05 half steps. The music is at its original pitch.
 - 0:12.2: F3 to E3 over Amaj, clash fix (clashed with the chord)
@@ -82,7 +84,7 @@ The Life and Times vocal, Alvvays music. Db Minor, 83.1 BPM.
 
 ## 7. Fall of the Angry Clowns over Everybody Wants to Love You (Audiotree Live) L1
 
-The Life and Times vocal, Japanese Breakfast music. G Major, 129.9 BPM.
+The Life and Times vocal, Japanese Breakfast music. G Major, 129.9 BPM. Sources: vocal, MP3 original; music, original not traced.
 
 - The whole vocal is at its original pitch. The music is at its original pitch.
 - 0:13.4: G3 to Gb3 over Bm7, clash fix (clashed with the chord)
@@ -95,7 +97,7 @@ The Life and Times vocal, Japanese Breakfast music. G Major, 129.9 BPM.
 
 ## 8. Let It Happen over Andromeda L1
 
-Tame Impala vocal, Weyes Blood music. E Major, 65.6 BPM.
+Tame Impala vocal, Weyes Blood music. E Major, 65.6 BPM. Sources: vocal, MP3 stem; music, original not traced.
 
 - The whole vocal is at its original pitch. The music is at its original pitch.
 - 0:30.5: Eb4 to E4 over Amaj7, clash fix (clashed with the chord)
@@ -107,7 +109,7 @@ Tame Impala vocal, Weyes Blood music. E Major, 65.6 BPM.
 
 ## 9. Shift Your Gaze over IS THIS A CULT? L2
 
-The Life and Times vocal, Melanie Martinez music. Ab Minor, 73.0 BPM.
+The Life and Times vocal, Melanie Martinez music. Ab Minor, 73.0 BPM. Sources: vocal, lossless original; music, original not traced.
 
 - The whole vocal is moved +0.05 half steps. The music is at its original pitch.
 - 0:05.3: E4 to Eb4 over Abmaj, clash fix (clashed with the chord)
@@ -123,7 +125,7 @@ The Life and Times vocal, Melanie Martinez music. Ab Minor, 73.0 BPM.
 
 ## 10. Hairy Trees over Be Sweet L1
 
-Goldfrapp vocal, Japanese Breakfast music. D Minor, 110.0 BPM.
+Goldfrapp vocal, Japanese Breakfast music. D Minor, 110.0 BPM. Sources: vocal, original not traced; music, original not traced.
 
 - The whole vocal is moved +0.91 half steps. The music is at its original pitch.
 - 0:09.9: Bb4 to A4 over Fmaj7, clash fix (clashed with the chord)

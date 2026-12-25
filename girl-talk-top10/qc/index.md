@@ -1,5 +1,7 @@
 # Girl Talk Top 10 QC report
 
+Seven of these ten break your no-MP3 rule: mashups 1, 2, 3, 4, 6, 7 and 8 use at least one recording that came from an MP3. In 5, 9 and 10 at least one recording cannot be traced to its original. None of the ten is proven lossless on both sides. FLAC originals for Finale, Archie, Marry Me, Be Sweet, Hairy Trees, Dreams Tonite, Andromeda and IS THIS A CULT? turned up on December 24, so 4, 5, 9 and 10 can be remade from them.
+
 ## Result
 
 18 of 18 checks pass. 10 mashups, 367 sung notes checked against the chord playing under each one, 0 clashing notes left, and 14 held notes the chord does not clearly back, listed below. The ranking was set before the last repairs and the lighter EQ. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
@@ -106,20 +108,20 @@ This is what files on this Mac show. MP3 loss cannot be undone by separating aga
 
 | Song | Used as | Stem source |
 |---|---|---|
-| Andromeda L1 | music | origin not recorded; older stem, no lossless copy found |
-| Archie, Marry Me L1 | music | origin not recorded; older stem, no lossless copy found |
-| Be Sweet | vocal | origin not recorded; older stem, no lossless copy found |
-| Be Sweet L1 | music | origin not recorded; older stem, no lossless copy found |
+| Andromeda L1 | music | origin not recorded; older stem |
+| Archie, Marry Me L1 | music | origin not recorded; older stem |
+| Be Sweet | vocal | origin not recorded; older stem |
+| Be Sweet L1 | music | origin not recorded; older stem |
 | Charlotte St. | vocal | separated again on December 15 from a lossless FLAC original |
-| Dreams Tonite L2 | music | origin not recorded; older stem, no lossless copy found |
-| Everybody Wants to Love You (Audiotree Live) L1 | music | origin not recorded; older stem, no lossless copy found |
+| Dreams Tonite L2 | music | origin not recorded; older stem |
+| Everybody Wants to Love You (Audiotree Live) L1 | music | origin not recorded; older stem |
 | Fall of the Angry Clowns | vocal | separated again on December 21 at 24-bit, from an MP3 original, so the MP3 loss is still there |
 | Finale | vocal | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Hairy Trees | vocal | origin not recorded; older stem, no lossless copy found |
-| Hairy Trees L1 | music | origin not recorded; older stem, no lossless copy found |
-| IS THIS A CULT? L2 | music | origin not recorded; older stem, no lossless copy found |
+| Hairy Trees | vocal | origin not recorded; older stem |
+| Hairy Trees L1 | music | origin not recorded; older stem |
+| IS THIS A CULT? L2 | music | origin not recorded; older stem |
 | Let It Eat | music | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
-| Let It Happen | vocal | origin not recorded; older stem, no lossless copy found |
+| Let It Happen | vocal | origin not recorded; older stem |
 | Old Souls | music | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
 | Old Souls | vocal | separated again on December 15 at 24-bit, from an MP3 original, so the MP3 loss is still there |
 | Running Redlights | vocal | separated again on December 15 from a lossless FLAC original |
