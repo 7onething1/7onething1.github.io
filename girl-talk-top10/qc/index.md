@@ -4,7 +4,7 @@ Every recording in this version comes from a lossless original. No MP3 is used a
 
 ## Result
 
-19 of 19 checks pass. 10 mashups, 456 sung notes checked against the chord playing under each one, 0 clashing notes left, and 13 held notes the chord does not clearly back, listed below. The ranking was set before the last repairs and the lighter EQ. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
+19 of 19 checks pass. 10 mashups, 456 sung notes checked against the chord playing under each one, 0 clashing notes left, and 13 held notes the chord does not clearly back, listed below. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
 
 ## Each mashup and its weak spots
 
