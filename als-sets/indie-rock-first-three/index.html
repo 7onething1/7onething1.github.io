@@ -7,9 +7,9 @@
 .wrap{max-width:900px;margin:0 auto;padding:0 16px 80px}a{color:var(--acc)}
 .top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
 .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-#lbl{font-size:22px;font-weight:700;min-width:180px}#lbl.v{color:var(--vox)}#lbl.m{color:var(--mus)}
-input[type=range]{flex:1;min-width:200px;height:34px;accent-color:var(--acc)}
-.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+#lbl{font-size:22px;font-weight:700}#lbl.v{color:var(--vox)}#lbl.m{color:var(--mus)}
+input[type=range]{display:block;width:100%;margin:4px 0 0;height:34px;accent-color:var(--acc)}
+.axis{display:flex;justify-content:space-between;font-size:15px;font-weight:700;margin:0 0 8px}
 button{background:#2b241f;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:15px;cursor:pointer}
 button.on,.chip.sel{background:var(--acc);color:#1a1209;border-color:var(--acc)}
 h1{font-size:30px;line-height:1.2;margin:22px 0 6px}h2{font-size:21px;margin:30px 0 8px}
@@ -30,11 +30,13 @@ blockquote{margin:0;border-left:3px solid var(--acc);padding-left:12px;font-size
 [hidden]{display:none!important}.gap{border-color:#a34b4b}.gap ul{margin:6px 0 0;padding-left:22px}.gap li{margin:8px 0;overflow-wrap:anywhere}
 .nav{display:flex;justify-content:space-between;gap:12px;margin-top:34px;flex-wrap:wrap}
 </style></head><body><div class="wrap">
-<div class="top" data-audio><div class="row"><div id="lbl" class="v">Vocals +3 dB</div><input id="knob" type="range" min="-12" max="12" step="0.5" value="3" aria-label="Balance in decibels, music left, vocals right">
-<button id="solom">Music only</button><button id="solov">Vocals only</button><button id="rst">Reset</button></div>
-<div class="axis"><span>Music +12 dB</span><span>even</span><span>Vocals +12 dB</span></div></div>
+<div class="top" data-audio><div id="lbl" aria-live="polite">Even mix</div>
+<input id="knob" type="range" min="-100" max="100" step="1" value="0" aria-label="Balance, music on the left, vocals on the right">
+<div class="axis"><span>Music</span><span>Even</span><span>Vocals</span></div>
+<div class="row"><button id="solom">Music only</button><button id="rst">Even mix</button><button id="solov">Vocals only</button><button id="ears" aria-pressed="false">Split ears: off</button></div></div>
 <p class="mute" style="margin:14px 0 0"><a href="../index.html">All ALS set pages</a></p>
 <h1 id="h1"></h1><p class="lead" id="diff"></p><p id="facts"></p><p id="live" class="mute" hidden></p><div id="gaps"></div><div id="plain"></div>
+<p class="mute" id="kh" data-audio></p>
 <div class="box" data-audio><div id="now" aria-live="off">Press play. This line shows whose vocal is over whose music.</div>
 <audio id="au" controls preload="none"></audio>
 <div id="tl"><div class="lane" data-k="v" title="Vocals"></div><div class="lane" data-k="m" title="Music"></div><div id="ph"></div></div>
@@ -53,15 +55,20 @@ const $=x=>document.getElementById(x),fm=(x,d)=>Number(x).toFixed(d==null?1:d),m
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const HUE=['#ff8a5c','#5cc8ff','#c9a2ff','#8be08a','#ffd34d','#ff7fb0','#6fe0d0','#d9a066','#9fb4ff','#e6e07a','#ff6b6b','#b0c4b1'];const col=b=>HUE[D.bands.indexOf(b)%HUE.length];
 const GAPS=D.gaps||[],IN=D.inside||[],AUDIO=!!D.files.split_mp3,PN={wav:'WAV',als:'Ableton set (.als)',balance:'Music and vocal balance',bands:'Bands',ask:'The ask'};
-const DISK=location.protocol==='file:',au=$('au'),knob=$('knob'),lbl=$('lbl');let solo=null,ctx=null,g=null,vox=null,sel=null;
-function gains(){const v=parseFloat(knob.value);let m=Math.pow(10,(-v/2)/20),x=Math.pow(10,(v/2)/20);if(solo==='m')x=0;if(solo==='v')m=0;return[m,x]}
-function paint(){const v=parseFloat(knob.value);lbl.textContent=v>0?D.right+' +'+fm(v)+' dB':v<0?D.left+' +'+fm(-v)+' dB':'Even, 0 dB';lbl.className=v>0?'v':v<0?'m':'';$('solom').classList.toggle('on',solo==='m');$('solov').classList.toggle('on',solo==='v');
- const[m,x]=gains(),t=Math.max(m,x,1e-9);if(vox){au.volume=m/t;vox.volume=x/t}if(g){g.m.gain.value=m;g.v.gain.value=x}window.__gains={m,x,top:t}}
-function wire(){if(g)return;ctx=new(window.AudioContext||window.webkitAudioContext)();const s=ctx.createMediaElementSource(au),sp=ctx.createChannelSplitter(2),gm=ctx.createGain(),gv=ctx.createGain(),bus=ctx.createGain(),lim=ctx.createDynamicsCompressor();
- lim.threshold.value=-3;lim.knee.value=0;lim.ratio.value=20;lim.attack.value=.003;lim.release.value=.1;s.connect(sp);sp.connect(gm,0);sp.connect(gv,1);gm.connect(bus);gv.connect(bus);bus.connect(lim);lim.connect(ctx.destination);g={m:gm,v:gv};paint()}
-if(!AUDIO){document.querySelectorAll('[data-audio]').forEach(e=>e.hidden=true)}else if(DISK){au.src=D.files.music;vox=new Audio(D.files.vocals);const sy=()=>{if(Math.abs(vox.currentTime-au.currentTime)>.08)vox.currentTime=au.currentTime};au.addEventListener('seeked',sy);au.addEventListener('timeupdate',sy);au.addEventListener('pause',()=>vox.pause());au.addEventListener('waiting',()=>vox.pause());au.addEventListener('playing',()=>{sy();vox.play().catch(()=>{})})}
+// Same balance knob as the mashup v7 page. The middle is the mix as made. Moving the knob only turns the other side down.
+const DISK=location.protocol==='file:'&&!!D.files.music,au=$('au'),knob=$('knob'),lbl=$('lbl');let ears=false,ctx=null,g=null,vox=null,sel=null;
+const LIFT=D.knob||0,BASE=Math.pow(10,-LIFT/20);// some sets start with the left side this many dB lower, so the vocal can be heard
+function gains(){const v=knob.value/100;return[Math.pow(1-Math.max(0,v),1.5),Math.pow(1-Math.max(0,-v),1.5)]}
+const say=x=>' turned down '+fm(-20*Math.log10(x))+' dB';
+function paint(){const[m,x]=gains();lbl.textContent=m===0?D.right+' only':x===0?D.left+' only':m<1?D.left+say(m):x<1?D.right+say(x):'Even mix';lbl.className=m<1?'v':x<1?'m':'';
+ $('solom').classList.toggle('on',x===0);$('solov').classList.toggle('on',m===0);$('rst').classList.toggle('on',m===1&&x===1);$('ears').classList.toggle('on',ears);$('ears').textContent='Split ears: '+(ears?'on':'off');$('ears').setAttribute('aria-pressed',ears);
+ if(vox){au.volume=m*BASE;vox.volume=x}
+ if(g){const t=ctx.currentTime;g.m.gain.setTargetAtTime(m*BASE,t,.01);g.v.gain.setTargetAtTime(x,t,.01);g.pm.pan.value=ears?-1:0;g.pv.pan.value=ears?1:0;g.out.gain.setTargetAtTime(ears?1:Math.SQRT2,t,.01)}}
+function wire(){if(g)return;ctx=new(window.AudioContext||window.webkitAudioContext)();const s=ctx.createMediaElementSource(au),sp=ctx.createChannelSplitter(2),gm=ctx.createGain(),gv=ctx.createGain(),pm=ctx.createStereoPanner(),pv=ctx.createStereoPanner(),out=ctx.createGain(),lim=ctx.createDynamicsCompressor();
+ lim.threshold.value=-3;lim.knee.value=0;lim.ratio.value=20;lim.attack.value=.003;lim.release.value=.1;s.connect(sp);sp.connect(gm,0);sp.connect(gv,1);gm.connect(pm);gv.connect(pv);pm.connect(out);pv.connect(out);out.connect(lim);lim.connect(ctx.destination);g={m:gm,v:gv,pm,pv,out,lim};paint()}
+if(!AUDIO){document.querySelectorAll('[data-audio]').forEach(e=>e.hidden=true)}else if(DISK){$('ears').hidden=true;au.src=D.files.music;vox=new Audio(D.files.vocals);const sy=()=>{if(Math.abs(vox.currentTime-au.currentTime)>.08)vox.currentTime=au.currentTime};au.addEventListener('seeked',sy);au.addEventListener('timeupdate',sy);au.addEventListener('pause',()=>vox.pause());au.addEventListener('waiting',()=>vox.pause());au.addEventListener('playing',()=>{sy();vox.play().catch(()=>{})})}
 else{if(/^http/.test(D.files.split_mp3))au.crossOrigin='anonymous';au.src=D.files.split_mp3;au.addEventListener('play',()=>{wire();if(ctx.state==='suspended')ctx.resume()})}
-knob.oninput=paint;$('solom').onclick=()=>{solo=solo==='m'?null:'m';paint()};$('solov').onclick=()=>{solo=solo==='v'?null:'v';paint()};$('rst').onclick=()=>{knob.value=D.knob;solo=null;paint()};
+knob.oninput=paint;const put=n=>()=>{knob.value=n;paint()};$('solom').onclick=put(-100);$('rst').onclick=put(0);$('solov').onclick=put(100);$('ears').onclick=()=>{ears=!ears;paint()};
 const seek=t=>{au.currentTime=t;au.play()};window.seek=seek;
 document.querySelectorAll('.lane').forEach(l=>l.onclick=e=>{const r=l.getBoundingClientRect();seek((e.clientX-r.left)/r.width*D.seconds)});
 function list(a){return a.length?[...new Set(a.map(c=>esc(c.song)+' ('+esc(c.band)+')'))].join(', '):'none'}
@@ -85,6 +92,8 @@ $('rg').innerHTML='<tr><th>What</th><th>Value</th><th>How we know</th></tr>'+D.n
 $('faults').innerHTML=D.faults.length?'<h2>Known problems</h2><ul>'+D.faults.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>':'';
 $('ask').textContent=D.ask?D.ask[1]:'Not found';$('askd').textContent=D.ask?D.ask[0]+'. Your words. Which set goes with which ask was matched by date, so that link is a guess.':'I searched the chats on this Mac and did not find the message that asked for this.';
 $('nav').innerHTML=(D.prev?'<a href="../'+D.prev[0]+'/index.html">Back: '+esc(D.prev[1])+'</a>':'<span></span>')+(D.next?'<a href="../'+D.next[0]+'/index.html">Next: '+esc(D.next[1])+'</a>':'');
-$('solom').textContent=D.left+' only';$('solov').textContent=D.right+' only';document.querySelector('.axis').innerHTML='<span>'+D.left+' +12 dB</span><span>even</span><span>'+D.right+' +12 dB</span>';
-knob.value=D.knob;draw();paint();
+$('solom').textContent=D.left+' only';$('solov').textContent=D.right+' only';document.querySelector('.axis').innerHTML='<span>'+D.left+'</span><span>Even</span><span>'+D.right+'</span>';
+knob.setAttribute('aria-label','Balance, '+D.left.toLowerCase()+' on the left, '+D.right.toLowerCase()+' on the right');
+$('kh').textContent='Slide left to turn the '+D.right.toLowerCase()+' down. Slide right to turn the '+D.left.toLowerCase()+' down.'+(D.left==='Music'?' Drums count as music.':'')+(LIFT?' In the middle, the '+D.left.toLowerCase()+' already sits '+LIFT+' dB lower so the '+D.right.toLowerCase()+' can be heard.':'')+(DISK?'':' Split ears puts '+D.left.toLowerCase()+' in your left ear and '+D.right.toLowerCase()+' in your right.');
+knob.value=0;draw();paint();
 </script></body></html>
