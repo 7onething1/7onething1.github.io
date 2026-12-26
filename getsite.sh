@@ -178,6 +178,10 @@ touch "$OV/.nojekyll"
 if [ -f "$BUILD_SHELF" ]; then
   python3 "$BUILD_SHELF" >/dev/null || echo "note: shelf page rebuild failed, pushing anyway"
 fi
+BUILD_SITEMAP="$HOME/Projects/drwu-htmls/scripts/build_sitemap.py"
+if [ -f "$BUILD_SITEMAP" ]; then
+  python3 "$BUILD_SITEMAP" || echo "note: sitemap rebuild failed, pushing anyway"
+fi
 
 git add -A
 if git diff --cached --quiet; then
