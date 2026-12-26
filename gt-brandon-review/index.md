@@ -46,3 +46,66 @@ Source rows: GT_REQUIREMENTS_RECORD.json. 32 ready to judge, 9 not ready (yellow
 | R24 | Racks and macros in Live | live_load | Check plugin activation and eight rack controls | `/Users/drwu/Projects/_outputs/girl-talk-sets/build_lane_2026-12-25/sets/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12_r13_musiconly_bybed_r1225b.als` |
 | R25 | APC40 and performance | apc40 | Verify APC40 clip, scene and macro mapping | `/Users/drwu/Projects/_outputs/girl-talk-sets/build_lane_2026-12-25/sets/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11_killrack_freeze_r1224ban_r1224fix_r1225b.als` |
 | R1224K | Listening verdicts | listen | Replacement vocals for clashing melodies | `/Users/drwu/Projects/drwu-htmls/public/girl-talk-listen/index.html` |
+
+## Audio
+
+Rendered 2026-12-26 by add_review_audio.py, 48 kHz 24-bit, music left, vocal right.
+
+- A scene 1: Sunset (Beach House), 01 | 118.9 BPM | The Outsider bed | Db Phrygian?
+- A scene 14: Let It Happen (Tame Impala), 14 | 118.9 BPM | Crimes bed | E Mixolydian?
+- A scene 18: Sunset (Beach House), 18 | 118.9 BPM | [7-beat] Gravity bed | Db Phrygian?
+- A scene 23: Lost In Yesterday (Tame Impala), 23 | 118.9 BPM | The Outsider bed | Db Phrygian?
+- A scene 29: Lost In Yesterday (Tame Impala), 29 | 118.9 BPM | Crimes bed | E Mixolydian?
+- A scene 87: Sunset (Beach House), 87 | 118.9 BPM | EXP clean loop | Gravity, 28 beats
+- Ab scene 1: Rooms And Gardens (The Appleseed Cast), 01 | 118.8 BPM | [7-beat] Gravity bed | C Phrygian?
+- Ab scene 9: Sunset (Beach House), 09 | 118.8 BPM | Glimmer bed | C Phrygian?
+- Ab scene 22: Lost In Yesterday (Tame Impala), 22 | 118.8 BPM | Cherub Rock bed | Eb Mixolydian?
+- Ab scene 29: Let It Happen (Tame Impala), 29 | 118.8 BPM | Crimes bed | Eb Mixolydian?
+- Ab scene 35: Somewhere Else (Hooray For Earth), 35 | 118.8 BPM | Blue bed | Bb Dorian?
+- Ab scene 38: Sunset (Beach House), 38 | 118.8 BPM | The Outsider bed | C Phrygian?
+- Ab scene 70: Finale (Beach House), 70 | 118.8 BPM | EXP clean loop | Gravity, 28 beats
+- B scene 1: The Politics Of Driving (The Life And Times), 01 | 120 BPM | Crimes bed | Gb Mixolydian?
+- B scene 6: Sunset (Beach House), 06 | 120 BPM | Only You Know bed | B Ionian?
+- B scene 12: One More Hour (Tame Impala), 12 | 120 BPM | Finale bed | B Ionian?
+- B scene 18: Sunset (Beach House), 18 | 120 BPM | Is It True bed | E Lydian?
+- B scene 23: Sunset (Beach House), 23 | 120 BPM | Lost In Yesterday bed | B Ionian?
+- Bb scene 1: Shift Your Gaze (The Life And Times), 001 | 165 BPM | Coat of Arms bed | D Phrygian?
+- Bb scene 23: Shift Your Gaze (The Life And Times), 023 | 165 BPM | Instant Destiny bed | Eb Lydian?
+- Bb scene 48: Shift Your Gaze (The Life And Times), 048 | 165 BPM | New Romance bed | Bb Ionian?
+- Bb scene 76: Posthumous Forgiveness (Tame Impala), 076 | 165 BPM | Instant Destiny bed | Eb Lydian?
+- Bb scene 87: Esp (Beach House), 087 | 131.87 BPM | [12-beat?] [131.87 BPM] The Lucid Dream bed | Eb Lydian?
+- Bb scene 138: The Lucid Dream (The Life And Times), 138 | 131.87 BPM | EXP clean loop | The Lucid Dream, 24 beats at [131.87 BPM]
+- C scene 1: New Romance (Beach House), 01 | 80 BPM | Today bed | A Aeolian?
+- C scene 11: Clowns (Goldfrapp), 11 | 80 BPM | Instant Destiny bed | F Lydian?
+- C scene 16: Shift Your Gaze (The Life And Times), 16 | 80 BPM | Let It Eat bed | F Lydian?
+- C scene 26: Some People (Goldfrapp), 26 | 80 BPM | Old Souls bed | C Ionian?
+- D scene 1: Over And Over (Beach House), 01 | 82 BPM | Weird Fishes bed | E Dorian?
+- D scene 8: Old Souls (The Life And Times), 08 | 82 BPM | Jigsaw Falling Into Place bed | E Dorian?
+- D scene 15: Tragic Boogie (The Life And Times), 15 | 82 BPM | Tragic Boogie bed | D Ionian?
+- D scene 21: Running Redlights (The Life And Times), 21 | 82 BPM | On Track bed | D Ionian?
+- D scene 34: Some People (Goldfrapp), 34 | 82 BPM | Old Souls bed | D Ionian?
+- Db scene 13: One More Hour (Tame Impala), 13 | 117 BPM | One More Year bed | F Phrygian?
+- Db scene 20: Sunset (Beach House), 20 | 117 BPM | Lost In Yesterday B bed | Db Ionian?
+- E scene 1: One More Hour (Tame Impala), 001 | 124 BPM | [12-beat] Nude bed (Ab Phrygian?)
+- E scene 18: Sunset (Beach House), 018 | 124 BPM | Sunset bed (E Ionian?)
+- E scene 28: One More Hour (Tame Impala), 028 | 124 BPM | [7-beat] Gravity bed (Ab Phrygian? | -5 st)
+- E scene 100: One More Hour (Tame Impala), 100 | 124 BPM | EXP clean loop | Nude, 24 beats
+- E scene 101: One More Hour (Tame Impala), 101 | 124 BPM | EXP clean loop | Gravity, 28 beats
+- Eb scene 17: Cologne Cerrone Houdini (Goldfrapp), 17 | 80 BPM | Dull Knives bed | Bb Mixolydian?
+- Eb scene 34: Posthumous Forgiveness (Tame Impala), 34 | 80 BPM | Charlotte St. bed | Eb Ionian?
+- Eb scene 48: Shift Your Gaze (The Life And Times), 48 | 80 BPM | Shift Your Gaze bed | C Aeolian?
+- F scene 1: Over And Over (Beach House), 01 | 87.2 BPM | Thrill Ride bed (G Dorian? | silent stem)
+- F scene 13: A Chorus Of Crickets (The Life And Times), 13 | 87.2 BPM | Mea Culpa bed (F Ionian?)
+- F scene 22: Mea Culpa (The Life And Times), 22 | 87.2 BPM | Tragic Boogie bed (F Ionian?)
+- F scene 32: Some People (Goldfrapp), 32 | 87.2 BPM | Bodysnatchers bed (G Dorian?)
+- F scene 48: Coda (The Life And Times), 48 | 87.2 BPM | Coda bed (C Mixolydian?)
+- G scene 1: Some People (Goldfrapp), 01 | 84.1 BPM | All I Need bed | G Ionian?
+- G scene 12: Over And Over (Beach House), 12 | 84.1 BPM | Over and Over bed | C Lydian?
+- G scene 25: Over And Over (Beach House), 25 | 84.1 BPM | Hummer bed | E Aeolian?
+- G scene 29: Tragic Boogie (The Life And Times), 29 | 84.1 BPM | Charlotte St. bed | E Aeolian?
+- Gb scene 1: Sunset (Beach House), 01 | 122.3 BPM | Let It Happen bed | Gb Ionian?
+- Gb scene 9: The Lucid Dream (The Life And Times), 09 | 122.3 BPM | The Noose bed | Eb Aeolian?
+- Gb scene 17: Lost In Yesterday (Tame Impala), 17 | 122.3 BPM | The Outsider bed | Db Mixolydian?
+- Gb scene 25: Sunset (Beach House), 25 | 122.3 BPM | Only You Know bed | Eb Aeolian?
+- Gb scene 37: Sunset (Beach House), 37 | 122.3 BPM | Happiness bed | B Lydian?
+- Gb scene 62: Finale (Beach House), 62 | 122.3 BPM | EXP clean loop | Gravity, 28 beats

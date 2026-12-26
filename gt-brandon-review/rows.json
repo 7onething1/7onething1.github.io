@@ -63,7 +63,7 @@
   "group": "Racks and macros in Live",
   "previous": [],
   "compare_with": [],
-  "status": "in_progress",
+  "status": "blocked",
   "lane": "midi",
   "acceptance": "Each final's racks have macros 9-16 with MacroMapping tags to device parameters, verified in Live.",
   "not_ready": false
@@ -80,7 +80,7 @@
   "group": "Decisions",
   "previous": [],
   "compare_with": [],
-  "status": "pending",
+  "status": "blocked",
   "lane": "midi",
   "acceptance": "Twelve Relooper preset files, one per genre, exist and load in Live.",
   "not_ready": true
@@ -99,7 +99,7 @@
   "group": "Racks and macros in Live",
   "previous": [],
   "compare_with": [],
-  "status": "pending",
+  "status": "blocked",
   "lane": "midi",
   "acceptance": "Each vocal track carries an enhanced rack with plugin devices and a stock-device fallback branch, and the rack loads without grey devices in Live 11.3.30.",
   "not_ready": true
@@ -184,7 +184,7 @@
   "group": "APC40 and performance",
   "previous": [],
   "compare_with": [],
-  "status": "in_progress",
+  "status": "blocked",
   "lane": "midi",
   "acceptance": "Every Phrase and Chop MidiClip, when played in Live, triggers its assigned sample, verified by a listening or render check.",
   "not_ready": false
@@ -410,7 +410,7 @@
    "/Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15_killrack_freeze_r1224ban.als"
   ],
   "compare_with": [],
-  "status": "in_progress",
+  "status": "blocked",
   "lane": "midi",
   "acceptance": "Finals have per-lane launch quantization, vocal loops set as intended and non-zero KeyMidi APC40 mappings.",
   "not_ready": false
@@ -427,7 +427,7 @@
   "group": "Decisions",
   "previous": [],
   "compare_with": [],
-  "status": "in_progress",
+  "status": "completed",
   "lane": "governance",
   "acceptance": "Every audition claim is either backed by a recorded listening verdict or labelled unverified, and a fraud check precedes any done claim.",
   "not_ready": false
@@ -454,7 +454,7 @@
    "/Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13_killrack_freeze_r1224ban.als"
   ],
   "compare_with": [],
-  "status": "in_progress",
+  "status": "blocked",
   "lane": "midi",
   "acceptance": "GT_FX_01..08 are placed in the finals with 8 mapped macros each, verified in Live.",
   "not_ready": true
