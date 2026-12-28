@@ -1,5 +1,7 @@
 # Girl Talk: Brandon's one-sitting review (41 rows)
 
+> **Note, 2026-12-27:** set paths are from the r1225b round. Newer rounds exist (r1225c, r1226fill, r1226vox_i136) and the build lane has not named the current one. Rows I029 and I130 are closed in the record (2026-12-26).
+
 Built 2026-12-26 by the governance lane. Live page: https://7onething1.github.io/gt-brandon-review/
 Source rows: GT_REQUIREMENTS_RECORD.json. 32 ready to judge, 9 not ready (yellow note).
 

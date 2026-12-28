@@ -726,7 +726,7 @@
   "gap": "Only a 12-04 prototype LAB exists; none was built from the current finals, and its vocals are not confirmed to be the originals.",
   "group": "Old vs new comparisons",
   "previous": [],
-  "status": "in_progress",
+  "status": "completed",
   "lane": "build",
   "acceptance": "A LAB set holds the original vocals and the LIVE set holds the corrected ones, with a comparison available.",
   "not_ready": false
