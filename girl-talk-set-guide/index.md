@@ -1,5 +1,18 @@
 # What's in each Girl Talk set
 
+## New to listen to, December 28
+
+4 WAVs. Music left, vocal right. None approved yet, none opened in Live. Top 10: https://7onething1.github.io/girl-talk-top10/
+
+### Instant Destiny tuning test
+
+Each file plays 8 bars with the music 33 cents lower, then the same 8 bars at 0 cents. Drums are not tuned. These were rendered offline from the set, not by Ableton.
+
+- **Disarm (Smashing Pumpkins) over Instant Destiny (Tame Impala), vocal down 2**: 83 BPM, Not verified. The set labels disagree.. Pitch move: -2 half steps. No note repairs. Untested note by note. The tuning of the music was measured: 0 to -1 cent against concert pitch before the change. Smashing Pumpkins are music only now and the vocal moves 2 half steps, over the 1 limit. [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-id-tuning-1-disarm-minus2st-minus33c-then-0c-split.wav)
+- **Disarm (Smashing Pumpkins) over Instant Destiny (Tame Impala), vocal down 3**: 83 BPM, Not verified. The set labels disagree.. Pitch move: -3 half steps. No note repairs. Untested note by note. The tuning of the music was measured: 0 to -1 cent against concert pitch before the change. Smashing Pumpkins are music only now and the vocal moves 3 half steps, over the 1 limit. [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-id-tuning-2-disarm-minus3st-minus33c-then-0c-split.wav)
+- **All I Need (Radiohead) over Instant Destiny (Tame Impala), vocal down 2**: 83 BPM, Not verified. The set labels disagree.. Pitch move: -2 half steps. No note repairs. Untested note by note. The tuning of the music was measured: 0 to -1 cent against concert pitch before the change. Radiohead are music only now and the vocal moves 2 half steps, over the 1 limit. [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-id-tuning-3-all-i-need-minus2st-minus33c-then-0c-split.wav)
+- **New Romance (Beach House) over Instant Destiny (Tame Impala)**: 83 BPM, Not verified. The set labels disagree.. Pitch move: no change. No note repairs. Untested note by note. The tuning of the music was measured: 0 to -1 cent against concert pitch before the change.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-id-tuning-4-new-romance-0st-minus33c-then-0c-split.wav)
+
 ## What you asked for that is not done
 
 36.2% done, 111 asks still open.
