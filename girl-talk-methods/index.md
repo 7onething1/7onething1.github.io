@@ -2,6 +2,17 @@
 
 Plain-language comparison of the Nov 14 benchmark, the recent regressed method, and the new tools. Facts come from Brandon's project files. Anything unproven is marked unverified.
 
+## What changed since this was written (December 27, 2026)
+- **This page is a record of the work up to December 4.** Tool results, set counts and anything marked pending below were not rechecked on December 27.
+- **How vocals are judged now:** note by note against the chords sounding under them, with judge v2.3. Key labels alone are not enough.
+- **Moving a vocal:** change only a few notes per clip. A whole vocal clip moves one half step at most (Brandon's rule, December 21, for new work).
+- **MP3 sources are not allowed** (Brandon's rule, December 23). No lossless Hooray For Earth copy has been found, so do not use the Hooray For Earth pairings below.
+- **Beds only:** Radiohead, Smashing Pumpkins and A Perfect Circle are used for music, not vocals. Two pairings below use them as vocals and are out of date: rows 6 and 8.
+- **In a run:** at most 2 samples per artist, with no repeated samples.
+- **Portishead:** the note below that no stems exist is out of date. Run Gb uses a Portishead vocal.
+
+[Current runs to play](https://7onething1.github.io/girl-talk-listen/) | [Which vocals fit which beds](https://7onething1.github.io/girl-talk-keyfit/) | [Set guide](https://7onething1.github.io/girl-talk-set-guide/)
+
 ## Short version
 - Original (Nov 14): hand-picked whole sung phrases, tempo and key locked, intentional modal pairings. Brandon liked it.
 - Recent: fixed 32-beat windows picked by a pitch tracker. It grabbed flutes and instrumental stretches.
