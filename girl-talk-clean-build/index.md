@@ -1,4 +1,4 @@
-# Girl Talk: original sets vs recent sets (Dec 23, 2026)
+# Girl Talk: original sets vs recent sets (updated Dec 27, 2026)
 
 Listen: https://7onething1.github.io/girl-talk-review/ . Set guide: https://7onething1.github.io/girl-talk-set-guide/ . Plan reference: https://7onething1.github.io/girl-talk-plan-vs-clean-build/
 
@@ -108,3 +108,26 @@ Beds means instrumental loop rows. Vocals means vocal clips (chop pads left out)
 - In the Db set and its controller copy, the PHRASE track is switched off. It was left as found.
 - Effect racks, their knob mappings, the Relooper presets and the APC40 layout are unfinished.
 - Set Bb has the most note clashes of the 12.
+
+## Update, Dec 27, 2026
+Recounted from the newest file of each set (the filemap sets list). Beds were not rechecked, because the Dec 27 counter counts loop rows another way.
+
+| Set | Newest version | BPM | Vocals | Missing files | Banned-artist vocals | Saved by |
+|---|---|---|---|---|---|---|
+| A | r14_killrack_freeze_r1224ban | 118.9 | 69 | 0 | 0 | Live 11.3.30 |
+| Ab | r14_killrack_freeze_r1224ban | 118.8 | 56 | 0 | 0 | Live 11.3.30 |
+| B | r14_killrack_freeze_r1224ban | 120 | 65 | 0 | 0 | Live 11.3.30 |
+| Bb | r15_killrack_freeze_r1224ban | 165 | 111 | 0 | 0 | Live 11.3.30 |
+| C | r13_killrack_freeze_r1224ban | 80 | 45 | 0 | 0 | Live 11.3.30 |
+| D | r11_r13_musiconly_bybed | 82 | 49 | 0 | 0 | Live 11.3.30 |
+| D APC40 | r11_killrack_freeze_r1224ban | 82 | 49 | 0 | 0 | Live 11.3.30 |
+| Db | r12_r13_musiconly_bybed | 117 | 37 | 0 | 0 | Live 11.3.43 |
+| Db APC40 | r12_killrack_freeze_phraseon_r1224ban | 117 | 37 | 0 | 0 | Live 11.3.43 |
+| E | r16_killrack_freeze_r1224ban | 124 | 69 | 0 | 0 | Live 11.3.30 |
+| Eb | r11_killrack_freeze_r1224ban | 80 | 61 | 0 | 0 | Live 11.3.30 |
+| F | r15_r13_musiconly_bybed | 87.2 | 79 | 0 | 0 | Live 11.3.30 |
+| F APC40 | r15_killrack_freeze_r1224ban | 87.2 | 79 | 0 | 0 | Live 11.3.30 |
+| G | r12_killrack_freeze_r1224ban | 84.1 | 50 | 0 | 0 | Live 11.3.30 |
+| Gb | r10_killrack_freeze_r1224ban | 122.3 | 51 | 0 | 0 | Live 11.3.30 |
+
+The vocal counts match r13 in all 12 keys. The APC40 copies of D, Db and F now carry 0 vocals by Radiohead, Smashing Pumpkins or A Perfect Circle. The 191 empty slots, the sour-note pilot, the Bb clash ranking and the Db PHRASE track were not rechecked.
