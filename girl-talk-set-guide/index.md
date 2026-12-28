@@ -2,11 +2,21 @@
 
 ## New to listen to, December 28
 
-4 WAVs. Music left, vocal right. None approved yet, none opened in Live. Top 10: https://7onething1.github.io/girl-talk-top10/
+9 WAVs. Music left, vocal right. None approved yet, none opened in Live. Top 10: https://7onething1.github.io/girl-talk-top10/
+
+### New mashups from lossless files
+
+Vocal and music were both split from FLAC, and no vocal was moved as a whole. These are offline renders, not Ableton renders.
+
+- **Breaxxbaxx (Land of Talk) over Jigsaw Falling Into Place (Radiohead)**: 82.0 BPM, Gb minor (uncertain). Pitch move: no change. None needed. Clean, 16 notes judged, 0 clashing or off-chord left, 3 ambiguous. Checked by the build chat with judge v2.3.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-r1227-breaxxbaxx-over-jigsaw-falling-into-place.wav)
+- **Sometime (DIIV) over Shift Your Gaze (The Life and Times)**: 80.0 BPM, E minor (uncertain). Pitch move: no change. 0:07.2: B3 to C4 over Cmaj (sung B3 was unsupported chromatic over Cmaj). Corrected, 18 notes judged, 0 clashing or off-chord left, 5 ambiguous. Checked by the build chat with judge v2.3.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-r1227-sometime-over-shift-your-gaze.wav)
+- **Two Ships (Land of Talk) over All I Need (Radiohead)**: 84.1 BPM, E minor (uncertain). Pitch move: no change. 0:08.6: Gb4 to G4 over Cmaj (sung Gb4 was unsupported chromatic over Cmaj). Corrected, 18 notes judged, 0 clashing or off-chord left, 5 ambiguous. Checked by the build chat with judge v2.3.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-r1227-two-ships-over-all-i-need.wav)
+- **A Chorus of Crickets (The Life and Times) over Mea Culpa (The Life and Times)**: 87.2 BPM, G minor (uncertain). Pitch move: no change. 0:02.1: Bb3 to A3 over Fmaj7 (sung Bb3 was objectionable clash over Fmaj7). Corrected, 19 notes judged, 0 clashing or off-chord left, 2 ambiguous. Checked by the build chat with judge v2.3.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-r1227-a-chorus-of-crickets-over-mea-culpa.wav)
+- **Carry The Zero (Frances Quinlan) over Charlotte St. (The Life and Times)**: 84.1 BPM, Db minor (uncertain). Pitch move: no change. 0:05.2: Ab4 to A4 over Gbm7 (b3 of Gbm7 created where the unflattened degree is not sounding and the judge accepts it); 0:07.8: Db4 to D4 over Asus4 (sung Db4 was unsupported chromatic over Asus4); 0:09.8: Db4 to D4 over Gsus2 (sung Db4 was unsupported chromatic over Gsus2). Corrected, 16 notes judged, 0 clashing or off-chord left, 0 ambiguous. Checked by the build chat with judge v2.3.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-r1227-carry-the-zero-over-charlotte-st.wav)
 
 ### Instant Destiny tuning test
 
-Each file plays 8 bars with the music 33 cents lower, then the same 8 bars at 0 cents. Drums are not tuned. These were rendered offline from the set, not by Ableton.
+Each file plays 8 bars with the music 33 cents lower, then the same 8 bars at 0 cents. Drums are not tuned. These were rendered offline from the set, not by Ableton. The Instant Destiny music and vocals trace to MP3s, so these are for judging tuning only.
 
 - **Disarm (Smashing Pumpkins) over Instant Destiny (Tame Impala), vocal down 2**: 83 BPM, Not verified. The set labels disagree.. Pitch move: -2 half steps. No note repairs. Untested note by note. The tuning of the music was measured: 0 to -1 cent against concert pitch before the change. Smashing Pumpkins are music only now and the vocal moves 2 half steps, over the 1 limit. [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-id-tuning-1-disarm-minus2st-minus33c-then-0c-split.wav)
 - **Disarm (Smashing Pumpkins) over Instant Destiny (Tame Impala), vocal down 3**: 83 BPM, Not verified. The set labels disagree.. Pitch move: -3 half steps. No note repairs. Untested note by note. The tuning of the music was measured: 0 to -1 cent against concert pitch before the change. Smashing Pumpkins are music only now and the vocal moves 3 half steps, over the 1 limit. [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-id-tuning-2-disarm-minus3st-minus33c-then-0c-split.wav)
