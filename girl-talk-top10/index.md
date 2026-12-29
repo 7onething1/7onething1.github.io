@@ -131,6 +131,8 @@ Weyes Blood vocal, A Perfect Circle music. Db Minor, 123.9 BPM. Both recordings 
 - 0:14.6: A4 to Ab4 over Dbmin, clash fix (clashed with the chord)
 - 0:24.6: Eb4 to E4 over Dbmin, created flat 3rd
 - INCONCLUSIVE: 0 clashing notes left, 55 of 62 notes checked.
+- Weak spot: A separate check read one held note differently: Eb4 from 0:21.6 to 0:23.2 against an E in the music, with weak pitch confidence. Listen there.
+- Weak spot: The bounce stops without a fade, so you may hear a small click at the end.
 - Weak spot: The harmony check could not finish: 11 of 55 notes could not be settled.
 - Weak spot: The harmony score is low, 6.4 of 30.
 - [Bounce](audio/10_Andromeda_over_Gravity_L1_LR.flac)
