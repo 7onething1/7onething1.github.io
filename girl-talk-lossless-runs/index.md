@@ -1,6 +1,6 @@
 # Girl Talk lossless runs
 
-Three runs rebuilt December 28, 2026. Music left, vocals right. Preliminary: nobody has listened, offline renders, no Ableton set. Every vocal scored 0 clashes per 100 notes, twice.
+Four runs rebuilt December 28, 2026. Music left, vocals right. Preliminary: nobody has listened, offline renders, no Ableton set. Every vocal scored 0 clashes per 100 notes, twice.
 
 ## Run C, 120 BPM
 
@@ -21,6 +21,16 @@ All music moved up a half step. No vocal was moved. The Nine Inch Nails and Radi
 Nothing was moved in pitch. The Radiohead music rests on a December 23 source check. This run uses a Nine Inch Nails vocal, and that band was meant mostly for music.
 
 [WAV](GT_D_run_147bpm_musicL_voxR_lossless.wav)
+
+## Run G, 74 BPM
+
+- 0:00 Intro: Nine Inch Nails, Physical. Vocal: no vocal
+- 0:26 Chorus: DIIV, How Long Have You Known. Vocal: DIIV, Follow, then Frances Quinlan, Detroit Lake
+- 0:52 Ending: Nine Inch Nails, Physical. Vocal: Frances Quinlan, Your Reply
+
+The Nine Inch Nails music is up a half step. No vocal was moved. All six originals were checked as lossless on December 28. Only the chorus is in G; the intro and ending are in F. Detroit Lake is also in run D, but a different part.
+
+[WAV](GT_G_run_74bpm_musicL_voxR_lossless.wav)
 
 ## Melanie run, 96 BPM
 
