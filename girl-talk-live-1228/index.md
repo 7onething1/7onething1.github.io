@@ -1,6 +1,6 @@
 # Girl Talk, recorded in Ableton Live
 
-17 mashups recorded inside Live, 48 kHz 24-bit. Music left, vocal right. Not approved yet.
+19 mashups recorded inside Live, 48 kHz 24-bit. Music left, vocal right. Not approved yet.
 
 - **sunset over Gravity (set A)**: `GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14_killrack_freeze_r1224ban_r1224fix_r1227vox.als`, scene 22. [WAV](audio/gt-a-sunset-over-gravity.wav)
 - **Blangee Blee over The Outsider (set Ab)**: `GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14_killrack_freeze_r1224ban_r1224fix_r1227vox.als`, scene 39. [WAV](audio/gt-ab-blangee-blee-over-the-outsider.wav)
@@ -19,3 +19,5 @@
 - **meaculpa over Over and Over (set G)**: `GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12_killrack_freeze_r1224ban_r1224fix_r1227var.als`, scene 34. [WAV](audio/gt-g-meaculpa-over-over-and-over.wav)
 - **Blangee Blee over Let It Happen (set Gb)**: `GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10_killrack_freeze_r1224ban_r1224fix_r1227vox.als`, scene 5. [WAV](audio/gt-gb-blangee-blee-over-let-it-happen.wav)
 - **Rap Song 01 v2**: `GT_RapSong01_v2_r1226_idfix_slotfix.als`, Arrangement. [WAV](audio/gt-rap-song-01-v2-excerpt.wav)
+- **Rap Song 01 v2 APC40**: `GT_RapSong01_v2_apc40_r1226_killrack_freeze.als`, Arrangement. [WAV](audio/gt-rap-song-01-v2-apc40-excerpt.wav)
+- **Song 03 One Rap**: `GT_Song03_apc40_r1226_killrack_freeze.als`, Arrangement. [WAV](audio/gt-song-03-one-rap-excerpt.wav)
