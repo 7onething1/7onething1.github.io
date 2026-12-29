@@ -4,7 +4,7 @@ Every recording in this version comes from a lossless original. No MP3 is used a
 
 ## Result
 
-19 of 19 checks pass. 10 mashups, 456 sung notes checked against the chord playing under each one, 0 clashing notes left, and 13 held notes the chord does not clearly back, listed below. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
+19 of 19 checks pass. December 28: #3 and #10 changed, and the file checks were run again on this version. The other eight use the same stems as December 25, byte for byte, so their note results carry over. 10 mashups, 448 sung notes checked against the chord playing under each one, 0 clashing notes left, and 12 held notes the chord does not clearly back, listed below. I measured this. Nobody has listened to it, and the set has not been opened in Ableton.
 
 ## Each mashup and its weak spots
 
@@ -12,14 +12,14 @@ Every recording in this version comes from a lossless original. No MP3 is used a
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Finale (Beach House) over Archie, Marry Me L1 (Alvvays) | 47 | VERIFIED — CLEAN | 0 | 0 | 1 | +0.01 half steps | 1.5% | 6 of 47 notes could not be settled either way. It is short, 28 seconds. |
 | 2 | Hairy Trees (Goldfrapp) over Muscle Cars L2 (The Life and Times) | 31 | INCONCLUSIVE | 0 | 0 | 1 | +0.04 half steps | 4.8% | The harmony check could not finish: the chord is a weak reading under 48% of the notes, and 9 of 31 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: E4 over Bsus2 at 0:16.9, 1.2 seconds. The harmony score is low, 6.9 of 30. It is short, 26 seconds. |
-| 3 | Charlotte St. (The Life and Times) over IS THIS A CULT? L1 (Melanie Martinez) | 26 | INCONCLUSIVE | 3 | 0 | 3 | +0.27 half steps | 7.3% | The harmony check could not finish: the chord is a weak reading under 35% of the notes, and 11 of 26 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: G3 over Ebmaj7 at 0:05.0, 4.0 seconds. The vocal is time stretched 7.3%, so listen for smearing. |
+| 3 | Two Ships (Land of Talk) over All I Need (Radiohead) | 19 | INCONCLUSIVE | 2 | 0 | 2 | +0.03 half steps | 7.5% | The harmony check could not finish: the chord is a weak reading under 57% of the notes, and 6 of 19 notes could not be settled. The vocal is time stretched 7.5%, so listen for smearing. It is short, 23 seconds, and the singing stops at about 14 seconds. The music plays alone after that. |
 | 4 | Coat of Arms (The Life and Times) over Videotape L1 (Radiohead) | 38 | INCONCLUSIVE | 2 | 0 | 3 | -0.99 half steps | 1.2% | The harmony check could not finish: 12 of 38 notes could not be settled. 4 held notes are not clearly backed by the chord, though not a half step rub. Longest: Ab4 over E5 at 0:03.1, 3.7 seconds. |
 | 5 | Mea Culpa (The Life and Times) over The Outsider L1 (A Perfect Circle) | 43 | INCONCLUSIVE | 3 | 0 | 3 | +0.89 half steps | 5.1% | The harmony check could not finish: 9 of 43 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: F4 over Absus4 at 0:24.9, 0.3 seconds. The harmony score is low, -3.2 of 30. |
 | 6 | Everybody Wants to Love You (Audiotree Live) (Japanese Breakfast) over The Noose L1 (A Perfect Circle) | 57 | INCONCLUSIVE | 2 | 0 | 2 | -0.94 half steps | 1.5% | The harmony check could not finish: the chord is a weak reading under 39% of the notes, and 19 of 57 notes could not be settled. 1 held note is not clearly backed by the chord, though not a half step rub. Longest: B3 over Dbsus4 at 0:23.9, 0.5 seconds. It is short, 25 seconds. |
 | 7 | Sunset (Beach House) over Finale L1 (Beach House) | 70 | INCONCLUSIVE | 2 | 0 | 3 | +0.93 half steps | 0.3% | The harmony check could not finish: 37 of 70 notes could not be settled. 5 held notes are not clearly backed by the chord, though not a half step rub. Longest: Ab3 over F5 at 0:04.5, 0.9 seconds. |
 | 8 | Dreams Tonite (Alvvays) over Faust Arp L1 (Radiohead) | 34 | INCONCLUSIVE | 0 | 0 | 0 | +1.00 half steps | 8.0% | The harmony check could not finish: the chord is a weak reading under 74% of the notes, and 19 of 34 notes could not be settled. The vocal is time stretched 8.0%, so listen for smearing. |
 | 9 | New Romance (Beach House) over Coda L2 (The Life and Times) | 54 | INCONCLUSIVE | 3 | 0 | 3 | +0.16 half steps | 3.6% | The harmony check could not finish: the chord is a weak reading under 56% of the notes, and 14 of 54 notes could not be settled. The harmony score is low, 6.1 of 30. It is short, 28 seconds. |
-| 10 | Andromeda (Weyes Blood) over Gravity L1 (A Perfect Circle) | 56 | INCONCLUSIVE | 1 | 0 | 2 | +0.01 half steps | 5.6% | The harmony check could not finish: 11 of 56 notes could not be settled. The harmony score is low, 6.4 of 30. |
+| 10 | Andromeda (Weyes Blood) over Gravity L1 (A Perfect Circle) | 55 | INCONCLUSIVE | 2 | 0 | 3 | +0.01 half steps | 5.6% | The harmony check could not finish: 11 of 55 notes could not be settled. The harmony score is low, 6.4 of 30. |
 
 ## Every note changed
 
@@ -29,9 +29,8 @@ A second pitch tracker measured each changed note in the finished vocal. No othe
 |---|---|---|---|---|---|---|
 | 1 | 0:16.5 | Amin | B3 | C4 | created flat 3rd | +1.10 half steps |
 | 2 | 0:09.1 | Bmin | Ab4 | A4 | created flat 7th | +1.00 half steps |
-| 3 | 0:09.8 | Abmaj | Bb3 | B3 | clash fix to flat 3rd | +1.10 half steps |
-| 3 | 0:11.3 | Abmaj | B3 | C4 | clash fix | +1.00 half steps |
-| 3 | 0:17.0 | Ebm7 | C4 | Db4 | clash fix to flat 7th | +1.00 half steps |
+| 3 | 0:08.6 | Cmaj | Gb4 | G4 | clash fix | lands on G4, +0.09 |
+| 3 | 0:12.2 | E | Eb4 | E4 | clash fix | +1.00 half steps |
 | 4 | 0:11.9 | Db5 | A3 | Ab3 | clash fix | -1.00 half steps |
 | 4 | 0:13.4 | Db5 | D4 | Db4 | clash fix | -0.90 half steps |
 | 4 | 0:33.0 | Gbmin | Ab3 | A3 | created flat 3rd | +0.90 half steps |
@@ -47,6 +46,7 @@ A second pitch tracker measured each changed note in the finished vocal. No othe
 | 9 | 0:15.8 | Gmin | Eb4 | D4 | clash fix | -1.10 half steps |
 | 9 | 0:17.2 | Am7 | Eb4 | D4 | clash fix | -1.00 half steps |
 | 10 | 0:08.5 | Dbmin | Eb3 | E3 | clash fix to flat 3rd | +1.05 half steps |
+| 10 | 0:14.6 | Dbmin | A4 | Ab4 | clash fix | -1.00 half steps |
 | 10 | 0:24.6 | Dbmin | Eb4 | E4 | created flat 3rd | +1.00 half steps |
 
 ## Checks on the finished files
@@ -71,11 +71,11 @@ A second pitch tracker measured each changed note in the finished vocal. No othe
 | Pass | no clashing note left, checked again on the finished files with the shared harmony check | 0 |
 | Pass | no vocal song or music song repeated |  |
 | Pass | every recording comes from a proven lossless original, vocals and music | 20 recordings |
-| Pass | at least four different singers | 6 different singers |
+| Pass | at least four different singers | 7 different singers |
 
 ## Scores by part
 
-Averages on the same scoring sheet. Naturalness and interest are computed stand-ins, not a judgment by ear.
+These averages are from December 25, with the old #3. Two Ships over All I Need was not scored on this sheet. Averages on the same scoring sheet. Naturalness and interest are computed stand-ins, not a judgment by ear.
 
 | Part | This Top 10 | Last Top 10 | Three original mashups |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Every mashup plays at the same loudness with no limiter. EQ is gentle: at most 2
 |---|---|---|---|---|
 | 1 | -17.8 LUFS | -5.7 dB | 1.9 dB | 1.9 dB |
 | 2 | -17.8 LUFS | -4.6 dB | 1.9 dB | 1.8 dB |
-| 3 | -17.8 LUFS | -6.2 dB | 2.4 dB | 2.1 dB |
+| 3 | -17.8 LUFS | -4.4 dB | not measured | not measured |
 | 4 | -17.8 LUFS | -4.9 dB | 3.4 dB | 3.2 dB |
 | 5 | -17.8 LUFS | -2.2 dB | 2.3 dB | 2.4 dB |
 | 6 | -17.8 LUFS | -1.1 dB | 1.4 dB | 1.4 dB |
@@ -110,9 +110,9 @@ The table says how each original was proven. Where the file is on this Mac it wa
 
 | Song | Used as | Stem source |
 |---|---|---|
+| All I Need | music | Lossless FLAC, 44100 Hz, 16 bit, measured when it was separated: no MP3 cutoff. |
 | Andromeda | vocal | Lossless FLAC, 44100 Hz, 24 bit. Sound above 20 kHz is still there (-90 dB). The same song saved as a 320 MP3 drops to -124 dB. |
 | Archie, Marry Me L1 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-100 dB). The same song saved as a 320 MP3 drops to -123 dB. |
-| Charlotte St. | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-70 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 | Coat of Arms | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-85 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 | Coda L2 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-79 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 | Dreams Tonite | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-92 dB). The same song saved as a 320 MP3 drops to -123 dB. |
@@ -122,13 +122,13 @@ The table says how each original was proven. Where the file is on this Mac it wa
 | Finale L1 | music | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
 | Gravity L1 | music | Lossless WAV, 44100 Hz. Sound above 20 kHz is still there (-74 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 | Hairy Trees | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-86 dB). The same song saved as a 320 MP3 drops to -124 dB. |
-| IS THIS A CULT? L1 | music | Lossless FLAC, 48000 Hz, 24 bit. Sound above 20 kHz is still there (-101 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 | Mea Culpa | vocal | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-78 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 | Muscle Cars L2 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-79 dB). The same song saved as a 320 MP3 drops to -124 dB. |
 | New Romance | vocal | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
 | Sunset | vocal | Lossless FLAC, 48000 Hz, 24 bit, measured when it was separated: no MP3 cutoff. The original is on the T7 drive, which is unplugged, so I could not repeat the test today. |
 | The Noose L1 | music | Lossless WAV, 44100 Hz. Sound above 20 kHz is still there (-101 dB). The same song saved as a 320 MP3 drops to -124 dB. |
 | The Outsider L1 | music | Lossless WAV, 44100 Hz. Sound above 20 kHz is still there (-67 dB). The same song saved as a 320 MP3 drops to -123 dB. |
+| Two Ships | vocal | Split from the lossless FLAC, 44100 Hz, per the separation log. |
 | Videotape L1 | music | Lossless FLAC, 44100 Hz, 16 bit. Sound above 20 kHz is still there (-100 dB). The same song saved as a 320 MP3 drops to -123 dB. |
 
 ## Left out
@@ -137,6 +137,7 @@ These pairs were rendered and checked too. The reason is beside each one. A voca
 
 | Vocal over music | Why it was left out |
 |---|---|
+| Charlotte St. over IS THIS A CULT? L1 | Was #3 on December 25. A closer check found 2 more clashes on top of 3 already fixed, more than 3 to repair |
 | Muscle Cars over Dreams Tonite L1 | 5 clashing notes plus 0 already fixed, more than 3 to repair; 4 clashing notes in the first check, more than 3 to repair |
 | Hairy Trees over Dreams Tonite L2 | 1 clashing notes left after repair |
 | Running Redlights over A Chorus of Crickets L2 | 5 clashing notes plus 1 already fixed, more than 3 to repair |
