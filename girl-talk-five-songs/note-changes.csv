@@ -1,0 +1,83 @@
+song,time,vocal,kind,note_before,note_after,whole_vocal_half_steps,note_half_steps,total_from_original
+Song 1,0:19.6,Over and Over (Beach House),clash fix,,,0,-1,-1
+Song 1,0:46.5,Running Redlights (The Life and Times),created flat 7th,B,C,0,1,1
+Song 1,1:37.4,On Track (Tame Impala),created flat 7th,Gb,G,0,1,1
+Song 1,1:53.8,Hummer (Smashing Pumpkins),created flat 7th,Db,D,0,1,1
+Song 1,1:56.0,Hummer (Smashing Pumpkins),clash fix,,,0,1,1
+Song 1,1:57.6,Hummer (Smashing Pumpkins),created flat 3rd,E,F,0,1,1
+Song 1,2:10.7,Tragic Boogie (The Life and Times),created flat 3rd,Ab,A,0,1,1
+Song 1,2:17.7,Tragic Boogie (The Life and Times),clash fix,,,0,1,1
+Song 1,2:27.6,Old Souls (The Life and Times),clash fix,,,0,-1,-1
+Song 1,2:38.8,Old Souls (The Life and Times),clash fix,,,0,1,1
+Song 1,2:51.4,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-2,-1
+Song 1,2:51.7,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-2,-1
+Song 1,2:55.0,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-1,0
+Song 1,3:44.3,Old Souls (The Life and Times),clash fix,,,0,-0.5,-0.5
+Song 1,3:50.7,On Track (Tame Impala),clash fix,,,0,-1,-1
+Song 1,3:54.9,On Track (Tame Impala),created flat 7th,Gb,G,0,1,1
+Song 1,3:57.1,Shift Your Gaze (The Life and Times),clash fix,,,0,1,1
+Song 1,3:57.7,Shift Your Gaze (The Life and Times),clash fix,,,0,-1,-1
+"Song 1, doubled",0:31.3,Over and Over (Beach House),clash fix,,,0,-1,-1
+"Song 1, doubled",0:54.7,Over and Over (Beach House),clash fix,,,0,-1,-1
+"Song 1, doubled",1:21.6,Running Redlights (The Life and Times),created flat 7th,B,C,0,1,1
+"Song 1, doubled",1:53.8,Running Redlights (The Life and Times),created flat 7th,B,C,0,1,1
+"Song 1, doubled",3:11.1,On Track (Tame Impala),created flat 7th,Gb,G,0,1,1
+"Song 1, doubled",3:28.6,On Track (Tame Impala),created flat 7th,Gb,G,0,1,1
+"Song 1, doubled",3:45.0,Hummer (Smashing Pumpkins),created flat 7th,Db,D,0,1,1
+"Song 1, doubled",3:47.2,Hummer (Smashing Pumpkins),clash fix,,,0,1,1
+"Song 1, doubled",3:48.8,Hummer (Smashing Pumpkins),created flat 3rd,E,F,0,1,1
+"Song 1, doubled",3:59.6,Hummer (Smashing Pumpkins),created flat 7th,Db,D,0,1,1
+"Song 1, doubled",4:01.9,Hummer (Smashing Pumpkins),clash fix,,,0,1,1
+"Song 1, doubled",4:03.4,Hummer (Smashing Pumpkins),created flat 3rd,E,F,0,1,1
+"Song 1, doubled",4:16.6,Tragic Boogie (The Life and Times),created flat 3rd,Ab,A,0,1,1
+"Song 1, doubled",4:23.5,Tragic Boogie (The Life and Times),clash fix,,,0,1,1
+"Song 1, doubled",4:37.0,Tragic Boogie (The Life and Times),created flat 3rd,Ab,A,0,1,1
+"Song 1, doubled",4:44.0,Tragic Boogie (The Life and Times),clash fix,,,0,1,1
+"Song 1, doubled",4:54.0,Old Souls (The Life and Times),clash fix,,,0,-1,-1
+"Song 1, doubled",5:05.1,Old Souls (The Life and Times),clash fix,,,0,1,1
+"Song 1, doubled",5:17.7,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-2,-1
+"Song 1, doubled",5:18.1,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-2,-1
+"Song 1, doubled",5:21.4,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-1,0
+"Song 1, doubled",5:29.1,Old Souls (The Life and Times),clash fix,,,0,-1,-1
+"Song 1, doubled",5:40.2,Old Souls (The Life and Times),clash fix,,,0,1,1
+"Song 1, doubled",5:52.8,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-2,-1
+"Song 1, doubled",5:53.2,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-2,-1
+"Song 1, doubled",5:56.5,Some People (Goldfrapp),"clash fix, total move 1 or less",,,1,-1,0
+"Song 1, doubled",7:20.9,Old Souls (The Life and Times),clash fix,,,0,-0.5,-0.5
+"Song 1, doubled",7:32.6,Old Souls (The Life and Times),clash fix,,,0,-0.5,-0.5
+"Song 1, doubled",7:39.0,On Track (Tame Impala),clash fix,,,0,-1,-1
+"Song 1, doubled",7:43.2,On Track (Tame Impala),created flat 7th,Gb,G,0,1,1
+"Song 1, doubled",7:47.8,On Track (Tame Impala),clash fix,,,0,-1,-1
+"Song 1, doubled",7:52.0,On Track (Tame Impala),created flat 7th,Gb,G,0,1,1
+"Song 1, doubled",7:54.2,Shift Your Gaze (The Life and Times),clash fix,,,0,1,1
+"Song 1, doubled",7:54.7,Shift Your Gaze (The Life and Times),clash fix,,,0,-1,-1
+"Song 1, doubled",8:05.9,Shift Your Gaze (The Life and Times),clash fix,,,0,1,1
+"Song 1, doubled",8:06.4,Shift Your Gaze (The Life and Times),clash fix,,,0,-1,-1
+Song 2,0:14.7,Tragic Boogie (The Life and Times),created flat 7th,D,Eb,0,1,1
+Song 2,0:20.2,All I Need (Radiohead),created flat 3rd,G,Ab,0,1,1
+Song 2,0:20.7,All I Need (Radiohead),clash fix,,,0,-1,-1
+Song 2,0:24.0,All I Need (Radiohead),clash fix,,,0,-1,-1
+Song 2,1:22.8,Weak and Powerless (A Perfect Circle),"clash fix, total move 1 or less",,,1,-1,0
+Song 2,2:07.8,Coda (The Life and Times),created flat 3rd,G,Ab,0,1,1
+Song 2,2:43.6,Some People (Goldfrapp),created flat 7th,G,F,1,-2,-1
+Song 2,3:06.1,Hummer (Smashing Pumpkins),"clash fix, total move 1 or less",,,1,-2,-1
+Song 3,0:34.0,Instant Destiny (Tame Impala),clash fix,,,0,-1,-1
+Song 3,0:34.3,Instant Destiny (Tame Impala),clash fix,,,0,1,1
+Song 3,0:37.0,Instant Destiny (Tame Impala),created flat 7th,A,Bb,0,1,1
+Song 3,1:29.7,On Track (Tame Impala),created flat 7th,C,Bb,1,-2,-1
+Song 3,1:32.8,On Track (Tame Impala),created flat 3rd,G,F#,1,-1,0
+Song 3,3:07.2,Mea Culpa (The Life and Times),created flat 7th,E,F,0,1,1
+Song 3,3:09.3,New Romance (Beach House),created flat 7th,F,Gb,0,1,1
+Song 3,3:21.9,New Romance (Beach House),clash fix,,,0,1,1
+Song 3,3:29.0,High School Sweethearts (Melanie Martinez),created flat 3rd,C,B,0,-1,-1
+Song 3,3:29.7,High School Sweethearts (Melanie Martinez),created flat 7th,F,Gb,0,1,1
+Song 3,4:00.5,Runaway (Beach House),created flat 7th,A,Bb,0,1,1
+Song 3,4:13.9,Some People (Goldfrapp),created flat 7th,Eb,E,0,1,1
+Rap Song 1,0:57.9,Gotta Lotta Walls (Atmosphere),created flat 3rd,Gb3,F3,0,-1,-1
+Rap Song 1,1:46.7,Gotta Lotta Walls (Atmosphere),created flat 7th,G3,Ab3,0,1,1
+Rap Song 1,1:56.0,Gotta Lotta Walls (Atmosphere),created flat 7th,G3,Ab3,0,1,1
+Rap Song 1,2:01.9,Gotta Lotta Walls (Atmosphere),clash fix,,,0,1,1
+Rap Song 1,3:05.8,"So Fresh, So Clean (OutKast)",created flat 7th,D3,Db3,0,-1,-1
+Rap Song 1,3:55.1,Gotta Lotta Walls (Atmosphere),clash fix,,,0,1,1
+Rap Song 1,3:56.4,Gotta Lotta Walls (Atmosphere),clash fix,,,0,1,1
+Rap Song 1,4:45.5,"So Fresh, So Clean (OutKast)",created flat 7th,B3,Bb3,0,-1,-1
