@@ -1,0 +1,15 @@
+start_s,end_s,position,phrase,note_before,note_after,chord_read
+14.54,16.25,6.1,opening phrase,B,Bb,Bbm7
+55.39,56.46,20.3,hook,B,Bb,Bbm7
+58.21,59.58,21.2,hook,F#,F,Dbmaj7
+59.61,61.36,21.4,hook,B,Bb,Bbm7
+61.45,62.65,22.3,hook,B,Bb,Db
+105.41,107.17,38.1,"verse 2, first half",B,Bb,Bbm7
+118.96,122.16,42.4,"verse 2, second half",F#,F,Dbmaj7
+123.53,124.38,44.2,"verse 2, second half",B,Bb,Bbm7
+126.35,127.84,45.2,"verse 2, second half",F#,F,Dbmaj7
+127.85,129.23,46.1,"verse 2, second half",B,Bb,Bbm7
+129.57,130.8,46.3,"verse 2, second half",B,Bb,Db
+169.23,170.57,60.3,ba-ra-ra section,B,Bb,Bbm7
+180.36,181.07,64.3,ba-ra-ra section,B,Bb,Ebsus2
+215.1,216.03,76.3,chorus,B,Bb,Bbm7
