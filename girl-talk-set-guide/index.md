@@ -827,8 +827,8 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 
 - **I113** (2026-12-05): performer must not consult Key Fit Map
   - Next autonomous action: Regroup the VOX scenes per bed in revision copies using clean_build/v1/set_guide/best_vocals.csv, which now holds per-bed compatibility for all 68 beds.
-  - Result (in_progress): 12 new _r13_musiconly_bybed.als versions written next to the current ones: 286 banned-artist vocal clips removed (0 left), 150 refilled with next-best non-banned non-Tame vocals at 4.7 clashes per 100 or under, remaining slots left empty and logged, and VOX scenes regrouped under their best bed; all 12 parse, 0 missing media, version fitter NATIVE. APC40 variants of D, Db and F not done; candidates not opened in Live or heard. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/manifest_r13_candidate.json]
-  - Result (in_progress): Reclassified banned vocals by source file artist (not clip-name words): 274 banned vocal clips in finals, ranking 2528 eligible / 1393 excluded pairs. Regenerated all 12 r13 versions: 324 clips removed (includes experimental-region ones), 133 refilled, 0 banned left, 0 missing media, version fitter NATIVE 12 of 12; 12 mislabelled clips (RESCUE Gravity over a Gravity bed) restored. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/manifest_r13_candidate.json]
+  - Result (in_progress): 12 new _r13_musiconly_bybed.als versions written next to the current ones: 286 banned-artist vocal clips removed (0 left), 150 refilled with next-best non-banned non-Tame vocals at 4.7 clashes per 100 or under, remaining slots left empty and logged, and VOX scenes regrouped under their best bed; all 12 parse, 0 missing media, version fitter NATIVE. APC40 variants of D, Db and F not done; candidates not opened in Live or heard. [manifest_r13_candidate.json]
+  - Result (in_progress): Reclassified banned vocals by source file artist (not clip-name words): 274 banned vocal clips in finals, ranking 2528 eligible / 1393 excluded pairs. Regenerated all 12 r13 versions: 324 clips removed (includes experimental-region ones), 133 refilled, 0 banned left, 0 missing media, version fitter NATIVE 12 of 12; 12 mislabelled clips (RESCUE Gravity over a Gravity bed) restored. [manifest_r13_candidate.json]
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: Vocals are not grouped by instrumental (VOX scenes mix songs, e.g. A 'VOX 1 | V:The Noose + C:Gravity + H:House of Cards'); grouping needs per-bed compatibility.
   - Remaining deliverable: Regroup VOX scenes per bed in the 12 finals.
@@ -850,7 +850,7 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
 - **I044** (2026-12-02): Are these tempo matched, key matched?
   - Next autonomous action: Write the tempo and key matching answer (Complex Pro warp, measured BPM and chord match) to a hosted page with the per-set numbers, so the honesty check is a read.
-  - Result (in_progress): Wrote the tempo and key answer with per-set tempos and clash numbers; Brandon's confirmation still needed. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/PENDING_CHAT_ANSWERS_I044_I045_I121.md]
+  - Result (in_progress): Wrote the tempo and key answer with per-set tempos and clash numbers; Brandon's confirmation still needed. [PENDING_CHAT_ANSWERS_I044_I045_I121.md]
   - Lane and status: brandon, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: Chat-only answer; no disk artifact states tempo/key match. Finals use Complex Pro warp (WarpMode 6 on all clips).
   - Remaining deliverable: Brandon confirms the chat answer on tempo and key matching was honest and it is recorded.
@@ -858,22 +858,22 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
 - **I045** (2026-12-02): answer in one sentence what to click play on
   - Next autonomous action: Write the one-sentence "click play on this file" answer onto a hosted page with the exact file; Brandon's confirmation then rides the same review page.
-  - Result (in_progress): Wrote the one-sentence play-this-file answer (C pilot r13 candidate); not heard. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/PENDING_CHAT_ANSWERS_I044_I045_I121.md]
+  - Result (in_progress): Wrote the one-sentence play-this-file answer (C pilot r13 candidate); not heard. [PENDING_CHAT_ANSWERS_I044_I045_I121.md]
   - Lane and status: brandon, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: Chat-only answer ('what to click play on'); no disk artifact.
   - Remaining deliverable: Brandon confirms a one-sentence answer named exactly which file to click play on.
   - Why it stopped: No history after import. Audit 2026-12-08: "Chat-only answer ('what to click play on'); no disk artifact." (lane brandon is a label, not a dependency; reassigned to build in practice)
   - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
 - **I065** (2026-12-03): easy GitHub page: original vs recent sets
-  - Next autonomous action: Refresh the girl-talk-clean-build and girl-talk-plan-vs-clean-build pages with the current 15 sets, copy them to drwu-overflow with getsite.sh, and prove the GitHub Pages URL returns 200.
+  - Next autonomous action: Refresh the girl-talk-clean-build and girl-talk-plan-vs-clean-build pages with the current 15 sets, copy them to the page repo with getsite.sh, and prove the GitHub Pages URL returns 200.
   - Lane and status: brandon, labelled blocked
-  - Last progress: 2026-12-08 No logged work since import. Audit text: Local pages exist: ~/Projects/drwu-htmls/public/girl-talk-clean-build/index.html and girl-talk-plan-vs-clean-build/index.html (both 2026-12-05 15:48); no clean-build content updates since. Vercel is banned (CLAUDE.md hard gate), so no deploy or live check.
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Local pages exist: index.html and girl-talk-plan-vs-clean-build/index.html (both 2026-12-05 15:48); no clean-build content updates since. Vercel is banned (CLAUDE.md hard gate), so no deploy or live check.
   - Remaining deliverable: An easy page comparing original versus recent sets with clean-build content opens at a host Brandon named or as an accepted local file.
-  - Why it stopped: No history after import. Audit 2026-12-08: "Local pages exist: ~/Projects/drwu-htmls/public/girl-talk-clean-build/index.html and girl-talk-plan-vs-clean-build/index.html (both 2026-12-05 15:48); no clean-build content updates since. Vercel is banned (CLAUDE.md hard gate), so no deploy or live check." (lane brandon is a label, not a dependency; reassigned to build in practice)
+  - Why it stopped: No history after import. Audit 2026-12-08: "Local pages exist: index.html and girl-talk-plan-vs-clean-build/index.html (both 2026-12-05 15:48); no clean-build content updates since. Vercel is banned (CLAUDE.md hard gate), so no deploy or live check." (lane brandon is a label, not a dependency; reassigned to build in practice)
   - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
 - **I093** (2026-12-04): A vocal that clashes on two notes shouldn't be discarded
   - Next autonomous action: Keep the note-corrected vocals (R1221B, R1222A work) and record each corrected note in the ledger Note Edits tab.
-  - Result (in_progress): Pilot: of the 8 best-ranked vocals with 1 clashing note (395 candidates after dropping Radiohead/Smashing Pumpkins vocals), 5 had that single note shifted by Rubber Band and re-measured to 0 clashes by the frozen judge chain and are listed ACCEPTED; a Smashing Pumpkins one was excluded under the music-bed-only rule, 2 unverified; the rest not yet processed. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/I093_CORRECTED_LOG.csv]
+  - Result (in_progress): Pilot: of the 8 best-ranked vocals with 1 clashing note (395 candidates after dropping Radiohead/Smashing Pumpkins vocals), 5 had that single note shifted by Rubber Band and re-measured to 0 clashes by the frozen judge chain and are listed ACCEPTED; a Smashing Pumpkins one was excluded under the music-bed-only rule, 2 unverified; the rest not yet processed. [I093_CORRECTED_LOG.csv]
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: Ledger Note Edits has 393 rows; no RePitcher/PITCHMAP in finals (0 plugin devices in 11 of 12 finals; Db has 1 (MasterTrack PluginDevice 'L4 Ultramaximizer Stereo', Brandon's own Db2 save)); rejects remain.
   - Remaining deliverable: A vocal with one or two clashing notes is kept with those notes individually corrected, and the ledger lists it as accepted rather than rejected.
@@ -902,7 +902,7 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Blocker genuine: No. Labelled blocked or owned by Brandon, but the remaining step is work this chain can do now.
 - **I121** (2026-12-05): in 3 sentences explain like I'm ten
   - Next autonomous action: Write the three-sentence ten-year-old explanation onto the dashboard page.
-  - Result (in_progress): Wrote the three-sentence ten-year-old explanation. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/PENDING_CHAT_ANSWERS_I044_I045_I121.md]
+  - Result (in_progress): Wrote the three-sentence ten-year-old explanation. [PENDING_CHAT_ANSWERS_I044_I045_I121.md]
   - Lane and status: governance, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: Chat-only.
   - Remaining deliverable: The explanation is given in three sentences at a ten-year-old reading level, and Brandon confirms it.
@@ -949,9 +949,9 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 - **I039** (2026-12-02): Create 12 genre-specific Relooper presets
   - Next autonomous action: Create the 12 Relooper preset files from the existing relooper_render settings.
   - Lane and status: midi, not started
-  - Last progress: 2026-12-08 No logged work since import. Audit text: No Relooper preset files found: find of CB and ~/Projects/_outputs/girl-talk-sets for *relooper*preset* returns none; pitch_tournament/results.json and relooper_render/ hold only scene 1 renders.
+  - Last progress: 2026-12-08 No logged work since import. Audit text: No Relooper preset files found: find of CB and girl-talk-sets for *relooper*preset* returns none; pitch_tournament/results.json and relooper_render/ hold only scene 1 renders.
   - Remaining deliverable: 12 Relooper presets (one per genre) saved from Live.
-  - Why it stopped: No history after import. Audit 2026-12-08: "No Relooper preset files found: find of CB and ~/Projects/_outputs/girl-talk-sets for *relooper*preset* returns none; pitch_tournament/results.json and relooper_render/ hold only scene 1 renders."
+  - Why it stopped: No history after import. Audit 2026-12-08: "No Relooper preset files found: find of CB and girl-talk-sets for *relooper*preset* returns none; pitch_tournament/results.json and relooper_render/ hold only scene 1 renders."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I081** (2026-12-03): Song | Role | A Dorian naming
   - Next autonomous action: Rename scenes to "<nn> | <tempo> BPM | <content>" in revision copies.
@@ -1004,7 +1004,7 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I028** (2026-12-02): No missing media. Verified opening in Live 11.3.30
   - Next autonomous action: Autonomous half done (0 missing media across 1434 refs). The remaining step is Live 11.3.30 load, now one click for Brandon with the two paths handed.
-  - Result (in_progress): Parsed all 15 current .als: 1434 SampleRef audio paths (825 unique), 0 missing; 906 non-sample FileRefs are Ableton device preset references, not media. Live 11.3.30 log confirmation still Brandon's. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/MISSING_MEDIA_ALL_SAMPLEREFS.csv]
+  - Result (in_progress): Parsed all 15 current .als: 1434 SampleRef audio paths (825 unique), 0 missing; 906 non-sample FileRefs are Ableton device preset references, not media. Live 11.3.30 log confirmation still Brandon's. [MISSING_MEDIA_ALL_SAMPLEREFS.csv]
   - Lane and status: brandon, in progress
   - Last progress: 2026-12-23 Autonomous half done 2026-12-23: 0 missing of 1434 SampleRef paths across 15 current .als (MISSING_MEDIA.csv empty). Live 11.3.30 load log confirmation remains Brandon's.
   - Remaining deliverable: Live 11.3.30 logs show each of the 12 finals loaded and 0 missing media.
@@ -1055,9 +1055,9 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 - **I002** (2026-12-02): they're on the T7 Shield drive
   - Next autonomous action: Run the T7-additions pass over the 12 families using T7 copies and record a skip reason per path not placed.
   - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: T7 Shield mounted at check time; 50 ledger Songs paths on /Volumes/T7 resolve. T7 variants exist only as D_t7 and Db_t7 (families/D/GT_Clean_D_t7.als, families/Db/GT_Clean_Db_t7.als).
+  - Last progress: 2026-12-08 No logged work since import. Audit text: T7 Shield mounted at check time; 50 ledger Songs paths on T7 resolve. T7 variants exist only as D_t7 and Db_t7 (families/D/GT_Clean_D_t7.als, families/Db/GT_Clean_Db_t7.als).
   - Remaining deliverable: T7-additions pass over the 12 families.
-  - Why it stopped: No history after import. Audit 2026-12-08: "T7 Shield mounted at check time; 50 ledger Songs paths on /Volumes/T7 resolve. T7 variants exist only as D_t7 and Db_t7 (families/D/GT_Clean_D_t7.als, families/Db/GT_Clean_Db_t7.als)."
+  - Why it stopped: No history after import. Audit 2026-12-08: "T7 Shield mounted at check time; 50 ledger Songs paths on T7 resolve. T7 variants exist only as D_t7 and Db_t7 (families/D/GT_Clean_D_t7.als, families/Db/GT_Clean_Db_t7.als)."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I005** (2026-12-02): do all the scenes /goal finish all requested
   - Next autonomous action: Rename repeated bed scene names in revision copies so every scene in each set is unique.
@@ -1069,9 +1069,9 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 - **I006** (2026-12-02): The black drive on here too
   - Next autonomous action: Re-check the ledger Songs paths against the T7 copies (Black is on the other Mac) and record matching SHA256.
   - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: /Volumes/Black is mounted at check time (ls /Volumes 12:49 2026-12-07): all 32 ledger Songs paths on /Volumes/Black resolve; BM_APC40 on Black matches the ledger SHA256. Caveat: mount state flips (Elements was mounted earlier and its 33 ledger paths do not re
-  - Remaining deliverable: All ledger Songs paths on /Volumes/Black resolve with matching SHA256 when Black is mounted at the start of a build.
-  - Why it stopped: No history after import. Audit 2026-12-08: "/Volumes/Black is mounted at check time (ls /Volumes 12:49 2026-12-07): all 32 ledger Songs paths on /Volumes/Black resolve; BM_APC40 on Black matches the ledger SHA256. Caveat: mount state flips (Elements was mounted earlier and its 33 ledger paths do not res"
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Black is mounted at check time (ls /Volumes 12:49 2026-12-07): all 32 ledger Songs paths on Black resolve; BM_APC40 on Black matches the ledger SHA256. Caveat: mount state flips (Elements was mounted earlier and its 33 ledger paths do not re
+  - Remaining deliverable: All ledger Songs paths on Black resolve with matching SHA256 when Black is mounted at the start of a build.
+  - Why it stopped: No history after import. Audit 2026-12-08: "Black is mounted at check time (ls /Volumes 12:49 2026-12-07): all 32 ledger Songs paths on Black resolve; BM_APC40 on Black matches the ledger SHA256. Caveat: mount state flips (Elements was mounted earlier and its 33 ledger paths do not res"
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I012** (2026-12-02): Do not restart the planning or inventory phase
   - Next autonomous action: Record the D001 ruling and close the planning phase.
@@ -1118,9 +1118,9 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 - **I031** (2026-12-02): apply the validated workflow to remaining sets, update skills
   - Next autonomous action: Re-validate the 15 sets with the approved workflow and render previews for the review page.
   - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: Skill ~/.claude/skills/girl-talk-clean-build and 12 sets exist; method differs from the validated one; 'fail bar' is a proxy (C11).
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Skill girl-talk-clean-build and 12 sets exist; method differs from the validated one; 'fail bar' is a proxy (C11).
   - Remaining deliverable: All 12 sets are rebuilt or re-validated with the approved workflow via Live renders and listening, and the skill is updated.
-  - Why it stopped: No history after import. Audit 2026-12-08: "Skill ~/.claude/skills/girl-talk-clean-build and 12 sets exist; method differs from the validated one; 'fail bar' is a proxy (C11)."
+  - Why it stopped: No history after import. Audit 2026-12-08: "Skill girl-talk-clean-build and 12 sets exist; method differs from the validated one; 'fail bar' is a proxy (C11)."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I034** (2026-12-02): put the renders into the set and keep going
   - Next autonomous action: Superseded by I054; confirm no render clips remain and close.
@@ -1321,9 +1321,9 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 - **I137** (2026-12-05): make a skill, alternate rows, end the Gilmore task
   - Next autonomous action: Interleave bed and VOX scenes in revision copies, keeping the originals untouched.
   - Lane and status: build, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: Skill ~/.claude/skills/girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed).
+  - Last progress: 2026-12-08 No logged work since import. Audit text: Skill girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed).
   - Remaining deliverable: Interleave bed and VOX scenes.
-  - Why it stopped: No history after import. Audit 2026-12-08: "Skill ~/.claude/skills/girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed)."
+  - Why it stopped: No history after import. Audit 2026-12-08: "Skill girl-talk-clean-build exists; rows are not alternated (A scenes 0-6 beds, 7-21 VOX, 22 bed)."
   - Blocker genuine: No. No logged work since the 2026-12-08 import and nothing waits on Brandon; recoverable now.
 - **I142** (2026-12-05): read chat gpt in chrome
   - Next autonomous action: Same as I144.
@@ -1551,8 +1551,8 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Blocker genuine: Yes. Needs a launch in Live.
 - **R23** (no date): ALT track off in screenshot; other sessions untested :: required check: Check all track activators, clip launch and master output; distinguish muted testing from actual audible testing.
   - Next autonomous action: Check every track activator and clip launch in the .als XML for all 15 sets (ALT track off) and fix in revision copies.
-  - Result (in_progress): Track activators checked in 15 current sets: 178 of 180 on; Db and Db APC40 PHRASE track activators are off. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/R23_TRACK_ACTIVATORS.csv]
-  - Result (in_progress): Left the two Db PHRASE track activators off as found (likely Brandon's own Db2 save), per coordinator; r13 versions keep them as they are. [/Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/R23_TRACK_ACTIVATORS.csv]
+  - Result (in_progress): Track activators checked in 15 current sets: 178 of 180 on; Db and Db APC40 PHRASE track activators are off. [R23_TRACK_ACTIVATORS.csv]
+  - Result (in_progress): Left the two Db PHRASE track activators off as found (likely Brandon's own Db2 save), per coordinator; r13 versions keep them as they are. [R23_TRACK_ACTIVATORS.csv]
   - Lane and status: qa, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
   - Remaining deliverable: ALT track off in screenshot; other sessions untested :: required check: Check all track activators, clip launch and master output; distinguish muted testing from actual audible testing.
@@ -1615,7 +1615,7 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
   - Proposed resolution: Put the three new dimensions in the comparator (girl-talk-comparator), which is a separate tool from the frozen mashup judge, and gate any scorer change on an audible-failure ticket. Needs Brandon to confirm the comparator is outside the freeze.
   - Lane and status: qa, labelled blocked
   - Last progress: 2026-12-14 2026-12-14: conflicts with 2026-12-08 "Stop moving the goalposts with scorer versions". Needs Brandon's words to supersede
-  - Remaining deliverable: Edit ~/.claude/skills/girl-talk-comparator/compare_gt.py (+SKILL.md): 3 new dimensions (juxtaposition, transitions, vocal intelligibility).
+  - Remaining deliverable: Edit compare_gt.py (+SKILL.md): 3 new dimensions (juxtaposition, transitions, vocal intelligibility).
   - Why it stopped: "2026-12-14: conflicts with 2026-12-08 "Stop moving the goalposts with scorer versions". Needs Brandon's words to supersede" (qa, 2026-12-14)
   - Blocker genuine: Yes. Two of Brandon's instructions disagree, so the row cannot close without his words.
 - **I097** (2026-12-04): Targets: 18 scenes, 12-20 vocals per instrumental, etc.
@@ -1872,9 +1872,9 @@ Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready 
 - **I088** (2026-12-04): why have you stopped
   - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (governance_regression.py and completion-controller)
   - Lane and status: governance, in progress
-  - Last progress: 2026-12-08 No logged work since import. Audit text: ~/.claude/shift_queue.jsonl now holds Girl Talk items: q-2026-12-06-7d9ecb MASTER BACKLOG (blocked, 2026-12-07T12:30), q-2026-12-07-ade1d4 C01-C11 (blocked, 12:42), q-2026-12-06-db2f33 key accuracy, q-2026-12-07-458cc5, q-2026-12-07-d29073 (all blocked, ends_
+  - Last progress: 2026-12-08 No logged work since import. Audit text: shift_queue.jsonl now holds Girl Talk items: q-2026-12-06-7d9ecb MASTER BACKLOG (blocked, 2026-12-07T12:30), q-2026-12-07-ade1d4 C01-C11 (blocked, 12:42), q-2026-12-06-db2f33 key accuracy, q-2026-12-07-458cc5, q-2026-12-07-d29073 (all blocked, ends_
   - Remaining deliverable: At least one runnable Girl Talk item exists in the shift queue until the backlog is empty.
-  - Why it stopped: No history after import. Audit 2026-12-08: "~/.claude/shift_queue.jsonl now holds Girl Talk items: q-2026-12-06-7d9ecb MASTER BACKLOG (blocked, 2026-12-07T12:30), q-2026-12-07-ade1d4 C01-C11 (blocked, 12:42), q-2026-12-06-db2f33 key accuracy, q-2026-12-07-458cc5, q-2026-12-07-d29073 (all blocked, ends_s"
+  - Why it stopped: No history after import. Audit 2026-12-08: "shift_queue.jsonl now holds Girl Talk items: q-2026-12-06-7d9ecb MASTER BACKLOG (blocked, 2026-12-07T12:30), q-2026-12-07-ade1d4 C01-C11 (blocked, 12:42), q-2026-12-06-db2f33 key accuracy, q-2026-12-07-458cc5, q-2026-12-07-d29073 (all blocked, ends_s"
   - Blocker genuine: No. Standing rule, nothing to deliver.
 - **I157** (2026-12-05): Do not introduce another arbitrary rejection threshold
   - Next autonomous action: standing rule; the 2026-12-07/08 audit marked it "contradicted", so re-check it against the 15 current sets (mashup_music_gate.py status (drift 0, audible-failure tickets 0))
@@ -2294,11 +2294,11 @@ Place them only where they are genuinely compatible. Judge rap and spoken passag
   - Remaining deliverable: Brandon's ruling (2026-12-07): key accuracy overstated; Live playback; large transposes :: - Report the 462 pitched performance-file clips in three separate buckets, never merged as "known key": 122 one collection identified, 80 fit more than one collection, 260 unclear (verified from the Key accura
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
-- **D-0h** (no date): Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: ~/Documents/GirlTalk_Clean_Build_Ledger_REVISED.xlsx ("Corrections Dec 7" tab; Key accuracy columns Z:AF) and ~/Documents/GirlTalk_Clean_Build_Results_REVISED.xlsx ("Correction instructions" tab, C01-C11). Working copies: CB/GirlTalk_Clean_Build_Ledger_REVISED.xlsx and CB/GirlTalk_Clean_Build_Results_REVISED.xlsx (byte-identical at copy).
+- **D-0h** (no date): Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: GirlTalk_Clean_Build_Ledger_REVISED.xlsx ("Corrections Dec 7" tab; Key accuracy columns Z:AF) and GirlTalk_Clean_Build_Results_REVISED.xlsx ("Correction instructions" tab, C01-C11). Working copies: CB/GirlTalk_Clean_Build_Ledger_REVISED.xlsx and CB/GirlTalk_Clean_Build_Results_REVISED.xlsx (byte-identical at copy).
   - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
-  - Remaining deliverable: Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: ~/Documents/GirlTalk_Clean_Build_Ledger_REVISED.xlsx ("Corrections Dec 7" tab; Key accuracy columns Z:AF) and ~/Documents/GirlTalk_Clean_Build_Results_REVISED.xlsx ("Correction i
+  - Remaining deliverable: Brandon's revised workbooks are authoritative (2026-12-07) :: - Brandon revised the ledger and results workbooks himself: GirlTalk_Clean_Build_Ledger_REVISED.xlsx ("Corrections Dec 7" tab; Key accuracy columns Z:AF) and GirlTalk_Clean_Build_Results_REVISED.xlsx ("Correction i
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
 - **D-0i** (no date): Overseer handoff (2026-12-07 ~18:50) :: - Brandon moved the overseer role to a new chat ("take it over"). The old chat "Girl Talk ALS sets plan" was paused by Brandon and must not write to clean_build/v1 while the new overseer runs (0a.9, one writer per file).
@@ -2365,16 +2365,16 @@ Four fields per pitched clip, never merged:
   - Remaining deliverable: Vocal scoring rule (Brandon, 2026-12-08), overrides any weighting in C04 :: 1. HARD GATE, never bad notes: a pairing fails if any vocal note longer than a 16th, or on a beat, forms a minor 2nd / b9 with a sounding chord tone or the bass. A natural 4 held over a chord with a major 3rd also fails, and
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
-- **D-0q** (no date): 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in ~/.claude/skills/girl-talk-chord-first/SKILL.md §0p, with Brandon's seven qualifications. Corrections to the 0p entry above:
+- **D-0q** (no date): 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in SKILL.md §0p, with Brandon's seven qualifications. Corrections to the 0p entry above:
 - b3 and b7 are not blanket exemptions. They earn a ranking bonus only where the chord, mode or blues vocabulary supports them. In other contexts they are judged like any other note: sustained, unresolved and objectionable means a
   - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
-  - Remaining deliverable: 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in ~/.claude/skills/girl-talk-chord-first/SKILL.md §0p, with Brandon's seven qualifications. Corrections to the 0p entry above:
+  - Remaining deliverable: 0p approved with qualifications; supersedes the 0p wording above (Brandon, 2026-12-08) :: The authoritative 0p is the approved text in SKILL.md §0p, with Brandon's seven qualifications. Corrections to the 0p entry above:
 - b3 and b7 are not blanket exemptions. 
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
-- **D-0r** (no date): Composition standard and stretch repair (Brandon, 2026-12-08) :: "Fix the stretches, make a plan to target those to not stretch unreasonably." The standard is that the singer sounds as though they wrote the melody over that instrumental. The full wording, including the non-chord-tone evidence list, the composition-excellence weights and the stretch standard, is in ~/.claude/skills/girl-talk-chord-first/SKILL.md under "Composition standard". Summary:
+- **D-0r** (no date): Composition standard and stretch repair (Brandon, 2026-12-08) :: "Fix the stretches, make a plan to target those to not stretch unreasonably." The standard is that the singer sounds as though they wrote the melody over that instrumental. The full wording, including the non-chord-tone evidence list, the composition-excellence weights and the stretch standard, is in SKILL.md under "Composition standard". Summary:
 - Stretch l
   - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
   - Lane and status: build, in progress
@@ -2518,11 +2518,11 @@ Four fields per pitched clip, never merged:
   - Remaining deliverable: (implementation choice, not a user clarification) Master tempo 80 BPM, 4/4; beds measured at 77.2 to 83.0 native; older sets used the double (158) :: rule: Bed loop = 8 bars at the measured half-time feel; stretch within 4% (previous assumption: 158 BPM with 32 beats called 8 bars)
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
-- **LD-D009** (2026-12-05): (implementation choice) Burn The Witch bed not built: its stems live on /Volumes/T7 Shield, which is not mounted; pilot uses the other 5 beds of the C family :: rule: 5 beds; no derived or old wav substituted (previous assumption: 6 beds)
+- **LD-D009** (2026-12-05): (implementation choice) Burn The Witch bed not built: its stems live on T7 Shield, which is not mounted; pilot uses the other 5 beds of the C family :: rule: 5 beds; no derived or old wav substituted (previous assumption: 6 beds)
   - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
-  - Remaining deliverable: (implementation choice) Burn The Witch bed not built: its stems live on /Volumes/T7 Shield, which is not mounted; pilot uses the other 5 beds of the C family :: rule: 5 beds; no derived or old wav substituted (previous assumption: 6 beds)
+  - Remaining deliverable: (implementation choice) Burn The Witch bed not built: its stems live on T7 Shield, which is not mounted; pilot uses the other 5 beds of the C family :: rule: 5 beds; no derived or old wav substituted (previous assumption: 6 beds)
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
 - **LD-D010** (2026-12-05): (implementation choice) all vocal lanes share one row set checked against all 5 beds (measure.py all-bed mode), 8-bar launch quantisation on beds and vocals so the vocal always meets the bed loop at its start :: rule: shared bank first; bed-gated rows only if the shared bank fails (previous assumption: v3b: one bed per vocal row)
@@ -2595,11 +2595,11 @@ Four fields per pitched clip, never merged:
   - Remaining deliverable: Family Ab task brief: no Ableton/GUI, no playback, no deleting/overwriting, no Obsidian, no broad pkill; do not write the shared ledger xlsx (rows go to ledger_rows_Ab.json); skip songs on an unmounted drive and list them :: rule: Offline only; new files only (previous assumption: -)
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
-- **LD-DA02** (2026-12-05): (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on /Volumes/T7 Shield (Shiner Asleep In The Trunk + Not Too Much, Goldfrapp A&E, Hooray For Earth Last First + Realize It's Not The Sun + Sails), not mounted, skipped. Only Tame Impala Glimmer and The Life and Times Shift Your Gaze are mounted, so beds were also taken, as in the C pilot and the Gb build, from songs whose measured section collection is one to two semitones away: Smashing Pumpkins Cherub Rock (A collection, -1 st), A Perfect Circle Crimes / The Outsider / Gravity (A, -1 st) and Blue (G, +1 st). Shift Your Gaze (79.6 BPM, x1.5 would be 119.4) stays a vocal source; its drums were not measured as a bed :: rule: in-scale bar compares against the Ab collection (Ab Bb C Db Eb F G) (previous assumption: -)
+- **LD-DA02** (2026-12-05): (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on T7 Shield (Shiner Asleep In The Trunk + Not Too Much, Goldfrapp A&E, Hooray For Earth Last First + Realize It's Not The Sun + Sails), not mounted, skipped. Only Tame Impala Glimmer and The Life and Times Shift Your Gaze are mounted, so beds were also taken, as in the C pilot and the Gb build, from songs whose measured section collection is one to two semitones away: Smashing Pumpkins Cherub Rock (A collection, -1 st), A Perfect Circle Crimes / The Outsider / Gravity (A, -1 st) and Blue (G, +1 st). Shift Your Gaze (79.6 BPM, x1.5 would be 119.4) stays a vocal source; its drums were not measured as a bed :: rule: in-scale bar compares against the Ab collection (Ab Bb C Db Eb F G) (previous assumption: -)
   - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
-  - Remaining deliverable: (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on /Volumes/T7 Shield (Shiner Asleep In The Trunk + Not Too Much, Goldfrapp A&E, Hooray For Earth Last First + Realize It's Not The Sun + Sails), not mounted, skipped. Only Tame Impala Glimmer and The 
+  - Remaining deliverable: (implementation choice) songs for this family: inventory_v4 collection Ab holds 8 songs, 6 of them on T7 Shield (Shiner Asleep In The Trunk + Not Too Much, Goldfrapp A&E, Hooray For Earth Last First + Realize It's Not The Sun + Sails), not mounted, skipped. Only Tame Impala Glimmer and The 
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
 - **LD-DA03** (2026-12-05): (repair record 1, after the first scoring) first draft had Lullaby (APC, 125.0 BPM, -28 c) as a bed: in-sample 33/33 usable but held-out 0.606 vs benchmark 0.739; per bed Lullaby pair usable 0.30, mean lift +0.04 (the other five 0.61-0.88). Its loop chroma has only 0.64 of its mass in the Ab collection at any shift. Lullaby was replaced by Gravity (A collection window 217-250 s, collection margin 0.051, -1 st) and the whole selection re-run: held-out 0.682, still under the benchmark. The first run is in delete/run2_with_lullaby_bed/ :: rule: one repair, then report honestly (previous assumption: -)
@@ -2735,11 +2735,11 @@ Four fields per pitched clip, never merged:
   - Remaining deliverable: (implementation choice) no GT_Clean_Bb_102.als: sets_v4c assigns the Stray Kids sections (Divine, BLEEP, In The Dark, LALALALA, about 100-105 BPM) to Bb_102. Bb songs available on mounted drives at 102 to 112 BPM: House of Cards only (111.7); Instant Destiny, New Romance and Coat of Arms would need 
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
-- **LD-DD06@Bb** (2026-12-05): (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem folder is on a mounted drive (66 songs, 399 sections; 51 songs from /Volumes/T7 Shield skipped, list in work/skipped_T7_songs.json) plus 8 acapella-pack sections (Portishead Silence, The Rip, the two acapellas assigned to GT_KeySet_Bb_v4c); cuts are functions of the source song, only mult/ratio recomputed for 150 BPM. Candidate wavs referenced in place; the 30 selected were copied into vocals/ :: rule: read-only reuse of sibling cuts (previous assumption: -)
+- **LD-DD06@Bb** (2026-12-05): (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem folder is on a mounted drive (66 songs, 399 sections; 51 songs from T7 Shield skipped, list in work/skipped_T7_songs.json) plus 8 acapella-pack sections (Portishead Silence, The Rip, the two acapellas assigned to GT_KeySet_Bb_v4c); cuts are functions of the source song, only mult/ratio recomputed for 150 BPM. Candidate wavs referenced in place; the 30 selected were copied into vocals/ :: rule: read-only reuse of sibling cuts (previous assumption: -)
   - Next autonomous action: standing rule, verified by mashup_music_gate.py status (drift 0, audible-failure tickets 0)
   - Lane and status: build, in progress
   - Last progress: 2026-12-08 No logged work since import. Audit text: 
-  - Remaining deliverable: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem folder is on a mounted drive (66 songs, 399 sections; 51 songs from /Volumes/T7 Shield skipped, list in work/skipped_T7_songs.json) plus 8 acapella-pack sections (P
+  - Remaining deliverable: (implementation choice) candidate vocal pool = the cuts already made for the pilot and sibling families, restricted to songs whose stem folder is on a mounted drive (66 songs, 399 sections; 51 songs from T7 Shield skipped, list in work/skipped_T7_songs.json) plus 8 acapella-pack sections (P
   - Why it stopped: No history after import on 2026-12-08; no work logged.
   - Blocker genuine: No. Standing rule, nothing to deliver.
 - **LD-DD07@Bb** (2026-12-05): (implementation choice) Dull Knives (inventory_v4 Bb Ionian segment) and Little 4Notes were measured and dropped: Dull Knives locks to 75 BPM (150 BPM pulse not found by the beat tracker; loop-local collection Eb, shift -5 needed) and Little 4Notes reads as the F collection in the loop (margin 0.027) against inventory_v4 Bb; neither is placed as a Bb bed :: rule: measured disagreement with the inventory reading is a reason to drop a loop, not to override (previous assumption: -)
@@ -3220,123 +3220,123 @@ Four fields per pitched clip, never merged:
 
 - **I011** (2026-12-02): comparator ... distinguish Feed the Animals from Best10
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+  - Evidence: COMPARATOR.md; compare_rows.csv
   - Blocker genuine: No. Delivered.
 - **I092** (2026-12-04): Key Fit Map rev5 specification
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/vox_banks_2026-12-24/rev5/REV5_SPEC.md; /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/vox_banks_2026-12-24/rev5/index.html
+  - Evidence: REV5_SPEC.md; index.html
   - Blocker genuine: No. Delivered.
 - **I096** (2026-12-04): standardized eight-macro rack on each vocal track
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/VERIFY_RACKS.json
+  - Evidence: VERIFY_RACKS.json
   - Blocker genuine: No. Delivered.
 - **I105** (2026-12-04): three distinct vocal instruments
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/VERIFY.json
+  - Evidence: VERIFY.json
   - Blocker genuine: No. Delivered.
 - **I117** (2026-12-05): Populate Phrase Bank and Chops with MIDI clips
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/VERIFY.json
+  - Evidence: VERIFY.json
   - Blocker genuine: No. Delivered.
 - **I150** (2026-12-05): report singing duration, section counts, playable combos
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: set_report.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **I049** (2026-12-02): Do not restart or rebuild; execute with what we have
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/DIRECTIVES.md
+  - Evidence: DIRECTIVES.md
   - Blocker genuine: No. Delivered.
 - **I078** (2026-12-03): Every valuable sample gets a rescue attempt
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
+  - Evidence: RESULTS.json
   - Blocker genuine: No. Delivered.
 - **I175** (2026-12-06): explain why they're monocolored
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/COLOUR_COUNTS.csv
+  - Evidence: COLOUR_COUNTS.csv
   - Blocker genuine: No. Delivered.
 - **I015** (2026-12-02): independent rendered rescue variants for scenes 1 and 2
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/relooper_render/GT_scene1_relooper_v3.wav; /Users/drwu/Projects/_outputs/girl-talk-sets/relooper_render/GT_scene2_variant_fill_stutter.wav
+  - Evidence: GT_scene1_relooper_v3.wav; GT_scene2_variant_fill_stutter.wav
   - Blocker genuine: No. Delivered.
 - **I024** (2026-12-02): Enable comparator and baseline unprocessed first
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+  - Evidence: COMPARATOR.md; compare_rows.csv
   - Blocker genuine: No. Delivered.
 - **I025** (2026-12-02): Evaluate every scene and the full performance
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/COMPARATOR.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/compare_rows.csv
+  - Evidence: COMPARATOR.md; compare_rows.csv
   - Blocker genuine: No. Delivered.
 - **I026** (2026-12-02): Confirm reference includes Feed the Animals
   - What was done: Closed with evidence on 2026-12-12
-  - Evidence: /Users/drwu/Music/Girl_Talk_Best10_Reference
+  - Evidence: Girl_Talk_Best10_Reference
   - Blocker genuine: No. Delivered.
 - **I037** (2026-12-02): COSMOS index of Girl Talk library plus full-song index
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Library_Index_2026-12-24.xlsx
+  - Evidence: GirlTalk_Library_Index_2026-12-24.xlsx
   - Blocker genuine: No. Delivered.
 - **I048** (2026-12-02): Forget mastering, Relooper and grades for now
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md
+  - Evidence: FAMILIES.md
   - Blocker genuine: No. Delivered.
 - **I052** (2026-12-02): Global key alone insufficient; don't penalize non-diatonic
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
+  - Evidence: RESULTS.json
   - Blocker genuine: No. Delivered.
 - **I055** (2026-12-02): measurements do not replace listening
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/FAMILIES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: FAMILIES.md; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **I057** (2026-12-02): Write a compact persistent checkpoint
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/CHECKPOINT.md
+  - Evidence: CHECKPOINT.md
   - Blocker genuine: No. Delivered.
 - **I059** (2026-12-02): Keep intentional modal relationships
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/RESULTS.json
+  - Evidence: RESULTS.json
   - Blocker genuine: No. Delivered.
 - **I068** (2026-12-03): Rate pitch collection, center, chords separately
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/I068_THREE_RATINGS.csv
+  - Evidence: I068_THREE_RATINGS.csv
   - Blocker genuine: No. Delivered.
 - **I110** (2026-12-05): Investigate why natural rows are empty
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/live/MATCH_DIAGNOSIS.md
+  - Evidence: MATCH_DIAGNOSIS.md
   - Blocker genuine: No. Delivered.
 - **I120** (2026-12-05): contrast what I asked with what you did in a sub chat
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/ASK_VS_DONE_v3.md
+  - Evidence: ASK_VS_DONE_v3.md
   - Blocker genuine: No. Delivered.
 - **I122** (2026-12-05): fill the box with way more vocals
   - What was done: Closed with evidence on 2026-12-14
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Evidence: TRACK_COUNTS_2026-12-14.csv
   - Blocker genuine: No. Delivered.
 - **I128** (2026-12-05): separate ALS for each pitch collection
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/manifest_current.json
+  - Evidence: manifest_current.json
   - Blocker genuine: No. Delivered.
 - **I139** (2026-12-05): spreadsheet of each song title bpm length mode/key
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Songs_Keys_BPM_v5.xlsx
+  - Evidence: GirlTalk_Songs_Keys_BPM_v5.xlsx
   - Blocker genuine: No. Delivered.
 - **I145** (2026-12-05): provide the new spreadsheet
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Songs_Keys_BPM_v5.xlsx
+  - Evidence: GirlTalk_Songs_Keys_BPM_v5.xlsx
   - Blocker genuine: No. Delivered.
 - **I148** (2026-12-05): Combine old harmonic fit with new completeness
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/blocked_work_2026-12-23/SELECTION_RANKED_FIT_PLUS_COMPLETENESS.csv
+  - Evidence: SELECTION_RANKED_FIT_PLUS_COMPLETENESS.csv
   - Blocker genuine: No. Delivered.
 - **I154** (2026-12-05): Audit every vocal clip for padding
   - What was done: Closed with evidence on 2026-12-12
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv
+  - Evidence: s1_edges.csv
   - Blocker genuine: No. Delivered.
 - **I141** (2026-12-05): pop xlxs out in finder
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Evidence: PATHS_HANDED.md
   - Blocker genuine: No. Delivered.
 - **I016** (2026-12-02): Determine whether the drum samples contain pitched material
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/DRUM_PITCH_REPORT.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/DRUM_PITCH_REPORT.md
+  - Evidence: DRUM_PITCH_REPORT.csv; DRUM_PITCH_REPORT.md
   - Blocker genuine: No. Delivered.
 - **I003** (2026-12-02): Look at your chats
   - What was done: Closed with evidence on 2026-12-08
@@ -3344,11 +3344,11 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **I004** (2026-12-02): Ask the other macbook
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/ASK_VS_DONE_v2.md
+  - Evidence: ASK_VS_DONE_v2.md
   - Blocker genuine: No. Delivered.
 - **I036** (2026-12-02): Test its documented MIDI control over the pitch grid
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/acapella_pairs/v3/renders/GT_ABC_scene3_restrike_render.wav
+  - Evidence: GT_ABC_scene3_restrike_render.wav
   - Blocker genuine: No. Delivered.
 - **I041** (2026-12-02): installed, check it
   - What was done: Closed with evidence on 2026-12-08
@@ -3356,7 +3356,7 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **I070** (2026-12-03): Do not claim PITCHMAP MIDI works until output proves it
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json
+  - Evidence: instruction_audit_v2.json
   - Blocker genuine: No. Delivered.
 - **I133** (2026-12-05): make a spreadsheet of what it will look like when done
   - What was done: Closed with evidence on 2026-12-08
@@ -3364,27 +3364,27 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **I135** (2026-12-05): put drums back
   - What was done: Closed with evidence on 2026-12-14
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Evidence: TRACK_COUNTS_2026-12-14.csv
   - Blocker genuine: No. Delivered.
 - **I151** (2026-12-05): update the spreadsheet
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/GirlTalk_Songs_Keys_BPM_v5.xlsx
+  - Evidence: GirlTalk_Songs_Keys_BPM_v5.xlsx
   - Blocker genuine: No. Delivered.
 - **I153** (2026-12-05): open GirlTalk_LIVE_v4_InstantDestiny.als
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Evidence: PATHS_HANDED.md
   - Blocker genuine: No. Delivered.
 - **I156** (2026-12-05): Restore VERSE, CHORUS and HOOK tracks
   - What was done: Closed with evidence on 2026-12-14
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13/TRACK_COUNTS_2026-12-14.csv
+  - Evidence: TRACK_COUNTS_2026-12-14.csv
   - Blocker genuine: No. Delivered.
 - **I173** (2026-12-06): open GT_Clean_Db.als
   - What was done: Closed with evidence on 2026-12-23
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/governance/audit_2026-12-23/PATHS_HANDED.md
+  - Evidence: PATHS_HANDED.md
   - Blocker genuine: No. Delivered.
 - **I176** (2026-12-06): what other instructions did you ignore?
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/ASK_VS_DONE_v3.csv
+  - Evidence: ASK_VS_DONE_v3.csv
   - Blocker genuine: No. Delivered.
 - **C01** (no date): No "unclear" in any clip; key labels from documented sources, moved by each clip's transpose (Dec 7-8)
   - What was done: Closed with evidence on 2026-12-08
@@ -3404,7 +3404,7 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **C17** (no date): ChatGPT chord-first vs Claude comparison
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/chord_first_vs_c04_2026-12-08.md
+  - Evidence: chord_first_vs_c04_2026-12-08.md
   - Blocker genuine: No. Delivered.
 - **C18** (no date): girl-talk-chord-first skill installed with 0p and the R01-R45 checks; serial gates removed
   - What was done: Closed with evidence on 2026-12-08
@@ -3412,7 +3412,7 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **C19** (no date): Composition sources digest (read / digest / OCR-failed; a convincing and an objectionable example per device)
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: COMPOSITION_SOURCES.md; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **C24** (no date): Fixture expectations set independently and frozen
   - What was done: Closed with evidence on 2026-12-08
@@ -3428,7 +3428,7 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **Q02** (no date): Download individual files | refinements: + ZIP under "finish" | current: all files local
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/from-black-2026-12-24/girl-talk-chord-first.zip; /Users/drwu/Projects/_outputs/from-black-2026-12-24/INSTALL.md
+  - Evidence: girl-talk-chord-first.zip; INSTALL.md
   - Blocker genuine: No. Delivered.
 - **Q04** (no date): Close 0p approval blocker | refinements: 7 qualifications, evidence protocol | current: blocker closed, rule recorded
   - What was done: Closed with evidence on 2026-12-08
@@ -3440,11 +3440,11 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **Q06** (no date): Identify every independent task | refinements: QA lane owns verification | current: list mapped to the 176-item audit; run the uncovered ones
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/ASK_LEDGER.md
+  - Evidence: ASK_LEDGER.md
   - Blocker genuine: No. Delivered.
 - **Q07** (no date): Consult composition literature; report files | refinements: coordinate with judge, no duplication | current: cover only gaps the judge did not read (Perricone; S&S pp. 60-71, 82-90; Hindemith Series 1
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/COMPOSITION_SOURCES.md
+  - Evidence: COMPOSITION_SOURCES.md
   - Blocker genuine: No. Delivered.
 - **Q09** (no date): Beat drift corrections | refinements: audible priority, keep groove, implement and verify | current: applied fixes validated
   - What was done: Closed with evidence on 2026-12-08
@@ -3452,11 +3452,11 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **Q10** (no date): Update workbooks with evidence | refinements: confirm incorporation | current: rows present in the shared record and ledger
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GirlTalk_Clean_Build_Ledger_REVISED.xlsx
+  - Evidence: GirlTalk_Clean_Build_Ledger_REVISED.xlsx
   - Blocker genuine: No. Delivered.
 - **Q12** (no date): Check Girl Talk/MIDI chats for duplication | refinements: ongoing | current: one owner per area
   - What was done: Closed with evidence on 2026-12-14
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+  - Evidence: LAST_ROWS.md
   - Blocker genuine: No. Delivered.
 - **QT02** (no date): Duplicate samples (audit items open: 2)
   - What was done: Closed with evidence on 2026-12-08
@@ -3464,11 +3464,11 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **QT03** (no date): Vocal entrances and exits (audit items open: 3)
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: QA_RECHECK.md; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **QT04** (no date): Gain staging across scenes (audit items open: 2)
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/r2_peaks.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: r2_peaks.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **QT05** (no date): Stretch / pitch / markers (audit items open: n/a)
   - What was done: Closed with evidence on 2026-12-08
@@ -3476,231 +3476,231 @@ Four fields per pitched clip, never merged:
   - Blocker genuine: No. Delivered.
 - **QT06** (no date): Bass vs chord inversions (audit items open: 5)
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/judge_retest_2026-12-13/t4_summary.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: t4_summary.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **QT07** (no date): Competing melodic elements in beds (audit items open: 1)
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/melody_competition.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: melody_competition.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **M08** (no date): Fix individual problems + Prevent recurrence: Convert verified fixes into permanent regression tests
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: gt_gate_sets.txt; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R01** (no date): Hard 6–8% stretch and category filters rejected candidates; overlapping reject counts :: required check: Log every candidate once with all reasons; try half/double, tempo alternatives, groove edits; c
   - What was done: Closed with evidence on 2026-12-15
-  - Evidence: /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/R01_STRETCH_RENDERS.md; /Users/drwu/Projects/_outputs/stem-redo/r01_stretch_2026-12-15/results.csv
+  - Evidence: R01_STRETCH_RENDERS.md; results.csv
   - Blocker genuine: No. Delivered.
 - **R02** (no date): Whole-song key/mode and family labels disagreed, and confidence remained low :: required check: Check note-set math, section-specific key and chord evidence; keep uncertainty; confirm effective playba
   - What was done: Closed with evidence on 2026-12-14
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/key_labels.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+  - Evidence: key_labels.csv; LAST_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R03** (no date): A reported 0.93 vs 0.78 harmonic regression :: required check: Reproduce same pairing, timing, metric definition and gain; inspect notes and chords in old/new audio. Do not apply C-family score to unr
   - What was done: Closed with evidence on 2026-12-14
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/old_vs_new_C.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/last_rows_2026-12-14/LAST_ROWS.md
+  - Evidence: old_vs_new_C.csv; LAST_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R04** (no date): Source versus effective key ambiguous; possible double pitch application :: required check: Inspect original, rendered WAV and ALS pitch settings; compare measured F0 after playback. Log baked and cli
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/pitch_rules_2026-12-23/pitch_vs_harmony.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/pitch_rules_2026-12-23/PITCH_RULES_QA.md
+  - Evidence: pitch_vs_harmony.csv; PITCH_RULES_QA.md
   - Blocker genuine: No. Delivered.
 - **R05** (no date): Fine tuning omitted; one bed reportedly shifted -33 cents to suit a vocal :: required check: Measure original stem tuning and desired common reference; document exact sign and units; apply per-source 
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_tuning.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: bed_tuning.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R07** (no date): Timing changes alter which chord is under a note :: required check: Recompute after warp, start offsets, transposition, local edits and launch quantization. Test allowed phase offsets or constrain lau
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/vocal_bed_bars.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/launch_bars_2026-12-13/LAUNCH_GUIDE.md
+  - Evidence: vocal_bed_bars.csv; LAUNCH_GUIDE.md
   - Blocker genuine: No. Delivered.
 - **R08** (no date): Two vocals individually fit a bed but may clash together :: required check: Test approved two-vocal layers and stem substitutions against chord timeline; avoid misleading universal compatibility claim
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_vocal_pairs.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: s1_vocal_pairs.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R10** (no date): Eight-bar selected All I Need clip in screenshot had roughly five bars of initial quiet and only about two of visible activity :: required check: Measure from audio, not screenshot alone; make respons
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-12/s1_edges.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: s1_edges.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R11** (no date): Vocal looping unintentionally enabled in key sets; 32-bar sections rejected :: required check: Verify loop off for primary vocals and full section duration; no fixed-length rejection. Optional loops/c
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: batch4.txt; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R14** (no date): Early comparison layered rendered vocal on its own source :: required check: Confirm only intended stems active, no duplicated audio or parallel dry/wet mismatch. Gain-match for comparisons.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: sets_regression.py; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R16** (no date): Single-song sessions marketed as main product, stems counted as songs :: required check: Count distinct source song IDs and original beds separately; build multi-bed primary families; label single-bed
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/set_report.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: set_report.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R17** (no date): Eleven of twelve sessions at 144 BPM; repeated beds and missing Tame Impala :: required check: Inventory native and perceived BPM, half/double relationships, include useful tempo alternatives, report 
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo_inventory.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: tempo_inventory.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R18** (no date): Odd meters and later analyzed songs silently excluded :: required check: Account for A Perfect Circle and non-4/4 sources; create appropriate LAB/tempo/meter environment if musically warranted.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/bed_meter.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: bed_meter.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R19** (no date): Colors changed across versions and keys removed :: required check: Check consistent family palette and effective key/mode in clip labels, verify actual index in ALS and screen when authorized.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: sets_regression.py; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R20** (no date): SAFE label ambiguous and transposed clips labeled SAFE :: required check: Keep harmonic safety separate from processing route: NATURAL means no pitch shift (document whether fine tuning allowed), corr
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gt_gate_sets.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: gt_gate_sets.txt; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R26** (no date): Manual edits lost; unauthorized Save; broad process kill; competing UI agents; stray clicks :: required check: New copy only, hash originals, exclusive UI authorization, check foreground and modal dia
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: batch4.txt; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R27** (no date): Raw clip counts, planned work, and muted tests passed off as completion :: required check: Count unique source songs, loops, recognizable sections, variants, placements, MIDI triggers and passed combi
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: batch4.txt; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R28** (no date): New metadata versions had unchanged BPM despite claims of remeasurement :: required check: Compare prior/current measured fields and provenance; distinguish source tempo from set tempo; record measure
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/tempo20.csv; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: tempo20.csv; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R29** (no date): Acapella backlog high despite usable bleed results; user later said skip nonmatches :: required check: Attempt compatible placements after reasonable musical adaptation, no forced quota or all artists
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/batch4.txt; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: batch4.txt; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R31** (no date): Weak-beds agent removed its own temp JSON (work/bar_feats.json, 116 bytes, partial output of its crashed script) with rm -f, breaking the no-rm rule. Exception, not an input file. :: required check: R
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/weak_beds/SUMMARY.md
+  - Evidence: SUMMARY.md
   - Blocker genuine: No. Delivered.
 - **R32** (no date): vocals_3 agent attempted rm on its files; the block_deletes hook blocked it, and the file was moved into a delete/ folder instead. :: required check: Record process exception with evidence (C08); conf
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/vocals_3/delete/run2.log
+  - Evidence: run2.log
   - Blocker genuine: No. Delivered.
 - **R33** (no date): A vocal agent ran pkill -f vocal_item.py, which killed another agent's run (reported by vocals_2). Broad pkill is banned. :: required check: Record process exception with evidence (C08); flag in later
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
+  - Evidence: QC_LOG.md
   - Blocker genuine: No. Delivered.
 - **R34** (no date): Compatibility matrix run 1 REJECTED by overseer negative-control test: rule did not discriminate pitch (verdict counts flat across shifts, about 5,200 clean each). Run 2 (calibrated: 10/12 positives c
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/families/QC_LOG.md
+  - Evidence: QC_LOG.md
   - Blocker genuine: No. Delivered.
 - **R35** (no date): matcher v3 agent ran pkill once on its own tuning job (breaks the no-pkill rule; process exception, C08) :: required check: Record process exception with evidence (C08)
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/calibration.md
+  - Evidence: calibration.md
   - Blocker genuine: No. Delivered.
 - **R36** (no date): C08 agent over-claimed I136 as done; overseer set it to partial (harmonic-dependent) :: required check: Overseer re-check of audit rows
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: instruction_audit_v2.json; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R37** (no date): C05 agent reported the Crimes alt cut as 6.327 s long; the files are 16.157 s cut from 6.327 s (overseer QC) :: required check: Overseer QC of cut length
   - What was done: Closed with evidence on 2026-12-12
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/rU/CHANGES.md
+  - Evidence: CHANGES.md
   - Blocker genuine: No. Delivered.
 - **R38** (no date): render_test v2 lacked the 6 Crimes alt clips added in rU; rebuilt as v2b :: required check: Coverage proof against ledger clips
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json
+  - Evidence: coverage_report_v2b.json
   - Blocker genuine: No. Delivered.
 - **R40** (no date): Crimes alt bed profiled at source pitch only in matrix.csv; scored at the placed transposes in crimes_alt_rows.csv (overseer, 2026-12-07) :: required check: Score at placed transposes A 0, Ab -1, B +2
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/crimes_alt_rows.csv
+  - Evidence: crimes_alt_rows.csv
   - Blocker genuine: No. Delivered.
 - **R41** (no date): 109 vocal items reported earlier vs 75 vocals in the matrix :: required check: Account for every item
   - What was done: Closed with evidence on 2026-12-12
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/vocal_accounting.csv
+  - Evidence: vocal_accounting.csv
   - Blocker genuine: No. Delivered.
 - **R42** (no date): 21,375 vs 21,387 matrix rows :: required check: Explain the 12-row difference
   - What was done: Closed with evidence on 2026-12-12
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/keys/harmony/compat_v3/matrix.csv
+  - Evidence: matrix.csv
   - Blocker genuine: No. Delivered.
 - **R43** (no date): 462 vs 468 pitched clips :: required check: Identify the 6 added clips; reconcile the 201 large transposes
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/render_test_v2/coverage/coverage_report_v2b.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: coverage_report_v2b.json; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R44** (no date): 176-instruction audit reported with C08 closed :: required check: Status of every row
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/instruction_audit_v2.json; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: instruction_audit_v2.json; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **R45** (no date): Corrected vocals 29, 31, 32 vs pairs flagged 29, 30, 33 :: required check: Reconcile the identifiers
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audition/corrected_v2/VERIFY.md
+  - Evidence: VERIFY.md
   - Blocker genuine: No. Delivered.
 - **C35** (no date): One consolidated checklist of Brandon-only actions
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/BRANDON_CHECKLIST_2026-12-24.md
+  - Evidence: BRANDON_CHECKLIST_2026-12-24.md
   - Blocker genuine: No. Delivered.
 - **C36** (no date): Judge v2.3: meter-aware grid; pre-empted suspension resolution gets no credit (Salzer-Schachter p.82, root 9-8 exempt); v1 42/42, v2 5/5, held-out 30/30
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/composition_score/CALIBRATION.md
+  - Evidence: CALIBRATION.md
   - Blocker genuine: No. Delivered.
 - **C41** (no date): Judge v2.3 frozen for integration (sha256 in FIXTURE_LEDGER.md). Known limit: register/prominence weighting of the pre-empted-suspension rule, waiting for a named audible failure
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
+  - Evidence: FREEZE.json
   - Blocker genuine: No. Delivered.
 - **GA05** (no date): Independent validation: test the music gate against missing, stale, empty, incomplete and misnamed deliverables
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/gate_deliverables_test.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: gate_deliverables_test.py; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **QD01** (no date): Six scene rows play the same vocal two or three times at once on scene launch (E 21, E 23, Eb 22, F 22, G 16, C 23). The duplicate gate misses near copies.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD02** (no date): 141 of 226 performance rows launch two to four different vocals together; rescue vocals were each approved alone. Decide: alternatives (one per row) or layers.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD03** (no date): 17 co-launched vocal pairs rub by a semitone for 10% or more of their shared singing time.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD04** (no date): All 172 rescue vocals use colour 17 (the colour for D) in every family.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/sets_regression.py; /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/open_rows_2026-12-13/OPEN_ROWS.md
+  - Evidence: sets_regression.py; OPEN_ROWS.md
   - Blocker genuine: No. Delivered.
 - **QD05** (no date): Late or abrupt starts: G 6 On Track 8.4 beats, D 5 Over and Over 6.2, Gb 15 and B 18 Finale 4.9; E 9 Nude starts abruptly.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD06** (no date): A vocal-only row can pull a running bed to another tempo, past 8% stretch. Straight down the set: Bb row 15 bed 25.1%, G row 13 bed 9.1%. By jumping around: A and F.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD07** (no date): The V4 rule (one unresolved clash rejects) also rejects 34 of 37 real songs. Show rejects as review prompts, not as rejected mashups, until a rule passes the step 4 limits.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD08** (no date): The (empty after EXP move) rows stop the running bed when launched, in every set except Db.
   - What was done: Closed with evidence on 2026-12-13
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/qa_regressions_2026-12-08/qa_run_2026-12-13/QA_RECHECK.md
+  - Evidence: QA_RECHECK.md
   - Blocker genuine: No. Delivered.
 - **QD09** (no date): The music gate accepts 0-byte sets and renders, an empty report, a text file renamed .als, 44 copies of one key row, and a Top 10 set older than its renders.
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/.claude/hooks/test_mashup_music_gate.py
+  - Evidence: test_mashup_music_gate.py
   - Blocker genuine: No. Delivered.
 - **R1214A** (no date): Lil Wayne and Jay-Z are never used: no verse, hook, guest or sample. Quote: 'never wayne / never jay z'
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/RULE_CHECK.csv
+  - Evidence: RULE_CHECK.csv
   - Blocker genuine: No. Delivered.
 - **R1215A** (no date): Brandy, Michael Jackson and Giraffage are removed from all sets and replaced with substitutes. Changes the list in D-11. "michael" was read as Michael Jackson, the only Michael in the set guide. Quote
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/RULE_CHECK.csv
+  - Evidence: RULE_CHECK.csv
   - Blocker genuine: No. Delivered.
 - **R1205B** (no date): Cardi B and Mariah Carey stay out of the sets. Quote: 'remove cardi and mariah'
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/RULE_CHECK.csv
+  - Evidence: RULE_CHECK.csv
   - Blocker genuine: No. Delivered.
 - **R1223I** (no date): Set guide shows what he asked that is not done at a glance, a visual of percentage done, and a list of work product such as .als files and stems. "tells me what i've asked thats not done, easy to see 
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/drwu-htmls/public/girl-talk-set-guide/index.html
+  - Evidence: index.html
   - Blocker genuine: No. Delivered.
-- **R1224A** (no date): Nine Inch Nails source folders in ~/Downloads/complete/complete are Pretty Hate Machine (Remastered 2010), Broken (2017 Definitive Edition) and The Fragile: "these were the originals" (12-24, keyfit g
+- **R1224A** (no date): Nine Inch Nails source folders in complete are Pretty Hate Machine (Remastered 2010), Broken (2017 Definitive Edition) and The Fragile: "these were the originals" (12-24, keyfit g
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken/run.sh
+  - Evidence: run.sh
   - Blocker genuine: No. Delivered.
 - **R1224F** (no date): Stem the 4 best songs from Broken and Pretty Hate Machine that fit the needs. Quote: 'stem the Broken and Pretty Hate Machine songs, 4 best that fit needs'
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken/run.log
+  - Evidence: run.log
   - Blocker genuine: No. Delivered.
 - **R1224G** (no date): Every vocal in every mashup presented for approval shows, beside the mashup on its listening page, one status: VERIFIED — CLEAN, VERIFIED — CORRECTED, UNRESOLVED, NOT EVALUATED or INCONCLUSIVE, plus: 
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/harmonic_status_2026-12-24/SUMMARY.txt
+  - Evidence: SUMMARY.txt
   - Blocker genuine: No. Delivered.
 - **R1224L** (no date): No Feed the Animals stems and no Phish stems in Girl Talk sets, candidates or needed-file lists; they are different projects. Quote: 'we should not use feed the animals stems or phish, those are diffe
   - What was done: Closed with evidence on 2026-12-24
-  - Evidence: /Users/drwu/Projects/_outputs/girl-talk-sets/record_checks_2026-12-24/FTA_PHISH_CHECK.csv
+  - Evidence: FTA_PHISH_CHECK.csv
   - Blocker genuine: No. Delivered.
 - **R1223A** (no date): Radiohead songs are used as the music bed only, never as the vocal. Quote: 'tell the chats in the future we are using radiohead music not vocal'
   - Next autonomous action: Add to the audit and the record; carried as a standing rule.
@@ -3840,189 +3840,189 @@ Four fields per pitched clip, never merged:
 
 ### Indie rock open items
 
-- Recording v3 is not loaded in Live and not heard. (source: /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v3.md)
-- The master has two L4 Ultramaximizers in a row, so both may limit at once. (source: /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v3.md)
-- Set 01 (Northbound Static) is on hold and not repaired: 134 arrangement and 74 Session overlaps and 3 wrong chord labels remain. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
-- Leads stuck on one or two pitches, and arps that run sixteenths all the way through, need new writing and someone listening. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
-- Organ and pad play the same pitches, and some chords are thin one-note chords. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
-- Keys repeat while the drums change, and keys play through the fills. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
-- Bass pitches, modes and chords have not been checked by ear. (source: /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/README.md)
-- The Recording v4 verifier output shows 42 passed and 10 failed checks. (source: /Users/drwu/Projects/_outputs/indie-rock-recording/work/v4/verify_recording_v4_output.txt)
-- Do not start another song until the arrangement method is proven on the current one. (source: /Users/drwu/.claude/skills/indie-rock-ableton-set/SKILL.md)
+- Recording v3 is not loaded in Live and not heard. (source: recording-v3.md)
+- The master has two L4 Ultramaximizers in a row, so both may limit at once. (source: recording-v3.md)
+- Set 01 (Northbound Static) is on hold and not repaired: 134 arrangement and 74 Session overlaps and 3 wrong chord labels remain. (source: README.md)
+- Leads stuck on one or two pitches, and arps that run sixteenths all the way through, need new writing and someone listening. (source: README.md)
+- Organ and pad play the same pitches, and some chords are thin one-note chords. (source: README.md)
+- Keys repeat while the drums change, and keys play through the fills. (source: README.md)
+- Bass pitches, modes and chords have not been checked by ear. (source: README.md)
+- The Recording v4 verifier output shows 42 passed and 10 failed checks. (source: verify_recording_v4_output.txt)
+- Do not start another song until the arrangement method is proven on the current one. (source: SKILL.md)
 
 ## Work products
 
 ### Finished .als files, ready to open (84)
 
-- Key family A set, 109.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/A/GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
-- Key family Ab set, 99.5 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
-- Key family B set, 110.7 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14.als
-- Key family Bb set, 135.0 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15.als
-- Key family C set, 107.2 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
-- Key family D set, 97.0 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- Key family D APC40 set, 287.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
-- Key family Db set, 103.3 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
-- Key family Db APC40 set, 293.3 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12.als
-- Key family E set, 126.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/E/GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16.als
-- Key family Eb set, 107.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Eb/GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- Key family F set, 117.4 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15.als
-- Key family F APC40 set, 307.4 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15.als
-- Key family G set, 96.7 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12.als
-- Key family Gb set, 90.6 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
-- Vocal banks 02, 117.6 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/vox_banks_2026-12-24/GT_VoxBanks_02.als
-- Nine Inch Nails, The Fragile 01, 44.7 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/nin_fragile_2026-12-23/GT_NIN_Fragile_01.als
-- Revival 03, 77.2 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als
-- Revival 03, short review version, 84.8 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03_review.als
-- DIIV run, 23.4 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/diiv_run_2026-12-23/GT_DIIV_Run_149bpm.als
-- A set, with kill switches and freeze, 140.4 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/A/GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14_killrack_freeze.als
-- A set with MIDI pads, 366.7 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_A_pads_midi.als
-- Ab set, with kill switches and freeze, 130.8 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14_killrack_freeze.als
-- Ab set with MIDI pads, 361.5 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_Ab_pads_midi.als
-- B set, with kill switches and freeze, 142.1 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14_killrack_freeze.als
-- B set with MIDI pads, 382.0 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_B_pads_midi.als
-- Bb set, with kill switches and freeze, 165.8 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15_killrack_freeze.als
-- Bb set with MIDI pads, 404.4 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_Bb_pads_midi.als
-- C set with MIDI pads, 362.8 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_C_pads_midi.als
-- C set, with kill switches and freeze, 138.5 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13_killrack_freeze.als
-- D set APC40, with kill switches and freeze, 317.8 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11_killrack_freeze.als
-- D set with MIDI pads, 590.7 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_D_pads_midi.als
-- Db set APC40, with kill switches and freeze, 323.9 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12_killrack_freeze.als
-- Db set with MIDI pads, 588.6 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_Db2_pads_midi.als
-- E set, with kill switches and freeze, 157.3 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/E/GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16_killrack_freeze.als
-- E set with MIDI pads, 392.4 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_E_pads_midi.als
-- Eb set, with kill switches and freeze, 138.4 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Eb/GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11_killrack_freeze.als
-- Eb set with MIDI pads, 378.1 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_Eb_pads_midi.als
-- F set APC40, with kill switches and freeze, 338.3 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15_killrack_freeze.als
-- F set with MIDI pads, 605.7 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_F_pads_midi.als
-- G set, with kill switches and freeze, 128.1 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12_killrack_freeze.als
-- G set with MIDI pads, 360.3 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_G_pads_midi.als
-- Gb set, with kill switches and freeze, 125.0 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10_killrack_freeze.als
-- Gb set with MIDI pads, 376.8 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/pads_midi_2026-12-23/GT_Clean_Gb_pads_midi.als
-- Rap Song 1, APC40 copy, 251.6 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/GT_RapSong01_v2_apc40_r1223.als
-- Rap Song 1, with kill switches and freeze, 282.3 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/GT_RapSong01_v2_apc40_r1223_killrack_freeze.als
-- Song 3, with kill switches and freeze, 280.6 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-song-03-one-rap-2026-12-16/GT_Song03_apc40_r1222_killrack_freeze.als
-- Mashup Pilot APC40, 255.2 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/perfection/MashupPilot_APC40_rev3_macros_keylabels.als
-- Mashup Pilot APC40, with kill switches and freeze, 285.9 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/perfection/MashupPilot_APC40_rev3_macros_killrack_freeze_keylabels.als
-- Song 1, 4:15, 285.1 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-song-2026-12-15/GT_D_Arrangement_song_r1222.als
-- Song 1 doubled, 8:23, 301.8 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-song-2026-12-15/GT_D_Arrangement_song_doubled_r1222.als
-- Song 2, more singers, 4:02, 300.5 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-song-02-2026-12-16/GT_Song02_Arrangement_r1222.als
-- Song 3, one rap, 4:41 (not opened in Ableton yet), 249.9 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-song-03-one-rap-2026-12-16/GT_Song03_apc40_r1222.als
-- Rap song, fixed version, 5:11 (not opened in Ableton yet), 46.6 KB, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/GT_RapSong01_v2_r1223.als
-- Rap set Run 4 (not opened in Ableton yet), 26.5 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/runs_v1/Run4.als
-- Rap set Run 3 (not opened in Ableton yet), 25.1 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/runs_v1/Run3.als
-- Rap set Run 2 (not opened in Ableton yet), 32.9 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/runs_v1/Run2.als
-- Rap set v5, rap 5 below music (Music +5, the chosen balance) (not opened in Ableton yet), 38.0 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1/RapSet_v5_rap_minus5.als
-- Prototype v5, rap 5 below music (Music +5, the chosen balance) (not opened in Ableton yet), 33.1 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1/RapSet_Prototype_v5_rap_minus5.als
-- Rap set v4, rap 4 above (not opened in Ableton yet), 38.0 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1/RapSet_v4_rap_plus4.als
-- Prototype v4, rap 4 above (not opened in Ableton yet), 33.0 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1/RapSet_Prototype_v4_rap_plus4.als
-- Rap set v3, rap raised (not opened in Ableton yet), 37.9 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1/RapSet_v3.als
-- Prototype v3, rap raised (not opened in Ableton yet), 32.9 KB, 2026-12-16, /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1/RapSet_Prototype_v3.als
-- Rap set v2 (not opened in Ableton yet), 37.9 KB, 2026-12-15, /Users/drwu/Projects/_outputs/rap-set-plan/set_v1/RapSet_v2.als
-- Prototype v2 (not opened in Ableton yet), 32.9 KB, 2026-12-15, /Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1/RapSet_Prototype_v2.als
-- Rap set v1, match 1 only (not opened in Ableton yet), 27.7 KB, 2026-12-14, /Users/drwu/Projects/_outputs/rap-set-plan/set_v1/RapSet_v1_M1only.als
-- Rap song, first version, 5:11 (not opened in Ableton yet), 46.3 KB, 2026-12-16, /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/GT_RapSong01.als
-- RapSet_Prototype_v1, 23.6 KB, 2026-12-14, /Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1/RapSet_Prototype_v1.als
-- RapSet_v1, 35.2 KB, 2026-12-14, /Users/drwu/Projects/_outputs/rap-set-plan/set_v1/RapSet_v1.als
-- GTOB_IDS_Audition, 429.0 KB, 2026-12-10, /Users/drwu/Projects/_outputs/girl-talk-oberheim-midi/als/GTOB_IDS_Audition.als
-- Recording v3 - Song 6 (90bpm), 1.0 MB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v3 - Song 6 (90bpm).als
-- 02_Taxi_Lights_160bpm_v2, 142.4 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/02_Taxi_Lights_160bpm_v2.als
-- 03_After_Hours_Parish_107bpm_v2, 140.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/03_After_Hours_Parish_107bpm_v2.als
-- 04_Slow_Build_Harbor_80bpm_v2, 140.8 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/04_Slow_Build_Harbor_80bpm_v2.als
-- 05_Straight_Line_Summer_120bpm_v2, 141.1 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/05_Straight_Line_Summer_120bpm_v2.als
-- 06_Three_Porches_159bpm_v2, 146.3 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/06_Three_Porches_159bpm_v2.als
-- 07_Fourth_Floor_Feedback_90bpm_v2, 142.5 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/07_Fourth_Floor_Feedback_90bpm_v2.als
-- 08_Ledger_Lines_166bpm_v2, 148.6 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/08_Ledger_Lines_166bpm_v2.als
-- 09_Fun_Ish_130bpm_v2, 142.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/09_Fun_Ish_130bpm_v2.als
-- Salt Air Cassette, 149.6 KB, 2026-12-13, /Users/drwu/Projects/_outputs/chillwave-song/Chillwave Song Project/Salt Air Cassette.als
-- Slow Sigil - All 1272 Pack WAVs, 192.0 KB, 2026-12-12, /Users/drwu/Projects/_outputs/witch-house-song/Slow Sigil Project/Slow Sigil - All 1272 Pack WAVs.als
-- Slow Sigil - Baby Audio, 202.2 KB, 2026-12-13, /Users/drwu/Projects/_outputs/witch-house-song/Slow Sigil Project/Slow Sigil - Baby Audio.als
-- Slow Sigil, 154.4 KB, 2026-12-12, /Users/drwu/Projects/_outputs/witch-house-song/Slow Sigil Project/Slow Sigil.als
-- Stadium Lights, 151.7 KB, 2026-12-13, /Users/drwu/Projects/_outputs/stadium-song/Stadium Song Project/Stadium Lights.als
+- Key family A set, 109.1 KB, 2026-12-21, GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
+- Key family Ab set, 99.5 KB, 2026-12-21, GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
+- Key family B set, 110.7 KB, 2026-12-21, GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14.als
+- Key family Bb set, 135.0 KB, 2026-12-21, GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15.als
+- Key family C set, 107.2 KB, 2026-12-21, GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
+- Key family D set, 97.0 KB, 2026-12-21, GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- Key family D APC40 set, 287.1 KB, 2026-12-21, GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
+- Key family Db set, 103.3 KB, 2026-12-21, GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
+- Key family Db APC40 set, 293.3 KB, 2026-12-21, GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12.als
+- Key family E set, 126.1 KB, 2026-12-21, GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16.als
+- Key family Eb set, 107.1 KB, 2026-12-21, GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- Key family F set, 117.4 KB, 2026-12-21, GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15.als
+- Key family F APC40 set, 307.4 KB, 2026-12-21, GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15.als
+- Key family G set, 96.7 KB, 2026-12-21, GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12.als
+- Key family Gb set, 90.6 KB, 2026-12-21, GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
+- Vocal banks 02, 117.6 KB, 2026-12-24, GT_VoxBanks_02.als
+- Nine Inch Nails, The Fragile 01, 44.7 KB, 2026-12-24, GT_NIN_Fragile_01.als
+- Revival 03, 77.2 KB, 2026-12-24, GT_Revival_03.als
+- Revival 03, short review version, 84.8 KB, 2026-12-24, GT_Revival_03_review.als
+- DIIV run, 23.4 KB, 2026-12-23, GT_DIIV_Run_149bpm.als
+- A set, with kill switches and freeze, 140.4 KB, 2026-12-23, GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14_killrack_freeze.als
+- A set with MIDI pads, 366.7 KB, 2026-12-24, GT_Clean_A_pads_midi.als
+- Ab set, with kill switches and freeze, 130.8 KB, 2026-12-23, GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14_killrack_freeze.als
+- Ab set with MIDI pads, 361.5 KB, 2026-12-24, GT_Clean_Ab_pads_midi.als
+- B set, with kill switches and freeze, 142.1 KB, 2026-12-23, GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14_killrack_freeze.als
+- B set with MIDI pads, 382.0 KB, 2026-12-24, GT_Clean_B_pads_midi.als
+- Bb set, with kill switches and freeze, 165.8 KB, 2026-12-23, GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15_killrack_freeze.als
+- Bb set with MIDI pads, 404.4 KB, 2026-12-24, GT_Clean_Bb_pads_midi.als
+- C set with MIDI pads, 362.8 KB, 2026-12-24, GT_Clean_C_pads_midi.als
+- C set, with kill switches and freeze, 138.5 KB, 2026-12-23, GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13_killrack_freeze.als
+- D set APC40, with kill switches and freeze, 317.8 KB, 2026-12-23, GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11_killrack_freeze.als
+- D set with MIDI pads, 590.7 KB, 2026-12-24, GT_Clean_D_pads_midi.als
+- Db set APC40, with kill switches and freeze, 323.9 KB, 2026-12-23, GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12_killrack_freeze.als
+- Db set with MIDI pads, 588.6 KB, 2026-12-24, GT_Clean_Db2_pads_midi.als
+- E set, with kill switches and freeze, 157.3 KB, 2026-12-23, GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16_killrack_freeze.als
+- E set with MIDI pads, 392.4 KB, 2026-12-24, GT_Clean_E_pads_midi.als
+- Eb set, with kill switches and freeze, 138.4 KB, 2026-12-23, GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11_killrack_freeze.als
+- Eb set with MIDI pads, 378.1 KB, 2026-12-24, GT_Clean_Eb_pads_midi.als
+- F set APC40, with kill switches and freeze, 338.3 KB, 2026-12-23, GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15_killrack_freeze.als
+- F set with MIDI pads, 605.7 KB, 2026-12-24, GT_Clean_F_pads_midi.als
+- G set, with kill switches and freeze, 128.1 KB, 2026-12-23, GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12_killrack_freeze.als
+- G set with MIDI pads, 360.3 KB, 2026-12-24, GT_Clean_G_pads_midi.als
+- Gb set, with kill switches and freeze, 125.0 KB, 2026-12-23, GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10_killrack_freeze.als
+- Gb set with MIDI pads, 376.8 KB, 2026-12-24, GT_Clean_Gb_pads_midi.als
+- Rap Song 1, APC40 copy, 251.6 KB, 2026-12-23, GT_RapSong01_v2_apc40_r1223.als
+- Rap Song 1, with kill switches and freeze, 282.3 KB, 2026-12-23, GT_RapSong01_v2_apc40_r1223_killrack_freeze.als
+- Song 3, with kill switches and freeze, 280.6 KB, 2026-12-23, GT_Song03_apc40_r1222_killrack_freeze.als
+- Mashup Pilot APC40, 255.2 KB, 2026-12-24, MashupPilot_APC40_rev3_macros_keylabels.als
+- Mashup Pilot APC40, with kill switches and freeze, 285.9 KB, 2026-12-24, MashupPilot_APC40_rev3_macros_killrack_freeze_keylabels.als
+- Song 1, 4:15, 285.1 KB, 2026-12-23, GT_D_Arrangement_song_r1222.als
+- Song 1 doubled, 8:23, 301.8 KB, 2026-12-23, GT_D_Arrangement_song_doubled_r1222.als
+- Song 2, more singers, 4:02, 300.5 KB, 2026-12-23, GT_Song02_Arrangement_r1222.als
+- Song 3, one rap, 4:41 (not opened in Ableton yet), 249.9 KB, 2026-12-23, GT_Song03_apc40_r1222.als
+- Rap song, fixed version, 5:11 (not opened in Ableton yet), 46.6 KB, 2026-12-23, GT_RapSong01_v2_r1223.als
+- Rap set Run 4 (not opened in Ableton yet), 26.5 KB, 2026-12-16, Run4.als
+- Rap set Run 3 (not opened in Ableton yet), 25.1 KB, 2026-12-16, Run3.als
+- Rap set Run 2 (not opened in Ableton yet), 32.9 KB, 2026-12-16, Run2.als
+- Rap set v5, rap 5 below music (Music +5, the chosen balance) (not opened in Ableton yet), 38.0 KB, 2026-12-16, RapSet_v5_rap_minus5.als
+- Prototype v5, rap 5 below music (Music +5, the chosen balance) (not opened in Ableton yet), 33.1 KB, 2026-12-16, RapSet_Prototype_v5_rap_minus5.als
+- Rap set v4, rap 4 above (not opened in Ableton yet), 38.0 KB, 2026-12-16, RapSet_v4_rap_plus4.als
+- Prototype v4, rap 4 above (not opened in Ableton yet), 33.0 KB, 2026-12-16, RapSet_Prototype_v4_rap_plus4.als
+- Rap set v3, rap raised (not opened in Ableton yet), 37.9 KB, 2026-12-16, RapSet_v3.als
+- Prototype v3, rap raised (not opened in Ableton yet), 32.9 KB, 2026-12-16, RapSet_Prototype_v3.als
+- Rap set v2 (not opened in Ableton yet), 37.9 KB, 2026-12-15, RapSet_v2.als
+- Prototype v2 (not opened in Ableton yet), 32.9 KB, 2026-12-15, RapSet_Prototype_v2.als
+- Rap set v1, match 1 only (not opened in Ableton yet), 27.7 KB, 2026-12-14, RapSet_v1_M1only.als
+- Rap song, first version, 5:11 (not opened in Ableton yet), 46.3 KB, 2026-12-16, GT_RapSong01.als
+- RapSet_Prototype_v1, 23.6 KB, 2026-12-14, RapSet_Prototype_v1.als
+- RapSet_v1, 35.2 KB, 2026-12-14, RapSet_v1.als
+- GTOB_IDS_Audition, 429.0 KB, 2026-12-10, GTOB_IDS_Audition.als
+- Recording v3 - Song 6 (90bpm), 1.0 MB, 2026-12-12, Recording v3 - Song 6 (90bpm).als
+- 02_Taxi_Lights_160bpm_v2, 142.4 KB, 2026-12-12, 02_Taxi_Lights_160bpm_v2.als
+- 03_After_Hours_Parish_107bpm_v2, 140.7 KB, 2026-12-12, 03_After_Hours_Parish_107bpm_v2.als
+- 04_Slow_Build_Harbor_80bpm_v2, 140.8 KB, 2026-12-12, 04_Slow_Build_Harbor_80bpm_v2.als
+- 05_Straight_Line_Summer_120bpm_v2, 141.1 KB, 2026-12-12, 05_Straight_Line_Summer_120bpm_v2.als
+- 06_Three_Porches_159bpm_v2, 146.3 KB, 2026-12-12, 06_Three_Porches_159bpm_v2.als
+- 07_Fourth_Floor_Feedback_90bpm_v2, 142.5 KB, 2026-12-12, 07_Fourth_Floor_Feedback_90bpm_v2.als
+- 08_Ledger_Lines_166bpm_v2, 148.6 KB, 2026-12-12, 08_Ledger_Lines_166bpm_v2.als
+- 09_Fun_Ish_130bpm_v2, 142.7 KB, 2026-12-12, 09_Fun_Ish_130bpm_v2.als
+- Salt Air Cassette, 149.6 KB, 2026-12-13, Salt Air Cassette.als
+- Slow Sigil - All 1272 Pack WAVs, 192.0 KB, 2026-12-12, Slow Sigil - All 1272 Pack WAVs.als
+- Slow Sigil - Baby Audio, 202.2 KB, 2026-12-13, Slow Sigil - Baby Audio.als
+- Slow Sigil, 154.4 KB, 2026-12-12, Slow Sigil.als
+- Stadium Lights, 151.7 KB, 2026-12-13, Stadium Lights.als
 
 ### Girl Talk current sets (15)
 
-- Key family A set, 109.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/A/GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
-- Key family Ab set, 99.5 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Ab/GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
-- Key family B set, 110.7 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/B/GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14.als
-- Key family Bb set, 135.0 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Bb/GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15.als
-- Key family C set, 107.2 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
-- Key family D set, 97.0 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- Key family D APC40 set, 287.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/D/GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
-- Key family Db set, 103.3 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
-- Key family Db APC40 set, 293.3 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Db/GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12.als
-- Key family E set, 126.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/E/GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16.als
-- Key family Eb set, 107.1 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Eb/GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
-- Key family F set, 117.4 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15.als
-- Key family F APC40 set, 307.4 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/F/GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15.als
-- Key family G set, 96.7 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/G/GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12.als
-- Key family Gb set, 90.6 KB, 2026-12-21, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/families/Gb/GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
+- Key family A set, 109.1 KB, 2026-12-21, GT_Clean_A_keys_rU_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r14.als
+- Key family Ab set, 99.5 KB, 2026-12-21, GT_Clean_Ab_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r14.als
+- Key family B set, 110.7 KB, 2026-12-21, GT_Clean_B_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r14.als
+- Key family Bb set, 135.0 KB, 2026-12-21, GT_Clean_Bb_keys_rT_stretchfix_fix2_rescue_keyfix_fix5_fix7_fix8_onevox_r15.als
+- Key family C set, 107.2 KB, 2026-12-21, GT_Clean_C_pilot_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r13.als
+- Key family D set, 97.0 KB, 2026-12-21, GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- Key family D APC40 set, 287.1 KB, 2026-12-21, GT_Clean_D_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r11.als
+- Key family Db set, 103.3 KB, 2026-12-21, GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r12.als
+- Key family Db APC40 set, 293.3 KB, 2026-12-21, GT_Clean_Db2_keys_rU_stretchfix_fix2_rescue_keyfix_fix4_fix6_apc40_onevox_r12.als
+- Key family E set, 126.1 KB, 2026-12-21, GT_Clean_E_keys_rS_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r16.als
+- Key family Eb set, 107.1 KB, 2026-12-21, GT_Clean_Eb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix6_onevox_r11.als
+- Key family F set, 117.4 KB, 2026-12-21, GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_onevox_r15.als
+- Key family F APC40 set, 307.4 KB, 2026-12-21, GT_Clean_F_keys_rS_stretchfix_fix2_rescue_keyfix_fix5_fix6_fix8_apc40_onevox_r15.als
+- Key family G set, 96.7 KB, 2026-12-21, GT_Clean_G_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_fix8_onevox_r12.als
+- Key family Gb set, 90.6 KB, 2026-12-21, GT_Clean_Gb_keys_rT_stretchfix_fix2_rescue_keyfix_fix4_fix7_onevox_r10.als
 
 ### Top 10 (4)
 
-- Top 10 set file (v2d), 82.1 KB, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/top10_set/GT_Top10_v2d.als
-- Top 10 set file (first version), 71.6 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/top10_set/GT_Top10.als
-- Top 10 notes, 7.7 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/top10_set/TOP10_V2.md
-- Top 10 renders folder, 132 wav renders, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/candidate_bank/top10
+- Top 10 set file (v2d), 82.1 KB, 2026-12-15, GT_Top10_v2d.als
+- Top 10 set file (first version), 71.6 KB, 2026-12-08, GT_Top10.als
+- Top 10 notes, 7.7 KB, 2026-12-09, TOP10_V2.md
+- Top 10 renders folder, 132 wav renders, 2026-12-15, top10
 
 ### Indie rock Recording sets (5)
 
-- Recording v2, Song 6, 90 BPM, 1.1 MB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v2 - Song 6 (90bpm).als
-- Recording v3, Song 6, 90 BPM, 1.0 MB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v3 - Song 6 (90bpm).als
-- Recording v4, Song 6, 90 BPM, 1.0 MB, 2026-12-19, /Users/drwu/Projects/_outputs/indie-rock-recording/Recording v4 - Song 6 (90bpm).als
-- Recording v2 notes, 2.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v2.md
-- Recording v3 notes, 2.4 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-recording/recording-v3.md
+- Recording v2, Song 6, 90 BPM, 1.1 MB, 2026-12-12, Recording v2 - Song 6 (90bpm).als
+- Recording v3, Song 6, 90 BPM, 1.0 MB, 2026-12-12, Recording v3 - Song 6 (90bpm).als
+- Recording v4, Song 6, 90 BPM, 1.0 MB, 2026-12-19, Recording v4 - Song 6 (90bpm).als
+- Recording v2 notes, 2.7 KB, 2026-12-12, recording-v2.md
+- Recording v3 notes, 2.4 KB, 2026-12-12, recording-v3.md
 
 ### Indie rock drum sets (17)
 
-- Original: 01_Northbound_Static_100bpm, 142.5 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/01_Northbound_Static_100bpm.als
-- Original: 02_Taxi_Lights_160bpm, 142.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/02_Taxi_Lights_160bpm.als
-- Original: 03_After_Hours_Parish_107bpm, 140.7 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/03_After_Hours_Parish_107bpm.als
-- Original: 04_Slow_Build_Harbor_80bpm, 140.8 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/04_Slow_Build_Harbor_80bpm.als
-- Original: 05_Straight_Line_Summer_120bpm, 141.1 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/05_Straight_Line_Summer_120bpm.als
-- Original: 06_Three_Porches_159bpm, 146.2 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/06_Three_Porches_159bpm.als
-- Original: 07_Fourth_Floor_Feedback_90bpm, 142.5 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/07_Fourth_Floor_Feedback_90bpm.als
-- Original: 08_Ledger_Lines_166bpm, 148.6 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/08_Ledger_Lines_166bpm.als
-- Original: 09_Fun_Ish_130bpm, 142.7 KB, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets/09_Fun_Ish_130bpm.als
-- Repaired: 02_Taxi_Lights_160bpm_v2, 142.4 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/02_Taxi_Lights_160bpm_v2.als
-- Repaired: 03_After_Hours_Parish_107bpm_v2, 140.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/03_After_Hours_Parish_107bpm_v2.als
-- Repaired: 04_Slow_Build_Harbor_80bpm_v2, 140.8 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/04_Slow_Build_Harbor_80bpm_v2.als
-- Repaired: 05_Straight_Line_Summer_120bpm_v2, 141.1 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/05_Straight_Line_Summer_120bpm_v2.als
-- Repaired: 06_Three_Porches_159bpm_v2, 146.3 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/06_Three_Porches_159bpm_v2.als
-- Repaired: 07_Fourth_Floor_Feedback_90bpm_v2, 142.5 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/07_Fourth_Floor_Feedback_90bpm_v2.als
-- Repaired: 08_Ledger_Lines_166bpm_v2, 148.6 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/08_Ledger_Lines_166bpm_v2.als
-- Repaired: 09_Fun_Ish_130bpm_v2, 142.7 KB, 2026-12-12, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/sets_repaired/09_Fun_Ish_130bpm_v2.als
+- Original: 01_Northbound_Static_100bpm, 142.5 KB, 2026-12-08, 01_Northbound_Static_100bpm.als
+- Original: 02_Taxi_Lights_160bpm, 142.3 KB, 2026-12-08, 02_Taxi_Lights_160bpm.als
+- Original: 03_After_Hours_Parish_107bpm, 140.7 KB, 2026-12-08, 03_After_Hours_Parish_107bpm.als
+- Original: 04_Slow_Build_Harbor_80bpm, 140.8 KB, 2026-12-08, 04_Slow_Build_Harbor_80bpm.als
+- Original: 05_Straight_Line_Summer_120bpm, 141.1 KB, 2026-12-08, 05_Straight_Line_Summer_120bpm.als
+- Original: 06_Three_Porches_159bpm, 146.2 KB, 2026-12-08, 06_Three_Porches_159bpm.als
+- Original: 07_Fourth_Floor_Feedback_90bpm, 142.5 KB, 2026-12-08, 07_Fourth_Floor_Feedback_90bpm.als
+- Original: 08_Ledger_Lines_166bpm, 148.6 KB, 2026-12-08, 08_Ledger_Lines_166bpm.als
+- Original: 09_Fun_Ish_130bpm, 142.7 KB, 2026-12-08, 09_Fun_Ish_130bpm.als
+- Repaired: 02_Taxi_Lights_160bpm_v2, 142.4 KB, 2026-12-12, 02_Taxi_Lights_160bpm_v2.als
+- Repaired: 03_After_Hours_Parish_107bpm_v2, 140.7 KB, 2026-12-12, 03_After_Hours_Parish_107bpm_v2.als
+- Repaired: 04_Slow_Build_Harbor_80bpm_v2, 140.8 KB, 2026-12-12, 04_Slow_Build_Harbor_80bpm_v2.als
+- Repaired: 05_Straight_Line_Summer_120bpm_v2, 141.1 KB, 2026-12-12, 05_Straight_Line_Summer_120bpm_v2.als
+- Repaired: 06_Three_Porches_159bpm_v2, 146.3 KB, 2026-12-12, 06_Three_Porches_159bpm_v2.als
+- Repaired: 07_Fourth_Floor_Feedback_90bpm_v2, 142.5 KB, 2026-12-12, 07_Fourth_Floor_Feedback_90bpm_v2.als
+- Repaired: 08_Ledger_Lines_166bpm_v2, 148.6 KB, 2026-12-12, 08_Ledger_Lines_166bpm_v2.als
+- Repaired: 09_Fun_Ish_130bpm_v2, 142.7 KB, 2026-12-12, 09_Fun_Ish_130bpm_v2.als
 
 ### Girl Talk indie pop and other .als (3)
 
-- Girl Talk indie pop wishlist, 2.6 KB, 2026-12-06, /Users/drwu/Projects/_outputs/girl-talk-indie-pop/wishlist.md
-- Girl Talk indie pop intake script, 3.7 KB, 2026-12-06, /Users/drwu/Projects/_outputs/girl-talk-indie-pop/girl_talk_intake.py
-- Other Mac .als list, 2026-12-22, 1.7 KB, 2026-12-22, /Users/drwu/Projects/_outputs/girl-talk-sets/inventory_2026-12-07/OTHER_MAC_ALS_2026-12-22.md
+- Girl Talk indie pop wishlist, 2.6 KB, 2026-12-06, wishlist.md
+- Girl Talk indie pop intake script, 3.7 KB, 2026-12-06, girl_talk_intake.py
+- Other Mac .als list, 2026-12-22, 1.7 KB, 2026-12-22, OTHER_MAC_ALS_2026-12-22.md
 
 ### Stem folders (8)
 
-- Stems from expansion v4 mix, 8 song folders, 32 audio files, 2026-12-05, /Users/drwu/Projects/_outputs/girl-talk-sets/expansion/v4_work/sep_mix/htdemucs
-- Demucs stems folder, 7 song folders, 820 audio files, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems
-- Stems: diiv, 5 songs, 30 stems, 2026-12-23, /Users/drwu/Projects/_outputs/demucs-stems/diiv
-- Stems: frances-quinlan-likewise, 9 songs, 54 stems, 2026-12-21, /Users/drwu/Projects/_outputs/demucs-stems/frances-quinlan-likewise
-- Stems: land-of-talk-some-are-lakes, 10 songs, 60 stems, 2026-12-22, /Users/drwu/Projects/_outputs/demucs-stems/land-of-talk-some-are-lakes
-- Stems: land-of-talk-t7-flac, 20 songs, 120 stems, 2026-12-22, /Users/drwu/Projects/_outputs/demucs-stems/land-of-talk-t7-flac
-- Stems: nin-phm-broken, 4 songs, 24 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-phm-broken
-- Stems: nin-the-fragile, 23 songs, 138 stems, 2026-12-24, /Users/drwu/Projects/_outputs/demucs-stems/nin-the-fragile
+- Stems from expansion v4 mix, 8 song folders, 32 audio files, 2026-12-05, htdemucs
+- Demucs stems folder, 7 song folders, 820 audio files, 2026-12-24, demucs-stems
+- Stems: diiv, 5 songs, 30 stems, 2026-12-23, diiv
+- Stems: frances-quinlan-likewise, 9 songs, 54 stems, 2026-12-21, frances-quinlan-likewise
+- Stems: land-of-talk-some-are-lakes, 10 songs, 60 stems, 2026-12-22, land-of-talk-some-are-lakes
+- Stems: land-of-talk-t7-flac, 20 songs, 120 stems, 2026-12-22, land-of-talk-t7-flac
+- Stems: nin-phm-broken, 4 songs, 24 stems, 2026-12-24, nin-phm-broken
+- Stems: nin-the-fragile, 23 songs, 138 stems, 2026-12-24, nin-the-fragile
 
 ### Renders and previews (4)
 
-- Listen page audio, 17 flac, 2026-12-24, /Users/drwu/Projects/drwu-htmls/public/girl-talk-listen
-- Top 10 renders, 132 wav, 2026-12-15, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/candidate_bank/top10
-- Indie drum set previews, 18 wav, 18 mp3, 2026-12-08, /Users/drwu/Projects/_outputs/indie-rock-drum-sets/previews
-- Girl Talk set repair renders, 609 wav, 2026-12-23, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/set_repair_2026-12-13
+- Listen page audio, 17 flac, 2026-12-24, girl-talk-listen
+- Top 10 renders, 132 wav, 2026-12-15, top10
+- Indie drum set previews, 18 wav, 18 mp3, 2026-12-08, previews
+- Girl Talk set repair renders, 609 wav, 2026-12-23, set_repair_2026-12-13
 
 ### Key ledgers (5)
 
-- APPLIED.csv (stretch repair log), 100.8 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/stretch_repair/APPLIED.csv
-- RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/rescue_pass/RESCUE_LOG.csv
-- KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/KEY_CONFLICTS_44.csv
-- FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/audit_2026-12-06/scorer_gate/FREEZE.json
-- Requirement record, 605.9 KB, 2026-12-24, /Users/drwu/Projects/_outputs/girl-talk-sets/governance/GT_REQUIREMENTS_RECORD.json
+- APPLIED.csv (stretch repair log), 100.8 KB, 2026-12-08, APPLIED.csv
+- RESCUE_LOG.csv (rescue placements), 147.8 KB, 2026-12-09, RESCUE_LOG.csv
+- KEY_CONFLICTS_44.csv, 32.0 KB, 2026-12-13, KEY_CONFLICTS_44.csv
+- FREEZE.json (scorer v2.3 freeze), 2.3 KB, 2026-12-08, FREEZE.json
+- Requirement record, 605.9 KB, 2026-12-24, GT_REQUIREMENTS_RECORD.json
 
 Review audio is hosted and playable on the live page. Load test in Live 11: Brandon's step. Offline check on 2026-12-24: all 58 ready sets parse as Live 11 files with 0 missing samples. Keys with a question mark are best estimates.
 
@@ -5749,24 +5749,24 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 |---|---|---|---|---|---|
 | Archie, Marry Me (Alvvays) | no (2 stems) | 0 of 2 | 2 | yes, but removed in Dec 13 repair (alvvays_archie_marry_me_02) | in a current set |
 | Dreams Tonite (Alvvays) | no (2 stems) | 0 of 2 | 35 | yes, but removed in Dec 13 repair (alvvays_dreams_tonite_33) | in a current set |
-| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Andromeda (single) (Weyes Blood) | no (2 stems) | 0 of 2 | 3 | no | ready: GT_Revival_03.als |
+| Andromeda (Weyes Blood) | no (2 stems) | 0 of 2 | 4 | no | ready: GT_Revival_03.als |
 | Is This a Cult (HADES) | no (2 stems) | 0 of 2 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 73.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 9.6%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Plague (HADES) | no (2 stems) | 0 of 2 | 11 | yes, but removed in Dec 13 repair (hades_the_plague_02) | in a current set |
-| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Hairy Trees (Goldfrapp) | no (2 stems) | 0 of 2 | 20 | no | ready: GT_Revival_03.als |
 | The Day The World Went Away (Nine Inch Nails) | no (0 stems) | 6 of 0 | 2 | no | set aside: in GT_Revival_01 only; its vocal failed the stricter clash check and no other placement passed, so it is not in GT_Revival_02_strict or GT_Revival_03 |
-| We're In This Together (Nine Inch Nails) | no (0 stems) | 6 of 0 | 33 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| We're In This Together (Nine Inch Nails) | no (0 stems) | 6 of 0 | 33 | no | ready: GT_Revival_03.als |
 | Into The Void (Nine Inch Nails) | no (0 stems) | 1 of 0 | 10 | no: removed in Dec 13 repair (nine_inch_nails_into_the_void_10) | rejected: every cut that passed the judge failed the usability checks (words x5, speech-like x4); chord-first pass (frozen v2.3, 2 st, 8% stretch): 10 of 10 cuts ranked, 350 pairs over 7 bed rows, 119 clean pairs from 10 cuts, best 0.0 per 100 notes (57 notes, set F row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Druun (DIIV) | no (0 stems) | 0 of 0 | 0 | no | stems culled on 2026-12-21, no sung sections (nothing to cut) |
-| Wait (DIIV) | yes | 6 of 6 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Wait (DIIV) | yes | 6 of 6 | 3 | no | ready: GT_Revival_03.als |
 | Oshin Subsume (DIIV) | yes | 6 of 6 | 1 | no | rejected: cut 01 is judge-clean on 8 placements (best 2.6, Db row 44) but fails the words check (14 words, mean probability 0.47 under 0.5). Detail: revival_01/LAST12_RESULTS.csv |
-| Diiv-Dopamine (DIIV) | yes | 6 of 6 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Diiv-Incarnate Devil (DIIV) | yes | 6 of 6 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Diiv-Dopamine (DIIV) | yes | 6 of 6 | 4 | no | ready: GT_Revival_03.als |
+| Diiv-Incarnate Devil (DIIV) | yes | 6 of 6 | 5 | no | ready: GT_Revival_03.als |
 | Diiv-Healthy Moon (DIIV) | yes | 6 of 6 | 2 | no | rejected by judge: best 9.3 clashes per 100 notes (Bb row 99, 81 notes), other cut 13.1, limit 4.7. Detail: revival_01/LAST12_RESULTS.csv |
 | The Appleseed Cast Confession () | not traced | 0 of 0 | 9 | no | rejected: every cut that passed the judge failed the usability checks (words x9); chord-first pass (frozen v2.3, 2 st, 8% stretch): 9 of 9 cuts ranked, 1210 pairs over 44 bed rows, 536 clean pairs from 9 cuts, best 0.0 per 100 notes (23 notes, set B row 4) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Appleseed Cast Sentence () | not traced | 0 of 0 | 20 | no | ready: GT_Revival_03.als |
+| The Appleseed Cast Strings () | not traced | 0 of 0 | 17 | no: removed in Dec 13 repair (strings_02) | ready: GT_Revival_03.als |
+| The Appleseed Cast 10 Storms () | not traced | 0 of 0 | 54 | no: removed in Dec 13 repair (10_storms_58) | ready: GT_Revival_03.als |
 | The Appleseed Cast Shaking Hands () | not traced | 0 of 0 | 6 | no | rejected: best 11.1 clashes per 100 notes over Bb row 99 (27 notes, +0 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 6 cuts ranked, 50 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 11.1 per 100 notes (27 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Appleseed Cast Barrier Islands Do We Remain () | not traced | 0 of 0 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 74.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.1%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Appleseed Cast The Argument () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (the_argument_12) | in a current set |
@@ -5776,8 +5776,8 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 | The Appleseed Cast 08 Poseidon () | not traced | 0 of 0 | 1 | no | rejected: best 16.4 clashes per 100 notes over Bb row 99 (61 notes, +1 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 10 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 14.8 per 100 notes (61 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Appleseed Cast And Nothing Less () | not traced | 0 of 0 | 10 | yes, but removed in Dec 13 repair (and_nothing_less_04) | in a current set |
 | The Appleseed Cast Sunset Drama King () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 2 cuts ranked, 220 pairs over 44 bed rows, 87 clean pairs from 1 cuts, best 0.0 per 100 notes (91 notes, set Ab row 16) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Appleseed Cast Adriatic To Black Sea () | not traced | 0 of 0 | 9 | no: removed in Dec 13 repair (adriatic_to_black_sea_07) | ready: GT_Revival_03.als |
+| The Appleseed Cast Decline () | not traced | 0 of 0 | 5 | no | ready: GT_Revival_03.als |
 | The Appleseed Cast 04 Mare Mortis () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 420 pairs over 42 bed rows, 126 clean pairs from 2 cuts, best 0.0 per 100 notes (20 notes, set Db row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Appleseed Cast North Star Ordination () | not traced | 0 of 0 | 2 | no | set aside: in GT_Revival_01 only; its vocal failed the stricter clash check and no other placement passed, so it is not in GT_Revival_02_strict or GT_Revival_03 |
 | The Appleseed Cast 01 The Immortal Soul Of Mundo Cani () | not traced | 0 of 0 | 8 | no | rejected: best 14.3 clashes per 100 notes over Bb row 99 (21 notes, -2 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 8 cuts ranked, 30 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 9.5 per 100 notes (21 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
@@ -5785,20 +5785,20 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 | The Appleseed Cast View Of A Burning City Reprise () | not traced | 0 of 0 | 1 | no: removed in Dec 13 repair (view_of_a_burning_city_reprise_00) | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 110 pairs over 22 bed rows, 35 clean pairs from 1 cuts, best 0.0 per 100 notes (14 notes, set B row 8) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Appleseed Cast The Last In A Line () | not traced | 0 of 0 | 1 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 10 pairs over 2 bed rows, 7 clean pairs from 1 cuts, best 0.0 per 100 notes (58 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Tame Impala On Track () | not traced | 0 of 0 | 9 | yes, but removed in Dec 13 repair (tame_impala_on_track_03) | in a current set |
-| Portishead Silence () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Portishead Silence () | not traced | 0 of 0 | 6 | no | ready: GT_Revival_03.als |
 | The Life And Times Muscle Cars () | not traced | 0 of 0 | 3 | no | rejected: new FLAC-stem cuts (4); best judge result 3.6 clashes per 100 notes needs -2 st (cap 1.0 st), best within the cap 5.4 (A row 53), limit 4.7; 4th cut has no bed tempo within 8% stretch. Detail: revival_01/LAST12_RESULTS.csv |
-| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Life And Times Dull Knives () | not traced | 0 of 0 | 9 | no | ready: GT_Revival_03.als |
 | A Perfect Circle Crimes () | not traced | 0 of 0 | 3 | no | set aside: A Perfect Circle is music only (Brandon, Dec 23), so its vocal is out of GT_Revival_03. Still in GT_Revival_01. |
-| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Life And Times Let It Eat () | not traced | 0 of 0 | 3 | no | ready: GT_Revival_03.als |
 | A Perfect Circle Lullaby () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 3 cuts ranked, 430 pairs over 44 bed rows, 84 clean pairs from 2 cuts, best 0.0 per 100 notes (15 notes, set Ab row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Life And Times Confetti () | not traced | 0 of 0 | 3 | no | ready: GT_Revival_03.als |
 | Smashing Pumpkins Disarm () | not traced | 0 of 0 | 7 | yes, but removed in Dec 13 repair (smashing_pumpkins_disarm_04) | in a current set |
 | Tame Impala One More Year () | not traced | 0 of 0 | 15 | yes, but removed in Dec 13 repair (tame_impala_one_more_year_00) | in a current set |
-| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Life And Times Fall Of The Angry Clowns () | not traced | 0 of 0 | 5 | no | ready: GT_Revival_03.als |
 | The Life And Times Skateland () | not traced | 0 of 0 | 3 | no | rejected: 3 cuts from new FLAC stems, all 71.7 to 72.9 bpm; no bed tempo within 8% stretch (nearest 131.9 bpm), nothing could be judged. Detail: revival_01/LAST12_RESULTS.csv |
-| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Portishead Hunter () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| The Life And Times Coat Of Arms () | not traced | 0 of 0 | 3 | no | ready: GT_Revival_03.als |
+| The Life And Times Catching Crumbs () | not traced | 0 of 0 | 3 | no | ready: GT_Revival_03.als |
+| Portishead Hunter () | not traced | 0 of 0 | 6 | no | ready: GT_Revival_03.als |
 | Stray Kids Do It () | not traced | 0 of 0 | 1 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 1 cuts on disk, 0 pairs; cut tempo 160.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 0.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Stray Kids Lose My Breath () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 30 pairs over 2 bed rows, 6 clean pairs from 3 cuts, best 3.0 per 100 notes (67 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Stray Kids Ceremony () | not traced | 0 of 0 | 3 | no | rejected: every cut that passed the judge failed the usability checks (speech-like x1, words x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 3 of 3 cuts ranked, 360 pairs over 24 bed rows, 168 clean pairs from 3 cuts, best 0.0 per 100 notes (126 notes, set C row 10) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
@@ -5807,34 +5807,34 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 | Bilal Fast Lane () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (edge x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 200 pairs over 20 bed rows, 97 clean pairs from 2 cuts, best 0.0 per 100 notes (108 notes, set D row 11) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Life And Times Little 4Notes () | not traced | 0 of 0 | 1 | no | rejected: new FLAC stems, but the vocal is one unbroken 191 s sung block (218 beats, limit 160) with no shorter phrase cut possible. Detail: revival_01/LAST12_RESULTS.csv |
 | The Life And Times Pain Don T Hurt () | not traced | 0 of 0 | 2 | no | rejected: timing now established directly on the new MP3-source stem (old candidates sit a constant 25 to 30 ms off, no drift); of 5 new cuts 2 have no bed tempo within 8% stretch and 3 are judge-clean (4.7 or less) but fail usability (speech-like, edge, words). Detail: revival_01/LAST12_RESULTS.csv |
-| Laufey Second Best () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Laufey Second Best () | not traced | 0 of 0 | 4 | no | ready: GT_Revival_03.als |
 | Laufey Clockwork () | not traced | 0 of 0 | 2 | no | rejected: every cut that passed the judge failed the usability checks (speech-like x2); chord-first pass (frozen v2.3, 2 st, 8% stretch): 2 of 2 cuts ranked, 440 pairs over 44 bed rows, 176 clean pairs from 2 cuts, best 0.5 per 100 notes (206 notes, set B row 67) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Laufey Lover Girl () | not traced | 0 of 0 | 2 | no | set aside: in GT_Revival_01 only; its vocal failed the stricter clash check and no other placement passed, so it is not in GT_Revival_02_strict or GT_Revival_03 |
 | Hooray For Earth Pulling Back () | not traced | 0 of 0 | 1 | no | rejected: every cut that passed the judge failed the usability checks (words x1); chord-first pass (frozen v2.3, 2 st, 8% stretch): 1 of 1 cuts ranked, 40 pairs over 8 bed rows, 16 clean pairs from 1 cuts, best 0.0 per 100 notes (25 notes, set E row 1) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Hooray For Earth Black Trees () | not traced | 0 of 0 | 6 | no | ready: GT_Revival_03.als |
+| Hooray For Earth Hey () | not traced | 0 of 0 | 5 | no | ready: GT_Revival_03.als |
 | Hooray For Earth Airs () | not traced | 0 of 0 | 8 | yes, but removed in Dec 13 repair (hooray_for_earth_airs_05) | in a current set |
-| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Hooray For Earth What D You Let Go Racy Lost () | not traced | 0 of 0 | 8 | no | ready: GT_Revival_03.als |
 | Shiner Jackie () | not traced | 0 of 0 | 4 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 4 cuts on disk, 0 pairs; cut tempo 143.7/143.8/144.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.2%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Hooray For Earth Happening () | not traced | 0 of 0 | 8 | no | rejected: best 7.7 clashes per 100 notes over Bb row 99 (26 notes, +0 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 7 of 8 cuts ranked, 70 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 7.7 per 100 notes (26 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Hooray For Earth Realize It S Not The Sun () | not traced | 0 of 0 | 2 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 2 cuts on disk, 0 pairs; cut tempo 97.5/99.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 0.0%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Hooray For Earth Wayout Racy Lost () | not traced | 0 of 0 | 7 | no | rejected: no cut survives the cut filters (8 or more beats, sung share .5 or more, lead-in 2 s or less, 10 or more judged notes, within 8 percent stretch of a bed tempo), or the song has no gridded cut; chord-first pass: 7 cuts on disk, 0 pairs; cut tempo 143.5/144.9/145.0 BPM, nearest stretch to any of 14 bed tempos (half, normal or double time) 8.1%, limit 8% (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Hooray For Earth Pass () | not traced | 0 of 0 | 10 | no | ready: GT_Revival_03.als |
 | Hooray For Earth Say Enough () | not traced | 0 of 0 | 7 | no | set aside: in GT_Revival_01 only; its vocal failed the stricter clash check and no other placement passed, so it is not in GT_Revival_02_strict or GT_Revival_03 |
-| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Hooray For Earth No Love () | not traced | 0 of 0 | 9 | no | ready: GT_Revival_03.als |
+| Hooray For Earth Same () | not traced | 0 of 0 | 5 | no | ready: GT_Revival_03.als |
 | Radiohead Decks Dark () | not traced | 0 of 0 | 7 | no | rejected: best 5.9 clashes per 100 notes over Bb row 99 (17 notes, +2 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 7 cuts ranked, 50 pairs over 2 bed rows, 1 clean pairs from 1 cuts, best 4.0 per 100 notes (25 notes, set Bb row 138) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Shiner Not Too Much () | not traced | 0 of 0 | 10 | no | ready: GT_Revival_03.als |
+| Hooray For Earth 128 Keys Bside () | not traced | 0 of 0 | 7 | no | ready: GT_Revival_03.als |
 | Shiner Endless Summer () | not traced | 0 of 0 | 5 | no | set aside: in GT_Revival_01 only; its vocal failed the stricter clash check and no other placement passed, so it is not in GT_Revival_02_strict or GT_Revival_03 |
-| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Goldfrapp Eat Yourself () | not traced | 0 of 0 | 11 | no | ready: GT_Revival_03.als |
+| Hooray For Earth Keys () | not traced | 0 of 0 | 6 | no | ready: GT_Revival_03.als |
 | Goldfrapp Caravan Girl () | not traced | 0 of 0 | 4 | no | set aside: in GT_Revival_01 only; its vocal failed the stricter clash check and no other placement passed, so it is not in GT_Revival_02_strict or GT_Revival_03 |
 | Hooray For Earth Hotel () | not traced | 0 of 0 | 7 | no | rejected: best 6.7 clashes per 100 notes over Bb row 99 (15 notes, -2 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 4 of 7 cuts ranked, 40 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 6.7 per 100 notes (15 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
-| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
-| Shiner Lazarus () | not traced | 0 of 0 | 3 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Shiner Broken Satellites () | not traced | 0 of 0 | 6 | no | ready: GT_Revival_03.als |
+| Shiner Lazarus () | not traced | 0 of 0 | 3 | no | ready: GT_Revival_03.als |
 | Hooray For Earth True Loves () | not traced | 0 of 0 | 6 | no | rejected: best 0.0 clashes per 100 notes over Bb row 99 (19 notes, +1 st), limit 4.7 |
-| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | ready: /Users/drwu/Projects/_outputs/girl-talk-sets/clean_build/v1/revival_01/GT_Revival_03.als |
+| Goldfrapp Little Bird () | not traced | 0 of 0 | 4 | no | ready: GT_Revival_03.als |
 | Shiner My Mirror Hates Me () | not traced | 0 of 0 | 5 | no | rejected: best 8.9 clashes per 100 notes over Bb row 99 (90 notes, -1 st), limit 4.7; chord-first pass (frozen v2.3, 2 st, 8% stretch): 5 of 5 cuts ranked, 50 pairs over 2 bed rows, 0 clean pairs from 0 cuts, best 8.9 per 100 notes (90 notes, set Bb row 99) (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | Michael Jackson Thriller () | not traced | 0 of 0 | 7 | no | rejected: Brandon removed Brandy and Michael Jackson from every set (REPAIR.md round 5, line 192); not re-added; 7 cuts on disk, none ranked (data: abandoned_rescue_2026-12-19/work/R8_ALL.pkl, R8_SONGS.json; usability: revival_01/REV_SONGS.json) |
 | The Frail (Nine Inch Nails) | yes (6 stems) |  | 1 | no | rejected by judge: best 2.3 clashes per 100 notes over E row 22 (44 notes, +1 st), limit 4.7 |
@@ -5887,14 +5887,14 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 
 | Folder | .als files |
 |---|---|
-| /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16 | 6 |
-| /Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/work/fit | 1 |
-| /Users/drwu/Projects/_outputs/girl-talk-song-03-one-rap-2026-12-16 | 5 |
-| /Users/drwu/Projects/_outputs/girl-talk-song-03-one-rap-2026-12-16/work/r1221 | 2 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1 | 2 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1 | 6 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/runs_v1 | 3 |
-| /Users/drwu/Projects/_outputs/rap-set-plan/set_v1 | 3 |
+| girl-talk-rap-song-01-2026-12-16 | 6 |
+| fit | 1 |
+| girl-talk-song-03-one-rap-2026-12-16 | 5 |
+| r1221 | 2 |
+| prototype_v1 | 2 |
+| raps_up_v1 | 6 |
+| runs_v1 | 3 |
+| set_v1 | 3 |
 | clean_build/v1 | 44 |
 | clean_build/v1/audition | 12 |
 | clean_build/v1/families/A | 49 |
@@ -5923,7 +5923,7 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 | clean_build/v1/top10_set | 10 |
 | clean_build/v1/work/drafts | 4 |
 
-<details><summary>/Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16 (6)</summary>
+<details><summary>girl-talk-rap-song-01-2026-12-16 (6)</summary>
 
 - GT_RapSong01.als
 - GT_RapSong01_v2.als
@@ -5934,13 +5934,13 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/girl-talk-rap-song-01-2026-12-16/work/fit (1)</summary>
+<details><summary>fit (1)</summary>
 
 - scratch.als
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/girl-talk-song-03-one-rap-2026-12-16 (5)</summary>
+<details><summary>girl-talk-song-03-one-rap-2026-12-16 (5)</summary>
 
 - GT_Song03.als
 - GT_Song03_apc40.als
@@ -5950,21 +5950,21 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/girl-talk-song-03-one-rap-2026-12-16/work/r1221 (2)</summary>
+<details><summary>r1221 (2)</summary>
 
 - GT_Song03_apc40_r1221.als
 - GT_Song03_apc40_r1221b.als
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/prototype_v1 (2)</summary>
+<details><summary>prototype_v1 (2)</summary>
 
 - RapSet_Prototype_v1.als
 - RapSet_Prototype_v2.als
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/raps_up_v1 (6)</summary>
+<details><summary>raps_up_v1 (6)</summary>
 
 - RapSet_Prototype_v3.als
 - RapSet_Prototype_v4_rap_plus4.als
@@ -5975,7 +5975,7 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/runs_v1 (3)</summary>
+<details><summary>runs_v1 (3)</summary>
 
 - Run2.als
 - Run3.als
@@ -5983,7 +5983,7 @@ Added Dec 19, 2026, search run again Dec 23, 2026 on this Mac only; no external 
 
 </details>
 
-<details><summary>/Users/drwu/Projects/_outputs/rap-set-plan/set_v1 (3)</summary>
+<details><summary>set_v1 (3)</summary>
 
 - RapSet_v1.als
 - RapSet_v1_M1only.als
