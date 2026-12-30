@@ -2,7 +2,7 @@
 
 ## New to listen to, December 28
 
-89 WAVs. Music left, vocal right. None approved yet. Two are Ableton renders, no other set has been opened in Live. Top 10: https://7onething1.github.io/girl-talk-top10/
+90 WAVs. Music left, vocal right. None approved yet. Two are Ableton renders, no other set has been opened in Live. Top 10: https://7onething1.github.io/girl-talk-top10/
 
 ### Quick listen order
 
@@ -54,30 +54,37 @@
 46. Goaltime Exposure (Land of Talk) over Thrill Ride (The Life and Times). INCONCLUSIVE: LISTENING REQUIRED. 78% of the singing could be read, 0 of 21 notes flagged. (New singer or new music)
 47. No, You Don't (Nine Inch Nails) over Sunset. INCONCLUSIVE: LISTENING REQUIRED. 61% of the singing could be read, 0 of 17 notes flagged. (New singer or new music)
 48. Half Time (Stray Kids) over Blue (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 53% of the singing could be read, 0 of 21 notes flagged. (New singer or new music)
-49. Andromeda (Weyes Blood) over Gravity (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 92% of the singing could be read, 0 of 6 notes flagged. (Another pairing of songs you have already heard here)
-50. Two Ships (Land of Talk) over All I Need (Radiohead). INCONCLUSIVE: LISTENING REQUIRED. 87% of the singing could be read, 0 of 16 notes flagged. (Another pairing of songs you have already heard here)
-51. Training Wheels (Melanie Martinez) over Gravity (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 79% of the singing could be read, 0 of 19 notes flagged. (Another pairing of songs you have already heard here)
-52. A Secret (Frances Quinlan) over Gravity (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 78% of the singing could be read, 0 of 11 notes flagged. (Another pairing of songs you have already heard here)
-53. Training Wheels (Melanie Martinez) over Sunset (Beach House). INCONCLUSIVE: LISTENING REQUIRED. 73% of the singing could be read, 0 of 35 notes flagged. (Another pairing of songs you have already heard here)
-54. A Secret (Frances Quinlan) over Happiness (Goldfrapp). INCONCLUSIVE: LISTENING REQUIRED. 72% of the singing could be read, 0 of 13 notes flagged. (Another pairing of songs you have already heard here)
-55. Vocal bank run 1: A Chorus Of Crickets over Jigsaw Falling Into Place, Reaction over Jigsaw Falling Into Place, Coda over All I Need, A Tree for Trials over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 4 mashups inside: 2 no clashes found, 2 inconclusive. (Vocal bank, mashups in a row)
-56. Vocal bank run 2: A Tree for Trials over All I Need, Over And Over over Charlotte St., Mile Marker over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 2 inconclusive, 1 no clashes found. (Vocal bank, mashups in a row)
-57. Vocal bank run 3: Reaction over All I Need, A Tree for Trials over Charlotte St., A Chorus Of Crickets over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-58. Vocal bank run 4: Mile Marker over All I Need, Blind Man's Arrow over Charlotte St., Reaction over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-59. Vocal bank run 5: Blind Man's Arrow over Coda, Over And Over over Thrill Ride, Mile Marker over Mea Culpa. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-60. Vocal bank run 6: Blind Man's Arrow over Mea Culpa, Coda over Thrill Ride, Mile Marker over Coda. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-61. Vocal bank run 7: Sentence over Blue, Convict over Gravity, Strings over Gravity. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-62. Vocal bank run 8: Sunset over Gravity, Rooms And Gardens over Gravity, Sentence over Only You Know. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-63. Vocal bank run 9: Convict over Only You Know, Sunset over Only You Know, Rooms And Gardens over The Noose. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
-64. Vocal bank run 10: Finale over Nude, Convict over Sunset, Rooms And Gardens over Nude, On Reflection over Sunset, Strings over Sunset. INCONCLUSIVE: LISTENING REQUIRED. The 5 mashups inside: 5 inconclusive. (Vocal bank, mashups in a row)
+49. Song 04: 12 vocals over 6 instrumentals. INCONCLUSIVE: LISTENING REQUIRED. The note check found no clashes in the 12 vocals, but 38 of 293 notes are doubtful, and the keys and chords are estimates. (New singer or new music)
+50. Andromeda (Weyes Blood) over Gravity (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 92% of the singing could be read, 0 of 6 notes flagged. (Another pairing of songs you have already heard here)
+51. Two Ships (Land of Talk) over All I Need (Radiohead). INCONCLUSIVE: LISTENING REQUIRED. 87% of the singing could be read, 0 of 16 notes flagged. (Another pairing of songs you have already heard here)
+52. Training Wheels (Melanie Martinez) over Gravity (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 79% of the singing could be read, 0 of 19 notes flagged. (Another pairing of songs you have already heard here)
+53. A Secret (Frances Quinlan) over Gravity (A Perfect Circle). INCONCLUSIVE: LISTENING REQUIRED. 78% of the singing could be read, 0 of 11 notes flagged. (Another pairing of songs you have already heard here)
+54. Training Wheels (Melanie Martinez) over Sunset (Beach House). INCONCLUSIVE: LISTENING REQUIRED. 73% of the singing could be read, 0 of 35 notes flagged. (Another pairing of songs you have already heard here)
+55. A Secret (Frances Quinlan) over Happiness (Goldfrapp). INCONCLUSIVE: LISTENING REQUIRED. 72% of the singing could be read, 0 of 13 notes flagged. (Another pairing of songs you have already heard here)
+56. Vocal bank run 1: A Chorus Of Crickets over Jigsaw Falling Into Place, Reaction over Jigsaw Falling Into Place, Coda over All I Need, A Tree for Trials over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 4 mashups inside: 2 no clashes found, 2 inconclusive. (Vocal bank, mashups in a row)
+57. Vocal bank run 2: A Tree for Trials over All I Need, Over And Over over Charlotte St., Mile Marker over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 2 inconclusive, 1 no clashes found. (Vocal bank, mashups in a row)
+58. Vocal bank run 3: Reaction over All I Need, A Tree for Trials over Charlotte St., A Chorus Of Crickets over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+59. Vocal bank run 4: Mile Marker over All I Need, Blind Man's Arrow over Charlotte St., Reaction over Over and Over. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+60. Vocal bank run 5: Blind Man's Arrow over Coda, Over And Over over Thrill Ride, Mile Marker over Mea Culpa. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+61. Vocal bank run 6: Blind Man's Arrow over Mea Culpa, Coda over Thrill Ride, Mile Marker over Coda. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+62. Vocal bank run 7: Sentence over Blue, Convict over Gravity, Strings over Gravity. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+63. Vocal bank run 8: Sunset over Gravity, Rooms And Gardens over Gravity, Sentence over Only You Know. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+64. Vocal bank run 9: Convict over Only You Know, Sunset over Only You Know, Rooms And Gardens over The Noose. INCONCLUSIVE: LISTENING REQUIRED. The 3 mashups inside: 3 inconclusive. (Vocal bank, mashups in a row)
+65. Vocal bank run 10: Finale over Nude, Convict over Sunset, Rooms And Gardens over Nude, On Reflection over Sunset, Strings over Sunset. INCONCLUSIVE: LISTENING REQUIRED. The 5 mashups inside: 5 inconclusive. (Vocal bank, mashups in a row)
 
 
 ### Rendered in Ableton: before and after the note fixes
 
-The same mashup twice, 3 minutes 53 seconds, exported by Ableton Live 11. The second one has 14 vocal notes fixed. Both still fail the note check, so this is a comparison, not a finished mashup.
+The same mashup twice, 3 minutes 53 seconds, exported by Ableton Live 11. The second one has 14 vocal notes fixed. Both still fail the note check, so this is a comparison, not a finished mashup. <a href="https://7onething1.github.io/girl-talk-otm-tragic-boogie/">Open the before and after page for these two</a>.
 
 - **Once Twice Melody (Beach House) and Tragic Boogie (The Life and Times) vocals over Tragic Boogie, before the note fixes**: 84.5 BPM, Music: Bb Aeolian? (medium confidence). Pitch move: different for each vocal, see below. No notes moved yet. Once Twice Melody vocal up 1 half step, Tragic Boogie vocal down 1 with its own music. All arrangement clips come from lossless files. DISPUTED: LISTENING REQUIRED. Fails the note check: 25 of 312 notes clash. Fails. The frozen judge v2.3 read 312 notes in the Ableton render: 25 clashes and 53 notes the music does not support. The chords were hard to read in this music, so trust your ear.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-1-before.wav)
 - **Once Twice Melody (Beach House) and Tragic Boogie (The Life and Times) vocals over Tragic Boogie, 14 notes fixed**: 84.5 BPM, Music: Bb Aeolian? (medium confidence). Pitch move: different for each vocal, see below. 14 held Once Twice Melody notes moved down a half step, which puts them back at the pitch she recorded. Once Twice Melody vocal up 1 half step, Tragic Boogie vocal down 1 with its own music. All arrangement clips come from lossless files. DISPUTED: LISTENING REQUIRED. Fails the note check: 13 of 309 notes clash. Better, still fails. The frozen judge v2.3 read 309 notes in the Ableton render: 13 clashes, down from 25, and 50 notes the music does not support, down from 53. None of the 14 fixed notes is flagged now, but the judge could not settle 5 of them. The chords were hard to read in this music, so trust your ear.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-2-notefix.wav)
+
+### Song 04
+
+One 4 minute 17 second song: 12 vocals over 6 instrumentals, changing on the bar line. The buttons jump to each vocal. Vocals sit 5 LU below the music. Its source list traces every part to lossless files. This is an offline render, not an Ableton render.
+
+- **Song 04: 12 vocals over 6 instrumentals**: 102, 69, 84 BPM, Changes with the music and is estimated. Pitch move: no change. One vocal moves as a whole, the first Andromeda, up a half step. One note is changed, in Hairy Trees at about 0:37, E down to Eb. Two vocals are stretched a lot: Archie, Marry Me by 14 percent and Is This a Cult? by 15 percent. In order: Goldfrapp, A&E over Nine Inch Nails, Into the Void; Goldfrapp, Hairy Trees over Frances Quinlan, Rare Thing; Alvvays, Archie, Marry Me over Nine Inch Nails, Into the Void; Japanese Breakfast, Be Sweet over Frances Quinlan, Rare Thing; Japanese Breakfast, Everybody Wants to Love You (Audiotree Live) over Land of Talk, Young Bridge; Weyes Blood, Andromeda over Nine Inch Nails, Even Deeper; Frances Quinlan, Your Reply over DIIV, Follow; Land of Talk, Speak to Me Bones over Land of Talk, Young Bridge; Weyes Blood, Andromeda over Nine Inch Nails, Even Deeper; Melanie Martinez, The Plague over DIIV, Under the Sun; Melanie Martinez, Is This a Cult? over DIIV, Under the Sun; Alvvays, Dreams Tonite over Nine Inch Nails, Into the Void. INCONCLUSIVE: LISTENING REQUIRED. The note check found no clashes in the 12 vocals, but 38 of 293 notes are doubtful, and the keys and chords are estimates. Its build chat checked each vocal with judge v2.3. All 12 passed with no clashes. 38 of 293 notes are still doubtful against the chords, most of them in Andromeda and Your Reply.  [WAV](https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-song-04-music-left-vocal-right.wav)
 
 ### Rap set, version 4
 
