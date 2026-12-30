@@ -1,6 +1,6 @@
 # New vocals over seven mixes
 
-Does each new vocal sound like it belongs to the song? Every vocal that clashed was replaced or fixed. Music is in the left ear, vocal in the right. These are offline renders, not Ableton exports, and nobody has listened to them yet. 25 vocals, 17 of them new. All 25 were checked note by note against the chords: 0 clashes. 9 are verified, and 16 are marked where the check was not sure. Chords were read from the audio by software. Key names are guesses.
+Does each new vocal sound like it belongs to the song? Every vocal that clashed was replaced or fixed. Music is in the left ear, vocal in the right. These are offline renders, not Ableton exports, and nobody has listened to them yet. 25 vocals, 17 of them new. All 25 were checked note by note against the chords: 0 clashes. 9 are verified, and 16 are marked where the check was not sure. Chords were read from the audio by software. Key names are guesses. Six of the seven mixes have some music split from MP3 files. Open Sources and checks under a mix to see which.
 
 ## 1. Ab run
 
@@ -10,7 +10,7 @@ Does each new vocal sound like it belongs to the song? Every vocal that clashed 
 - 0:08 Better And Closer (Land of Talk) (NEW): Over The Alligator (Shiner). Replaces Clockwork. 0 clashes found, but some notes or chords were too unclear to call it verified.
 - 0:19 Cloak And Cipher (Land of Talk) (NEW): Over My Mirror Hates Me (Shiner). Replaces The Day The World Went Away. Verified against the chords, 0 clashes.
 
-Music: The Alligator (Shiner), My Mirror Hates Me (Shiner). 
+Music: The Alligator (Shiner), My Mirror Hates Me (Shiner). The source files of both music parts are unproven: no record says whether they were lossless. This recording is 44.1 kHz.
 
 0:00 Rare Thing (Frances Quinlan): new vocal, moved -0.97 semitones, tempo changed 1.8%, split from FLAC. 16 notes judged, 86% of the singing readable.
 
@@ -28,7 +28,7 @@ The new vocals have no created flat 3rd or 7th. Flat 3rds and 7ths made on Dec 2
 - 0:30 VOID (Melanie Martinez): Over Hairy Trees (Goldfrapp). Kept from the older mix. Verified against the chords, 0 clashes.
 - 0:47 Dreams Tonite (Alvvays) (NEW): Over Pass (Hooray For Earth). Replaces High School Sweethearts. Verified against the chords, 0 clashes.
 
-Music: No Love (Hooray For Earth), Hairy Trees (Goldfrapp), Pass (Hooray For Earth). The No Love and Pass music was split from MP3 files, so those two parts are not lossless. The source files of the two Melanie Martinez vocals are unproven.
+Music: No Love (Hooray For Earth), Hairy Trees (Goldfrapp), Pass (Hooray For Earth). The No Love and Pass music was split from MP3 files, so those two parts are not lossless. The source files of the Hairy Trees music and the two Melanie Martinez vocals are unproven. This recording is 44.1 kHz.
 
 0:20 DEATH (Melanie Martinez): older vocal. 21 notes judged, 66% readable. No flat 3rd or 7th was created in it. Fixed today: note at 0:28 down a half step.
 
@@ -48,7 +48,7 @@ The new vocals have no created flat 3rd or 7th. The music channel is identical t
 - 2:05 Coda (The Life and Times) (NEW): Over Over and Over (Beach House). Replaces On Track. 0 clashes found, but some notes or chords were too unclear to call it verified.
 - 2:23 Shift Your Gaze (The Life and Times) (NEW): Over All I Need (Radiohead). Replaces Over And Over. 0 clashes found, but some notes or chords were too unclear to call it verified.
 
-Music: Hummer (Smashing Pumpkins), Over and Over (Beach House), All I Need (Radiohead). From 1:32 to 2:05 the music plays alone.
+Music: Hummer (Smashing Pumpkins), Over and Over (Beach House), All I Need (Radiohead). The Hummer and Over and Over music was split from MP3 files, so those parts are not lossless. All I Need was split from a FLAC file. From 1:32 to 2:05 the music plays alone.
 
 0:35 Skateland (The Life and Times): new vocal, moved +0.03 semitones, tempo changed 9.7%, split from FLAC. 7 notes judged, 87% of the singing readable.
 
@@ -78,7 +78,7 @@ The new vocals have no created flat 3rd or 7th. Flat 3rds and 7ths made on Dec 2
 - 1:48 Lost In Yesterday (Tame Impala): Over Only You Know (Beach House). Kept from the older mix. 0 clashes found, but some notes or chords were too unclear to call it verified.
 - 1:52 Summer Special (Land of Talk) (NEW): Over Finale (Beach House). Replaces Sails. 0 clashes found, but some notes or chords were too unclear to call it verified.
 
-Music: Only You Know (Beach House), Is It True (Tame Impala), Crimes (A Perfect Circle), The Outsider (A Perfect Circle), Finale (Beach House). The S-Class (Stray Kids) source file is unproven.
+Music: Only You Know (Beach House), Is It True (Tame Impala), Crimes (A Perfect Circle), The Outsider (A Perfect Circle), Finale (Beach House). The Only You Know, Finale and Is It True music was split from MP3 files, so those parts are not lossless. Crimes and The Outsider were split from WAV files. The older vocals Glimmer, One More Hour, Lost In Yesterday (Tame Impala) and Sunset (Beach House) also came from MP3 files. The source files of the S-Class (Stray Kids) and Asleep In The Trunk (Shiner) vocals are unproven.
 
 0:00 Asleep In The Trunk (Shiner): older vocal. 24 notes judged, 58% readable. Flat 3rd or 7th created on Dec 23: 0:02 Db to D, 0:03 Db to D, 0:05 Db to D. Later put back: 0:10 D to Db.
 
@@ -110,7 +110,7 @@ The new vocals have no created flat 3rd or 7th. Flat 3rds and 7ths made on Dec 2
 
 - 0:04 Over And Over (Beach House) (NEW): Over Today (Smashing Pumpkins). Replaces New Romance. Verified against the chords, 0 clashes.
 
-Music: Today (Smashing Pumpkins). 
+Music: Today (Smashing Pumpkins). The Today music was split from an MP3 file, so it is not lossless.
 
 0:04 Over And Over (Beach House): new vocal, moved +0.70 semitones, tempo changed 5.1%, split from FLAC. 9 notes judged, 76% of the singing readable.
 
@@ -120,9 +120,9 @@ The new vocals have no created flat 3rd or 7th. The music channel is identical t
 
 0:43, 77.2 BPM. Key not labelled. Main chords: F major 7 and E minor 7.
 
-- 0:20 Went To LA (Frances Quinlan) (NEW): Over Let It Eat. Replaces Instant Destiny. Verified against the chords, 0 clashes.
+- 0:20 Went To LA (Frances Quinlan) (NEW): Over Let It Eat (The Life and Times). Replaces Instant Destiny. Verified against the chords, 0 clashes.
 
-Music: Let It Eat. 
+Music: Let It Eat (The Life and Times). The Let It Eat music was split from an MP3 file, so it is not lossless.
 
 0:20 Went To LA (Frances Quinlan): new vocal, moved +1.00 semitones, tempo changed 7.2%, split from FLAC. 13 notes judged, 77% of the singing readable.
 
@@ -134,7 +134,7 @@ The new vocals have no created flat 3rd or 7th. The music channel is identical t
 
 - 0:13 Charlotte St (The Life and Times) (NEW): Over Old Souls (The Life and Times). Replaces Dreams Tonite. 0 clashes found, but some notes or chords were too unclear to call it verified.
 
-Music: Old Souls (The Life and Times). 
+Music: Old Souls (The Life and Times). The Old Souls music was split from an MP3 file, so it is not lossless.
 
 0:13 Charlotte St (The Life and Times): new vocal, moved -0.95 semitones, tempo changed 0.8%, split from FLAC. 28 notes judged, 90% of the singing readable.
 
