@@ -7,5 +7,5 @@ Listening page: https://7onething1.github.io/girl-talk-otm-tragic-boogie/
 - 14 held Once Twice Melody notes moved down a half step, back to their recorded pitch. See fix-log.csv.
 - The note checker still fails the After version: 13 clashes (was 25), 50 unsupported notes (was 53). 18 notes count toward the fail, 5 of them are Tragic Boogie over its own music.
 - 84.5 BPM. Key not settled: D flat or B flat minor.
-- WAV 48 kHz 24-bit, music left, vocals right. The MP3 copies are for phones and are never a source for a set.
+- WAV 48 kHz 24-bit, music left, vocals right. The page plays the WAVs themselves, on phones too.
 - Approval: none given.

@@ -37,30 +37,29 @@ summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:
 <li><b>Sources:</b> Once Twice Melody by Beach House, Tragic Boogie by The Life and Times, all from lossless files.</li>
 <li><b>Sides:</b> music left, vocals right.</li>
 <li><b>Ableton set:</b> <code>MashupPilot_ABC_PITCHMAP_v7c_notefix.als</code></li></ul>
-<p><b>Sound file</b> <select id="q" aria-label="Sound file"><option value="wav">Full quality WAV</option><option value="mp3">Phone copy, MP3</option></select></p>
-<p><a href="https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-1-before.wav">Before WAV</a>, <a href="https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-2-notefix.wav">After WAV</a> (64 MB each), <a href="https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/otm-tragic-boogie-ab/gt-otm-tragic-boogie-1-before.mp3">Before MP3</a>, <a href="https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/otm-tragic-boogie-ab/gt-otm-tragic-boogie-2-after.mp3">After MP3</a> (7 MB each). The MP3s are for listening only.</p></section>
+<p><a href="https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-1-before.wav">Before WAV</a>, <a href="https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-2-notefix.wav">After WAV</a> (64 MB each, 48 kHz 24-bit). If a phone will not play the WAV straight away, this page downloads that same WAV first, then plays it. Use Wi-Fi for that.</p></section>
 <script>
-const SRC={wav:["https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-1-before.wav","https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-2-notefix.wav"],mp3:["https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/otm-tragic-boogie-ab/gt-otm-tragic-boogie-1-before.mp3","https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/otm-tragic-boogie-ab/gt-otm-tragic-boogie-2-after.mp3"]};
+const SRC=["https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-1-before.wav","https://raw.githubusercontent.com/7onething1/7onething1.github.io/review-audio/delivery-2026-12-28/gt-live-otm-tragic-boogie-2-notefix.wav"];
 const $=i=>document.getElementById(i),au=[$('a0'),$('a1')],NAME=['Before','After'],DUR=232.9,KEY='gt-otm-tb-v7c';
-let v=1,q,ctx=null,G=[],spot=null,want=false,li=null,tm=0,chose=false,slow=false;
+let v=1,ctx=null,G=[],spot=null,want=false,li=null,tm=0,got=[0,0];
 const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 const phone=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
 function say(t){$('st').textContent=t}
 function balText(){const b=+$('bal').value;return (b==0?'equal balance':b<=-100?'music only':b>=100?'vocal only':b<0?'vocal turned down':'music turned down')+($('mono').checked?', both ears':'')}
-function now(){say(NAME[v]+', '+balText()+(q=='mp3'?(slow?', phone copy because the full file was slow.':', phone copy.'):'.'))}
+function now(){say(NAME[v]+', '+balText()+'.')}
 function wire(){if(ctx)return;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}ctx=new (window.AudioContext||window.webkitAudioContext)();G=au.map(a=>{const s=ctx.createMediaElementSource(a),p=ctx.createChannelSplitter(2),j=ctx.createChannelMerger(2),g=[0,1,2,3].map(()=>ctx.createGain());s.connect(p);[[0,0,0],[1,0,1],[2,1,0],[3,1,1]].forEach(([i,f,t])=>{p.connect(g[i],f);g[i].connect(j,0,t)});j.connect(ctx.destination);return g})}
 function mix(){const b=$('bal').value/100,m=$('mono').checked;if(!ctx&&(b||m))wire();if(ctx){ctx.resume();const x=b>0?1-b:1,y=b<0?1+b:1,k=m?.7071:1;G.forEach(g=>{g[0].gain.value=x*k;g[1].gain.value=m?x*k:0;g[2].gain.value=m?y*k:0;g[3].gain.value=y*k})}now()}
-function load(k){const t=au[v].currentTime||0;q=k;$('q').value=k;au.forEach((a,i)=>{a.src=SRC[k][i];if(t)a.addEventListener('loadedmetadata',()=>{a.currentTime=t},{once:true})});now()}
-function start(){want=true;clearTimeout(tm);if(q=='wav'&&!chose)tm=setTimeout(()=>{if(want&&q=='wav'&&au[v].readyState<3){slow=true;load('mp3');start()}},4000);if(ctx)ctx.resume();say('Loading '+NAME[v]+'.');const p=au[v].play();if(p)p.catch(e=>{if(e.name=='NotAllowedError'){want=false;say('Press Play to start.')}})}
+function whole(i){if(got[i])return;got[i]=1;fetch(SRC[i]).then(async r=>{if(!r.ok)throw 0;const n=+r.headers.get('content-length')||67075076,d=r.body.getReader(),b=[];let k=0;for(;;){const x=await d.read();if(x.done)break;b.push(x.value);k+=x.value.length;if(i==v&&want&&au[i].readyState<3)say('Downloading '+NAME[i]+' WAV, '+Math.min(99,Math.round(100*k/n))+' percent.')}got[i]=2;const a=au[i],t=a.currentTime||0;if(!a.error&&a.readyState>2)return;a.addEventListener('loadedmetadata',()=>{if(t)a.currentTime=t},{once:true});a.src=URL.createObjectURL(new Blob(b,{type:'audio/wav'}));if(i==v&&want)start();if(!got[1-i]&&au[1-i].error)whole(1-i)}).catch(()=>{got[i]=0;if(i==v){want=false;$('play').textContent='Play';say('This recording would not load. Check the connection and press Play.')}})}
+function start(){want=true;clearTimeout(tm);if(got[v]==1)return;if(au[v].error&&!got[v]){say('Downloading '+NAME[v]+' WAV.');whole(v);return}if(phone&&!got[v])tm=setTimeout(()=>{if(want&&au[v].readyState<3)whole(v)},8000);if(ctx)ctx.resume();say('Loading '+NAME[v]+'.');const p=au[v].play();if(p)p.catch(e=>{if(e.name=='NotAllowedError'){want=false;$('play').textContent='Play';say('Ready. Press Play to start.')}})}
 function pick(n,t){const o=au[v],a=au[n];const at=t==null?o.currentTime:t;if(n!=v)o.pause();v=n;[0,1].forEach(i=>$('v'+i).setAttribute('aria-pressed',i==n));if(Math.abs(a.currentTime-at)>.02||t!=null)a.currentTime=at;if(want)start();else now()}
 au.forEach((a,i)=>{a.onplaying=()=>{if(i==v){$('play').textContent='Pause';now()}else a.pause()};a.onpause=()=>{if(i==v&&!want)$('play').textContent='Play'};a.onended=()=>{if(i==v){want=false;$('play').textContent='Play';a.currentTime=0}};
 a.onwaiting=()=>{if(i==v&&want){say('Loading '+NAME[v]+'.');start()}};
-a.onerror=()=>{if(q=='wav'){const w=want;load('mp3');if(w)start()}else if(i==v){want=false;$('play').textContent='Play';say('This recording would not load. Check the connection and press Play.')}};
+a.onerror=()=>{if(!got[i]){if(want&&i==v)whole(i)}else if(got[i]==2&&i==v){want=false;$('play').textContent='Play';say('This recording would not play here.')}};
 a.ontimeupdate=()=>{if(i!=v)return;const d=a.duration||DUR;$('seek').value=1000*a.currentTime/d;$('time').textContent=mm(a.currentTime)+' / '+mm(d);if(spot&&a.currentTime>spot[1]){if($('loop').checked)a.currentTime=spot[0];else{spot=null;if(li)li.classList.remove('on')}}}});
-$('play').onclick=()=>{if(want){want=false;au[v].pause();$('play').textContent='Play';now()}else{if(au[v].error)load(q);start()}};
+$('play').onclick=()=>{if(want){want=false;au[v].pause();$('play').textContent='Play';now()}else{start();if(want)$('play').textContent='Pause'}};
 [0,1].forEach(i=>$('v'+i).onclick=()=>pick(i));
 $('seek').oninput=()=>{spot=null;if(li)li.classList.remove('on');au[v].currentTime=(au[v].duration||DUR)*$('seek').value/1000};
-$('bal').oninput=mix;$('mono').onchange=mix;$('q').onchange=()=>{chose=true;slow=false;const w=want;load($('q').value);if(w)start()};
+$('bal').oninput=mix;$('mono').onchange=mix;
 $('rst').onclick=()=>{$('bal').value=0;$('mono').checked=false;$('loop').checked=false;spot=null;if(li)li.classList.remove('on');mix()};
 document.querySelectorAll('ol.l button').forEach(b=>b.onclick=()=>{const s=Math.max(0,b.dataset.s-3);spot=[s,+b.dataset.e+1.5];if(li)li.classList.remove('on');li=b.closest('li');li.classList.add('on');want=true;const n=+b.dataset.v;au[1-n].pause();au[1-n].currentTime=s;pick(n,s)});
 function get(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
@@ -69,5 +68,5 @@ function show(){const o=get();document.querySelectorAll('.vd').forEach(b=>b.setA
 document.querySelectorAll('.vd').forEach(b=>b.onclick=()=>{const o=get();o.d=b.dataset.d;o.n=$('note').value;put(o)});
 $('note').onchange=()=>{const o=get();o.n=$('note').value;put(o)};
 $('copy').onclick=()=>{const o=get(),t='Once Twice Melody and Tragic Boogie, 14 note fixes (v7c): '+(o.d||'no answer yet')+($('note').value?'. '+$('note').value:'');const done=m=>$('saved').textContent=m;navigator.clipboard?navigator.clipboard.writeText(t).then(()=>done('Copied. Paste it in the chat.'),()=>done(t)):done(t)};
-$('note').value=get().n||'';show();load(phone?'mp3':'wav');
+$('note').value=get().n||'';show();au.forEach((a,i)=>a.src=SRC[i]);now();
 </script></body></html>
