@@ -1,15 +1,26 @@
 start_s,end_s,position,phrase,note_before,note_after,chord_read
 14.54,16.25,6.1,opening phrase,B,Bb,Bbm7
-55.39,56.46,20.3,hook,B,Bb,Bbm7
+16.3,16.73,6.3,opening phrase,B,Bb,Db
+16.76,17.37,6.4,opening phrase,B,Bb,Db > F#maj7
+49.15,49.4,18.2,hook,B,Bb,"F#maj7, Eb in the bass"
+49.79,50.21,18.2b,hook,B,Bb,"Fm7, Eb in the bass"
+50.71,53.77,18.4,hook,F#,F,Dbmaj7
+55.39,56.28,20.3,hook,B,Bb,Bbm7
 58.21,59.58,21.2,hook,F#,F,Dbmaj7
-59.61,61.36,21.4,hook,B,Bb,Bbm7
+59.61,61.42,21.4,hook,B,Bb,Bbm7
 61.45,62.65,22.3,hook,B,Bb,Db
-105.41,107.17,38.1,"verse 2, first half",B,Bb,Bbm7
+105.41,107.36,38.1,"verse 2, first half",B,Bb,Bbm7
+107.85,108.2,38.4,"verse 2, first half",B,Bb,F#maj7
+118.05,118.37,42.3,"verse 2, second half",B,Bb,"Fm7, Eb in the bass"
 118.96,122.16,42.4,"verse 2, second half",F#,F,Dbmaj7
 123.53,124.38,44.2,"verse 2, second half",B,Bb,Bbm7
 126.35,127.84,45.2,"verse 2, second half",F#,F,Dbmaj7
 127.85,129.23,46.1,"verse 2, second half",B,Bb,Bbm7
 129.57,130.8,46.3,"verse 2, second half",B,Bb,Db
+163.33,164.04,58.2,ba-ra-ra section,B,Bb,"Fm7, Eb in the bass"
 169.23,170.57,60.3,ba-ra-ra section,B,Bb,Bbm7
+171.8,172.19,61.2,ba-ra-ra section,B,Bb,Bbm7
 180.36,181.07,64.3,ba-ra-ra section,B,Bb,Ebsus2
-215.1,216.03,76.3,chorus,B,Bb,Bbm7
+208.77,209.47,74.2,chorus,B,Bb,"Fm7, Eb in the bass"
+214.76,216.03,76.3,chorus,B,Bb,Bbm7
+217.25,217.62,77.2,chorus,B,Bb,Bbm7
