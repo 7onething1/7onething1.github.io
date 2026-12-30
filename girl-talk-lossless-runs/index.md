@@ -1,6 +1,6 @@
 # Girl Talk lossless runs
 
-Four runs rebuilt December 28, 2026. Music left, vocals right. Preliminary: nobody has listened, offline renders, no Ableton set. Every vocal scored 0 clashes per 100 notes, twice.
+Four runs rebuilt December 28, 2026. Music left, vocals right. Preliminary: nobody has listened, offline renders. Each run has an Ableton Live 11.3.30 set on the Mac, checked offline on December 30, not opened in Live yet. Every vocal scored 0 clashes per 100 notes, twice.
 
 ## Run C, 120 BPM
 
