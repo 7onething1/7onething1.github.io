@@ -2,18 +2,9 @@
 
 Technical test recordings, 10 to 24 seconds each. Not finished mashups, and not approved by ear.
 
-## Beds with vocals, v2_7 in Live
+## Drums alone, v2_7 in Live
 
-Recorded in Live through the Master chain, limiter on. The Waves L4 limiter was missing. The first three use the saved mutes, so only the verse track sings.
-
-- Today + Posthumous Forgiveness verse: [01_151706_023_level_bed_1_vocal_row_1_on.flac](https://raw.githubusercontent.com/7onething1/7onething1.github.io/gt-pilot-v2-audio/audio/01_151706_023_level_bed_1_vocal_row_1_on.flac)
-- Let It Eat + Weird Fishes verse: [02_151813_027_level_bed_3_vocal_row_3_on.flac](https://raw.githubusercontent.com/7onething1/7onething1.github.io/gt-pilot-v2-audio/audio/02_151813_027_level_bed_3_vocal_row_3_on.flac)
-- Old Souls + Instant Destiny verse: [03_151919_031_level_bed_4_vocal_row_5_on.flac](https://raw.githubusercontent.com/7onething1/7onething1.github.io/gt-pilot-v2-audio/audio/03_151919_031_level_bed_4_vocal_row_5_on.flac)
-- Coat of Arms + Shift Your Gaze chorus and Gravity hook together (both unmuted for the test): [04_152058_037_level_bed_5_vocal_row_2_on.flac](https://raw.githubusercontent.com/7onething1/7onething1.github.io/gt-pilot-v2-audio/audio/04_152058_037_level_bed_5_vocal_row_2_on.flac)
-
-## Beds alone, v2_7 in Live
-
-Same chain, limiter on.
+Only the drums play in these five. They were meant to be full beds, but the recording stopped before the bass, music and vocals came in. Recorded through the Master chain, limiter on, without the Waves L4 limiter.
 
 - Today: [05_151421_013_level_bed_1_on.flac](https://raw.githubusercontent.com/7onething1/7onething1.github.io/gt-pilot-v2-audio/audio/05_151421_013_level_bed_1_on.flac)
 - Instant Destiny: [06_151453_015_level_bed_2_on.flac](https://raw.githubusercontent.com/7onething1/7onething1.github.io/gt-pilot-v2-audio/audio/06_151453_015_level_bed_2_on.flac)
